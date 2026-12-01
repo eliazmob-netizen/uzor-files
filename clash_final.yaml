@@ -616,13 +616,27 @@ proxies:
     grpc-service-name: grpc
 - name: 🇷🇺 Россия | api_alive_plain_full.txt | 6.79 Mbps 📺360p
   type: vless
-  server: 178.20.208.174
+  server: api.troyinc.tech
   port: 443
   uuid: 11f09daa-9895-49a3-b296-f2c636fa0c11
   udp: true
   tls: true
   network: tcp
   client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  servername: api.troyinc.tech
+  reality-opts:
+    public-key: HAa7kh5Q2fGd79w4-RwvDRWvEpDZlXkCCE_ZicLwMWg
+    short-id: 'abaa'
+- name: 🌐 Неизвестно | api_alive_plain_full.txt | 6.79 Mbps 📺360p
+  type: vless
+  server: 178.20.208.174
+  port: 443
+  uuid: 11f09daa-9895-49a3-b296-f2c636fa0c11
+  udp: true
+  tls: true
+  network: tcp
+  client-fingerprint: safari
   flow: xtls-rprx-vision
   servername: api.troyinc.tech
   reality-opts:
@@ -687,6 +701,20 @@ proxies:
     short-id: 'acc22b7b5ba9dbf2'
 - name: 🇱🇹 Литва | api_alive_plain_full.txt | 2.35 Mbps 📺360p
   type: vless
+  server: 45.15.179.54
+  port: 443
+  uuid: cc7e05d4-33de-4fc5-862b-391484e5ae28
+  udp: true
+  tls: true
+  network: tcp
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  servername: 8e6bb6t.lt4.h1clayd.click
+  reality-opts:
+    public-key: fHff09fvQeBpw3zczO4b0vWU2MH26Da9LUb4qhVEPho
+    short-id: '9c145a27121cb35b'
+- name: '🇱🇹 Литва | api_alive_plain_full.txt | 2.35 Mbps 📺360p #1'
+  type: vless
   server: 8e6bb6t.lt4.h1clayd.click
   port: 443
   uuid: cc7e05d4-33de-4fc5-862b-391484e5ae28
@@ -728,7 +756,8 @@ proxies:
   reality-opts:
     public-key: p35RUaaaItuoyNiCrLpGeStBUpEJMSiZ2AajdfhhmiM
     short-id: '92aee92130b46fe2'
-- name: 🇺🇸 США | 10Dream_whoahaow-rjsxrd-bypass-all_unlimited.yaml | 1.66 Mbps 📺360p
+- name: 🇳🇱 Нидерланды | 10Dream_whoahaow-rjsxrd-bypass-all_unlimited.yaml | 1.66 Mbps
+    📺360p
   type: vless
   server: 6bf329t.nl25.h1clayd.shop
   port: 443
@@ -780,7 +809,21 @@ proxies:
   cipher: chacha20-ietf-poly1305
   password: CYj_TuJSAfdZY6WJhlhM_q2oQQq9wjIR
   udp: true
-- name: 🇺🇸 США | api_alive_plain_full.txt | 0.88 Mbps 📺360p
+- name: 🇵🇱 Польша | api_alive_plain_full.txt | 0.88 Mbps 📺360p
+  type: vless
+  server: 201.58.178.236
+  port: 443
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  udp: true
+  tls: true
+  network: tcp
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  servername: lesson1.schoolpizorbz.xyz
+  reality-opts:
+    public-key: AdOl7XVxVk4Yb_tBxjrG-FP5elV_V2MeI_6WVC4H41s
+    short-id: 'd14566fcec627162'
+- name: 🇧🇷 Бразилия | api_alive_plain_full.txt | 0.88 Mbps 📺360p
   type: vless
   server: 201.58.139.197
   port: 443
@@ -788,7 +831,7 @@ proxies:
   udp: true
   tls: true
   network: tcp
-  client-fingerprint: firefox
+  client-fingerprint: chrome
   flow: xtls-rprx-vision
   servername: 6bf329t.nl25.h1clayd.shop
   reality-opts:
@@ -903,19 +946,23 @@ proxy-groups:
     | 0.38 Mbps 📺360p
   - 🇳🇱 Нидерланды | 10Dream_whoahaow-rjsxrd-bypass-all.txt | 10.47 Mbps 📺360p
   - 🇷🇺 Россия | api_alive_plain_full.txt | 6.79 Mbps 📺360p
+  - 🌐 Неизвестно | api_alive_plain_full.txt | 6.79 Mbps 📺360p
   - 🌐 Неизвестно | 10ium_clash.yaml_190 | 4.86 Mbps 📺360p
   - 🇫🇮 Финляндия | 10Dream_whoahaow-rjsxrd-bypass-all.txt | 4.15 Mbps 📺360p
   - 🇨🇦 Канада | Diversan313_alive_AI.txt_2 | 4.13 Mbps 📺360p
   - 🌐 Неизвестно | 10Dream_whoahaow-rjsxrd-bypass-all_unlimited.yaml | 3.80 Mbps 📺360p
   - 🇱🇹 Литва | api_alive_plain_full.txt | 2.35 Mbps 📺360p
+  - '🇱🇹 Литва | api_alive_plain_full.txt | 2.35 Mbps 📺360p #1'
   - 🇩🇪 Германия | 10Dream_whoahaow-rjsxrd-bypass-all.yaml | 1.94 Mbps 📺360p
   - 🌐 Неизвестно | 10Dream_whoahaow-rjsxrd-bypass-all_unlimited.yaml | 1.66 Mbps 📺360p
-  - 🇺🇸 США | 10Dream_whoahaow-rjsxrd-bypass-all_unlimited.yaml | 1.66 Mbps 📺360p
+  - 🇳🇱 Нидерланды | 10Dream_whoahaow-rjsxrd-bypass-all_unlimited.yaml | 1.66 Mbps
+    📺360p
   - 🇭🇰 Гонконг | 10Dream_whoahaow-rjsxrd-bypass-all_unlimited.yaml | 1.57 Mbps 📺360p
   - 🇹🇷 Турция | 10Dream_whoahaow-rjsxrd-bypass-all.txt | 1.40 Mbps 📺360p
   - 🇹🇷 Турция | alireza786786_10ium-VpnClashFaCollector-iran_ping_top10.txt_2 | 1.39
     Mbps 📺360p
-  - 🇺🇸 США | api_alive_plain_full.txt | 0.88 Mbps 📺360p
+  - 🇵🇱 Польша | api_alive_plain_full.txt | 0.88 Mbps 📺360p
+  - 🇧🇷 Бразилия | api_alive_plain_full.txt | 0.88 Mbps 📺360p
   - 🇩🇪 Германия | alireza786786_10ium-VpnClashFaCollector-ping_passed.txt | 0.84 Mbps
     📺360p
   - 🇳🇱 Нидерланды | 10Dream_flaafix-AetrisVPN-black-list-configs.yaml | 0.82 Mbps
@@ -956,6 +1003,7 @@ proxy-groups:
   - 🇮🇱 Израиль | 10Dream_whoahaow-rjsxrd-bypass-all.txt | 2.64 Mbps 📺360p
   - 🇫🇮 Финляндия | 10Dream_mix.txt_2 | 2.36 Mbps 📺360p
   - 🇱🇹 Литва | api_alive_plain_full.txt | 2.35 Mbps 📺360p
+  - '🇱🇹 Литва | api_alive_plain_full.txt | 2.35 Mbps 📺360p #1'
   - 🇫🇮 Финляндия | 10Dream_whoahaow-rjsxrd-bypass-all.yaml | 2.34 Mbps 📺360p
   - 🇹🇷 Турция | 0xRadikal_configs.txt_34 | 2.18 Mbps 📺360p
   - 🇩🇪 Германия | 10Dream_whoahaow-rjsxrd-bypass-all.txt | 2.04 Mbps 📺360p
@@ -963,7 +1011,8 @@ proxy-groups:
   - 🇹🇷 Турция | 10Dream_whoahaow-rjsxrd-bypass-all_unlimited.yaml | 1.88 Mbps 📺360p
   - 🇳🇱 Нидерланды | alireza786786_3inker-v2ray-subscription-all_not_ru_unlimited.yaml
     | 1.76 Mbps 📺360p
-  - 🇺🇸 США | 10Dream_whoahaow-rjsxrd-bypass-all_unlimited.yaml | 1.66 Mbps 📺360p
+  - 🇳🇱 Нидерланды | 10Dream_whoahaow-rjsxrd-bypass-all_unlimited.yaml | 1.66 Mbps
+    📺360p
   - 🇩🇪 Германия | 10Dream_whoahaow-rjsxrd-bypass-all.txt | 1.61 Mbps 📺360p
   - 🇹🇷 Турция | 0xRadikal_configs.txt_4 | 1.60 Mbps 📺360p
   - 🇭🇰 Гонконг | 10Dream_whoahaow-rjsxrd-bypass-all_unlimited.yaml | 1.57 Mbps 📺360p
@@ -979,7 +1028,8 @@ proxy-groups:
     📺360p
   - 🇺🇸 США | 0xRadikal_configs.txt_34 | 0.93 Mbps 📺360p
   - 🇫🇮 Финляндия | 10Dream_whoahaow-rjsxrd-bypass-all_unlimited.yaml | 0.92 Mbps 📺360p
-  - 🇺🇸 США | api_alive_plain_full.txt | 0.88 Mbps 📺360p
+  - 🇵🇱 Польша | api_alive_plain_full.txt | 0.88 Mbps 📺360p
+  - 🇧🇷 Бразилия | api_alive_plain_full.txt | 0.88 Mbps 📺360p
   - 🇩🇪 Германия | 10Dream_whoahaow-rjsxrd-bypass-all_unlimited.yaml | 0.85 Mbps 📺360p
   - 🇩🇪 Германия | alireza786786_10ium-VpnClashFaCollector-ping_passed.txt | 0.84 Mbps
     📺360p
@@ -998,22 +1048,30 @@ proxy-groups:
   - ⚡ Авто ИИ
   - 🇷🇺 Россия | 10Dream_whoahaow-rjsxrd-bypass-all.txt | 5.69 Mbps 📺360p
   - 🇷🇺 Россия | 10Dream_whoahaow-rjsxrd-bypass-all_unlimited.yaml | 5.51 Mbps 📺360p
-  - 🇹🇷 Турция | 0xRadikal_configs.txt_34 | 2.18 Mbps 📺360p
+  - 🌐 Неизвестно | 10Dream_SoliSpirit-v2ray-configs-vless_unlimited.yaml | 2.42 Mbps
+    📺360p
+  - 🇫🇮 Финляндия | 10Dream_whoahaow-rjsxrd-bypass-all.yaml | 2.34 Mbps 📺360p
+  - 🇩🇪 Германия | 10Dream_whoahaow-rjsxrd-bypass-all.txt | 2.04 Mbps 📺360p
   - 🌐 Неизвестно | 10Dream_whoahaow-rjsxrd-bypass-all_unlimited.yaml | 1.64 Mbps 📺360p
+  - 🇩🇪 Германия | 10Dream_whoahaow-rjsxrd-bypass-all.txt | 1.61 Mbps 📺360p
   - 🇹🇷 Турция | 0xRadikal_configs.txt_4 | 1.60 Mbps 📺360p
-  - 🇩🇪 Германия | 10Dream_whoahaow-rjsxrd-bypass-all_unlimited.yaml | 0.97 Mbps 📺360p
+  - 🇩🇪 Германия | 10Dream_0xRadikal-Free-v2ray-fast.txt | 1.17 Mbps 📺360p
   - 🇺🇸 США | 10Dream_whoahaow-rjsxrd-bypass-all.txt | 0.97 Mbps 📺360p
+  - 🇩🇪 Германия | alireza786786_10ium-VpnClashFaCollector-ping_passed.txt | 0.94 Mbps
+    📺360p
   - 🇺🇸 США | 0xRadikal_configs.txt_34 | 0.93 Mbps 📺360p
   - 🇫🇮 Финляндия | 10Dream_whoahaow-rjsxrd-bypass-all_unlimited.yaml | 0.92 Mbps 📺360p
   - 🌐 Неизвестно | 10Dream_whoahaow-rjsxrd-bypass-all.txt | 0.83 Mbps 📺360p
+  - 🇵🇱 Польша | 10Dream_flaafix-AetrisVPN-black-list-configs.txt | 0.77 Mbps 📺360p
+  - 🌐 Неизвестно | 10Dream_whoahaow-rjsxrd-bypass-all_unlimited.yaml | 0.65 Mbps 📺360p
   - 🇹🇼 Тайвань | 0xRadikal_clash.yaml_4_2 | 0.58 Mbps 📺360p
   - 🇷🇺 Россия - Москва | alireza786786_alireza786786--Goodbaye_filtering-sub3.txt
     | 0.50 Mbps 📺360p
   - 🇷🇺 Россия - Москва | alireza786786_alireza786786--Goodbaye_filtering-sub3_unlimited.yaml
     | 0.38 Mbps 📺360p
   - 🇱🇹 Литва | api_alive_plain_full.txt | 2.35 Mbps 📺360p
-  - 🇺🇸 США | 10Dream_whoahaow-rjsxrd-bypass-all_unlimited.yaml | 1.66 Mbps 📺360p
-  - 🇺🇸 США | api_alive_plain_full.txt | 0.88 Mbps 📺360p
+  - '🇱🇹 Литва | api_alive_plain_full.txt | 2.35 Mbps 📺360p #1'
+  - 🌐 Неизвестно | 10Dream_whoahaow-rjsxrd-bypass-all_unlimited.yaml | 1.66 Mbps 📺360p
   - 🇩🇪 Германия | alireza786786_10ium-VpnClashFaCollector-ping_passed.txt | 0.84 Mbps
     📺360p
 - name: ⚡ Авто ИИ
@@ -1024,27 +1082,36 @@ proxy-groups:
   proxies:
   - 🇷🇺 Россия | 10Dream_whoahaow-rjsxrd-bypass-all.txt | 5.69 Mbps 📺360p
   - 🇷🇺 Россия | 10Dream_whoahaow-rjsxrd-bypass-all_unlimited.yaml | 5.51 Mbps 📺360p
-  - 🇹🇷 Турция | 0xRadikal_configs.txt_34 | 2.18 Mbps 📺360p
+  - 🌐 Неизвестно | 10Dream_SoliSpirit-v2ray-configs-vless_unlimited.yaml | 2.42 Mbps
+    📺360p
+  - 🇫🇮 Финляндия | 10Dream_whoahaow-rjsxrd-bypass-all.yaml | 2.34 Mbps 📺360p
+  - 🇩🇪 Германия | 10Dream_whoahaow-rjsxrd-bypass-all.txt | 2.04 Mbps 📺360p
   - 🌐 Неизвестно | 10Dream_whoahaow-rjsxrd-bypass-all_unlimited.yaml | 1.64 Mbps 📺360p
+  - 🇩🇪 Германия | 10Dream_whoahaow-rjsxrd-bypass-all.txt | 1.61 Mbps 📺360p
   - 🇹🇷 Турция | 0xRadikal_configs.txt_4 | 1.60 Mbps 📺360p
-  - 🇩🇪 Германия | 10Dream_whoahaow-rjsxrd-bypass-all_unlimited.yaml | 0.97 Mbps 📺360p
+  - 🇩🇪 Германия | 10Dream_0xRadikal-Free-v2ray-fast.txt | 1.17 Mbps 📺360p
   - 🇺🇸 США | 10Dream_whoahaow-rjsxrd-bypass-all.txt | 0.97 Mbps 📺360p
+  - 🇩🇪 Германия | alireza786786_10ium-VpnClashFaCollector-ping_passed.txt | 0.94 Mbps
+    📺360p
   - 🇺🇸 США | 0xRadikal_configs.txt_34 | 0.93 Mbps 📺360p
   - 🇫🇮 Финляндия | 10Dream_whoahaow-rjsxrd-bypass-all_unlimited.yaml | 0.92 Mbps 📺360p
   - 🌐 Неизвестно | 10Dream_whoahaow-rjsxrd-bypass-all.txt | 0.83 Mbps 📺360p
+  - 🇵🇱 Польша | 10Dream_flaafix-AetrisVPN-black-list-configs.txt | 0.77 Mbps 📺360p
+  - 🌐 Неизвестно | 10Dream_whoahaow-rjsxrd-bypass-all_unlimited.yaml | 0.65 Mbps 📺360p
   - 🇹🇼 Тайвань | 0xRadikal_clash.yaml_4_2 | 0.58 Mbps 📺360p
   - 🇷🇺 Россия - Москва | alireza786786_alireza786786--Goodbaye_filtering-sub3.txt
     | 0.50 Mbps 📺360p
   - 🇷🇺 Россия - Москва | alireza786786_alireza786786--Goodbaye_filtering-sub3_unlimited.yaml
     | 0.38 Mbps 📺360p
   - 🇱🇹 Литва | api_alive_plain_full.txt | 2.35 Mbps 📺360p
-  - 🇺🇸 США | 10Dream_whoahaow-rjsxrd-bypass-all_unlimited.yaml | 1.66 Mbps 📺360p
-  - 🇺🇸 США | api_alive_plain_full.txt | 0.88 Mbps 📺360p
+  - '🇱🇹 Литва | api_alive_plain_full.txt | 2.35 Mbps 📺360p #1'
+  - 🌐 Неизвестно | 10Dream_whoahaow-rjsxrd-bypass-all_unlimited.yaml | 1.66 Mbps 📺360p
   - 🇩🇪 Германия | alireza786786_10ium-VpnClashFaCollector-ping_passed.txt | 0.84 Mbps
     📺360p
 - name: ❓ Страна не определена
   type: url-test
   proxies:
+  - 🌐 Неизвестно | api_alive_plain_full.txt | 6.79 Mbps 📺360p
   - 🌐 Неизвестно | 10ium_clash.yaml_190 | 4.86 Mbps 📺360p
   - 🌐 Неизвестно | 10Dream_whoahaow-rjsxrd-bypass-all.txt | 4.37 Mbps 📺360p
   - 🌐 Неизвестно | 10Dream_whoahaow-rjsxrd-bypass-all_unlimited.yaml | 3.80 Mbps 📺360p
@@ -1091,19 +1158,6 @@ proxy-groups:
   interval: 20
   tolerance: 10
   lazy: true
-- name: 🗺 🇺🇸 США
-  type: url-test
-  proxies:
-  - 🇺🇸 США | 10Dream_whoahaow-rjsxrd-bypass-all.txt | 4.30 Mbps 📺360p
-  - 🇺🇸 США | 10Dream_whoahaow-rjsxrd-bypass-all_unlimited.yaml | 1.66 Mbps 📺360p
-  - 🇺🇸 США | 10Dream_whoahaow-rjsxrd-bypass-all.txt | 0.97 Mbps 📺360p
-  - 🇺🇸 США | 0xRadikal_configs.txt_34 | 0.93 Mbps 📺360p
-  - 🇺🇸 США | api_alive_plain_full.txt | 0.88 Mbps 📺360p
-  - 🇺🇸 США | 10Dream_whoahaow-rjsxrd-bypass-all.txt | 0.39 Mbps 📺360p
-  url: https://www.gstatic.com/generate_204
-  interval: 20
-  tolerance: 10
-  lazy: true
 - name: 🗺 🇳🇱 Нидерланды
   type: url-test
   proxies:
@@ -1113,8 +1167,21 @@ proxy-groups:
   - 🇳🇱 Нидерланды | alireza786786_gheychiamoozesh_mix_count_500 | 4.22 Mbps 📺360p
   - 🇳🇱 Нидерланды | alireza786786_3inker-v2ray-subscription-all_not_ru_unlimited.yaml
     | 1.76 Mbps 📺360p
+  - 🇳🇱 Нидерланды | 10Dream_whoahaow-rjsxrd-bypass-all_unlimited.yaml | 1.66 Mbps
+    📺360p
   - 🇳🇱 Нидерланды | 10Dream_flaafix-AetrisVPN-black-list-configs.yaml | 0.82 Mbps
     📺360p
+  url: https://www.gstatic.com/generate_204
+  interval: 20
+  tolerance: 10
+  lazy: true
+- name: 🗺 🇺🇸 США
+  type: url-test
+  proxies:
+  - 🇺🇸 США | 10Dream_whoahaow-rjsxrd-bypass-all.txt | 4.30 Mbps 📺360p
+  - 🇺🇸 США | 10Dream_whoahaow-rjsxrd-bypass-all.txt | 0.97 Mbps 📺360p
+  - 🇺🇸 США | 0xRadikal_configs.txt_34 | 0.93 Mbps 📺360p
+  - 🇺🇸 США | 10Dream_whoahaow-rjsxrd-bypass-all.txt | 0.39 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -1140,18 +1207,28 @@ proxy-groups:
   interval: 20
   tolerance: 10
   lazy: true
-- name: 🗺 🇮🇱 Израиль
+- name: 🗺 🇵🇱 Польша
   type: url-test
   proxies:
-  - 🇮🇱 Израиль | 10Dream_whoahaow-rjsxrd-bypass-all.txt | 2.64 Mbps 📺360p
+  - 🇵🇱 Польша | api_alive_plain_full.txt | 0.88 Mbps 📺360p
+  - 🇵🇱 Польша | 10Dream_flaafix-AetrisVPN-black-list-configs.txt | 0.77 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
   lazy: true
-- name: 🗺 🇵🇱 Польша
+- name: 🗺 🇱🇹 Литва
   type: url-test
   proxies:
-  - 🇵🇱 Польша | 10Dream_flaafix-AetrisVPN-black-list-configs.txt | 0.77 Mbps 📺360p
+  - 🇱🇹 Литва | api_alive_plain_full.txt | 2.35 Mbps 📺360p
+  - '🇱🇹 Литва | api_alive_plain_full.txt | 2.35 Mbps 📺360p #1'
+  url: https://www.gstatic.com/generate_204
+  interval: 20
+  tolerance: 10
+  lazy: true
+- name: 🗺 🇮🇱 Израиль
+  type: url-test
+  proxies:
+  - 🇮🇱 Израиль | 10Dream_whoahaow-rjsxrd-bypass-all.txt | 2.64 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -1164,18 +1241,18 @@ proxy-groups:
   interval: 20
   tolerance: 10
   lazy: true
-- name: 🗺 🇱🇹 Литва
-  type: url-test
-  proxies:
-  - 🇱🇹 Литва | api_alive_plain_full.txt | 2.35 Mbps 📺360p
-  url: https://www.gstatic.com/generate_204
-  interval: 20
-  tolerance: 10
-  lazy: true
 - name: 🗺 🇭🇰 Гонконг
   type: url-test
   proxies:
   - 🇭🇰 Гонконг | 10Dream_whoahaow-rjsxrd-bypass-all_unlimited.yaml | 1.57 Mbps 📺360p
+  url: https://www.gstatic.com/generate_204
+  interval: 20
+  tolerance: 10
+  lazy: true
+- name: 🗺 🇧🇷 Бразилия
+  type: url-test
+  proxies:
+  - 🇧🇷 Бразилия | api_alive_plain_full.txt | 0.88 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -1185,15 +1262,16 @@ proxy-groups:
   proxies:
   - 🗺 🇩🇪 Германия
   - 🗺 🇹🇷 Турция
-  - 🗺 🇺🇸 США
   - 🗺 🇳🇱 Нидерланды
+  - 🗺 🇺🇸 США
   - 🗺 🇫🇮 Финляндия
   - 🗺 🇨🇦 Канада
-  - 🗺 🇮🇱 Израиль
   - 🗺 🇵🇱 Польша
-  - 🗺 🇹🇼 Тайвань
   - 🗺 🇱🇹 Литва
+  - 🗺 🇮🇱 Израиль
+  - 🗺 🇹🇼 Тайвань
   - 🗺 🇭🇰 Гонконг
+  - 🗺 🇧🇷 Бразилия
 - name: 🎯 Direct
   type: select
   proxies:

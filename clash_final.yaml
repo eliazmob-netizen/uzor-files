@@ -63,9 +63,10 @@ dns:
     ipcidr:
     - 240.0.0.0/4
 proxies:
-- name: 🇸🇪 Швеция | Diversan313_alive_bl.txt_2 | 17.89 Mbps 📺720p
+- name: 🇸🇪 Швеция | 10Dream_flaafix-AetrisVPN-black-list-configs_unlimited.yaml |
+    18.22 Mbps 📺720p
   type: vless
-  server: latvia-1.shared-download.vip
+  server: 150.241.75.79
   port: 443
   uuid: 24073efa-b561-4a0f-bc4c-7ef4e73f641c
   udp: true
@@ -77,7 +78,39 @@ proxies:
   reality-opts:
     public-key: bSfla4Qez7GP30g4u1kcEuucP8xNNng19uGPAefRXHQ
     short-id: '6ba85179e30d4fc2'
-- name: 🇺🇸 США | api_alive_bs.txt | 6.64 Mbps 📺720p
+- name: 🇺🇸 США | api_alive_vless.yaml | 13.56 Mbps 📺720p
+  type: vless
+  server: 91.215.43.114
+  port: 443
+  uuid: 774c9b17-929d-464a-bff6-08fa22cc5742
+  udp: true
+  tls: true
+  network: ws
+  client-fingerprint: chrome
+  servername: session.stream-stars.org
+  skip-cert-verify: true
+  ws-opts:
+    path: /gateway/v1/ws/791f9a4d19f715c2ffaedfbaf99d88bd
+    headers:
+      Host: session.stream-stars.org
+- name: 🇺🇸 США | 3inker_all_not_ru.txt | 11.74 Mbps 📺720p
+  type: vless
+  server: 91.215.43.114
+  port: 443
+  uuid: 774c9b17-929d-464a-bff6-08fa22cc5742
+  udp: true
+  tls: true
+  network: ws
+  client-fingerprint: firefox
+  servername: session.stream-stars.org
+  alpn:
+  - http/1.1
+  skip-cert-verify: true
+  ws-opts:
+    path: /gateway/v1/ws/791f9a4d19f715c2ffaedfbaf99d88bd
+    headers:
+      Host: session.stream-stars.org
+- name: 🇺🇸 США | api_alive_bs.txt | 6.03 Mbps 📺720p
   type: vless
   server: 95.129.236.149
   port: 443
@@ -94,113 +127,7 @@ proxies:
     path: /gateway/v1/ws/ed538a1fa54bd54fb14352a847675357
     headers:
       Host: d.nehtar.ru
-- name: 🌐 Неизвестно | alireza786786_3inker-v2ray-subscription-all_not_ru.yaml | 5.33
-    Mbps 📺720p
-  type: vless
-  server: 91.215.43.114
-  port: 443
-  uuid: 774c9b17-929d-464a-bff6-08fa22cc5742
-  udp: true
-  tls: true
-  network: ws
-  client-fingerprint: firefox
-  servername: session.stream-stars.org
-  skip-cert-verify: true
-  ws-opts:
-    path: /gateway/v1/ws/791f9a4d19f715c2ffaedfbaf99d88bd
-    headers:
-      Host: session.stream-stars.org
-- name: 🇸🇪 Швеция | alireza786786_mix.txt_2 | 16.93 Mbps 📺360p
-  type: vless
-  server: 88.216.130.34
-  port: 443
-  uuid: 0bd8c571-79e9-413a-8d82-e59ee8654834
-  udp: true
-  tls: true
-  network: grpc
-  client-fingerprint: edge
-  servername: push.shiftsforge.com
-  reality-opts:
-    public-key: EKVT5heetj1N0oZw-GgZqPc5TNnOTRFKfPdSZvQpmCI
-    short-id: '349f9f0a3b3c50ea'
-  grpc-opts:
-    grpc-service-name: stats.v1.MetricsService
-- name: 🇸🇪 Швеция | alireza786786_mix.txt_2 | 16.66 Mbps 📺360p
-  type: vless
-  server: 88.216.130.34
-  port: 443
-  uuid: 0bd8c571-79e9-413a-8d82-e59ee8654834
-  udp: true
-  tls: true
-  network: grpc
-  client-fingerprint: firefox
-  servername: push.shiftsforge.com
-  reality-opts:
-    public-key: EKVT5heetj1N0oZw-GgZqPc5TNnOTRFKfPdSZvQpmCI
-    short-id: '349f9f0a3b3c50ea'
-  grpc-opts:
-    grpc-service-name: stats.v1.MetricsService
-- name: 🇬🇧 Великобритания | 3inker_all_not_ru.txt | 13.80 Mbps 📺360p
-  type: vless
-  server: 1d5c51g.nl2.h1clayd.click
-  port: 443
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  udp: true
-  tls: true
-  network: grpc
-  client-fingerprint: firefox
-  servername: 1d5c51g.nl2.h1clayd.click
-  reality-opts:
-    public-key: sy992XzG2BRR1GGvcgbERGR3bbX62zTv7Ldb7A40iGI
-    short-id: 'b78f34c34de7200a'
-  grpc-opts:
-    grpc-service-name: 21ddcb1385c3
-- name: 🌐 Неизвестно | 3inker_all_not_ru.txt | 13.53 Mbps 📺360p
-  type: vless
-  server: f5c43cg.nl2.h1clayd.click
-  port: 443
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  udp: true
-  tls: true
-  network: grpc
-  client-fingerprint: firefox
-  servername: f5c43cg.nl2.h1clayd.click
-  reality-opts:
-    public-key: 2p1j0MkcII1A6YP0G_WBbebJLK19UByMc-1QwABiJlo
-    short-id: '2fb4dfb30416d611'
-  grpc-opts:
-    grpc-service-name: 76abc13840ec
-- name: 🇬🇧 Великобритания | alireza786786_Au1rxx-free-vpn-subscriptions-v2ray-base64-0003.txt
-    | 12.19 Mbps 📺360p
-  type: vless
-  server: 1d5c51g.nl2.h1clayd.click
-  port: 443
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  udp: true
-  tls: true
-  network: grpc
-  client-fingerprint: edge
-  servername: 1d5c51g.nl2.h1clayd.click
-  reality-opts:
-    public-key: sy992XzG2BRR1GGvcgbERGR3bbX62zTv7Ldb7A40iGI
-    short-id: 'b78f34c34de7200a'
-  grpc-opts:
-    grpc-service-name: 21ddcb1385c3
-- name: 🇩🇪 Германия | Diversan313_alive_AI.txt | 10.16 Mbps 📺360p
-  type: vless
-  server: muha-h2.happv2raytun.store
-  port: 443
-  uuid: fd1ac0c5-8cd1-4b0b-bd92-98453eeedfc4
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: random
-  flow: xtls-rprx-vision
-  servername: 5post-gate.x5.ru
-  reality-opts:
-    public-key: BbjjRMPPIGkHRqx414sZ2rfyS7rsJ5lyu9uglc2bkQ0
-    short-id: '8a8efaaffa'
-- name: 🇩🇪 Германия | Diversan313_alive_bl.txt | 9.35 Mbps 📺360p
+- name: 🇩🇪 Германия | Diversan313_alive_bl.txt | 5.62 Mbps 📺720p
   type: vless
   server: 194.15.36.61
   port: 443
@@ -213,6 +140,50 @@ proxies:
   reality-opts:
     public-key: K41mxSIT1WcM8QEiZQxs7n_qOroaPucFMHamzWICKVQ
     short-id: ''
+- name: 🌐 Неизвестно | alireza786786_Au1rxx-free-vpn-subscriptions-v2ray-base64-0003.txt
+    | 15.85 Mbps 📺360p
+  type: vless
+  server: 88.216.130.34
+  port: 443
+  uuid: 0bd8c571-79e9-413a-8d82-e59ee8654834
+  udp: true
+  tls: true
+  network: grpc
+  client-fingerprint: firefox
+  servername: push.shiftsforge.com
+  reality-opts:
+    public-key: EKVT5heetj1N0oZw-GgZqPc5TNnOTRFKfPdSZvQpmCI
+    short-id: '349f9f0a3b3c50ea'
+  grpc-opts:
+    grpc-service-name: stats.v1.MetricsService
+- name: 🌐 Неизвестно | alireza786786_Au1rxx-free-vpn-subscriptions-v2ray-base64-0003.txt
+    | 14.17 Mbps 📺360p
+  type: vless
+  server: 1d5c51g.nl2.h1clayd.click
+  port: 443
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  udp: true
+  tls: true
+  network: grpc
+  client-fingerprint: ios
+  servername: 1d5c51g.nl2.h1clayd.click
+  reality-opts:
+    public-key: sy992XzG2BRR1GGvcgbERGR3bbX62zTv7Ldb7A40iGI
+    short-id: 'b78f34c34de7200a'
+  grpc-opts:
+    grpc-service-name: 21ddcb1385c3
+- name: 🇩🇪 Германия | api_alive_bs.txt | 11.83 Mbps 📺360p
+  type: vless
+  server: 188.130.233.148
+  port: 8501
+  uuid: 197af7cf-339b-42d7-a398-a25c07be2dec
+  udp: true
+  tls: true
+  network: tcp
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  servername: satube.karzino-connected.com
+  skip-cert-verify: true
 - name: 🇷🇺 Россия | alireza786786_mix.txt_2 | 9.09 Mbps 📺360p
   type: vless
   server: 178.20.208.174
@@ -227,24 +198,75 @@ proxies:
   reality-opts:
     public-key: HAa7kh5Q2fGd79w4-RwvDRWvEpDZlXkCCE_ZicLwMWg
     short-id: 'abaa'
-- name: 🌐 Неизвестно | aviamastersgh_verified_configs.txt_9 | 5.52 Mbps 📺360p
+- name: 🇩🇪 Германия | Diversan313_alive_bl.yaml | 8.43 Mbps 📺360p
   type: vless
-  server: 162.216.231.214
+  server: 194.15.36.61
   port: 443
-  uuid: 1d681e3e-ea7a-42dd-8e91-1b0795135cd3
+  uuid: e5827b6d-aa77-4ab8-a670-24193cfd1ec5
   udp: true
   tls: true
-  network: xhttp
-  client-fingerprint: chrome
-  servername: challenge.worldoftanks.eu
+  network: tcp
+  client-fingerprint: firefox
+  servername: playza-app.com
   reality-opts:
-    public-key: iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM
+    public-key: K41mxSIT1WcM8QEiZQxs7n_qOroaPucFMHamzWICKVQ
     short-id: ''
-  xhttp-opts:
-    path: /
-    host: challenge.worldoftanks.eu
-    mode: auto
-- name: 🇺🇸 США | aviamastersgh_verified_configs.txt_8 | 5.35 Mbps 📺360p
+- name: 🇩🇪 Германия | Diversan313_alive_AI.txt | 7.18 Mbps 📺360p
+  type: vless
+  server: muha-h2.happv2raytun.store
+  port: 443
+  uuid: fd1ac0c5-8cd1-4b0b-bd92-98453eeedfc4
+  udp: true
+  tls: true
+  network: tcp
+  client-fingerprint: random
+  flow: xtls-rprx-vision
+  servername: 5post-gate.x5.ru
+  reality-opts:
+    public-key: BbjjRMPPIGkHRqx414sZ2rfyS7rsJ5lyu9uglc2bkQ0
+    short-id: '8a8efaaffa'
+- name: 🇫🇮 Финляндия | 10Dream_mix.txt_2 | 7.15 Mbps 📺360p
+  type: vless
+  server: 89.125.234.92
+  port: 443
+  uuid: 018cc321-b683-400c-84df-9f94fc14e44f
+  udp: true
+  tls: true
+  network: tcp
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  servername: c3f5cb9e.fi23.h1clayd.shop
+  reality-opts:
+    public-key: IPe3TKJ84tWTMFnJH2ZtO93O_F548wzGKcs2Q00aCn4
+    short-id: 'aaf5efcafe9a1b1e'
+- name: 🇫🇮 Финляндия | Diversan313_alive_bl.txt_2 | 6.89 Mbps 📺360p
+  type: vless
+  server: 89.125.234.92
+  port: 443
+  uuid: 018cc321-b683-400c-84df-9f94fc14e44f
+  udp: true
+  tls: true
+  network: tcp
+  client-fingerprint: safari
+  flow: xtls-rprx-vision
+  servername: c3f5cb9e.fi23.h1clayd.shop
+  reality-opts:
+    public-key: IPe3TKJ84tWTMFnJH2ZtO93O_F548wzGKcs2Q00aCn4
+    short-id: 'aaf5efcafe9a1b1e'
+- name: 🇳🇱 Нидерланды | api_alive_vless.yaml | 6.42 Mbps 📺360p
+  type: vless
+  server: 188.225.38.82
+  port: 443
+  uuid: 774c9b17-929d-464a-bff6-08fa22cc5742
+  udp: true
+  tls: true
+  network: grpc
+  client-fingerprint: firefox
+  servername: origin.dgmasterai.org
+  skip-cert-verify: true
+  grpc-opts:
+    grpc-service-name: rpc.v2.ObjectService
+- name: 🇺🇸 США | aviamastersgh_verified_configs.txt_8 | 5.71 Mbps 📺360p
   type: vless
   server: 162.216.231.214
   port: 443
@@ -261,38 +283,64 @@ proxies:
     path: /
     host: worldoftanks.com
     mode: auto
-- name: 🇬🇧 Великобритания | Diversan313_alive_plain_bl.txt_2 | 5.17 Mbps 📺360p
+- name: 🇺🇸 США | Diversan313_alive_AI.txt | 5.68 Mbps 📺360p
   type: vless
-  server: 213.176.73.220
-  port: 8443
-  uuid: 7dde08b5-dc87-4eb3-9ec9-cd70c4f6048f
-  udp: true
-  tls: true
-  network: ws
-  client-fingerprint: chrome
-  servername: fr.vip-get.ru
-  skip-cert-verify: true
-  ws-opts:
-    path: /api/download
-    headers:
-      Host: fr.vip-get.ru
-- name: 🌐 Неизвестно | 3inker_all_not_ru.txt | 4.85 Mbps 📺360p
-  type: vless
-  server: 91.215.43.114
+  server: 5.8.93.203
   port: 443
-  uuid: 774c9b17-929d-464a-bff6-08fa22cc5742
+  uuid: 1afb3cdb-046a-42f4-8996-530803920125
   udp: true
   tls: true
-  network: ws
+  network: xhttp
   client-fingerprint: firefox
-  servername: session.stream-stars.org
-  alpn:
-  - http/1.1
+  servername: worldoftanks.com
+  reality-opts:
+    public-key: iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM
+    short-id: ''
+  xhttp-opts:
+    path: /
+    host: worldoftanks.com
+    mode: auto
+- name: 🇺🇸 США | Diversan313_alive_AI.txt | 5.35 Mbps 📺360p
+  type: vless
+  server: 5.8.93.203
+  port: 443
+  uuid: 5915986c-d28a-4286-998b-5f8c254c6ac8
+  udp: true
+  tls: true
+  network: xhttp
+  client-fingerprint: firefox
+  servername: worldoftanks.com
+  reality-opts:
+    public-key: iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM
+    short-id: ''
+  xhttp-opts:
+    path: /
+    host: worldoftanks.com
+    mode: auto
+- name: 🇺🇸 США | Diversan313_alive_bl.txt | 4.74 Mbps 📺360p
+  type: vless
+  server: 179.254.86.4
+  port: 443
+  uuid: 0cfba3b9-17fb-4411-adff-d4d9d7902a70
+  udp: true
+  tls: true
+  network: tcp
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  servername: us.point.cookie-line.cc
   skip-cert-verify: true
-  ws-opts:
-    path: /gateway/v1/ws/791f9a4d19f715c2ffaedfbaf99d88bd
-    headers:
-      Host: session.stream-stars.org
+- name: 🇺🇸 США | Diversan313_alive_bl.yaml | 4.57 Mbps 📺360p
+  type: vless
+  server: 179.254.86.4
+  port: 443
+  uuid: 0cfba3b9-17fb-4411-adff-d4d9d7902a70
+  udp: true
+  tls: true
+  network: tcp
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  servername: us.point.cookie-line.cc
+  skip-cert-verify: true
 - name: 🇫🇷 Франция | alireza786786_clash.yaml_12 | 4.48 Mbps 📺360p
   type: vless
   server: 141.0.187.5
@@ -307,14 +355,7 @@ proxies:
   reality-opts:
     public-key: GPz7dacpjZ5iHT5pbZfYap1vpyt85mNKV7BVW3R92hE
     short-id: '26ca0f0ba115925d'
-- name: 🇮🇷 Иран | asgharkapk_rasool083-sub.yaml_3 | 4.08 Mbps 📺360p
-  type: ss
-  server: 18.171.57.116
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
-  udp: true
-- name: 🇮🇷 Иран | aviamastersgh_verified_configs.txt_2_2 | 4.08 Mbps 📺360p
+- name: 🇮🇷 Иран | aviamastersgh_verified_configs.txt_2_2 | 4.11 Mbps 📺360p
   type: trojan
   server: 176.122.173.224
   port: 443
@@ -324,20 +365,36 @@ proxies:
   client-fingerprint: chrome
   sni: www.cloudflare.com
   skip-cert-verify: true
-- name: 🇩🇪 Германия | Diversan313_alive_bl.yaml | 4.01 Mbps 📺360p
+- name: 🌐 Неизвестно | alireza786786_Au1rxx-free-vpn-subscriptions-v2ray-base64-0003.txt
+    | 3.78 Mbps 📺360p
   type: vless
-  server: 5.59.206.255
-  port: 24443
-  uuid: 910cc7cb-4255-432b-80c3-873e610ac73c
+  server: f5c43cg.nl2.h1clayd.click
+  port: 443
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  udp: true
+  tls: true
+  network: grpc
+  client-fingerprint: safari
+  servername: f5c43cg.nl2.h1clayd.click
+  reality-opts:
+    public-key: 2p1j0MkcII1A6YP0G_WBbebJLK19UByMc-1QwABiJlo
+    short-id: '2fb4dfb30416d611'
+  grpc-opts:
+    grpc-service-name: 76abc13840ec
+- name: 🇩🇪 Германия | Diversan313_alive_AI.yaml_2 | 3.73 Mbps 📺360p
+  type: vless
+  server: muha-h2.happv2raytun.store
+  port: 443
+  uuid: fd1ac0c5-8cd1-4b0b-bd92-98453eeedfc4
   udp: true
   tls: true
   network: tcp
-  client-fingerprint: firefox
+  client-fingerprint: random
   flow: xtls-rprx-vision
-  servername: de.chick-team.ru
+  servername: 5post-gate.x5.ru
   reality-opts:
-    public-key: bi6nc3_PcMa3ZxOkUH87JrRz8E7yiBJpv6Qnr46HCDY
-    short-id: '4098a82e9c343413'
+    public-key: BbjjRMPPIGkHRqx414sZ2rfyS7rsJ5lyu9uglc2bkQ0
+    short-id: '8a8efaaffa'
 - name: 🇫🇮 Финляндия | Diversan313_alive_bl.txt | 3.68 Mbps 📺360p
   type: vless
   server: 5.59.205.180
@@ -366,6 +423,20 @@ proxies:
   reality-opts:
     public-key: RHft3k9A1v9U-vt4m5NxZ7CR1tEZDx-IAXdpybHa4gE
     short-id: '4640a2f00a8b7e07'
+- name: 🇳🇱 Нидерланды | Diversan313_alive_bl.yaml | 3.47 Mbps 📺360p
+  type: vless
+  server: 45.15.186.165
+  port: 443
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  udp: true
+  tls: true
+  network: tcp
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  servername: be7b96t.nl24.h1clayd.shop
+  reality-opts:
+    public-key: NaQItcfD_TKSsTnWWZjwiNQlxrYkoYM0AoWwvOm8pGg
+    short-id: 'b6940e405b303656'
 - name: 🌐 Неизвестно | ChatGPT-053 | 3.42 Mbps 📺360p
   type: vless
   server: 87.121.89.165
@@ -380,20 +451,101 @@ proxies:
   reality-opts:
     public-key: eHdHpA-hKq3aXoVTW_ysflcYKmNbuCSExN167jKtnAY
     short-id: 'fa6ca0ce38e58033'
-- name: 🇳🇱 Нидерланды | api_alive_vless.yaml | 3.40 Mbps 📺360p
+- name: 🇱🇹 Литва | Diversan313_alive_bl.yaml | 3.27 Mbps 📺360p
   type: vless
-  server: 188.225.38.82
+  server: 2.152.87.142
   port: 443
-  uuid: 774c9b17-929d-464a-bff6-08fa22cc5742
+  uuid: c749851d-0872-5c91-9454-42e3519ec1e8
+  udp: true
+  tls: true
+  network: tcp
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  servername: as202831.network
+  reality-opts:
+    public-key: B0ENx-COUyjG8dT22uTeNZQSnJ8IfTuaA9c1Lc5z01E
+    short-id: '5e7b1ebd'
+- name: 🌐 Неизвестно | aviamastersgh_verified_configs.txt_9 | 3.09 Mbps 📺360p
+  type: vless
+  server: 162.216.231.214
+  port: 443
+  uuid: 1d681e3e-ea7a-42dd-8e91-1b0795135cd3
+  udp: true
+  tls: true
+  network: xhttp
+  client-fingerprint: chrome
+  servername: challenge.worldoftanks.eu
+  reality-opts:
+    public-key: iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM
+    short-id: ''
+  xhttp-opts:
+    path: /
+    host: challenge.worldoftanks.eu
+    mode: auto
+- name: 🇬🇧 Великобритания | Diversan313_alive_plain_bl.txt_2 | 3.00 Mbps 📺360p
+  type: vless
+  server: 213.176.73.220
+  port: 8443
+  uuid: 7dde08b5-dc87-4eb3-9ec9-cd70c4f6048f
+  udp: true
+  tls: true
+  network: ws
+  client-fingerprint: chrome
+  servername: fr.vip-get.ru
+  skip-cert-verify: true
+  ws-opts:
+    path: /api/download
+    headers:
+      Host: fr.vip-get.ru
+- name: 🇳🇱 Нидерланды | alireza786786_Au1rxx-free-vpn-subscriptions-v2ray-base64-0003.txt
+    | 2.96 Mbps 📺360p
+  type: vless
+  server: 45.15.186.165
+  port: 443
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  udp: true
+  tls: true
+  network: tcp
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  servername: a6888ft.nl24.h1clayd.shop
+  reality-opts:
+    public-key: cg4_tmGwCKCzKTTs4KRJwZUGPNwPmrjwfBRCnjnpFQg
+    short-id: 'f437526a9228ca85'
+- name: 🇳🇱 Нидерланды | Diversan313_alive_plain_bl.txt_2 | 2.86 Mbps 📺360p
+  type: vless
+  server: 193.187.95.48
+  port: 443
+  uuid: adc1bb9f-9685-49f9-9d21-9607268a2bf9
+  udp: true
+  tls: true
+  network: xhttp
+  client-fingerprint: chrome
+  servername: 82-148-241-244.sslip.io
+  alpn:
+  - h2
+  skip-cert-verify: true
+  xhttp-opts:
+    path: /xh
+    host: 82-148-241-244.sslip.io
+    mode: auto
+- name: 🌐 Неизвестно | alireza786786_Au1rxx-free-vpn-subscriptions-v2ray-base64-0003.txt
+    | 2.86 Mbps 📺360p
+  type: vless
+  server: 2fce41g.nl24.h1clayd.shop
+  port: 443
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
   udp: true
   tls: true
   network: grpc
   client-fingerprint: firefox
-  servername: origin.dgmasterai.org
-  skip-cert-verify: true
+  servername: 2fce41g.nl24.h1clayd.shop
+  reality-opts:
+    public-key: XHCqfsuGGyAuPdWsU77IqNH3lOwPH7yRKsOTuQKBR2k
+    short-id: 'bc949760bafefd5d'
   grpc-opts:
-    grpc-service-name: rpc.v2.ObjectService
-- name: 🇷🇺 Россия | Diversan313_alive_bs.txt | 3.16 Mbps 📺360p
+    grpc-service-name: 609ddd87eaca
+- name: 🇷🇺 Россия | Diversan313_alive_bs.txt | 2.49 Mbps 📺360p
   type: vless
   server: 144.31.49.204
   port: 443
@@ -405,82 +557,7 @@ proxies:
   flow: xtls-rprx-vision
   servername: ru.point.cookie-line.cc
   skip-cert-verify: true
-- name: 🇳🇱 Нидерланды | api_alive_bs.txt | 3.08 Mbps 📺360p
-  type: vless
-  server: 188.225.38.82
-  port: 443
-  uuid: 774c9b17-929d-464a-bff6-08fa22cc5742
-  udp: true
-  tls: true
-  network: grpc
-  client-fingerprint: firefox
-  servername: origin.dgmasterai.org
-  skip-cert-verify: true
-  grpc-opts:
-    grpc-service-name: rpc.v2.ObjectService
-- name: 🇺🇸 США | Diversan313_alive_AI.yaml_2 | 2.88 Mbps 📺360p
-  type: vless
-  server: 5.8.93.203
-  port: 443
-  uuid: 1afb3cdb-046a-42f4-8996-530803920125
-  udp: true
-  tls: true
-  network: xhttp
-  client-fingerprint: firefox
-  servername: worldoftanks.com
-  reality-opts:
-    public-key: iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM
-    short-id: ''
-  xhttp-opts:
-    path: /
-    host: worldoftanks.com
-- name: 🇺🇸 США | Diversan313_alive_AI.txt | 2.81 Mbps 📺360p
-  type: vless
-  server: 5.8.93.203
-  port: 443
-  uuid: 5915986c-d28a-4286-998b-5f8c254c6ac8
-  udp: true
-  tls: true
-  network: xhttp
-  client-fingerprint: firefox
-  servername: worldoftanks.com
-  reality-opts:
-    public-key: iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM
-    short-id: ''
-  xhttp-opts:
-    path: /
-    host: worldoftanks.com
-    mode: auto
-- name: 🇫🇷 Франция | 10Dream_mix.txt_2 | 2.36 Mbps 📺360p
-  type: vless
-  server: 717252g.nl8.h1clayd.click
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  udp: true
-  tls: true
-  network: grpc
-  client-fingerprint: firefox
-  servername: 717252g.nl8.h1clayd.click
-  reality-opts:
-    public-key: PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU
-    short-id: 'd3bd772514c87d28'
-  grpc-opts:
-    grpc-service-name: 204adda7e3da
-- name: 🇳🇱 Нидерланды | Diversan313_alive_bl.yaml | 2.35 Mbps 📺360p
-  type: vless
-  server: 45.15.186.165
-  port: 443
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  servername: be7b96t.nl24.h1clayd.shop
-  reality-opts:
-    public-key: NaQItcfD_TKSsTnWWZjwiNQlxrYkoYM0AoWwvOm8pGg
-    short-id: 'b6940e405b303656'
-- name: 🇳🇱 Нидерланды | Diversan313_alive_bl.txt | 2.24 Mbps 📺360p
+- name: 🇳🇱 Нидерланды | Diversan313_alive_bl.txt | 2.38 Mbps 📺360p
   type: vless
   server: 45.88.176.232
   port: 45126
@@ -497,18 +574,6 @@ proxies:
     path: /alfa
     host: golubka-kzn.ru
     mode: auto
-- name: 🇸🇪 Швеция | Diversan313_alive_bl.yaml | 2.15 Mbps 📺360p
-  type: vless
-  server: 13.143.180.28
-  port: 443
-  uuid: 0cfba3b9-17fb-4411-adff-d4d9d7902a70
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  servername: sw.point.cookie-line.cc
-  skip-cert-verify: true
 - name: 🇩🇪 Германия | Diversan313_alive_bl.yaml | 2.12 Mbps 📺360p
   type: vless
   server: 176.100.36.188
@@ -522,53 +587,47 @@ proxies:
   reality-opts:
     public-key: K41mxSIT1WcM8QEiZQxs7n_qOroaPucFMHamzWICKVQ
     short-id: ''
-- name: 🇩🇪 Германия | Diversan313_alive_AI.yaml_2 | 2.10 Mbps 📺360p
+- name: 🇸🇪 Швеция | Diversan313_alive_bl.txt | 2.09 Mbps 📺360p
   type: vless
-  server: muha-h2.happv2raytun.store
+  server: 13.143.180.28
   port: 443
-  uuid: fd1ac0c5-8cd1-4b0b-bd92-98453eeedfc4
+  uuid: 0cfba3b9-17fb-4411-adff-d4d9d7902a70
   udp: true
   tls: true
   network: tcp
-  client-fingerprint: random
+  client-fingerprint: firefox
   flow: xtls-rprx-vision
-  servername: 5post-gate.x5.ru
-  reality-opts:
-    public-key: BbjjRMPPIGkHRqx414sZ2rfyS7rsJ5lyu9uglc2bkQ0
-    short-id: '8a8efaaffa'
-- name: 🌐 Неизвестно | alireza786786_Au1rxx-free-vpn-subscriptions-v2ray-base64-0002.txt_2
-    | 1.80 Mbps 📺360p
-  type: vless
-  server: free.fugui.lol
-  port: 54075
-  uuid: 1a5f9e1c-8dd1-48e1-8df0-a652d4b590c9
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  servername: swdist.apple.com
-  reality-opts:
-    public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
-    short-id: 'fa514b83'
-- name: 🇳🇱 Нидерланды | Diversan313_alive_plain_bl.txt_2 | 1.70 Mbps 📺360p
-  type: vless
-  server: 193.187.95.48
-  port: 443
-  uuid: adc1bb9f-9685-49f9-9d21-9607268a2bf9
-  udp: true
-  tls: true
-  network: xhttp
-  client-fingerprint: chrome
-  servername: 82-148-241-244.sslip.io
-  alpn:
-  - h2
+  servername: sw.point.cookie-line.cc
   skip-cert-verify: true
-  xhttp-opts:
-    path: /xh
-    host: 82-148-241-244.sslip.io
-    mode: auto
-- name: 🇳🇱 Нидерланды | Diversan313_alive_bl.txt | 1.69 Mbps 📺360p
+- name: 🇩🇪 Германия | Diversan313_alive_bs.txt_2 | 2.06 Mbps 📺360p
+  type: vless
+  server: main.novaencrypt.com
+  port: 443
+  uuid: 0bd8c571-79e9-413a-8d82-e59ee8654834
+  udp: true
+  tls: true
+  network: grpc
+  client-fingerprint: firefox
+  servername: main.novaencrypt.com
+  reality-opts:
+    public-key: _wDeY8MJpq1lLCBqD8y7nL_R0ajK8ha8hH3xR0ARnGs
+    short-id: 'a2c90a606765ae2f'
+  grpc-opts:
+    grpc-service-name: api.v1.StreamService
+- name: 🇸🇪 Швеция | Diversan313_alive_bl.yaml | 1.98 Mbps 📺360p
+  type: vless
+  server: 13.143.180.28
+  port: 443
+  uuid: 0cfba3b9-17fb-4411-adff-d4d9d7902a70
+  udp: true
+  tls: true
+  network: tcp
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  servername: sw.point.cookie-line.cc
+  skip-cert-verify: true
+- name: 🌐 Неизвестно | alireza786786_Au1rxx-free-vpn-subscriptions-v2ray-base64-0003.txt
+    | 1.94 Mbps 📺360p
   type: vless
   server: be7b96t.nl24.h1clayd.shop
   port: 443
@@ -582,224 +641,7 @@ proxies:
   reality-opts:
     public-key: NaQItcfD_TKSsTnWWZjwiNQlxrYkoYM0AoWwvOm8pGg
     short-id: 'b6940e405b303656'
-- name: 🌐 Неизвестно | alireza786786_Au1rxx-free-vpn-subscriptions-v2ray-base64-0003.txt
-    | 1.68 Mbps 📺360p
-  type: vless
-  server: 2fce41g.nl24.h1clayd.shop
-  port: 443
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  udp: true
-  tls: true
-  network: grpc
-  client-fingerprint: firefox
-  servername: 2fce41g.nl24.h1clayd.shop
-  reality-opts:
-    public-key: XHCqfsuGGyAuPdWsU77IqNH3lOwPH7yRKsOTuQKBR2k
-    short-id: 'bc949760bafefd5d'
-  grpc-opts:
-    grpc-service-name: 609ddd87eaca
-- name: 🇳🇱 Нидерланды | BIN-Network_all.txt | 1.64 Mbps 📺360p
-  type: vless
-  server: 45.15.186.165
-  port: 443
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  udp: true
-  tls: true
-  network: grpc
-  client-fingerprint: firefox
-  servername: a6225ag.nl24.h1clayd.shop
-  reality-opts:
-    public-key: IaCHYhMsOQBbiUkDFvSLUP9jCfmkSgfbh2ng_iJHSH8
-    short-id: 'eb65f78c05ca55ff'
-  grpc-opts:
-    grpc-service-name: a8925b14bd1b
-- name: 🇺🇸 США | Diversan313_alive_bl.yaml | 1.50 Mbps 📺360p
-  type: vless
-  server: 179.254.86.4
-  port: 443
-  uuid: 0cfba3b9-17fb-4411-adff-d4d9d7902a70
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  servername: us.point.cookie-line.cc
-  skip-cert-verify: true
-- name: 🌐 Неизвестно | Diversan313_alive_AI.txt | 1.42 Mbps 📺360p
-  type: vless
-  server: 45.133.149.219
-  port: 443
-  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: firefox
-  servername: bdc5a0t.lt5.h1clayd.shop
-  reality-opts:
-    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
-    short-id: '0b7a02ad3ef5b4e3'
-- name: 🇩🇪 Германия | Diversan313_alive_bl.yaml | 1.40 Mbps 📺360p
-  type: vless
-  server: 194.15.36.61
-  port: 443
-  uuid: e5827b6d-aa77-4ab8-a670-24193cfd1ec5
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: firefox
-  servername: playza-app.com
-  reality-opts:
-    public-key: K41mxSIT1WcM8QEiZQxs7n_qOroaPucFMHamzWICKVQ
-    short-id: ''
-- name: 🇦🇱 Албания | api_alive_plain_bl.txt | 1.33 Mbps 📺360p
-  type: vless
-  server: 157.22.240.120
-  port: 443
-  uuid: ab92c3c2-8ffa-4818-a54b-d901b00e348b
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  servername: makhachkala.autorazbor.org
-  reality-opts:
-    public-key: XNfikFybWtjJjWU7-QBGrr-D9YUW0uSK_sR7mDDUmRU
-    short-id: '6ba85179'
-- name: 🌐 Неизвестно | 10Dream_flaafix-AetrisVPN-AetrisVPN.yaml | 1.21 Mbps 📺360p
-  type: vless
-  server: free.fugui.lol
-  port: 54075
-  uuid: 1a5f9e1c-8dd1-48e1-8df0-a652d4b590c9
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  servername: swdist.apple.com
-  reality-opts:
-    public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
-    short-id: 'fa514b83'
-- name: 🇺🇸 США | Diversan313_alive_bl.txt | 1.11 Mbps 📺360p
-  type: vless
-  server: 179.254.86.4
-  port: 443
-  uuid: 0cfba3b9-17fb-4411-adff-d4d9d7902a70
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  servername: us.point.cookie-line.cc
-  skip-cert-verify: true
-- name: 🇱🇹 Литва | Diversan313_alive_AI.txt_2 | 1.10 Mbps 📺360p
-  type: vless
-  server: bdc5a0t.lt5.h1clayd.shop
-  port: 443
-  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: firefox
-  servername: bdc5a0t.lt5.h1clayd.shop
-  reality-opts:
-    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
-    short-id: '0b7a02ad3ef5b4e3'
-- name: 🇸🇪 Швеция | Diversan313_alive_bl.txt | 1.08 Mbps 📺360p
-  type: vless
-  server: 13.143.180.28
-  port: 443
-  uuid: 0cfba3b9-17fb-4411-adff-d4d9d7902a70
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  servername: sw.point.cookie-line.cc
-  skip-cert-verify: true
-- name: 🌐 Неизвестно | alireza786786_Au1rxx-free-vpn-subscriptions-v2ray-base64-0002.txt_2
-    | 0.79 Mbps 📺360p
-  type: vless
-  server: 45.15.161.5
-  port: 443
-  uuid: 018cc321-b683-400c-84df-9f94fc14e44f
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  servername: c3f5cb9e.fi23.h1clayd.shop
-  reality-opts:
-    public-key: IPe3TKJ84tWTMFnJH2ZtO93O_F548wzGKcs2Q00aCn4
-    short-id: 'aaf5efcafe9a1b1e'
-- name: 🇩🇪 Германия | Diversan313_alive_bl.txt_2 | 0.78 Mbps 📺360p
-  type: vless
-  server: 153.56.231.182
-  port: 443
-  uuid: c36ff30a-6f32-46e0-bb2f-fc2f64b0e21f
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: firefox
-  servername: 21fe89t.de35.h1clayd.shop
-  reality-opts:
-    public-key: h2M18On2dp9syLnPQJ0-sMvN1RBQNdGh5I8hQEWR4Do
-    short-id: 'e8ad90b7cad2ed75'
-- name: 🇪🇸 Испания | Diversan313_alive_bl.txt_2 | 0.75 Mbps 📺360p
-  type: vless
-  server: 132.243.163.247
-  port: 443
-  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: firefox
-  servername: 3146e2t.es10.h1clayd.shop
-  reality-opts:
-    public-key: tx_8il-BpG2V95ihFGQfIZPO3rAd3sq51O-hSIgEa04
-    short-id: '3989d4c92a195470'
-- name: 🌐 Неизвестно | alireza786786_Au1rxx-free-vpn-subscriptions-v2ray-base64-0003.txt
-    | 0.74 Mbps 📺360p
-  type: vless
-  server: 3146e2t.es10.h1clayd.shop
-  port: 443
-  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: firefox
-  servername: 3146e2t.es10.h1clayd.shop
-  reality-opts:
-    public-key: tx_8il-BpG2V95ihFGQfIZPO3rAd3sq51O-hSIgEa04
-    short-id: '3989d4c92a195470'
-- name: 🇪🇸 Испания | alireza786786_Au1rxx-free-vpn-subscriptions-v2ray-base64-0003.txt
-    | 0.73 Mbps 📺360p
-  type: vless
-  server: 132.243.163.247
-  port: 443
-  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: firefox
-  servername: 3146e2t.es10.h1clayd.shop
-  reality-opts:
-    public-key: tx_8il-BpG2V95ihFGQfIZPO3rAd3sq51O-hSIgEa04
-    short-id: '3989d4c92a195470'
-- name: 🇫🇮 Финляндия | 10Dream_mix.txt_2 | 0.73 Mbps 📺360p
-  type: vless
-  server: 89.125.234.92
-  port: 443
-  uuid: 018cc321-b683-400c-84df-9f94fc14e44f
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  servername: c3f5cb9e.fi23.h1clayd.shop
-  reality-opts:
-    public-key: IPe3TKJ84tWTMFnJH2ZtO93O_F548wzGKcs2Q00aCn4
-    short-id: 'aaf5efcafe9a1b1e'
-- name: 🇳🇱 Нидерланды | Diversan313_alive_bl.txt | 0.72 Mbps 📺360p
+- name: 🇳🇱 Нидерланды | Diversan313_alive_bl.txt | 1.92 Mbps 📺360p
   type: vless
   server: 193.187.95.48
   port: 8443
@@ -816,59 +658,21 @@ proxies:
     path: /xh
     host: 82-148-241-244.sslip.io
     mode: auto
-- name: 🌐 Неизвестно | ChatGPT-158 | 0.66 Mbps 📺360p
+- name: 🇱🇹 Литва | Diversan313_alive_bl.txt | 1.91 Mbps 📺360p
   type: vless
-  server: premiumspeed.sahanwickramasinghe.com
+  server: 2.152.87.142
   port: 443
-  uuid: b79e69f9-fa1b-4016-a5b2-9cc9bb9e9b72
+  uuid: c749851d-0872-5c91-9454-42e3519ec1e8
   udp: true
   tls: true
   network: tcp
   client-fingerprint: chrome
-  servername: www.googleapis.cn
-  skip-cert-verify: true
-- name: 🌐 Неизвестно | alireza786786_Au1rxx-free-vpn-subscriptions-v2ray-base64-0003.txt
-    | 0.62 Mbps 📺360p
-  type: vless
-  server: 45.15.161.5
-  port: 443
-  uuid: 018cc321-b683-400c-84df-9f94fc14e44f
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: safari
   flow: xtls-rprx-vision
-  servername: c3f5cb9e.fi23.h1clayd.shop
+  servername: as202831.network
   reality-opts:
-    public-key: IPe3TKJ84tWTMFnJH2ZtO93O_F548wzGKcs2Q00aCn4
-    short-id: 'aaf5efcafe9a1b1e'
-- name: 🇵🇱 Польша | Diversan313_alive_bl.txt | 0.60 Mbps 📺360p
-  type: vless
-  server: 95e489t.pl17.h1clayd.shop
-  port: 443
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: chrome
-  servername: 95e489t.pl17.h1clayd.shop
-  reality-opts:
-    public-key: tLuVW5LqFhQhjS23o7qxFzBABF_wqm_IOz_G9oKcoz4
-    short-id: '1463e3da6fb051f8'
-- name: 🇪🇸 Испания | api_alive_plain_bl.txt | 0.59 Mbps 📺360p
-  type: vless
-  server: 194.87.45.118
-  port: 443
-  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: firefox
-  servername: 3146e2t.es15.h1clayd.shop
-  reality-opts:
-    public-key: tx_8il-BpG2V95ihFGQfIZPO3rAd3sq51O-hSIgEa04
-    short-id: '3989d4c92a195470'
-- name: 🇩🇪 Германия | Argh94_All_Config.txt | 0.58 Mbps 📺360p
+    public-key: B0ENx-COUyjG8dT22uTeNZQSnJ8IfTuaA9c1Lc5z01E
+    short-id: '5e7b1ebd'
+- name: 🇩🇪 Германия | Diversan313_alive_bl.txt_2 | 1.90 Mbps 📺360p
   type: vless
   server: 153.56.231.182
   port: 443
@@ -881,122 +685,78 @@ proxies:
   reality-opts:
     public-key: h2M18On2dp9syLnPQJ0-sMvN1RBQNdGh5I8hQEWR4Do
     short-id: 'e8ad90b7cad2ed75'
-- name: 🌐 Неизвестно | Au1rxx_clash-DE.yaml | 0.56 Mbps 📺360p
+- name: 🇳🇱 Нидерланды | Diversan313_alive_bs.txt | 1.77 Mbps 📺360p
   type: vless
-  server: 201.8.64.17
-  port: 443
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  server: 185.86.147.204
+  port: 14443
+  uuid: 32a4a5ea-c444-4487-abb1-77ba7dcb9819
   udp: true
   tls: true
-  network: tcp
+  network: ws
   client-fingerprint: firefox
-  servername: 95e489t.pl17.h1clayd.shop
-  reality-opts:
-    public-key: tLuVW5LqFhQhjS23o7qxFzBABF_wqm_IOz_G9oKcoz4
-    short-id: '1463e3da6fb051f8'
-- name: 🇫🇮 Финляндия | Diversan313_alive_bl.txt | 0.54 Mbps 📺360p
+  servername: gas.rtkdvbr.cc
+  alpn:
+  - http/1.1
+  skip-cert-verify: true
+  ws-opts:
+    path: /euapws
+    headers:
+      Host: gas.rtkdvbr.cc
+- name: 🌐 Неизвестно | Diversan313_alive_AI.txt | 1.71 Mbps 📺360p
   type: vless
-  server: 89.125.234.92
-  port: 443
-  uuid: 018cc321-b683-400c-84df-9f94fc14e44f
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  servername: c3f5cb9e.fi23.h1clayd.shop
-  reality-opts:
-    public-key: IPe3TKJ84tWTMFnJH2ZtO93O_F548wzGKcs2Q00aCn4
-    short-id: 'aaf5efcafe9a1b1e'
-- name: 🌐 Неизвестно | Diversan313_alive_bl.txt_2 | 0.52 Mbps 📺360p
-  type: vless
-  server: 3146e2t.es10.h1clayd.shop
+  server: 45.133.149.219
   port: 443
   uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
   udp: true
   tls: true
   network: tcp
   client-fingerprint: firefox
-  servername: 3146e2t.es10.h1clayd.shop
+  servername: bdc5a0t.lt5.h1clayd.shop
   reality-opts:
-    public-key: tx_8il-BpG2V95ihFGQfIZPO3rAd3sq51O-hSIgEa04
-    short-id: '3989d4c92a195470'
-- name: 🇩🇪 Германия | 10Dream_flaafix-AetrisVPN-black-list-configs.txt | 0.51 Mbps
-    📺360p
+    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
+    short-id: '0b7a02ad3ef5b4e3'
+- name: 🇳🇱 Нидерланды | api_alive_bs.txt | 1.62 Mbps 📺360p
   type: vless
-  server: 85d9e9g.pl17.h1clayd.shop
+  server: 188.225.38.82
   port: 443
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  uuid: 774c9b17-929d-464a-bff6-08fa22cc5742
   udp: true
   tls: true
   network: grpc
   client-fingerprint: firefox
-  servername: 85d9e9g.pl17.h1clayd.shop
-  reality-opts:
-    public-key: ZT7jFrVK18lKfTYBoht7frfoK66Uqbt1Venu9wgLn1w
-    short-id: '5cbfeb6eeec6c9d0'
+  servername: origin.dgmasterai.org
+  skip-cert-verify: true
   grpc-opts:
-    grpc-service-name: df97e0be0d84
-- name: 🇩🇪 Германия | alireza786786_Au1rxx-free-vpn-subscriptions-v2ray-base64-0003.txt
-    | 0.49 Mbps 📺360p
+    grpc-service-name: rpc.v2.ObjectService
+- name: 🌐 Неизвестно | Diversan313_alive_bl.txt | 1.53 Mbps 📺360p
   type: vless
-  server: 85d9e9g.pl17.h1clayd.shop
+  server: be7b96t.nl24.h1clayd.shop
   port: 443
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-  udp: true
-  tls: true
-  network: grpc
-  client-fingerprint: ios
-  servername: 85d9e9g.pl17.h1clayd.shop
-  reality-opts:
-    public-key: ZT7jFrVK18lKfTYBoht7frfoK66Uqbt1Venu9wgLn1w
-    short-id: '5cbfeb6eeec6c9d0'
-  grpc-opts:
-    grpc-service-name: df97e0be0d84
-- name: 🇵🇱 Польша | 10Dream_mix.txt_2 | 0.48 Mbps 📺360p
-  type: vless
-  server: 95e489t.pl17.h1clayd.shop
-  port: 443
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: firefox
-  servername: 95e489t.pl17.h1clayd.shop
-  reality-opts:
-    public-key: tLuVW5LqFhQhjS23o7qxFzBABF_wqm_IOz_G9oKcoz4
-    short-id: '1463e3da6fb051f8'
-- name: 🇺🇸 США | 10Dream_mix.txt_2 | 0.45 Mbps 📺360p
-  type: vless
-  server: 176.126.122.236
-  port: 443
-  uuid: 431926d1-2d09-4952-a8cc-7e1927ffda1c
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
   udp: true
   tls: true
   network: tcp
   client-fingerprint: firefox
   flow: xtls-rprx-vision
-  servername: cdn2.worldoftanks.com
+  servername: be7b96t.nl24.h1clayd.shop
   reality-opts:
-    public-key: 6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4
-    short-id: ''
-- name: 🌐 Неизвестно | api_alive_plain_bl.txt | 0.41 Mbps 📺360p
+    public-key: NaQItcfD_TKSsTnWWZjwiNQlxrYkoYM0AoWwvOm8pGg
+    short-id: 'b6940e405b303656'
+- name: 🇱🇹 Литва | Diversan313_alive_AI.txt_2 | 1.45 Mbps 📺360p
   type: vless
-  server: 201.8.64.17
+  server: bdc5a0t.lt5.h1clayd.shop
   port: 443
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
   udp: true
   tls: true
-  network: grpc
+  network: tcp
   client-fingerprint: firefox
-  servername: 85d9e9g.pl17.h1clayd.shop
+  servername: bdc5a0t.lt5.h1clayd.shop
   reality-opts:
-    public-key: ZT7jFrVK18lKfTYBoht7frfoK66Uqbt1Venu9wgLn1w
-    short-id: '5cbfeb6eeec6c9d0'
-  grpc-opts:
-    grpc-service-name: df97e0be0d84
-- name: 🇷🇺 Россия - Москва | alireza786786_alireza786786--Goodbaye_filtering-sub3.txt
-    | 0.39 Mbps 📺360p
+    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
+    short-id: '0b7a02ad3ef5b4e3'
+- name: 🇷🇺 Россия - Москва | alireza786786_alireza786786--Goodbaye_filtering-sub3_unlimited.yaml
+    | 1.14 Mbps 📺360p
   type: vless
   server: 185.86.145.55
   port: 10455
@@ -1012,8 +772,21 @@ proxies:
   xhttp-opts:
     path: /
     host: max.ru
-    mode: auto
-- name: 🇩🇪 Германия | Diversan313_alive_bl.txt_2 | 0.37 Mbps 📺360p
+- name: 🇫🇷 Франция | 10Dream_flaafix-AetrisVPN-AetrisVPN.yaml | 1.07 Mbps 📺360p
+  type: vless
+  server: free.fugui.lol
+  port: 54075
+  uuid: 1a5f9e1c-8dd1-48e1-8df0-a652d4b590c9
+  udp: true
+  tls: true
+  network: tcp
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  servername: swdist.apple.com
+  reality-opts:
+    public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
+    short-id: 'fa514b83'
+- name: 🇩🇪 Германия | Diversan313_alive_bl.txt_2 | 1.04 Mbps 📺360p
   type: vless
   server: 21fe89t.de35.h1clayd.shop
   port: 443
@@ -1026,6 +799,130 @@ proxies:
   reality-opts:
     public-key: h2M18On2dp9syLnPQJ0-sMvN1RBQNdGh5I8hQEWR4Do
     short-id: 'e8ad90b7cad2ed75'
+- name: 🇫🇷 Франция | alireza786786_Au1rxx-free-vpn-subscriptions-v2ray-base64-0002.txt_2
+    | 0.76 Mbps 📺360p
+  type: vless
+  server: free.fugui.lol
+  port: 54075
+  uuid: 1a5f9e1c-8dd1-48e1-8df0-a652d4b590c9
+  udp: true
+  tls: true
+  network: tcp
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  servername: swdist.apple.com
+  reality-opts:
+    public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
+    short-id: 'fa514b83'
+- name: 🌐 Неизвестно | ChatGPT-158 | 0.73 Mbps 📺360p
+  type: vless
+  server: premiumspeed.sahanwickramasinghe.com
+  port: 443
+  uuid: b79e69f9-fa1b-4016-a5b2-9cc9bb9e9b72
+  udp: true
+  tls: true
+  network: tcp
+  client-fingerprint: chrome
+  servername: www.googleapis.cn
+  skip-cert-verify: true
+- name: 🌐 Неизвестно | Au1rxx_v2ray-base64-DE.txt | 0.71 Mbps 📺360p
+  type: vless
+  server: 201.8.64.17
+  port: 443
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  udp: true
+  tls: true
+  network: tcp
+  client-fingerprint: firefox
+  servername: 95e489t.pl17.h1clayd.shop
+  reality-opts:
+    public-key: tLuVW5LqFhQhjS23o7qxFzBABF_wqm_IOz_G9oKcoz4
+    short-id: '1463e3da6fb051f8'
+- name: 🌐 Неизвестно | Au1rxx_clash-DE.yaml | 0.61 Mbps 📺360p
+  type: vless
+  server: 201.8.64.17
+  port: 443
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  udp: true
+  tls: true
+  network: tcp
+  client-fingerprint: firefox
+  servername: 95e489t.pl17.h1clayd.shop
+  reality-opts:
+    public-key: tLuVW5LqFhQhjS23o7qxFzBABF_wqm_IOz_G9oKcoz4
+    short-id: '1463e3da6fb051f8'
+- name: 🇩🇪 Германия | 10Dream_flaafix-AetrisVPN-black-list-configs.txt | 0.58 Mbps
+    📺360p
+  type: vless
+  server: 85d9e9g.pl17.h1clayd.shop
+  port: 443
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  udp: true
+  tls: true
+  network: grpc
+  client-fingerprint: firefox
+  servername: 85d9e9g.pl17.h1clayd.shop
+  reality-opts:
+    public-key: ZT7jFrVK18lKfTYBoht7frfoK66Uqbt1Venu9wgLn1w
+    short-id: '5cbfeb6eeec6c9d0'
+  grpc-opts:
+    grpc-service-name: df97e0be0d84
+- name: 🇩🇪 Германия | 10Dream_mix.txt_2 | 0.58 Mbps 📺360p
+  type: vless
+  server: 95e489t.pl17.h1clayd.shop
+  port: 443
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  udp: true
+  tls: true
+  network: tcp
+  client-fingerprint: firefox
+  servername: 95e489t.pl17.h1clayd.shop
+  reality-opts:
+    public-key: tLuVW5LqFhQhjS23o7qxFzBABF_wqm_IOz_G9oKcoz4
+    short-id: '1463e3da6fb051f8'
+- name: 🇩🇪 Германия | Diversan313_alive_bl.txt | 0.56 Mbps 📺360p
+  type: vless
+  server: 95e489t.pl17.h1clayd.shop
+  port: 443
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  udp: true
+  tls: true
+  network: tcp
+  client-fingerprint: chrome
+  servername: 95e489t.pl17.h1clayd.shop
+  reality-opts:
+    public-key: tLuVW5LqFhQhjS23o7qxFzBABF_wqm_IOz_G9oKcoz4
+    short-id: '1463e3da6fb051f8'
+- name: 🇩🇪 Германия | Diversan313_alive_bl.yaml | 0.55 Mbps 📺360p
+  type: vless
+  server: 5.59.206.255
+  port: 24443
+  uuid: 910cc7cb-4255-432b-80c3-873e610ac73c
+  udp: true
+  tls: true
+  network: tcp
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  servername: de.chick-team.ru
+  reality-opts:
+    public-key: bi6nc3_PcMa3ZxOkUH87JrRz8E7yiBJpv6Qnr46HCDY
+    short-id: '4098a82e9c343413'
+- name: 🇩🇪 Германия | alireza786786_Au1rxx-free-vpn-subscriptions-v2ray-base64-0003.txt
+    | 0.53 Mbps 📺360p
+  type: vless
+  server: 85d9e9g.pl17.h1clayd.shop
+  port: 443
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  udp: true
+  tls: true
+  network: grpc
+  client-fingerprint: ios
+  servername: 85d9e9g.pl17.h1clayd.shop
+  reality-opts:
+    public-key: ZT7jFrVK18lKfTYBoht7frfoK66Uqbt1Venu9wgLn1w
+    short-id: '5cbfeb6eeec6c9d0'
+  grpc-opts:
+    grpc-service-name: df97e0be0d84
 - name: 🇷🇺 Россия | 3inker_all_ru.txt | 10.67 Mbps 📺360p
   type: vless
   server: 178.20.208.174
@@ -1070,6 +967,21 @@ proxies:
     short-id: '9f3a7c1d5e8b2a64'
   grpc-opts:
     grpc-service-name: vless-grpc-reality
+- name: 🌐 Неизвестно | alireza786786_mix.txt_2 | 7.70 Mbps 📺360p
+  type: vless
+  server: 88.216.130.34
+  port: 443
+  uuid: 0bd8c571-79e9-413a-8d82-e59ee8654834
+  udp: true
+  tls: true
+  network: grpc
+  client-fingerprint: ios
+  servername: push.shiftsforge.com
+  reality-opts:
+    public-key: EKVT5heetj1N0oZw-GgZqPc5TNnOTRFKfPdSZvQpmCI
+    short-id: '349f9f0a3b3c50ea'
+  grpc-opts:
+    grpc-service-name: stats.v1.MetricsService
 - name: 🇷🇴 Румыния | Diversan313_alive_bl.txt_2 | 6.71 Mbps 📺360p
   type: vless
   server: 103.76.130.155
@@ -1144,22 +1056,6 @@ proxies:
     short-id: '566db82d458896e2'
   grpc-opts:
     grpc-service-name: 08b3b9e0cf22
-- name: 🌐 Неизвестно | alireza786786_Au1rxx-free-vpn-subscriptions-v2ray-base64-0003.txt
-    | 3.78 Mbps 📺360p
-  type: vless
-  server: f5c43cg.nl2.h1clayd.click
-  port: 443
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  udp: true
-  tls: true
-  network: grpc
-  client-fingerprint: safari
-  servername: f5c43cg.nl2.h1clayd.click
-  reality-opts:
-    public-key: 2p1j0MkcII1A6YP0G_WBbebJLK19UByMc-1QwABiJlo
-    short-id: '2fb4dfb30416d611'
-  grpc-opts:
-    grpc-service-name: 76abc13840ec
 - name: 🌐 Неизвестно | Edsel-Rahimi_nodes.txt | 3.70 Mbps 📺360p
   type: vless
   server: 87.121.89.165
@@ -1216,6 +1112,21 @@ proxies:
   reality-opts:
     public-key: RHft3k9A1v9U-vt4m5NxZ7CR1tEZDx-IAXdpybHa4gE
     short-id: '4640a2f00a8b7e07'
+- name: 🌐 Неизвестно | 10Dream_mix.txt_2 | 2.97 Mbps 📺360p
+  type: vless
+  server: 1d5c51g.nl2.h1clayd.click
+  port: 443
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  udp: true
+  tls: true
+  network: grpc
+  client-fingerprint: firefox
+  servername: 1d5c51g.nl2.h1clayd.click
+  reality-opts:
+    public-key: sy992XzG2BRR1GGvcgbERGR3bbX62zTv7Ldb7A40iGI
+    short-id: 'b78f34c34de7200a'
+  grpc-opts:
+    grpc-service-name: 21ddcb1385c3
 - name: 🇫🇷 Франция | alireza786786_0xRadikal-Free-v2ray-secure.txt_7 | 2.97 Mbps 📺360p
   type: vless
   server: 141.0.187.5
@@ -1368,6 +1279,22 @@ proxies:
   reality-opts:
     public-key: xvFyIg7ImBZcww1UlqQJiO4sg1j3xwymwxWKeQcXk2M
     short-id: '6441b4de'
+- name: 🌐 Неизвестно | alireza786786_Au1rxx-free-vpn-subscriptions-v2ray-base64-0003.txt
+    | 1.29 Mbps 📺360p
+  type: vless
+  server: f5c43cg.nl2.h1clayd.click
+  port: 443
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  udp: true
+  tls: true
+  network: grpc
+  client-fingerprint: edge
+  servername: f5c43cg.nl2.h1clayd.click
+  reality-opts:
+    public-key: 2p1j0MkcII1A6YP0G_WBbebJLK19UByMc-1QwABiJlo
+    short-id: '2fb4dfb30416d611'
+  grpc-opts:
+    grpc-service-name: 76abc13840ec
 - name: 🇵🇱 Польша | Diversan313_alive_bl.txt | 0.98 Mbps 📺360p
   type: vless
   server: 94.183.167.199
@@ -1396,24 +1323,10 @@ proxies:
   reality-opts:
     public-key: T-qDypPpfavzWteKpx1KjpW1USCjkBvNc6mzpRglw00
     short-id: 'e496f788cd4b7402'
-- name: 🇱🇹 Литва | Diversan313_alive_bl.yaml | 0.70 Mbps 📺360p
-  type: vless
-  server: 2.152.87.142
-  port: 443
-  uuid: c749851d-0872-5c91-9454-42e3519ec1e8
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  servername: as202831.network
-  reality-opts:
-    public-key: B0ENx-COUyjG8dT22uTeNZQSnJ8IfTuaA9c1Lc5z01E
-    short-id: '5e7b1ebd'
 proxy-providers:
   top_source:
     type: http
-    url: https://raw.githubusercontent.com/Diversan313/apex-parser/main/subs/main/alive_bl.txt
+    url: https://raw.githubusercontent.com/alireza786786/V2RAY-BREACHING-THE-BARRIERS/main/sub/normal/Au1rxx-free-vpn-subscriptions-v2ray-base64-0003.txt
     interval: 3600
     path: ./providers/top_source.yaml
     health-check:
@@ -1436,98 +1349,90 @@ proxy-groups:
 - name: 🌐 Все серверы
   type: url-test
   proxies:
-  - 🇸🇪 Швеция | Diversan313_alive_bl.txt_2 | 17.89 Mbps 📺720p
-  - 🇺🇸 США | api_alive_bs.txt | 6.64 Mbps 📺720p
-  - 🌐 Неизвестно | alireza786786_3inker-v2ray-subscription-all_not_ru.yaml | 5.33
+  - 🇸🇪 Швеция | 10Dream_flaafix-AetrisVPN-black-list-configs_unlimited.yaml | 18.22
     Mbps 📺720p
-  - 🇸🇪 Швеция | alireza786786_mix.txt_2 | 16.93 Mbps 📺360p
-  - 🇸🇪 Швеция | alireza786786_mix.txt_2 | 16.66 Mbps 📺360p
-  - 🇬🇧 Великобритания | 3inker_all_not_ru.txt | 13.80 Mbps 📺360p
-  - 🌐 Неизвестно | 3inker_all_not_ru.txt | 13.53 Mbps 📺360p
-  - 🇬🇧 Великобритания | alireza786786_Au1rxx-free-vpn-subscriptions-v2ray-base64-0003.txt
-    | 12.19 Mbps 📺360p
-  - 🇩🇪 Германия | Diversan313_alive_AI.txt | 10.16 Mbps 📺360p
-  - 🇩🇪 Германия | Diversan313_alive_bl.txt | 9.35 Mbps 📺360p
+  - 🇺🇸 США | api_alive_vless.yaml | 13.56 Mbps 📺720p
+  - 🇺🇸 США | 3inker_all_not_ru.txt | 11.74 Mbps 📺720p
+  - 🇺🇸 США | api_alive_bs.txt | 6.03 Mbps 📺720p
+  - 🇩🇪 Германия | Diversan313_alive_bl.txt | 5.62 Mbps 📺720p
+  - 🌐 Неизвестно | alireza786786_Au1rxx-free-vpn-subscriptions-v2ray-base64-0003.txt
+    | 15.85 Mbps 📺360p
+  - 🌐 Неизвестно | alireza786786_Au1rxx-free-vpn-subscriptions-v2ray-base64-0003.txt
+    | 14.17 Mbps 📺360p
+  - 🇩🇪 Германия | api_alive_bs.txt | 11.83 Mbps 📺360p
   - 🇷🇺 Россия | alireza786786_mix.txt_2 | 9.09 Mbps 📺360p
-  - 🌐 Неизвестно | aviamastersgh_verified_configs.txt_9 | 5.52 Mbps 📺360p
-  - 🇺🇸 США | aviamastersgh_verified_configs.txt_8 | 5.35 Mbps 📺360p
-  - 🇬🇧 Великобритания | Diversan313_alive_plain_bl.txt_2 | 5.17 Mbps 📺360p
-  - 🌐 Неизвестно | 3inker_all_not_ru.txt | 4.85 Mbps 📺360p
+  - 🇩🇪 Германия | Diversan313_alive_bl.yaml | 8.43 Mbps 📺360p
+  - 🇩🇪 Германия | Diversan313_alive_AI.txt | 7.18 Mbps 📺360p
+  - 🇫🇮 Финляндия | 10Dream_mix.txt_2 | 7.15 Mbps 📺360p
+  - 🇫🇮 Финляндия | Diversan313_alive_bl.txt_2 | 6.89 Mbps 📺360p
+  - 🇳🇱 Нидерланды | api_alive_vless.yaml | 6.42 Mbps 📺360p
+  - 🇺🇸 США | aviamastersgh_verified_configs.txt_8 | 5.71 Mbps 📺360p
+  - 🇺🇸 США | Diversan313_alive_AI.txt | 5.68 Mbps 📺360p
+  - 🇺🇸 США | Diversan313_alive_AI.txt | 5.35 Mbps 📺360p
+  - 🇺🇸 США | Diversan313_alive_bl.txt | 4.74 Mbps 📺360p
+  - 🇺🇸 США | Diversan313_alive_bl.yaml | 4.57 Mbps 📺360p
   - 🇫🇷 Франция | alireza786786_clash.yaml_12 | 4.48 Mbps 📺360p
-  - 🇮🇷 Иран | asgharkapk_rasool083-sub.yaml_3 | 4.08 Mbps 📺360p
-  - 🇮🇷 Иран | aviamastersgh_verified_configs.txt_2_2 | 4.08 Mbps 📺360p
-  - 🇩🇪 Германия | Diversan313_alive_bl.yaml | 4.01 Mbps 📺360p
+  - 🇮🇷 Иран | aviamastersgh_verified_configs.txt_2_2 | 4.11 Mbps 📺360p
+  - 🌐 Неизвестно | alireza786786_Au1rxx-free-vpn-subscriptions-v2ray-base64-0003.txt
+    | 3.78 Mbps 📺360p
+  - 🇩🇪 Германия | Diversan313_alive_AI.yaml_2 | 3.73 Mbps 📺360p
   - 🇫🇮 Финляндия | Diversan313_alive_bl.txt | 3.68 Mbps 📺360p
   - 🇵🇱 Польша | Diversan313_alive_AI.yaml_2 | 3.55 Mbps 📺360p
+  - 🇳🇱 Нидерланды | Diversan313_alive_bl.yaml | 3.47 Mbps 📺360p
   - 🌐 Неизвестно | ChatGPT-053 | 3.42 Mbps 📺360p
-  - 🇳🇱 Нидерланды | api_alive_vless.yaml | 3.40 Mbps 📺360p
-  - 🇷🇺 Россия | Diversan313_alive_bs.txt | 3.16 Mbps 📺360p
-  - 🇳🇱 Нидерланды | api_alive_bs.txt | 3.08 Mbps 📺360p
-  - 🇺🇸 США | Diversan313_alive_AI.yaml_2 | 2.88 Mbps 📺360p
-  - 🇺🇸 США | Diversan313_alive_AI.txt | 2.81 Mbps 📺360p
-  - 🇫🇷 Франция | 10Dream_mix.txt_2 | 2.36 Mbps 📺360p
-  - 🇳🇱 Нидерланды | Diversan313_alive_bl.yaml | 2.35 Mbps 📺360p
-  - 🇳🇱 Нидерланды | Diversan313_alive_bl.txt | 2.24 Mbps 📺360p
-  - 🇸🇪 Швеция | Diversan313_alive_bl.yaml | 2.15 Mbps 📺360p
+  - 🇱🇹 Литва | Diversan313_alive_bl.yaml | 3.27 Mbps 📺360p
+  - 🌐 Неизвестно | aviamastersgh_verified_configs.txt_9 | 3.09 Mbps 📺360p
+  - 🇬🇧 Великобритания | Diversan313_alive_plain_bl.txt_2 | 3.00 Mbps 📺360p
+  - 🇳🇱 Нидерланды | alireza786786_Au1rxx-free-vpn-subscriptions-v2ray-base64-0003.txt
+    | 2.96 Mbps 📺360p
+  - 🇳🇱 Нидерланды | Diversan313_alive_plain_bl.txt_2 | 2.86 Mbps 📺360p
+  - 🌐 Неизвестно | alireza786786_Au1rxx-free-vpn-subscriptions-v2ray-base64-0003.txt
+    | 2.86 Mbps 📺360p
+  - 🇷🇺 Россия | Diversan313_alive_bs.txt | 2.49 Mbps 📺360p
+  - 🇳🇱 Нидерланды | Diversan313_alive_bl.txt | 2.38 Mbps 📺360p
   - 🇩🇪 Германия | Diversan313_alive_bl.yaml | 2.12 Mbps 📺360p
-  - 🇩🇪 Германия | Diversan313_alive_AI.yaml_2 | 2.10 Mbps 📺360p
-  - 🌐 Неизвестно | alireza786786_Au1rxx-free-vpn-subscriptions-v2ray-base64-0002.txt_2
-    | 1.80 Mbps 📺360p
-  - 🇳🇱 Нидерланды | Diversan313_alive_plain_bl.txt_2 | 1.70 Mbps 📺360p
-  - 🇳🇱 Нидерланды | Diversan313_alive_bl.txt | 1.69 Mbps 📺360p
+  - 🇸🇪 Швеция | Diversan313_alive_bl.txt | 2.09 Mbps 📺360p
+  - 🇩🇪 Германия | Diversan313_alive_bs.txt_2 | 2.06 Mbps 📺360p
+  - 🇸🇪 Швеция | Diversan313_alive_bl.yaml | 1.98 Mbps 📺360p
   - 🌐 Неизвестно | alireza786786_Au1rxx-free-vpn-subscriptions-v2ray-base64-0003.txt
-    | 1.68 Mbps 📺360p
-  - 🇳🇱 Нидерланды | BIN-Network_all.txt | 1.64 Mbps 📺360p
-  - 🇺🇸 США | Diversan313_alive_bl.yaml | 1.50 Mbps 📺360p
-  - 🌐 Неизвестно | Diversan313_alive_AI.txt | 1.42 Mbps 📺360p
-  - 🇩🇪 Германия | Diversan313_alive_bl.yaml | 1.40 Mbps 📺360p
-  - 🇦🇱 Албания | api_alive_plain_bl.txt | 1.33 Mbps 📺360p
-  - 🌐 Неизвестно | 10Dream_flaafix-AetrisVPN-AetrisVPN.yaml | 1.21 Mbps 📺360p
-  - 🇺🇸 США | Diversan313_alive_bl.txt | 1.11 Mbps 📺360p
-  - 🇱🇹 Литва | Diversan313_alive_AI.txt_2 | 1.10 Mbps 📺360p
-  - 🇸🇪 Швеция | Diversan313_alive_bl.txt | 1.08 Mbps 📺360p
-  - 🌐 Неизвестно | alireza786786_Au1rxx-free-vpn-subscriptions-v2ray-base64-0002.txt_2
-    | 0.79 Mbps 📺360p
-  - 🇩🇪 Германия | Diversan313_alive_bl.txt_2 | 0.78 Mbps 📺360p
-  - 🇪🇸 Испания | Diversan313_alive_bl.txt_2 | 0.75 Mbps 📺360p
-  - 🌐 Неизвестно | alireza786786_Au1rxx-free-vpn-subscriptions-v2ray-base64-0003.txt
-    | 0.74 Mbps 📺360p
-  - 🇪🇸 Испания | alireza786786_Au1rxx-free-vpn-subscriptions-v2ray-base64-0003.txt
-    | 0.73 Mbps 📺360p
-  - 🇫🇮 Финляндия | 10Dream_mix.txt_2 | 0.73 Mbps 📺360p
-  - 🇳🇱 Нидерланды | Diversan313_alive_bl.txt | 0.72 Mbps 📺360p
-  - 🌐 Неизвестно | ChatGPT-158 | 0.66 Mbps 📺360p
-  - 🌐 Неизвестно | alireza786786_Au1rxx-free-vpn-subscriptions-v2ray-base64-0003.txt
-    | 0.62 Mbps 📺360p
-  - 🇵🇱 Польша | Diversan313_alive_bl.txt | 0.60 Mbps 📺360p
-  - 🇪🇸 Испания | api_alive_plain_bl.txt | 0.59 Mbps 📺360p
-  - 🇩🇪 Германия | Argh94_All_Config.txt | 0.58 Mbps 📺360p
-  - 🌐 Неизвестно | Au1rxx_clash-DE.yaml | 0.56 Mbps 📺360p
-  - 🇫🇮 Финляндия | Diversan313_alive_bl.txt | 0.54 Mbps 📺360p
-  - 🌐 Неизвестно | Diversan313_alive_bl.txt_2 | 0.52 Mbps 📺360p
-  - 🇩🇪 Германия | 10Dream_flaafix-AetrisVPN-black-list-configs.txt | 0.51 Mbps 📺360p
+    | 1.94 Mbps 📺360p
+  - 🇳🇱 Нидерланды | Diversan313_alive_bl.txt | 1.92 Mbps 📺360p
+  - 🇱🇹 Литва | Diversan313_alive_bl.txt | 1.91 Mbps 📺360p
+  - 🇩🇪 Германия | Diversan313_alive_bl.txt_2 | 1.90 Mbps 📺360p
+  - 🇳🇱 Нидерланды | Diversan313_alive_bs.txt | 1.77 Mbps 📺360p
+  - 🌐 Неизвестно | Diversan313_alive_AI.txt | 1.71 Mbps 📺360p
+  - 🇳🇱 Нидерланды | api_alive_bs.txt | 1.62 Mbps 📺360p
+  - 🌐 Неизвестно | Diversan313_alive_bl.txt | 1.53 Mbps 📺360p
+  - 🇱🇹 Литва | Diversan313_alive_AI.txt_2 | 1.45 Mbps 📺360p
+  - 🇷🇺 Россия - Москва | alireza786786_alireza786786--Goodbaye_filtering-sub3_unlimited.yaml
+    | 1.14 Mbps 📺360p
+  - 🇫🇷 Франция | 10Dream_flaafix-AetrisVPN-AetrisVPN.yaml | 1.07 Mbps 📺360p
+  - 🇩🇪 Германия | Diversan313_alive_bl.txt_2 | 1.04 Mbps 📺360p
+  - 🇫🇷 Франция | alireza786786_Au1rxx-free-vpn-subscriptions-v2ray-base64-0002.txt_2
+    | 0.76 Mbps 📺360p
+  - 🌐 Неизвестно | ChatGPT-158 | 0.73 Mbps 📺360p
+  - 🌐 Неизвестно | Au1rxx_v2ray-base64-DE.txt | 0.71 Mbps 📺360p
+  - 🌐 Неизвестно | Au1rxx_clash-DE.yaml | 0.61 Mbps 📺360p
+  - 🇩🇪 Германия | 10Dream_flaafix-AetrisVPN-black-list-configs.txt | 0.58 Mbps 📺360p
+  - 🇩🇪 Германия | 10Dream_mix.txt_2 | 0.58 Mbps 📺360p
+  - 🇩🇪 Германия | Diversan313_alive_bl.txt | 0.56 Mbps 📺360p
+  - 🇩🇪 Германия | Diversan313_alive_bl.yaml | 0.55 Mbps 📺360p
   - 🇩🇪 Германия | alireza786786_Au1rxx-free-vpn-subscriptions-v2ray-base64-0003.txt
-    | 0.49 Mbps 📺360p
-  - 🇵🇱 Польша | 10Dream_mix.txt_2 | 0.48 Mbps 📺360p
-  - 🇺🇸 США | 10Dream_mix.txt_2 | 0.45 Mbps 📺360p
-  - 🌐 Неизвестно | api_alive_plain_bl.txt | 0.41 Mbps 📺360p
-  - 🇷🇺 Россия - Москва | alireza786786_alireza786786--Goodbaye_filtering-sub3.txt
-    | 0.39 Mbps 📺360p
-  - 🇩🇪 Германия | Diversan313_alive_bl.txt_2 | 0.37 Mbps 📺360p
+    | 0.53 Mbps 📺360p
   - 🇷🇺 Россия | 3inker_all_ru.txt | 10.67 Mbps 📺360p
   - 🇫🇮 Финляндия | alireza786786_mix.txt_2 | 10.36 Mbps 📺360p
   - 🇳🇱 Нидерланды | alireza786786_mix.txt_2 | 10.36 Mbps 📺360p
+  - 🌐 Неизвестно | alireza786786_mix.txt_2 | 7.70 Mbps 📺360p
   - 🇷🇴 Румыния | Diversan313_alive_bl.txt_2 | 6.71 Mbps 📺360p
   - 🇳🇱 Нидерланды | Diversan313_alive_bl.txt_2 | 6.71 Mbps 📺360p
   - 🇳🇱 Нидерланды | Diversan313_alive_AI.txt_2 | 4.78 Mbps 📺360p
   - 🇫🇷 Франция | Diversan313_alive_AI.txt_2 | 4.78 Mbps 📺360p
   - 🇳🇱 Нидерланды | api_alive_vless.yaml | 4.58 Mbps 📺360p
-  - 🌐 Неизвестно | alireza786786_Au1rxx-free-vpn-subscriptions-v2ray-base64-0003.txt
-    | 3.78 Mbps 📺360p
   - 🌐 Неизвестно | Edsel-Rahimi_nodes.txt | 3.70 Mbps 📺360p
   - 🇫🇮 Финляндия | Diversan313_alive_bl.yaml | 3.61 Mbps 📺360p
   - 🇳🇱 Нидерланды | 3inker_all_not_ru.txt | 3.43 Mbps 📺360p
   - 🇵🇱 Польша | Diversan313_alive_AI.txt | 3.04 Mbps 📺360p
+  - 🌐 Неизвестно | 10Dream_mix.txt_2 | 2.97 Mbps 📺360p
   - 🇫🇷 Франция | alireza786786_0xRadikal-Free-v2ray-secure.txt_7 | 2.97 Mbps 📺360p
   - 🇩🇪 Германия | Diversan313_alive_AI.yaml_2 | 2.94 Mbps 📺360p
   - 🇨🇭 Швейцария | Diversan313_alive_AI.txt_2 | 2.91 Mbps 📺360p
@@ -1539,9 +1444,10 @@ proxy-groups:
   - 🇩🇪 Германия | Diversan313_alive_bl.txt | 1.79 Mbps 📺360p
   - 🇦🇹 Австрия | 10Dream_flaafix-AetrisVPN-black-list-configs.yaml | 1.66 Mbps 📺360p
   - 🇮🇳 Индия | api_alive_bs.txt | 1.60 Mbps 📺360p
+  - 🌐 Неизвестно | alireza786786_Au1rxx-free-vpn-subscriptions-v2ray-base64-0003.txt
+    | 1.29 Mbps 📺360p
   - 🇵🇱 Польша | Diversan313_alive_bl.txt | 0.98 Mbps 📺360p
   - '🇵🇱 Польша | Diversan313_alive_bl.txt | 0.98 Mbps 📺360p #1'
-  - 🇱🇹 Литва | Diversan313_alive_bl.yaml | 0.70 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -1551,9 +1457,9 @@ proxy-groups:
   proxies:
   - 🇷🇺 Россия | 3inker_all_ru.txt | 10.67 Mbps 📺360p
   - 🇷🇺 Россия | alireza786786_mix.txt_2 | 9.09 Mbps 📺360p
-  - 🇷🇺 Россия | Diversan313_alive_bs.txt | 3.16 Mbps 📺360p
-  - 🇷🇺 Россия - Москва | alireza786786_alireza786786--Goodbaye_filtering-sub3.txt
-    | 0.39 Mbps 📺360p
+  - 🇷🇺 Россия | Diversan313_alive_bs.txt | 2.49 Mbps 📺360p
+  - 🇷🇺 Россия - Москва | alireza786786_alireza786786--Goodbaye_filtering-sub3_unlimited.yaml
+    | 1.14 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -1561,82 +1467,78 @@ proxy-groups:
 - name: 🌍 Без РФ
   type: url-test
   proxies:
-  - 🇸🇪 Швеция | Diversan313_alive_bl.txt_2 | 17.89 Mbps 📺720p
-  - 🇸🇪 Швеция | alireza786786_mix.txt_2 | 16.93 Mbps 📺360p
-  - 🇸🇪 Швеция | alireza786786_mix.txt_2 | 16.66 Mbps 📺360p
-  - 🇬🇧 Великобритания | 3inker_all_not_ru.txt | 13.80 Mbps 📺360p
-  - 🇬🇧 Великобритания | alireza786786_Au1rxx-free-vpn-subscriptions-v2ray-base64-0003.txt
-    | 12.19 Mbps 📺360p
+  - 🇸🇪 Швеция | 10Dream_flaafix-AetrisVPN-black-list-configs_unlimited.yaml | 18.22
+    Mbps 📺720p
+  - 🇺🇸 США | api_alive_vless.yaml | 13.56 Mbps 📺720p
+  - 🇩🇪 Германия | api_alive_bs.txt | 11.83 Mbps 📺360p
+  - 🇺🇸 США | 3inker_all_not_ru.txt | 11.74 Mbps 📺720p
   - 🇫🇮 Финляндия | alireza786786_mix.txt_2 | 10.36 Mbps 📺360p
   - 🇳🇱 Нидерланды | alireza786786_mix.txt_2 | 10.36 Mbps 📺360p
-  - 🇩🇪 Германия | Diversan313_alive_AI.txt | 10.16 Mbps 📺360p
-  - 🇩🇪 Германия | Diversan313_alive_bl.txt | 9.35 Mbps 📺360p
+  - 🇩🇪 Германия | Diversan313_alive_bl.yaml | 8.43 Mbps 📺360p
+  - 🇩🇪 Германия | Diversan313_alive_AI.txt | 7.18 Mbps 📺360p
+  - 🇫🇮 Финляндия | 10Dream_mix.txt_2 | 7.15 Mbps 📺360p
+  - 🇫🇮 Финляндия | Diversan313_alive_bl.txt_2 | 6.89 Mbps 📺360p
   - 🇷🇴 Румыния | Diversan313_alive_bl.txt_2 | 6.71 Mbps 📺360p
   - 🇳🇱 Нидерланды | Diversan313_alive_bl.txt_2 | 6.71 Mbps 📺360p
-  - 🇺🇸 США | api_alive_bs.txt | 6.64 Mbps 📺720p
-  - 🇺🇸 США | aviamastersgh_verified_configs.txt_8 | 5.35 Mbps 📺360p
-  - 🇬🇧 Великобритания | Diversan313_alive_plain_bl.txt_2 | 5.17 Mbps 📺360p
+  - 🇳🇱 Нидерланды | api_alive_vless.yaml | 6.42 Mbps 📺360p
+  - 🇺🇸 США | api_alive_bs.txt | 6.03 Mbps 📺720p
+  - 🇺🇸 США | aviamastersgh_verified_configs.txt_8 | 5.71 Mbps 📺360p
+  - 🇺🇸 США | Diversan313_alive_AI.txt | 5.68 Mbps 📺360p
+  - 🇩🇪 Германия | Diversan313_alive_bl.txt | 5.62 Mbps 📺720p
+  - 🇺🇸 США | Diversan313_alive_AI.txt | 5.35 Mbps 📺360p
   - 🇳🇱 Нидерланды | Diversan313_alive_AI.txt_2 | 4.78 Mbps 📺360p
   - 🇫🇷 Франция | Diversan313_alive_AI.txt_2 | 4.78 Mbps 📺360p
+  - 🇺🇸 США | Diversan313_alive_bl.txt | 4.74 Mbps 📺360p
   - 🇳🇱 Нидерланды | api_alive_vless.yaml | 4.58 Mbps 📺360p
+  - 🇺🇸 США | Diversan313_alive_bl.yaml | 4.57 Mbps 📺360p
   - 🇫🇷 Франция | alireza786786_clash.yaml_12 | 4.48 Mbps 📺360p
-  - 🇮🇷 Иран | asgharkapk_rasool083-sub.yaml_3 | 4.08 Mbps 📺360p
-  - 🇮🇷 Иран | aviamastersgh_verified_configs.txt_2_2 | 4.08 Mbps 📺360p
-  - 🇩🇪 Германия | Diversan313_alive_bl.yaml | 4.01 Mbps 📺360p
+  - 🇮🇷 Иран | aviamastersgh_verified_configs.txt_2_2 | 4.11 Mbps 📺360p
+  - 🇩🇪 Германия | Diversan313_alive_AI.yaml_2 | 3.73 Mbps 📺360p
   - 🇫🇮 Финляндия | Diversan313_alive_bl.txt | 3.68 Mbps 📺360p
   - 🇫🇮 Финляндия | Diversan313_alive_bl.yaml | 3.61 Mbps 📺360p
   - 🇵🇱 Польша | Diversan313_alive_AI.yaml_2 | 3.55 Mbps 📺360p
+  - 🇳🇱 Нидерланды | Diversan313_alive_bl.yaml | 3.47 Mbps 📺360p
   - 🇳🇱 Нидерланды | 3inker_all_not_ru.txt | 3.43 Mbps 📺360p
-  - 🇳🇱 Нидерланды | api_alive_vless.yaml | 3.40 Mbps 📺360p
-  - 🇳🇱 Нидерланды | api_alive_bs.txt | 3.08 Mbps 📺360p
+  - 🇱🇹 Литва | Diversan313_alive_bl.yaml | 3.27 Mbps 📺360p
   - 🇵🇱 Польша | Diversan313_alive_AI.txt | 3.04 Mbps 📺360p
+  - 🇬🇧 Великобритания | Diversan313_alive_plain_bl.txt_2 | 3.00 Mbps 📺360p
   - 🇫🇷 Франция | alireza786786_0xRadikal-Free-v2ray-secure.txt_7 | 2.97 Mbps 📺360p
+  - 🇳🇱 Нидерланды | alireza786786_Au1rxx-free-vpn-subscriptions-v2ray-base64-0003.txt
+    | 2.96 Mbps 📺360p
   - 🇩🇪 Германия | Diversan313_alive_AI.yaml_2 | 2.94 Mbps 📺360p
   - 🇨🇭 Швейцария | Diversan313_alive_AI.txt_2 | 2.91 Mbps 📺360p
-  - 🇺🇸 США | Diversan313_alive_AI.yaml_2 | 2.88 Mbps 📺360p
+  - 🇳🇱 Нидерланды | Diversan313_alive_plain_bl.txt_2 | 2.86 Mbps 📺360p
   - 🇫🇷 Франция | Diversan313_alive_bl.yaml | 2.85 Mbps 📺360p
-  - 🇺🇸 США | Diversan313_alive_AI.txt | 2.81 Mbps 📺360p
   - 🇩🇪 Германия | Diversan313_alive_AI.txt | 2.75 Mbps 📺360p
   - 🇩🇪 Германия | Diversan313_alive_bs.txt_2 | 2.73 Mbps 📺360p
   - 🇩🇪 Германия | Diversan313_alive_AI.yaml_2 | 2.45 Mbps 📺360p
-  - 🇫🇷 Франция | 10Dream_mix.txt_2 | 2.36 Mbps 📺360p
+  - 🇳🇱 Нидерланды | Diversan313_alive_bl.txt | 2.38 Mbps 📺360p
   - 🇬🇧 Великобритания | api_alive_bs.txt | 2.36 Mbps 📺360p
-  - 🇳🇱 Нидерланды | Diversan313_alive_bl.yaml | 2.35 Mbps 📺360p
-  - 🇳🇱 Нидерланды | Diversan313_alive_bl.txt | 2.24 Mbps 📺360p
-  - 🇸🇪 Швеция | Diversan313_alive_bl.yaml | 2.15 Mbps 📺360p
   - 🇩🇪 Германия | Diversan313_alive_bl.yaml | 2.12 Mbps 📺360p
-  - 🇩🇪 Германия | Diversan313_alive_AI.yaml_2 | 2.10 Mbps 📺360p
+  - 🇸🇪 Швеция | Diversan313_alive_bl.txt | 2.09 Mbps 📺360p
+  - 🇩🇪 Германия | Diversan313_alive_bs.txt_2 | 2.06 Mbps 📺360p
+  - 🇸🇪 Швеция | Diversan313_alive_bl.yaml | 1.98 Mbps 📺360p
+  - 🇳🇱 Нидерланды | Diversan313_alive_bl.txt | 1.92 Mbps 📺360p
+  - 🇱🇹 Литва | Diversan313_alive_bl.txt | 1.91 Mbps 📺360p
+  - 🇩🇪 Германия | Diversan313_alive_bl.txt_2 | 1.90 Mbps 📺360p
   - 🇩🇪 Германия | Diversan313_alive_bl.txt | 1.79 Mbps 📺360p
-  - 🇳🇱 Нидерланды | Diversan313_alive_plain_bl.txt_2 | 1.70 Mbps 📺360p
-  - 🇳🇱 Нидерланды | Diversan313_alive_bl.txt | 1.69 Mbps 📺360p
+  - 🇳🇱 Нидерланды | Diversan313_alive_bs.txt | 1.77 Mbps 📺360p
   - 🇦🇹 Австрия | 10Dream_flaafix-AetrisVPN-black-list-configs.yaml | 1.66 Mbps 📺360p
-  - 🇳🇱 Нидерланды | BIN-Network_all.txt | 1.64 Mbps 📺360p
+  - 🇳🇱 Нидерланды | api_alive_bs.txt | 1.62 Mbps 📺360p
   - 🇮🇳 Индия | api_alive_bs.txt | 1.60 Mbps 📺360p
-  - 🇺🇸 США | Diversan313_alive_bl.yaml | 1.50 Mbps 📺360p
-  - 🇩🇪 Германия | Diversan313_alive_bl.yaml | 1.40 Mbps 📺360p
-  - 🇦🇱 Албания | api_alive_plain_bl.txt | 1.33 Mbps 📺360p
-  - 🇺🇸 США | Diversan313_alive_bl.txt | 1.11 Mbps 📺360p
-  - 🇱🇹 Литва | Diversan313_alive_AI.txt_2 | 1.10 Mbps 📺360p
-  - 🇸🇪 Швеция | Diversan313_alive_bl.txt | 1.08 Mbps 📺360p
+  - 🇱🇹 Литва | Diversan313_alive_AI.txt_2 | 1.45 Mbps 📺360p
+  - 🇫🇷 Франция | 10Dream_flaafix-AetrisVPN-AetrisVPN.yaml | 1.07 Mbps 📺360p
+  - 🇩🇪 Германия | Diversan313_alive_bl.txt_2 | 1.04 Mbps 📺360p
   - 🇵🇱 Польша | Diversan313_alive_bl.txt | 0.98 Mbps 📺360p
   - '🇵🇱 Польша | Diversan313_alive_bl.txt | 0.98 Mbps 📺360p #1'
-  - 🇩🇪 Германия | Diversan313_alive_bl.txt_2 | 0.78 Mbps 📺360p
-  - 🇪🇸 Испания | Diversan313_alive_bl.txt_2 | 0.75 Mbps 📺360p
-  - 🇪🇸 Испания | alireza786786_Au1rxx-free-vpn-subscriptions-v2ray-base64-0003.txt
-    | 0.73 Mbps 📺360p
-  - 🇫🇮 Финляндия | 10Dream_mix.txt_2 | 0.73 Mbps 📺360p
-  - 🇳🇱 Нидерланды | Diversan313_alive_bl.txt | 0.72 Mbps 📺360p
-  - 🇱🇹 Литва | Diversan313_alive_bl.yaml | 0.70 Mbps 📺360p
-  - 🇵🇱 Польша | Diversan313_alive_bl.txt | 0.60 Mbps 📺360p
-  - 🇪🇸 Испания | api_alive_plain_bl.txt | 0.59 Mbps 📺360p
-  - 🇩🇪 Германия | Argh94_All_Config.txt | 0.58 Mbps 📺360p
-  - 🇫🇮 Финляндия | Diversan313_alive_bl.txt | 0.54 Mbps 📺360p
-  - 🇩🇪 Германия | 10Dream_flaafix-AetrisVPN-black-list-configs.txt | 0.51 Mbps 📺360p
+  - 🇫🇷 Франция | alireza786786_Au1rxx-free-vpn-subscriptions-v2ray-base64-0002.txt_2
+    | 0.76 Mbps 📺360p
+  - 🇩🇪 Германия | 10Dream_flaafix-AetrisVPN-black-list-configs.txt | 0.58 Mbps 📺360p
+  - 🇩🇪 Германия | 10Dream_mix.txt_2 | 0.58 Mbps 📺360p
+  - 🇩🇪 Германия | Diversan313_alive_bl.txt | 0.56 Mbps 📺360p
+  - 🇩🇪 Германия | Diversan313_alive_bl.yaml | 0.55 Mbps 📺360p
   - 🇩🇪 Германия | alireza786786_Au1rxx-free-vpn-subscriptions-v2ray-base64-0003.txt
-    | 0.49 Mbps 📺360p
-  - 🇵🇱 Польша | 10Dream_mix.txt_2 | 0.48 Mbps 📺360p
-  - 🇺🇸 США | 10Dream_mix.txt_2 | 0.45 Mbps 📺360p
-  - 🇩🇪 Германия | Diversan313_alive_bl.txt_2 | 0.37 Mbps 📺360p
+    | 0.53 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -1645,102 +1547,91 @@ proxy-groups:
   type: select
   proxies:
   - ⚡ Авто ИИ
-  - 🇺🇸 США | api_alive_bs.txt | 6.64 Mbps 📺720p
-  - 🌐 Неизвестно | alireza786786_3inker-v2ray-subscription-all_not_ru.yaml | 5.33
-    Mbps 📺720p
-  - 🇬🇧 Великобритания | 3inker_all_not_ru.txt | 13.80 Mbps 📺360p
-  - 🌐 Неизвестно | aviamastersgh_verified_configs.txt_9 | 5.52 Mbps 📺360p
-  - 🇺🇸 США | aviamastersgh_verified_configs.txt_8 | 5.35 Mbps 📺360p
-  - 🇬🇧 Великобритания | Diversan313_alive_plain_bl.txt_2 | 5.17 Mbps 📺360p
-  - 🇮🇷 Иран | asgharkapk_rasool083-sub.yaml_3 | 4.08 Mbps 📺360p
-  - 🇮🇷 Иран | aviamastersgh_verified_configs.txt_2_2 | 4.08 Mbps 📺360p
-  - 🇳🇱 Нидерланды | api_alive_vless.yaml | 3.40 Mbps 📺360p
-  - 🇺🇸 США | Diversan313_alive_AI.yaml_2 | 2.88 Mbps 📺360p
-  - 🇺🇸 США | Diversan313_alive_AI.txt | 2.81 Mbps 📺360p
-  - 🇳🇱 Нидерланды | Diversan313_alive_bl.txt | 2.24 Mbps 📺360p
-  - 🇸🇪 Швеция | Diversan313_alive_bl.yaml | 2.15 Mbps 📺360p
-  - 🇩🇪 Германия | Diversan313_alive_bl.yaml | 2.12 Mbps 📺360p
-  - 🇩🇪 Германия | Diversan313_alive_AI.yaml_2 | 2.10 Mbps 📺360p
-  - 🇳🇱 Нидерланды | Diversan313_alive_plain_bl.txt_2 | 1.70 Mbps 📺360p
-  - 🇺🇸 США | Diversan313_alive_bl.yaml | 1.50 Mbps 📺360p
-  - 🇩🇪 Германия | Diversan313_alive_bl.yaml | 1.40 Mbps 📺360p
-  - 🇦🇱 Албания | api_alive_plain_bl.txt | 1.33 Mbps 📺360p
-  - 🇸🇪 Швеция | Diversan313_alive_bl.txt | 1.08 Mbps 📺360p
-  - 🇪🇸 Испания | alireza786786_Au1rxx-free-vpn-subscriptions-v2ray-base64-0003.txt
-    | 0.73 Mbps 📺360p
-  - 🇳🇱 Нидерланды | Diversan313_alive_bl.txt | 0.72 Mbps 📺360p
-  - 🌐 Неизвестно | ChatGPT-158 | 0.66 Mbps 📺360p
-  - 🇪🇸 Испания | api_alive_plain_bl.txt | 0.59 Mbps 📺360p
-  - 🇩🇪 Германия | Argh94_All_Config.txt | 0.58 Mbps 📺360p
-  - 🇫🇮 Финляндия | Diversan313_alive_bl.txt | 0.54 Mbps 📺360p
+  - 🇺🇸 США | api_alive_vless.yaml | 13.56 Mbps 📺720p
+  - 🇺🇸 США | 3inker_all_not_ru.txt | 11.74 Mbps 📺720p
+  - 🇺🇸 США | api_alive_bs.txt | 6.03 Mbps 📺720p
+  - 🇩🇪 Германия | Diversan313_alive_bl.txt | 5.62 Mbps 📺720p
   - 🌐 Неизвестно | alireza786786_Au1rxx-free-vpn-subscriptions-v2ray-base64-0003.txt
-    | 3.78 Mbps 📺360p
-  - 🇩🇪 Германия | Diversan313_alive_bl.txt | 1.79 Mbps 📺360p
+    | 15.85 Mbps 📺360p
+  - 🇩🇪 Германия | Diversan313_alive_bl.yaml | 8.43 Mbps 📺360p
+  - 🇩🇪 Германия | Diversan313_alive_AI.txt | 7.18 Mbps 📺360p
+  - 🇳🇱 Нидерланды | api_alive_vless.yaml | 6.42 Mbps 📺360p
+  - 🇺🇸 США | aviamastersgh_verified_configs.txt_8 | 5.71 Mbps 📺360p
+  - 🇺🇸 США | Diversan313_alive_AI.txt | 5.68 Mbps 📺360p
+  - 🇺🇸 США | Diversan313_alive_AI.txt | 5.35 Mbps 📺360p
+  - 🇺🇸 США | Diversan313_alive_bl.txt | 4.74 Mbps 📺360p
+  - 🇺🇸 США | Diversan313_alive_bl.yaml | 4.57 Mbps 📺360p
+  - 🇮🇷 Иран | aviamastersgh_verified_configs.txt_2_2 | 4.11 Mbps 📺360p
+  - 🇩🇪 Германия | Diversan313_alive_AI.yaml_2 | 3.73 Mbps 📺360p
+  - 🌐 Неизвестно | aviamastersgh_verified_configs.txt_9 | 3.09 Mbps 📺360p
+  - 🇬🇧 Великобритания | Diversan313_alive_plain_bl.txt_2 | 3.00 Mbps 📺360p
+  - 🇳🇱 Нидерланды | Diversan313_alive_plain_bl.txt_2 | 2.86 Mbps 📺360p
+  - 🇳🇱 Нидерланды | Diversan313_alive_bl.txt | 2.38 Mbps 📺360p
+  - 🇩🇪 Германия | Diversan313_alive_bl.yaml | 2.12 Mbps 📺360p
+  - 🇸🇪 Швеция | Diversan313_alive_bl.txt | 2.09 Mbps 📺360p
+  - 🇸🇪 Швеция | Diversan313_alive_bl.yaml | 1.98 Mbps 📺360p
+  - 🇳🇱 Нидерланды | Diversan313_alive_bl.txt | 1.92 Mbps 📺360p
+  - 🇳🇱 Нидерланды | api_alive_bs.txt | 1.62 Mbps 📺360p
+  - 🇩🇪 Германия | Diversan313_alive_bl.txt_2 | 1.04 Mbps 📺360p
+  - 🌐 Неизвестно | ChatGPT-158 | 0.73 Mbps 📺360p
 - name: ⚡ Авто ИИ
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 100
   proxies:
-  - 🇺🇸 США | api_alive_bs.txt | 6.64 Mbps 📺720p
-  - 🌐 Неизвестно | alireza786786_3inker-v2ray-subscription-all_not_ru.yaml | 5.33
-    Mbps 📺720p
-  - 🇬🇧 Великобритания | 3inker_all_not_ru.txt | 13.80 Mbps 📺360p
-  - 🌐 Неизвестно | aviamastersgh_verified_configs.txt_9 | 5.52 Mbps 📺360p
-  - 🇺🇸 США | aviamastersgh_verified_configs.txt_8 | 5.35 Mbps 📺360p
-  - 🇬🇧 Великобритания | Diversan313_alive_plain_bl.txt_2 | 5.17 Mbps 📺360p
-  - 🇮🇷 Иран | asgharkapk_rasool083-sub.yaml_3 | 4.08 Mbps 📺360p
-  - 🇮🇷 Иран | aviamastersgh_verified_configs.txt_2_2 | 4.08 Mbps 📺360p
-  - 🇳🇱 Нидерланды | api_alive_vless.yaml | 3.40 Mbps 📺360p
-  - 🇺🇸 США | Diversan313_alive_AI.yaml_2 | 2.88 Mbps 📺360p
-  - 🇺🇸 США | Diversan313_alive_AI.txt | 2.81 Mbps 📺360p
-  - 🇳🇱 Нидерланды | Diversan313_alive_bl.txt | 2.24 Mbps 📺360p
-  - 🇸🇪 Швеция | Diversan313_alive_bl.yaml | 2.15 Mbps 📺360p
-  - 🇩🇪 Германия | Diversan313_alive_bl.yaml | 2.12 Mbps 📺360p
-  - 🇩🇪 Германия | Diversan313_alive_AI.yaml_2 | 2.10 Mbps 📺360p
-  - 🇳🇱 Нидерланды | Diversan313_alive_plain_bl.txt_2 | 1.70 Mbps 📺360p
-  - 🇺🇸 США | Diversan313_alive_bl.yaml | 1.50 Mbps 📺360p
-  - 🇩🇪 Германия | Diversan313_alive_bl.yaml | 1.40 Mbps 📺360p
-  - 🇦🇱 Албания | api_alive_plain_bl.txt | 1.33 Mbps 📺360p
-  - 🇸🇪 Швеция | Diversan313_alive_bl.txt | 1.08 Mbps 📺360p
-  - 🇪🇸 Испания | alireza786786_Au1rxx-free-vpn-subscriptions-v2ray-base64-0003.txt
-    | 0.73 Mbps 📺360p
-  - 🇳🇱 Нидерланды | Diversan313_alive_bl.txt | 0.72 Mbps 📺360p
-  - 🌐 Неизвестно | ChatGPT-158 | 0.66 Mbps 📺360p
-  - 🇪🇸 Испания | api_alive_plain_bl.txt | 0.59 Mbps 📺360p
-  - 🇩🇪 Германия | Argh94_All_Config.txt | 0.58 Mbps 📺360p
-  - 🇫🇮 Финляндия | Diversan313_alive_bl.txt | 0.54 Mbps 📺360p
+  - 🇺🇸 США | api_alive_vless.yaml | 13.56 Mbps 📺720p
+  - 🇺🇸 США | 3inker_all_not_ru.txt | 11.74 Mbps 📺720p
+  - 🇺🇸 США | api_alive_bs.txt | 6.03 Mbps 📺720p
+  - 🇩🇪 Германия | Diversan313_alive_bl.txt | 5.62 Mbps 📺720p
   - 🌐 Неизвестно | alireza786786_Au1rxx-free-vpn-subscriptions-v2ray-base64-0003.txt
-    | 3.78 Mbps 📺360p
-  - 🇩🇪 Германия | Diversan313_alive_bl.txt | 1.79 Mbps 📺360p
+    | 15.85 Mbps 📺360p
+  - 🇩🇪 Германия | Diversan313_alive_bl.yaml | 8.43 Mbps 📺360p
+  - 🇩🇪 Германия | Diversan313_alive_AI.txt | 7.18 Mbps 📺360p
+  - 🇳🇱 Нидерланды | api_alive_vless.yaml | 6.42 Mbps 📺360p
+  - 🇺🇸 США | aviamastersgh_verified_configs.txt_8 | 5.71 Mbps 📺360p
+  - 🇺🇸 США | Diversan313_alive_AI.txt | 5.68 Mbps 📺360p
+  - 🇺🇸 США | Diversan313_alive_AI.txt | 5.35 Mbps 📺360p
+  - 🇺🇸 США | Diversan313_alive_bl.txt | 4.74 Mbps 📺360p
+  - 🇺🇸 США | Diversan313_alive_bl.yaml | 4.57 Mbps 📺360p
+  - 🇮🇷 Иран | aviamastersgh_verified_configs.txt_2_2 | 4.11 Mbps 📺360p
+  - 🇩🇪 Германия | Diversan313_alive_AI.yaml_2 | 3.73 Mbps 📺360p
+  - 🌐 Неизвестно | aviamastersgh_verified_configs.txt_9 | 3.09 Mbps 📺360p
+  - 🇬🇧 Великобритания | Diversan313_alive_plain_bl.txt_2 | 3.00 Mbps 📺360p
+  - 🇳🇱 Нидерланды | Diversan313_alive_plain_bl.txt_2 | 2.86 Mbps 📺360p
+  - 🇳🇱 Нидерланды | Diversan313_alive_bl.txt | 2.38 Mbps 📺360p
+  - 🇩🇪 Германия | Diversan313_alive_bl.yaml | 2.12 Mbps 📺360p
+  - 🇸🇪 Швеция | Diversan313_alive_bl.txt | 2.09 Mbps 📺360p
+  - 🇸🇪 Швеция | Diversan313_alive_bl.yaml | 1.98 Mbps 📺360p
+  - 🇳🇱 Нидерланды | Diversan313_alive_bl.txt | 1.92 Mbps 📺360p
+  - 🇳🇱 Нидерланды | api_alive_bs.txt | 1.62 Mbps 📺360p
+  - 🇩🇪 Германия | Diversan313_alive_bl.txt_2 | 1.04 Mbps 📺360p
+  - 🌐 Неизвестно | ChatGPT-158 | 0.73 Mbps 📺360p
 - name: ❓ Страна не определена
   type: url-test
   proxies:
-  - 🌐 Неизвестно | 3inker_all_not_ru.txt | 13.53 Mbps 📺360p
-  - 🌐 Неизвестно | aviamastersgh_verified_configs.txt_9 | 5.52 Mbps 📺360p
-  - 🌐 Неизвестно | alireza786786_3inker-v2ray-subscription-all_not_ru.yaml | 5.33
-    Mbps 📺720p
-  - 🌐 Неизвестно | 3inker_all_not_ru.txt | 4.85 Mbps 📺360p
+  - 🌐 Неизвестно | alireza786786_Au1rxx-free-vpn-subscriptions-v2ray-base64-0003.txt
+    | 15.85 Mbps 📺360p
+  - 🌐 Неизвестно | alireza786786_Au1rxx-free-vpn-subscriptions-v2ray-base64-0003.txt
+    | 14.17 Mbps 📺360p
+  - 🌐 Неизвестно | alireza786786_mix.txt_2 | 7.70 Mbps 📺360p
   - 🌐 Неизвестно | alireza786786_Au1rxx-free-vpn-subscriptions-v2ray-base64-0003.txt
     | 3.78 Mbps 📺360p
   - 🌐 Неизвестно | Edsel-Rahimi_nodes.txt | 3.70 Mbps 📺360p
   - 🌐 Неизвестно | ChatGPT-053 | 3.42 Mbps 📺360p
-  - 🌐 Неизвестно | alireza786786_Au1rxx-free-vpn-subscriptions-v2ray-base64-0002.txt_2
-    | 1.80 Mbps 📺360p
+  - 🌐 Неизвестно | aviamastersgh_verified_configs.txt_9 | 3.09 Mbps 📺360p
+  - 🌐 Неизвестно | 10Dream_mix.txt_2 | 2.97 Mbps 📺360p
   - 🌐 Неизвестно | alireza786786_Au1rxx-free-vpn-subscriptions-v2ray-base64-0003.txt
-    | 1.68 Mbps 📺360p
-  - 🌐 Неизвестно | Diversan313_alive_AI.txt | 1.42 Mbps 📺360p
-  - 🌐 Неизвестно | 10Dream_flaafix-AetrisVPN-AetrisVPN.yaml | 1.21 Mbps 📺360p
-  - 🌐 Неизвестно | alireza786786_Au1rxx-free-vpn-subscriptions-v2ray-base64-0002.txt_2
-    | 0.79 Mbps 📺360p
+    | 2.86 Mbps 📺360p
   - 🌐 Неизвестно | alireza786786_Au1rxx-free-vpn-subscriptions-v2ray-base64-0003.txt
-    | 0.74 Mbps 📺360p
-  - 🌐 Неизвестно | ChatGPT-158 | 0.66 Mbps 📺360p
+    | 1.94 Mbps 📺360p
+  - 🌐 Неизвестно | Diversan313_alive_AI.txt | 1.71 Mbps 📺360p
+  - 🌐 Неизвестно | Diversan313_alive_bl.txt | 1.53 Mbps 📺360p
   - 🌐 Неизвестно | alireza786786_Au1rxx-free-vpn-subscriptions-v2ray-base64-0003.txt
-    | 0.62 Mbps 📺360p
-  - 🌐 Неизвестно | Au1rxx_clash-DE.yaml | 0.56 Mbps 📺360p
-  - 🌐 Неизвестно | Diversan313_alive_bl.txt_2 | 0.52 Mbps 📺360p
-  - 🌐 Неизвестно | api_alive_plain_bl.txt | 0.41 Mbps 📺360p
+    | 1.29 Mbps 📺360p
+  - 🌐 Неизвестно | ChatGPT-158 | 0.73 Mbps 📺360p
+  - 🌐 Неизвестно | Au1rxx_v2ray-base64-DE.txt | 0.71 Mbps 📺360p
+  - 🌐 Неизвестно | Au1rxx_clash-DE.yaml | 0.61 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -1748,23 +1639,26 @@ proxy-groups:
 - name: 🗺 🇩🇪 Германия
   type: url-test
   proxies:
-  - 🇩🇪 Германия | Diversan313_alive_AI.txt | 10.16 Mbps 📺360p
-  - 🇩🇪 Германия | Diversan313_alive_bl.txt | 9.35 Mbps 📺360p
-  - 🇩🇪 Германия | Diversan313_alive_bl.yaml | 4.01 Mbps 📺360p
+  - 🇩🇪 Германия | api_alive_bs.txt | 11.83 Mbps 📺360p
+  - 🇩🇪 Германия | Diversan313_alive_bl.yaml | 8.43 Mbps 📺360p
+  - 🇩🇪 Германия | Diversan313_alive_AI.txt | 7.18 Mbps 📺360p
+  - 🇩🇪 Германия | Diversan313_alive_bl.txt | 5.62 Mbps 📺720p
+  - 🇩🇪 Германия | Diversan313_alive_AI.yaml_2 | 3.73 Mbps 📺360p
   - 🇩🇪 Германия | Diversan313_alive_AI.yaml_2 | 2.94 Mbps 📺360p
   - 🇩🇪 Германия | Diversan313_alive_AI.txt | 2.75 Mbps 📺360p
   - 🇩🇪 Германия | Diversan313_alive_bs.txt_2 | 2.73 Mbps 📺360p
   - 🇩🇪 Германия | Diversan313_alive_AI.yaml_2 | 2.45 Mbps 📺360p
   - 🇩🇪 Германия | Diversan313_alive_bl.yaml | 2.12 Mbps 📺360p
-  - 🇩🇪 Германия | Diversan313_alive_AI.yaml_2 | 2.10 Mbps 📺360p
+  - 🇩🇪 Германия | Diversan313_alive_bs.txt_2 | 2.06 Mbps 📺360p
+  - 🇩🇪 Германия | Diversan313_alive_bl.txt_2 | 1.90 Mbps 📺360p
   - 🇩🇪 Германия | Diversan313_alive_bl.txt | 1.79 Mbps 📺360p
-  - 🇩🇪 Германия | Diversan313_alive_bl.yaml | 1.40 Mbps 📺360p
-  - 🇩🇪 Германия | Diversan313_alive_bl.txt_2 | 0.78 Mbps 📺360p
-  - 🇩🇪 Германия | Argh94_All_Config.txt | 0.58 Mbps 📺360p
-  - 🇩🇪 Германия | 10Dream_flaafix-AetrisVPN-black-list-configs.txt | 0.51 Mbps 📺360p
+  - 🇩🇪 Германия | Diversan313_alive_bl.txt_2 | 1.04 Mbps 📺360p
+  - 🇩🇪 Германия | 10Dream_flaafix-AetrisVPN-black-list-configs.txt | 0.58 Mbps 📺360p
+  - 🇩🇪 Германия | 10Dream_mix.txt_2 | 0.58 Mbps 📺360p
+  - 🇩🇪 Германия | Diversan313_alive_bl.txt | 0.56 Mbps 📺360p
+  - 🇩🇪 Германия | Diversan313_alive_bl.yaml | 0.55 Mbps 📺360p
   - 🇩🇪 Германия | alireza786786_Au1rxx-free-vpn-subscriptions-v2ray-base64-0003.txt
-    | 0.49 Mbps 📺360p
-  - 🇩🇪 Германия | Diversan313_alive_bl.txt_2 | 0.37 Mbps 📺360p
+    | 0.53 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -1774,17 +1668,18 @@ proxy-groups:
   proxies:
   - 🇳🇱 Нидерланды | alireza786786_mix.txt_2 | 10.36 Mbps 📺360p
   - 🇳🇱 Нидерланды | Diversan313_alive_bl.txt_2 | 6.71 Mbps 📺360p
+  - 🇳🇱 Нидерланды | api_alive_vless.yaml | 6.42 Mbps 📺360p
   - 🇳🇱 Нидерланды | Diversan313_alive_AI.txt_2 | 4.78 Mbps 📺360p
   - 🇳🇱 Нидерланды | api_alive_vless.yaml | 4.58 Mbps 📺360p
+  - 🇳🇱 Нидерланды | Diversan313_alive_bl.yaml | 3.47 Mbps 📺360p
   - 🇳🇱 Нидерланды | 3inker_all_not_ru.txt | 3.43 Mbps 📺360p
-  - 🇳🇱 Нидерланды | api_alive_vless.yaml | 3.40 Mbps 📺360p
-  - 🇳🇱 Нидерланды | api_alive_bs.txt | 3.08 Mbps 📺360p
-  - 🇳🇱 Нидерланды | Diversan313_alive_bl.yaml | 2.35 Mbps 📺360p
-  - 🇳🇱 Нидерланды | Diversan313_alive_bl.txt | 2.24 Mbps 📺360p
-  - 🇳🇱 Нидерланды | Diversan313_alive_plain_bl.txt_2 | 1.70 Mbps 📺360p
-  - 🇳🇱 Нидерланды | Diversan313_alive_bl.txt | 1.69 Mbps 📺360p
-  - 🇳🇱 Нидерланды | BIN-Network_all.txt | 1.64 Mbps 📺360p
-  - 🇳🇱 Нидерланды | Diversan313_alive_bl.txt | 0.72 Mbps 📺360p
+  - 🇳🇱 Нидерланды | alireza786786_Au1rxx-free-vpn-subscriptions-v2ray-base64-0003.txt
+    | 2.96 Mbps 📺360p
+  - 🇳🇱 Нидерланды | Diversan313_alive_plain_bl.txt_2 | 2.86 Mbps 📺360p
+  - 🇳🇱 Нидерланды | Diversan313_alive_bl.txt | 2.38 Mbps 📺360p
+  - 🇳🇱 Нидерланды | Diversan313_alive_bl.txt | 1.92 Mbps 📺360p
+  - 🇳🇱 Нидерланды | Diversan313_alive_bs.txt | 1.77 Mbps 📺360p
+  - 🇳🇱 Нидерланды | api_alive_bs.txt | 1.62 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -1792,38 +1687,14 @@ proxy-groups:
 - name: 🗺 🇺🇸 США
   type: url-test
   proxies:
-  - 🇺🇸 США | api_alive_bs.txt | 6.64 Mbps 📺720p
-  - 🇺🇸 США | aviamastersgh_verified_configs.txt_8 | 5.35 Mbps 📺360p
-  - 🇺🇸 США | Diversan313_alive_AI.yaml_2 | 2.88 Mbps 📺360p
-  - 🇺🇸 США | Diversan313_alive_AI.txt | 2.81 Mbps 📺360p
-  - 🇺🇸 США | Diversan313_alive_bl.yaml | 1.50 Mbps 📺360p
-  - 🇺🇸 США | Diversan313_alive_bl.txt | 1.11 Mbps 📺360p
-  - 🇺🇸 США | 10Dream_mix.txt_2 | 0.45 Mbps 📺360p
-  url: https://www.gstatic.com/generate_204
-  interval: 20
-  tolerance: 10
-  lazy: true
-- name: 🗺 🇵🇱 Польша
-  type: url-test
-  proxies:
-  - 🇵🇱 Польша | Diversan313_alive_AI.yaml_2 | 3.55 Mbps 📺360p
-  - 🇵🇱 Польша | Diversan313_alive_AI.txt | 3.04 Mbps 📺360p
-  - 🇵🇱 Польша | Diversan313_alive_bl.txt | 0.98 Mbps 📺360p
-  - '🇵🇱 Польша | Diversan313_alive_bl.txt | 0.98 Mbps 📺360p #1'
-  - 🇵🇱 Польша | Diversan313_alive_bl.txt | 0.60 Mbps 📺360p
-  - 🇵🇱 Польша | 10Dream_mix.txt_2 | 0.48 Mbps 📺360p
-  url: https://www.gstatic.com/generate_204
-  interval: 20
-  tolerance: 10
-  lazy: true
-- name: 🗺 🇸🇪 Швеция
-  type: url-test
-  proxies:
-  - 🇸🇪 Швеция | Diversan313_alive_bl.txt_2 | 17.89 Mbps 📺720p
-  - 🇸🇪 Швеция | alireza786786_mix.txt_2 | 16.93 Mbps 📺360p
-  - 🇸🇪 Швеция | alireza786786_mix.txt_2 | 16.66 Mbps 📺360p
-  - 🇸🇪 Швеция | Diversan313_alive_bl.yaml | 2.15 Mbps 📺360p
-  - 🇸🇪 Швеция | Diversan313_alive_bl.txt | 1.08 Mbps 📺360p
+  - 🇺🇸 США | api_alive_vless.yaml | 13.56 Mbps 📺720p
+  - 🇺🇸 США | 3inker_all_not_ru.txt | 11.74 Mbps 📺720p
+  - 🇺🇸 США | api_alive_bs.txt | 6.03 Mbps 📺720p
+  - 🇺🇸 США | aviamastersgh_verified_configs.txt_8 | 5.71 Mbps 📺360p
+  - 🇺🇸 США | Diversan313_alive_AI.txt | 5.68 Mbps 📺360p
+  - 🇺🇸 США | Diversan313_alive_AI.txt | 5.35 Mbps 📺360p
+  - 🇺🇸 США | Diversan313_alive_bl.txt | 4.74 Mbps 📺360p
+  - 🇺🇸 США | Diversan313_alive_bl.yaml | 4.57 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -1835,7 +1706,9 @@ proxy-groups:
   - 🇫🇷 Франция | alireza786786_clash.yaml_12 | 4.48 Mbps 📺360p
   - 🇫🇷 Франция | alireza786786_0xRadikal-Free-v2ray-secure.txt_7 | 2.97 Mbps 📺360p
   - 🇫🇷 Франция | Diversan313_alive_bl.yaml | 2.85 Mbps 📺360p
-  - 🇫🇷 Франция | 10Dream_mix.txt_2 | 2.36 Mbps 📺360p
+  - 🇫🇷 Франция | 10Dream_flaafix-AetrisVPN-AetrisVPN.yaml | 1.07 Mbps 📺360p
+  - 🇫🇷 Франция | alireza786786_Au1rxx-free-vpn-subscriptions-v2ray-base64-0002.txt_2
+    | 0.76 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -1844,42 +1717,32 @@ proxy-groups:
   type: url-test
   proxies:
   - 🇫🇮 Финляндия | alireza786786_mix.txt_2 | 10.36 Mbps 📺360p
+  - 🇫🇮 Финляндия | 10Dream_mix.txt_2 | 7.15 Mbps 📺360p
+  - 🇫🇮 Финляндия | Diversan313_alive_bl.txt_2 | 6.89 Mbps 📺360p
   - 🇫🇮 Финляндия | Diversan313_alive_bl.txt | 3.68 Mbps 📺360p
   - 🇫🇮 Финляндия | Diversan313_alive_bl.yaml | 3.61 Mbps 📺360p
-  - 🇫🇮 Финляндия | 10Dream_mix.txt_2 | 0.73 Mbps 📺360p
-  - 🇫🇮 Финляндия | Diversan313_alive_bl.txt | 0.54 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
   lazy: true
-- name: 🗺 🇬🇧 Великобритания
+- name: 🗺 🇵🇱 Польша
   type: url-test
   proxies:
-  - 🇬🇧 Великобритания | 3inker_all_not_ru.txt | 13.80 Mbps 📺360p
-  - 🇬🇧 Великобритания | alireza786786_Au1rxx-free-vpn-subscriptions-v2ray-base64-0003.txt
-    | 12.19 Mbps 📺360p
-  - 🇬🇧 Великобритания | Diversan313_alive_plain_bl.txt_2 | 5.17 Mbps 📺360p
-  - 🇬🇧 Великобритания | api_alive_bs.txt | 2.36 Mbps 📺360p
+  - 🇵🇱 Польша | Diversan313_alive_AI.yaml_2 | 3.55 Mbps 📺360p
+  - 🇵🇱 Польша | Diversan313_alive_AI.txt | 3.04 Mbps 📺360p
+  - 🇵🇱 Польша | Diversan313_alive_bl.txt | 0.98 Mbps 📺360p
+  - '🇵🇱 Польша | Diversan313_alive_bl.txt | 0.98 Mbps 📺360p #1'
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
   lazy: true
-- name: 🗺 🇪🇸 Испания
+- name: 🗺 🇸🇪 Швеция
   type: url-test
   proxies:
-  - 🇪🇸 Испания | Diversan313_alive_bl.txt_2 | 0.75 Mbps 📺360p
-  - 🇪🇸 Испания | alireza786786_Au1rxx-free-vpn-subscriptions-v2ray-base64-0003.txt
-    | 0.73 Mbps 📺360p
-  - 🇪🇸 Испания | api_alive_plain_bl.txt | 0.59 Mbps 📺360p
-  url: https://www.gstatic.com/generate_204
-  interval: 20
-  tolerance: 10
-  lazy: true
-- name: 🗺 🇮🇷 Иран
-  type: url-test
-  proxies:
-  - 🇮🇷 Иран | asgharkapk_rasool083-sub.yaml_3 | 4.08 Mbps 📺360p
-  - 🇮🇷 Иран | aviamastersgh_verified_configs.txt_2_2 | 4.08 Mbps 📺360p
+  - 🇸🇪 Швеция | 10Dream_flaafix-AetrisVPN-black-list-configs_unlimited.yaml | 18.22
+    Mbps 📺720p
+  - 🇸🇪 Швеция | Diversan313_alive_bl.txt | 2.09 Mbps 📺360p
+  - 🇸🇪 Швеция | Diversan313_alive_bl.yaml | 1.98 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -1887,16 +1750,26 @@ proxy-groups:
 - name: 🗺 🇱🇹 Литва
   type: url-test
   proxies:
-  - 🇱🇹 Литва | Diversan313_alive_AI.txt_2 | 1.10 Mbps 📺360p
-  - 🇱🇹 Литва | Diversan313_alive_bl.yaml | 0.70 Mbps 📺360p
+  - 🇱🇹 Литва | Diversan313_alive_bl.yaml | 3.27 Mbps 📺360p
+  - 🇱🇹 Литва | Diversan313_alive_bl.txt | 1.91 Mbps 📺360p
+  - 🇱🇹 Литва | Diversan313_alive_AI.txt_2 | 1.45 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
   lazy: true
-- name: 🗺 🇦🇱 Албания
+- name: 🗺 🇬🇧 Великобритания
   type: url-test
   proxies:
-  - 🇦🇱 Албания | api_alive_plain_bl.txt | 1.33 Mbps 📺360p
+  - 🇬🇧 Великобритания | Diversan313_alive_plain_bl.txt_2 | 3.00 Mbps 📺360p
+  - 🇬🇧 Великобритания | api_alive_bs.txt | 2.36 Mbps 📺360p
+  url: https://www.gstatic.com/generate_204
+  interval: 20
+  tolerance: 10
+  lazy: true
+- name: 🗺 🇮🇷 Иран
+  type: url-test
+  proxies:
+  - 🇮🇷 Иран | aviamastersgh_verified_configs.txt_2_2 | 4.11 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -1939,15 +1812,13 @@ proxy-groups:
   - 🗺 🇩🇪 Германия
   - 🗺 🇳🇱 Нидерланды
   - 🗺 🇺🇸 США
-  - 🗺 🇵🇱 Польша
-  - 🗺 🇸🇪 Швеция
   - 🗺 🇫🇷 Франция
   - 🗺 🇫🇮 Финляндия
-  - 🗺 🇬🇧 Великобритания
-  - 🗺 🇪🇸 Испания
-  - 🗺 🇮🇷 Иран
+  - 🗺 🇵🇱 Польша
+  - 🗺 🇸🇪 Швеция
   - 🗺 🇱🇹 Литва
-  - 🗺 🇦🇱 Албания
+  - 🗺 🇬🇧 Великобритания
+  - 🗺 🇮🇷 Иран
   - 🗺 🇷🇴 Румыния
   - 🗺 🇨🇭 Швейцария
   - 🗺 🇦🇹 Австрия

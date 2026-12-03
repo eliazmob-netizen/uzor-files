@@ -130,6 +130,37 @@
         "settings": {
           "vnext": [
             {
+              "address": "31.76.114.26",
+              "port": 8443,
+              "users": [
+                {
+                  "id": "ccfeb51c-4d82-498c-a35a-d5681e2e17ef",
+                  "encryption": "none"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "grpc",
+          "grpcSettings": {
+            "serviceName": "vless-grpc-reality"
+          },
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "severny-bloknot.duckdns.org",
+            "publicKey": "36xnMidNPz8LC4SBxIFk3OW7ov1nl3n4s46S1IGbhGo",
+            "shortId": "d2b6ca7e6f48b430",
+            "fingerprint": "safari"
+          }
+        }
+      },
+      {
+        "tag": "proxy-4",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
               "address": "87.121.89.165",
               "port": 443,
               "users": [
@@ -745,6 +776,152 @@
         "settings": {
           "vnext": [
             {
+              "address": "31.76.114.26",
+              "port": 8443,
+              "users": [
+                {
+                  "id": "ccfeb51c-4d82-498c-a35a-d5681e2e17ef",
+                  "encryption": "none"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "grpc",
+          "grpcSettings": {
+            "serviceName": "vless-grpc-reality"
+          },
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "severny-bloknot.duckdns.org",
+            "publicKey": "36xnMidNPz8LC4SBxIFk3OW7ov1nl3n4s46S1IGbhGo",
+            "shortId": "d2b6ca7e6f48b430",
+            "fingerprint": "safari"
+          }
+        }
+      },
+      {
+        "protocol": "freedom",
+        "tag": "direct"
+      },
+      {
+        "protocol": "blackhole",
+        "tag": "block"
+      }
+    ],
+    "remarks": "🇫🇮 Финляндия",
+    "routing": {
+      "domainMatcher": "hybrid",
+      "domainStrategy": "IPIfNonMatch",
+      "rules": [
+        {
+          "domain": [
+            "geosite:category-ads-all"
+          ],
+          "outboundTag": "block"
+        },
+        {
+          "domain": [
+            "geosite:category-porn"
+          ],
+          "outboundTag": "block"
+        },
+        {
+          "domain": [
+            "geosite:private",
+            "geosite:category-gov-ru",
+            "geosite:category-ru",
+            "domain:ru",
+            "domain:su",
+            "domain:sslip.io",
+            "domain:nip.io"
+          ],
+          "outboundTag": "direct"
+        },
+        {
+          "ip": [
+            "geoip:ru",
+            "geoip:private",
+            "10.0.0.0/8",
+            "100.64.0.0/10",
+            "172.16.0.0/12",
+            "192.168.0.0/16"
+          ],
+          "outboundTag": "direct"
+        },
+        {
+          "protocol": [
+            "bittorrent"
+          ],
+          "outboundTag": "direct"
+        },
+        {
+          "network": "tcp,udp",
+          "outboundTag": "proxy"
+        }
+      ]
+    }
+  },
+  {
+    "dns": {
+      "queryStrategy": "UseIP",
+      "servers": [
+        "8.8.8.8",
+        "1.1.1.1",
+        "9.9.9.9"
+      ]
+    },
+    "inbounds": [
+      {
+        "listen": "127.0.0.1",
+        "port": 10808,
+        "protocol": "socks",
+        "settings": {
+          "auth": "noauth",
+          "udp": true
+        },
+        "sniffing": {
+          "destOverride": [
+            "http",
+            "tls",
+            "quic"
+          ],
+          "enabled": true,
+          "routeOnly": false
+        },
+        "tag": "socks"
+      },
+      {
+        "listen": "127.0.0.1",
+        "port": 10809,
+        "protocol": "http",
+        "settings": {
+          "allowTransparent": false
+        },
+        "sniffing": {
+          "destOverride": [
+            "http",
+            "tls",
+            "quic"
+          ],
+          "enabled": true,
+          "routeOnly": false
+        },
+        "tag": "http"
+      }
+    ],
+    "log": {
+      "loglevel": "warning"
+    },
+    "meta": null,
+    "outbounds": [
+      {
+        "tag": "proxy",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
               "address": "87.121.89.165",
               "port": 443,
               "users": [
@@ -1052,7 +1229,7 @@
             "serverName": "hosting.sywl5.club",
             "publicKey": "eHdHpA-hKq3aXoVTW_ysflcYKmNbuCSExN167jKtnAY",
             "shortId": "fa6ca0ce38e58033",
-            "fingerprint": "edge"
+            "fingerprint": "firefox"
           }
         }
       },
@@ -1484,7 +1661,7 @@
             "serverName": "hosting.sywl5.club",
             "publicKey": "eHdHpA-hKq3aXoVTW_ysflcYKmNbuCSExN167jKtnAY",
             "shortId": "fa6ca0ce38e58033",
-            "fingerprint": "edge"
+            "fingerprint": "firefox"
           }
         }
       },

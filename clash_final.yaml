@@ -78,17 +78,7 @@ proxies:
     short-id: '349f9f0a3b3c50ea'
   grpc-opts:
     grpc-service-name: stats.v1.MetricsService
-- name: 🇮🇷 Иран | aviamastersgh_verified_configs.txt_2_2 | 4.08 Mbps 📺360p
-  type: trojan
-  server: 176.122.173.224
-  port: 443
-  password: a75243d0f5c2e31bd6c8c118b4f6442f81ad
-  udp: true
-  network: tcp
-  client-fingerprint: chrome
-  sni: www.cloudflare.com
-  skip-cert-verify: true
-- name: 🌐 Неизвестно | ChatGPT-053 | 3.57 Mbps 📺360p
+- name: 🌐 Неизвестно | ChatGPT-053 | 4.09 Mbps 📺360p
   type: vless
   server: 87.121.89.165
   port: 443
@@ -102,6 +92,16 @@ proxies:
   reality-opts:
     public-key: eHdHpA-hKq3aXoVTW_ysflcYKmNbuCSExN167jKtnAY
     short-id: 'fa6ca0ce38e58033'
+- name: 🇮🇷 Иран | aviamastersgh_verified_configs.txt_2_2 | 4.08 Mbps 📺360p
+  type: trojan
+  server: 176.122.173.224
+  port: 443
+  password: a75243d0f5c2e31bd6c8c118b4f6442f81ad
+  udp: true
+  network: tcp
+  client-fingerprint: chrome
+  sni: www.cloudflare.com
+  skip-cert-verify: true
 - name: 🇳🇱 Нидерланды | Diversan313_alive_bs.txt | 1.90 Mbps 📺360p
   type: vless
   server: 185.86.147.204
@@ -136,7 +136,38 @@ proxies:
     path: /gateway/v1/ws/ed538a1fa54bd54fb14352a847675357
     headers:
       Host: d.nehtar.ru
-- name: 🌐 Неизвестно | Diversan313_alive_AI.txt_2 | 3.34 Mbps 📺360p
+- name: 🇫🇮 Финляндия | alireza786786_mix.txt_2 | 9.28 Mbps 📺360p
+  type: vless
+  server: 31.76.114.26
+  port: 8443
+  uuid: ccfeb51c-4d82-498c-a35a-d5681e2e17ef
+  udp: true
+  tls: true
+  network: grpc
+  client-fingerprint: safari
+  servername: severny-bloknot.duckdns.org
+  reality-opts:
+    public-key: 36xnMidNPz8LC4SBxIFk3OW7ov1nl3n4s46S1IGbhGo
+    short-id: 'd2b6ca7e6f48b430'
+  grpc-opts:
+    grpc-service-name: vless-grpc-reality
+- name: 🇳🇱 Нидерланды | alireza786786_mix.txt_2 | 9.28 Mbps 📺360p
+  type: vless
+  server: 48.102.145.87
+  port: 8443
+  uuid: ccfeb51c-4d82-498c-a35a-d5681e2e17ef
+  udp: true
+  tls: true
+  network: grpc
+  client-fingerprint: firefox
+  servername: lesnaya-masterskaya.duckdns.org
+  reality-opts:
+    public-key: mREIeJQBnYrmiUCE686SaOBcELEMhuL0zlXATWVZj2s
+    short-id: '9f3a7c1d5e8b2a64'
+  grpc-opts:
+    grpc-service-name: vless-grpc-reality
+- name: 🌐 Неизвестно | 10Dream_flaafix-AetrisVPN-black-list-configs.yaml | 4.69 Mbps
+    📺360p
   type: vless
   server: 87.121.89.165
   port: 443
@@ -150,7 +181,7 @@ proxies:
   reality-opts:
     public-key: eHdHpA-hKq3aXoVTW_ysflcYKmNbuCSExN167jKtnAY
     short-id: 'fa6ca0ce38e58033'
-- name: 🇧🇷 Бразилия | alireza786786_whoahaow-rjsxrd-bypass-all_unlimited.yaml | 2.56
+- name: 🇧🇷 Бразилия | alireza786786_whoahaow-rjsxrd-bypass-all_unlimited.yaml | 2.53
     Mbps 📺360p
   type: vless
   server: 191.217.243.77
@@ -168,7 +199,7 @@ proxies:
 proxy-providers:
   top_source:
     type: http
-    url: https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/4bc935665475f8d50848174021cd99dbe074c73a/fast/clash.yaml
+    url: https://raw.githubusercontent.com/alireza786786/V2RAY-BREACHING-THE-BARRIERS/main/sub/normal/mix.txt
     interval: 3600
     path: ./providers/top_source.yaml
     health-check:
@@ -181,6 +212,7 @@ proxy-groups:
   proxies:
   - 🌐 Все серверы
   - 🌍 Без РФ
+  - 🤖 ИИ
   - ❓ Страна не определена
   - 🌍 Страны
   - 🛡 Реклама
@@ -190,12 +222,14 @@ proxy-groups:
   type: url-test
   proxies:
   - 🇸🇪 Швеция | 0xRadikal_clash.yaml_32 | 15.84 Mbps 📺360p
+  - 🌐 Неизвестно | ChatGPT-053 | 4.09 Mbps 📺360p
   - 🇮🇷 Иран | aviamastersgh_verified_configs.txt_2_2 | 4.08 Mbps 📺360p
-  - 🌐 Неизвестно | ChatGPT-053 | 3.57 Mbps 📺360p
   - 🇳🇱 Нидерланды | Diversan313_alive_bs.txt | 1.90 Mbps 📺360p
   - 🇺🇸 США | api_alive_bs.txt | 1.39 Mbps 📺360p
-  - 🌐 Неизвестно | Diversan313_alive_AI.txt_2 | 3.34 Mbps 📺360p
-  - 🇧🇷 Бразилия | alireza786786_whoahaow-rjsxrd-bypass-all_unlimited.yaml | 2.56 Mbps
+  - 🇫🇮 Финляндия | alireza786786_mix.txt_2 | 9.28 Mbps 📺360p
+  - 🇳🇱 Нидерланды | alireza786786_mix.txt_2 | 9.28 Mbps 📺360p
+  - 🌐 Неизвестно | 10Dream_flaafix-AetrisVPN-black-list-configs.yaml | 4.69 Mbps 📺360p
+  - 🇧🇷 Бразилия | alireza786786_whoahaow-rjsxrd-bypass-all_unlimited.yaml | 2.53 Mbps
     📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
@@ -205,8 +239,10 @@ proxy-groups:
   type: url-test
   proxies:
   - 🇸🇪 Швеция | 0xRadikal_clash.yaml_32 | 15.84 Mbps 📺360p
+  - 🇫🇮 Финляндия | alireza786786_mix.txt_2 | 9.28 Mbps 📺360p
+  - 🇳🇱 Нидерланды | alireza786786_mix.txt_2 | 9.28 Mbps 📺360p
   - 🇮🇷 Иран | aviamastersgh_verified_configs.txt_2_2 | 4.08 Mbps 📺360p
-  - 🇧🇷 Бразилия | alireza786786_whoahaow-rjsxrd-bypass-all_unlimited.yaml | 2.56 Mbps
+  - 🇧🇷 Бразилия | alireza786786_whoahaow-rjsxrd-bypass-all_unlimited.yaml | 2.53 Mbps
     📺360p
   - 🇳🇱 Нидерланды | Diversan313_alive_bs.txt | 1.90 Mbps 📺360p
   - 🇺🇸 США | api_alive_bs.txt | 1.39 Mbps 📺360p
@@ -214,11 +250,35 @@ proxy-groups:
   interval: 20
   tolerance: 10
   lazy: true
+- name: 🤖 ИИ
+  type: select
+  proxies:
+  - ⚡ Авто ИИ
+  - 🇺🇸 США | api_alive_bs.txt | 1.39 Mbps 📺360p
+  - 🇳🇱 Нидерланды | Diversan313_alive_bs.txt | 1.90 Mbps 📺360p
+- name: ⚡ Авто ИИ
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 20
+  tolerance: 10
+  lazy: true
+  proxies:
+  - 🇺🇸 США | api_alive_bs.txt | 1.39 Mbps 📺360p
+  - 🇳🇱 Нидерланды | Diversan313_alive_bs.txt | 1.90 Mbps 📺360p
 - name: ❓ Страна не определена
   type: url-test
   proxies:
-  - 🌐 Неизвестно | ChatGPT-053 | 3.57 Mbps 📺360p
-  - 🌐 Неизвестно | Diversan313_alive_AI.txt_2 | 3.34 Mbps 📺360p
+  - 🌐 Неизвестно | 10Dream_flaafix-AetrisVPN-black-list-configs.yaml | 4.69 Mbps 📺360p
+  - 🌐 Неизвестно | ChatGPT-053 | 4.09 Mbps 📺360p
+  url: https://www.gstatic.com/generate_204
+  interval: 20
+  tolerance: 10
+  lazy: true
+- name: 🗺 🇳🇱 Нидерланды
+  type: url-test
+  proxies:
+  - 🇳🇱 Нидерланды | alireza786786_mix.txt_2 | 9.28 Mbps 📺360p
+  - 🇳🇱 Нидерланды | Diversan313_alive_bs.txt | 1.90 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -239,14 +299,6 @@ proxy-groups:
   interval: 20
   tolerance: 10
   lazy: true
-- name: 🗺 🇳🇱 Нидерланды
-  type: url-test
-  proxies:
-  - 🇳🇱 Нидерланды | Diversan313_alive_bs.txt | 1.90 Mbps 📺360p
-  url: https://www.gstatic.com/generate_204
-  interval: 20
-  tolerance: 10
-  lazy: true
 - name: 🗺 🇺🇸 США
   type: url-test
   proxies:
@@ -255,10 +307,18 @@ proxy-groups:
   interval: 20
   tolerance: 10
   lazy: true
+- name: 🗺 🇫🇮 Финляндия
+  type: url-test
+  proxies:
+  - 🇫🇮 Финляндия | alireza786786_mix.txt_2 | 9.28 Mbps 📺360p
+  url: https://www.gstatic.com/generate_204
+  interval: 20
+  tolerance: 10
+  lazy: true
 - name: 🗺 🇧🇷 Бразилия
   type: url-test
   proxies:
-  - 🇧🇷 Бразилия | alireza786786_whoahaow-rjsxrd-bypass-all_unlimited.yaml | 2.56 Mbps
+  - 🇧🇷 Бразилия | alireza786786_whoahaow-rjsxrd-bypass-all_unlimited.yaml | 2.53 Mbps
     📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
@@ -267,10 +327,11 @@ proxy-groups:
 - name: 🌍 Страны
   type: select
   proxies:
+  - 🗺 🇳🇱 Нидерланды
   - 🗺 🇸🇪 Швеция
   - 🗺 🇮🇷 Иран
-  - 🗺 🇳🇱 Нидерланды
   - 🗺 🇺🇸 США
+  - 🗺 🇫🇮 Финляндия
   - 🗺 🇧🇷 Бразилия
 - name: 🎯 Direct
   type: select
@@ -387,5 +448,14 @@ rules:
 - DOMAIN-SUFFIX,trafficjunky.net,🛡 Реклама
 - DOMAIN-SUFFIX,juicyads.com,🛡 Реклама
 - RULE-SET,oisd-nsfw-small,🔞 18+
+- DOMAIN-SUFFIX,gemini.google.com,🤖 ИИ
+- DOMAIN-SUFFIX,generativelanguage.googleapis.com,🤖 ИИ
+- DOMAIN-SUFFIX,aistudio.google.com,🤖 ИИ
+- DOMAIN-SUFFIX,makersuite.google.com,🤖 ИИ
+- DOMAIN-SUFFIX,bard.google.com,🤖 ИИ
+- DOMAIN-SUFFIX,claude.ai,🤖 ИИ
+- DOMAIN-SUFFIX,anthropic.com,🤖 ИИ
+- DOMAIN-SUFFIX,claude.com,🤖 ИИ
+- DOMAIN-SUFFIX,api.anthropic.com,🤖 ИИ
 - GEOIP,CN,DIRECT
 - MATCH,🚀 Выбор

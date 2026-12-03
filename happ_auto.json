@@ -130,6 +130,37 @@
         "settings": {
           "vnext": [
             {
+              "address": "31.76.114.26",
+              "port": 8443,
+              "users": [
+                {
+                  "id": "ccfeb51c-4d82-498c-a35a-d5681e2e17ef",
+                  "encryption": "none"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "grpc",
+          "grpcSettings": {
+            "serviceName": "vless-grpc-reality"
+          },
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "severny-bloknot.duckdns.org",
+            "publicKey": "36xnMidNPz8LC4SBxIFk3OW7ov1nl3n4s46S1IGbhGo",
+            "shortId": "d2b6ca7e6f48b430",
+            "fingerprint": "safari"
+          }
+        }
+      },
+      {
+        "tag": "proxy-4",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
               "address": "87.121.89.165",
               "port": 443,
               "users": [

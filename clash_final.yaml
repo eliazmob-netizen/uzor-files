@@ -63,7 +63,7 @@ dns:
     ipcidr:
     - 240.0.0.0/4
 proxies:
-- name: 🇮🇷 Иран | 0xRadikal_configs.txt_6 | 5.45 Mbps 📺720p
+- name: 🇮🇷 Иран | 0xRadikal_configs.txt_6 | 5.59 Mbps 📺720p
   type: vless
   server: detun.primesell.ir
   port: 3535
@@ -78,7 +78,7 @@ proxies:
     path: /
     headers:
       Host: ttuit.aitseller.ir
-- name: 🇳🇱 Нидерланды | Diversan313_alive_bs.txt | 5.07 Mbps 📺360p
+- name: 🇳🇱 Нидерланды | Diversan313_alive_bs.txt | 5.78 Mbps 📺360p
   type: vless
   server: 185.86.147.204
   port: 14443
@@ -95,6 +95,21 @@ proxies:
     path: /euapws
     headers:
       Host: gas.rtkdvbr.cc
+- name: 🌐 Неизвестно | alireza786786_Au1rxx-free-vpn-subscriptions-v2ray-base64-0003.txt
+    | 4.88 Mbps 📺360p
+  type: vless
+  server: 45.15.186.165
+  port: 443
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  udp: true
+  tls: true
+  network: tcp
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  servername: a6888ft.nl24.h1clayd.shop
+  reality-opts:
+    public-key: cg4_tmGwCKCzKTTs4KRJwZUGPNwPmrjwfBRCnjnpFQg
+    short-id: 'f437526a9228ca85'
 - name: 🌐 Неизвестно | ChatGPT-053 | 4.09 Mbps 📺360p
   type: vless
   server: 87.121.89.165
@@ -109,7 +124,7 @@ proxies:
   reality-opts:
     public-key: eHdHpA-hKq3aXoVTW_ysflcYKmNbuCSExN167jKtnAY
     short-id: 'fa6ca0ce38e58033'
-- name: 🇮🇷 Иран | aviamastersgh_verified_configs.txt_2_2 | 4.05 Mbps 📺360p
+- name: 🇮🇷 Иран | aviamastersgh_verified_configs.txt_2_2 | 3.94 Mbps 📺360p
   type: trojan
   server: 176.122.173.224
   port: 443
@@ -119,7 +134,18 @@ proxies:
   client-fingerprint: chrome
   sni: www.cloudflare.com
   skip-cert-verify: true
-- name: 🇺🇸 США | api_alive_bs.txt | 1.18 Mbps 📺360p
+- name: 🇸🇬 Сингапур | 0xRadikal_configs.txt_6 | 3.67 Mbps 📺360p
+  type: vless
+  server: onhit.shalanax.com
+  port: 17490
+  uuid: 51d16b84-aa13-4150-9763-b2f517b4d776
+  udp: true
+  tls: true
+  network: tcp
+  client-fingerprint: chrome
+  servername: www.microsoft.com
+  skip-cert-verify: true
+- name: 🇺🇸 США | api_alive_bs.txt | 1.45 Mbps 📺360p
   type: vless
   server: 95.129.236.149
   port: 443
@@ -136,17 +162,6 @@ proxies:
     path: /gateway/v1/ws/ed538a1fa54bd54fb14352a847675357
     headers:
       Host: d.nehtar.ru
-- name: 🇸🇬 Сингапур | 0xRadikal_configs.txt_6 | 1.07 Mbps 📺360p
-  type: vless
-  server: onhit.shalanax.com
-  port: 17490
-  uuid: 51d16b84-aa13-4150-9763-b2f517b4d776
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: chrome
-  servername: www.microsoft.com
-  skip-cert-verify: true
 - name: 🇫🇮 Финляндия | alireza786786_mix.txt_2 | 9.28 Mbps 📺360p
   type: vless
   server: 31.76.114.26
@@ -232,12 +247,14 @@ proxy-groups:
 - name: 🌐 Все серверы
   type: url-test
   proxies:
-  - 🇮🇷 Иран | 0xRadikal_configs.txt_6 | 5.45 Mbps 📺720p
-  - 🇳🇱 Нидерланды | Diversan313_alive_bs.txt | 5.07 Mbps 📺360p
+  - 🇮🇷 Иран | 0xRadikal_configs.txt_6 | 5.59 Mbps 📺720p
+  - 🇳🇱 Нидерланды | Diversan313_alive_bs.txt | 5.78 Mbps 📺360p
+  - 🌐 Неизвестно | alireza786786_Au1rxx-free-vpn-subscriptions-v2ray-base64-0003.txt
+    | 4.88 Mbps 📺360p
   - 🌐 Неизвестно | ChatGPT-053 | 4.09 Mbps 📺360p
-  - 🇮🇷 Иран | aviamastersgh_verified_configs.txt_2_2 | 4.05 Mbps 📺360p
-  - 🇺🇸 США | api_alive_bs.txt | 1.18 Mbps 📺360p
-  - 🇸🇬 Сингапур | 0xRadikal_configs.txt_6 | 1.07 Mbps 📺360p
+  - 🇮🇷 Иран | aviamastersgh_verified_configs.txt_2_2 | 3.94 Mbps 📺360p
+  - 🇸🇬 Сингапур | 0xRadikal_configs.txt_6 | 3.67 Mbps 📺360p
+  - 🇺🇸 США | api_alive_bs.txt | 1.45 Mbps 📺360p
   - 🇫🇮 Финляндия | alireza786786_mix.txt_2 | 9.28 Mbps 📺360p
   - 🇳🇱 Нидерланды | alireza786786_mix.txt_2 | 9.28 Mbps 📺360p
   - 🌐 Неизвестно | 10Dream_flaafix-AetrisVPN-black-list-configs.yaml | 4.69 Mbps 📺360p
@@ -252,13 +269,13 @@ proxy-groups:
   proxies:
   - 🇫🇮 Финляндия | alireza786786_mix.txt_2 | 9.28 Mbps 📺360p
   - 🇳🇱 Нидерланды | alireza786786_mix.txt_2 | 9.28 Mbps 📺360p
-  - 🇮🇷 Иран | 0xRadikal_configs.txt_6 | 5.45 Mbps 📺720p
-  - 🇳🇱 Нидерланды | Diversan313_alive_bs.txt | 5.07 Mbps 📺360p
-  - 🇮🇷 Иран | aviamastersgh_verified_configs.txt_2_2 | 4.05 Mbps 📺360p
+  - 🇳🇱 Нидерланды | Diversan313_alive_bs.txt | 5.78 Mbps 📺360p
+  - 🇮🇷 Иран | 0xRadikal_configs.txt_6 | 5.59 Mbps 📺720p
+  - 🇮🇷 Иран | aviamastersgh_verified_configs.txt_2_2 | 3.94 Mbps 📺360p
+  - 🇸🇬 Сингапур | 0xRadikal_configs.txt_6 | 3.67 Mbps 📺360p
   - 🇧🇷 Бразилия | alireza786786_whoahaow-rjsxrd-bypass-all_unlimited.yaml | 2.53 Mbps
     📺360p
-  - 🇺🇸 США | api_alive_bs.txt | 1.18 Mbps 📺360p
-  - 🇸🇬 Сингапур | 0xRadikal_configs.txt_6 | 1.07 Mbps 📺360p
+  - 🇺🇸 США | api_alive_bs.txt | 1.45 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -267,9 +284,9 @@ proxy-groups:
   type: select
   proxies:
   - ⚡ Авто ИИ
-  - 🇺🇸 США | api_alive_bs.txt | 1.18 Mbps 📺360p
-  - 🇸🇬 Сингапур | 0xRadikal_configs.txt_6 | 1.07 Mbps 📺360p
-  - 🇳🇱 Нидерланды | Diversan313_alive_bs.txt | 5.07 Mbps 📺360p
+  - 🇸🇬 Сингапур | 0xRadikal_configs.txt_6 | 3.67 Mbps 📺360p
+  - 🇺🇸 США | api_alive_bs.txt | 1.45 Mbps 📺360p
+  - 🇳🇱 Нидерланды | Diversan313_alive_bs.txt | 5.78 Mbps 📺360p
 - name: ⚡ Авто ИИ
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -277,12 +294,14 @@ proxy-groups:
   tolerance: 10
   lazy: true
   proxies:
-  - 🇺🇸 США | api_alive_bs.txt | 1.18 Mbps 📺360p
-  - 🇸🇬 Сингапур | 0xRadikal_configs.txt_6 | 1.07 Mbps 📺360p
-  - 🇳🇱 Нидерланды | Diversan313_alive_bs.txt | 5.07 Mbps 📺360p
+  - 🇸🇬 Сингапур | 0xRadikal_configs.txt_6 | 3.67 Mbps 📺360p
+  - 🇺🇸 США | api_alive_bs.txt | 1.45 Mbps 📺360p
+  - 🇳🇱 Нидерланды | Diversan313_alive_bs.txt | 5.78 Mbps 📺360p
 - name: ❓ Страна не определена
   type: url-test
   proxies:
+  - 🌐 Неизвестно | alireza786786_Au1rxx-free-vpn-subscriptions-v2ray-base64-0003.txt
+    | 4.88 Mbps 📺360p
   - 🌐 Неизвестно | 10Dream_flaafix-AetrisVPN-black-list-configs.yaml | 4.69 Mbps 📺360p
   - 🌐 Неизвестно | ChatGPT-053 | 4.09 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
@@ -292,8 +311,8 @@ proxy-groups:
 - name: 🗺 🇮🇷 Иран
   type: url-test
   proxies:
-  - 🇮🇷 Иран | 0xRadikal_configs.txt_6 | 5.45 Mbps 📺720p
-  - 🇮🇷 Иран | aviamastersgh_verified_configs.txt_2_2 | 4.05 Mbps 📺360p
+  - 🇮🇷 Иран | 0xRadikal_configs.txt_6 | 5.59 Mbps 📺720p
+  - 🇮🇷 Иран | aviamastersgh_verified_configs.txt_2_2 | 3.94 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -302,15 +321,7 @@ proxy-groups:
   type: url-test
   proxies:
   - 🇳🇱 Нидерланды | alireza786786_mix.txt_2 | 9.28 Mbps 📺360p
-  - 🇳🇱 Нидерланды | Diversan313_alive_bs.txt | 5.07 Mbps 📺360p
-  url: https://www.gstatic.com/generate_204
-  interval: 20
-  tolerance: 10
-  lazy: true
-- name: 🗺 🇺🇸 США
-  type: url-test
-  proxies:
-  - 🇺🇸 США | api_alive_bs.txt | 1.18 Mbps 📺360p
+  - 🇳🇱 Нидерланды | Diversan313_alive_bs.txt | 5.78 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -318,7 +329,15 @@ proxy-groups:
 - name: 🗺 🇸🇬 Сингапур
   type: url-test
   proxies:
-  - 🇸🇬 Сингапур | 0xRadikal_configs.txt_6 | 1.07 Mbps 📺360p
+  - 🇸🇬 Сингапур | 0xRadikal_configs.txt_6 | 3.67 Mbps 📺360p
+  url: https://www.gstatic.com/generate_204
+  interval: 20
+  tolerance: 10
+  lazy: true
+- name: 🗺 🇺🇸 США
+  type: url-test
+  proxies:
+  - 🇺🇸 США | api_alive_bs.txt | 1.45 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -345,8 +364,8 @@ proxy-groups:
   proxies:
   - 🗺 🇮🇷 Иран
   - 🗺 🇳🇱 Нидерланды
-  - 🗺 🇺🇸 США
   - 🗺 🇸🇬 Сингапур
+  - 🗺 🇺🇸 США
   - 🗺 🇫🇮 Финляндия
   - 🗺 🇧🇷 Бразилия
 - name: 🎯 Direct

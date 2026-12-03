@@ -63,38 +63,7 @@ dns:
     ipcidr:
     - 240.0.0.0/4
 proxies:
-- name: 🇳🇱 Нидерланды | 10Dream_flaafix-AetrisVPN-black-list-configs.yaml | 7.71 Mbps
-    📺720p
-  type: vless
-  server: 95.129.236.149
-  port: 443
-  uuid: 774c9b17-929d-464a-bff6-08fa22cc5742
-  udp: true
-  tls: true
-  network: ws
-  client-fingerprint: firefox
-  servername: d.nehtar.ru
-  skip-cert-verify: true
-  ws-opts:
-    path: /gateway/v1/ws/ed538a1fa54bd54fb14352a847675357
-    headers:
-      Host: d.nehtar.ru
-- name: 🇮🇷 Иран | 0xRadikal_configs.txt_6 | 5.31 Mbps 📺720p
-  type: vless
-  server: detun.primesell.ir
-  port: 3535
-  uuid: 83e56eb0-0876-4647-8ff2-e408cf4247e3
-  udp: true
-  tls: true
-  network: ws
-  client-fingerprint: chrome
-  servername: pars.aitseller.ir
-  skip-cert-verify: true
-  ws-opts:
-    path: /
-    headers:
-      Host: ttuit.aitseller.ir
-- name: 🇮🇷 Иран | aviamastersgh_verified_configs.txt_2_2 | 4.05 Mbps 📺360p
+- name: 🇮🇷 Иран | aviamastersgh_verified_configs.txt_2_2 | 4.07 Mbps 📺360p
   type: trojan
   server: 176.122.173.224
   port: 443
@@ -104,7 +73,48 @@ proxies:
   client-fingerprint: chrome
   sni: www.cloudflare.com
   skip-cert-verify: true
-- name: 🇳🇱 Нидерланды | 10Dream_flaafix-AetrisVPN-black-list-configs.txt | 3.53 Mbps
+- name: 🇮🇷 Иран | 10ium_clash.yaml_51_3 | 3.90 Mbps 📺360p
+  type: trojan
+  server: 176.122.173.224
+  port: 443
+  password: a75243d0f5c2e31bd6c8c118b4f6442f81ad
+  udp: true
+  network: tcp
+  client-fingerprint: chrome
+  sni: www.cloudflare.com
+  skip-cert-verify: true
+- name: 🇷🇺 Россия | 10Dream_mix.txt_2 | 2.28 Mbps 📺360p
+  type: vless
+  server: 176.108.243.97
+  port: 9881
+  uuid: 277dd0f2-2a43-43bd-b5f1-a5c5d44c3124
+  udp: true
+  tls: true
+  network: grpc
+  client-fingerprint: firefox
+  servername: dl.google.com
+  reality-opts:
+    public-key: Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0
+    short-id: 'aabb'
+  grpc-opts:
+    grpc-service-name: grpc-tunnel
+- name: 🇷🇺 Россия | 10Dream_flaafix-AetrisVPN-white-list-lite-AetrisVPN.txt | 1.83
+    Mbps 📺360p
+  type: vless
+  server: 176.108.243.97
+  port: 9881
+  uuid: 277dd0f2-2a43-43bd-b5f1-a5c5d44c3124
+  udp: true
+  tls: true
+  network: grpc
+  client-fingerprint: chrome
+  servername: dl.google.com
+  reality-opts:
+    public-key: Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0
+    short-id: 'aabb'
+  grpc-opts:
+    grpc-service-name: grpc-tunnel
+- name: 🇳🇱 Нидерланды | 10Dream_flaafix-AetrisVPN-black-list-configs.txt | 1.13 Mbps
     📺360p
   type: vless
   server: 95.129.236.149
@@ -122,24 +132,23 @@ proxies:
     path: /gateway/v1/ws/ed538a1fa54bd54fb14352a847675357
     headers:
       Host: d.nehtar.ru
-- name: 🇳🇱 Нидерланды | Diversan313_alive_bs.txt | 2.75 Mbps 📺360p
+- name: 🇳🇱 Нидерланды | 10Dream_flaafix-AetrisVPN-black-list-configs.yaml | 1.00 Mbps
+    📺360p
   type: vless
-  server: 185.86.147.204
-  port: 14443
-  uuid: 32a4a5ea-c444-4487-abb1-77ba7dcb9819
+  server: 95.129.236.149
+  port: 443
+  uuid: 774c9b17-929d-464a-bff6-08fa22cc5742
   udp: true
   tls: true
   network: ws
   client-fingerprint: firefox
-  servername: gas.rtkdvbr.cc
-  alpn:
-  - http/1.1
+  servername: d.nehtar.ru
   skip-cert-verify: true
   ws-opts:
-    path: /euapws
+    path: /gateway/v1/ws/ed538a1fa54bd54fb14352a847675357
     headers:
-      Host: gas.rtkdvbr.cc
-- name: 🌐 Неизвестно | 10ium_clash.yaml_190 | 4.93 Mbps 📺360p
+      Host: d.nehtar.ru
+- name: 🌐 Неизвестно | 10ium_clash.yaml_190 | 3.33 Mbps 📺360p
   type: vless
   server: 141.0.187.7
   port: 11443
@@ -156,7 +165,7 @@ proxies:
 proxy-providers:
   top_source:
     type: http
-    url: https://raw.githubusercontent.com/10Dream/sub-mod/main/sub/clash/flaafix-AetrisVPN-black-list-configs.yaml
+    url: https://raw.githubusercontent.com/10Dream/sub-mod/main/sub/normal/mix.txt
     interval: 3600
     path: ./providers/top_source.yaml
     health-check:
@@ -168,6 +177,7 @@ proxy-groups:
   type: select
   proxies:
   - 🌐 Все серверы
+  - 🇷🇺 Только РФ
   - 🌍 Без РФ
   - 🤖 ИИ
   - ❓ Страна не определена
@@ -178,13 +188,25 @@ proxy-groups:
 - name: 🌐 Все серверы
   type: url-test
   proxies:
-  - 🇳🇱 Нидерланды | 10Dream_flaafix-AetrisVPN-black-list-configs.yaml | 7.71 Mbps
-    📺720p
-  - 🇮🇷 Иран | 0xRadikal_configs.txt_6 | 5.31 Mbps 📺720p
-  - 🇮🇷 Иран | aviamastersgh_verified_configs.txt_2_2 | 4.05 Mbps 📺360p
-  - 🇳🇱 Нидерланды | 10Dream_flaafix-AetrisVPN-black-list-configs.txt | 3.53 Mbps 📺360p
-  - 🇳🇱 Нидерланды | Diversan313_alive_bs.txt | 2.75 Mbps 📺360p
-  - 🌐 Неизвестно | 10ium_clash.yaml_190 | 4.93 Mbps 📺360p
+  - 🇮🇷 Иран | aviamastersgh_verified_configs.txt_2_2 | 4.07 Mbps 📺360p
+  - 🇮🇷 Иран | 10ium_clash.yaml_51_3 | 3.90 Mbps 📺360p
+  - 🇷🇺 Россия | 10Dream_mix.txt_2 | 2.28 Mbps 📺360p
+  - 🇷🇺 Россия | 10Dream_flaafix-AetrisVPN-white-list-lite-AetrisVPN.txt | 1.83 Mbps
+    📺360p
+  - 🇳🇱 Нидерланды | 10Dream_flaafix-AetrisVPN-black-list-configs.txt | 1.13 Mbps 📺360p
+  - 🇳🇱 Нидерланды | 10Dream_flaafix-AetrisVPN-black-list-configs.yaml | 1.00 Mbps
+    📺360p
+  - 🌐 Неизвестно | 10ium_clash.yaml_190 | 3.33 Mbps 📺360p
+  url: https://www.gstatic.com/generate_204
+  interval: 20
+  tolerance: 10
+  lazy: true
+- name: 🇷🇺 Только РФ
+  type: url-test
+  proxies:
+  - 🇷🇺 Россия | 10Dream_mix.txt_2 | 2.28 Mbps 📺360p
+  - 🇷🇺 Россия | 10Dream_flaafix-AetrisVPN-white-list-lite-AetrisVPN.txt | 1.83 Mbps
+    📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -192,12 +214,11 @@ proxy-groups:
 - name: 🌍 Без РФ
   type: url-test
   proxies:
-  - 🇳🇱 Нидерланды | 10Dream_flaafix-AetrisVPN-black-list-configs.yaml | 7.71 Mbps
-    📺720p
-  - 🇮🇷 Иран | 0xRadikal_configs.txt_6 | 5.31 Mbps 📺720p
-  - 🇮🇷 Иран | aviamastersgh_verified_configs.txt_2_2 | 4.05 Mbps 📺360p
-  - 🇳🇱 Нидерланды | 10Dream_flaafix-AetrisVPN-black-list-configs.txt | 3.53 Mbps 📺360p
-  - 🇳🇱 Нидерланды | Diversan313_alive_bs.txt | 2.75 Mbps 📺360p
+  - 🇮🇷 Иран | aviamastersgh_verified_configs.txt_2_2 | 4.07 Mbps 📺360p
+  - 🇮🇷 Иран | 10ium_clash.yaml_51_3 | 3.90 Mbps 📺360p
+  - 🇳🇱 Нидерланды | 10Dream_flaafix-AetrisVPN-black-list-configs.txt | 1.13 Mbps 📺360p
+  - 🇳🇱 Нидерланды | 10Dream_flaafix-AetrisVPN-black-list-configs.yaml | 1.00 Mbps
+    📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -206,9 +227,9 @@ proxy-groups:
   type: select
   proxies:
   - ⚡ Авто ИИ
-  - 🇳🇱 Нидерланды | 10Dream_flaafix-AetrisVPN-black-list-configs.txt | 3.53 Mbps 📺360p
-  - 🇳🇱 Нидерланды | 10Dream_flaafix-AetrisVPN-black-list-configs.yaml | 7.71 Mbps
-    📺720p
+  - 🇳🇱 Нидерланды | 10Dream_flaafix-AetrisVPN-black-list-configs.yaml | 1.00 Mbps
+    📺360p
+  - 🇳🇱 Нидерланды | 10Dream_flaafix-AetrisVPN-black-list-configs.txt | 1.13 Mbps 📺360p
 - name: ⚡ Авто ИИ
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -216,24 +237,13 @@ proxy-groups:
   tolerance: 10
   lazy: true
   proxies:
-  - 🇳🇱 Нидерланды | 10Dream_flaafix-AetrisVPN-black-list-configs.txt | 3.53 Mbps 📺360p
-  - 🇳🇱 Нидерланды | 10Dream_flaafix-AetrisVPN-black-list-configs.yaml | 7.71 Mbps
-    📺720p
+  - 🇳🇱 Нидерланды | 10Dream_flaafix-AetrisVPN-black-list-configs.yaml | 1.00 Mbps
+    📺360p
+  - 🇳🇱 Нидерланды | 10Dream_flaafix-AetrisVPN-black-list-configs.txt | 1.13 Mbps 📺360p
 - name: ❓ Страна не определена
   type: url-test
   proxies:
-  - 🌐 Неизвестно | 10ium_clash.yaml_190 | 4.93 Mbps 📺360p
-  url: https://www.gstatic.com/generate_204
-  interval: 20
-  tolerance: 10
-  lazy: true
-- name: 🗺 🇳🇱 Нидерланды
-  type: url-test
-  proxies:
-  - 🇳🇱 Нидерланды | 10Dream_flaafix-AetrisVPN-black-list-configs.yaml | 7.71 Mbps
-    📺720p
-  - 🇳🇱 Нидерланды | 10Dream_flaafix-AetrisVPN-black-list-configs.txt | 3.53 Mbps 📺360p
-  - 🇳🇱 Нидерланды | Diversan313_alive_bs.txt | 2.75 Mbps 📺360p
+  - 🌐 Неизвестно | 10ium_clash.yaml_190 | 3.33 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -241,8 +251,18 @@ proxy-groups:
 - name: 🗺 🇮🇷 Иран
   type: url-test
   proxies:
-  - 🇮🇷 Иран | 0xRadikal_configs.txt_6 | 5.31 Mbps 📺720p
-  - 🇮🇷 Иран | aviamastersgh_verified_configs.txt_2_2 | 4.05 Mbps 📺360p
+  - 🇮🇷 Иран | aviamastersgh_verified_configs.txt_2_2 | 4.07 Mbps 📺360p
+  - 🇮🇷 Иран | 10ium_clash.yaml_51_3 | 3.90 Mbps 📺360p
+  url: https://www.gstatic.com/generate_204
+  interval: 20
+  tolerance: 10
+  lazy: true
+- name: 🗺 🇳🇱 Нидерланды
+  type: url-test
+  proxies:
+  - 🇳🇱 Нидерланды | 10Dream_flaafix-AetrisVPN-black-list-configs.txt | 1.13 Mbps 📺360p
+  - 🇳🇱 Нидерланды | 10Dream_flaafix-AetrisVPN-black-list-configs.yaml | 1.00 Mbps
+    📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -250,8 +270,8 @@ proxy-groups:
 - name: 🌍 Страны
   type: select
   proxies:
-  - 🗺 🇳🇱 Нидерланды
   - 🗺 🇮🇷 Иран
+  - 🗺 🇳🇱 Нидерланды
 - name: 🎯 Direct
   type: select
   proxies:

@@ -41,48 +41,34 @@ dns:
   enable: true
   ipv6: false
   default-nameserver:
-  - 223.5.5.5
+  - 77.88.8.8
+  - 1.1.1.1
   - 8.8.8.8
   enhanced-mode: fake-ip
   fake-ip-range: 198.18.0.1/16
   fake-ip-filter:
   - '*.lan'
-  - localhost.ptlogin2.qq.com
+  - localhost
   - +.srv.nintendo.net
   - +.stun.*.*
   - +.stun.*.*.*
   nameserver:
-  - https://doh.pub/dns-query
-  - https://dns.alidns.com/dns-query
-  fallback:
   - https://1.1.1.1/dns-query
   - https://8.8.8.8/dns-query
+  - https://9.9.9.9/dns-query
+  nameserver-policy:
+    +.ru: 77.88.8.8
+    +.su: 77.88.8.8
+    +.xn--p1ai: 77.88.8.8
+    geosite:category-ru: 77.88.8.8
+  fallback:
+  - tls://1.1.1.1:853
+  - tls://8.8.8.8:853
   fallback-filter:
-    geoip: true
-    geoip-code: CN
+    geoip: false
     ipcidr:
     - 240.0.0.0/4
 proxies:
-- name: 🇮🇷 Иран | aviamastersgh_verified_configs.txt_2_2 | 4.19 Mbps 📺360p
-  type: trojan
-  server: 176.122.173.224
-  port: 443
-  password: a75243d0f5c2e31bd6c8c118b4f6442f81ad
-  udp: true
-  network: tcp
-  client-fingerprint: chrome
-  sni: www.cloudflare.com
-  skip-cert-verify: true
-- name: 🇮🇷 Иран | 10ium_clash.yaml_51_3 | 4.12 Mbps 📺360p
-  type: trojan
-  server: 176.122.173.224
-  port: 443
-  password: a75243d0f5c2e31bd6c8c118b4f6442f81ad
-  udp: true
-  network: tcp
-  client-fingerprint: chrome
-  sni: www.cloudflare.com
-  skip-cert-verify: true
 - name: 🇪🇪 Эстония | kilib1k_subscription.txt | 2.65 Mbps 📺360p
   type: vless
   server: 196.242.10.64
@@ -100,23 +86,6 @@ proxies:
     path: /16b910aa4002
     host: 0028c4x.il1.safetunn.shop
     mode: auto
-- name: 🇺🇸 США | ChatGPT-053 | 2.63 Mbps 📺360p
-  type: vless
-  server: sg2.encryzon.com
-  port: 443
-  uuid: 3ccd4868-0a8b-4896-9da4-a31db91f621b
-  udp: true
-  tls: true
-  network: ws
-  client-fingerprint: chrome
-  servername: zoom.us
-  alpn:
-  - http/1.1
-  skip-cert-verify: true
-  ws-opts:
-    path: /
-    headers:
-      Host: zoom.us
 - name: 🇳🇴 Норвегия | 10Dream_flaafix-AetrisVPN-white-list-lite-AetrisVPN.txt | 1.24
     Mbps 📺360p
   type: vless
@@ -148,113 +117,44 @@ proxies:
     short-id: 'aabb'
   grpc-opts:
     grpc-service-name: grpc-tunnel
-- name: 🇩🇪 Германия | kilib1k_subscription.txt | 6.75 Mbps 📺360p
+- name: 🇺🇸 США | ChatGPT-053 | 2.63 Mbps 📺360p
   type: vless
-  server: 95.181.224.208
+  server: sg2.encryzon.com
   port: 443
-  uuid: 458820ef-f122-4a4d-8960-3751ba187221
+  uuid: 3ccd4868-0a8b-4896-9da4-a31db91f621b
   udp: true
   tls: true
-  network: tcp
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  servername: ihc15.maxleshax.icu
-  reality-opts:
-    public-key: vZ22ThhkpXUd5-tY-v5TTrouLHjgYYmeQgqeLt7HRz0
-    short-id: ''
-- name: 🇩🇪 Германия - Франкфурт | igareck 2 | 6.02 Mbps 📺360p
-  type: vless
-  server: 172.86.66.176
-  port: 35693
-  uuid: 9cb270cb-c2c2-4a1b-bd89-6da68541f51f
-  udp: true
-  tls: false
-  network: tcp
-- name: 🇳🇱 Нидерланды | kilib1k_subscription.txt | 5.31 Mbps 📺360p
-  type: vless
-  server: 48.103.233.13
-  port: 20443
-  uuid: 68ace899-fe63-43d8-b0f2-9e24f9faa577
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  servername: nl.rawivpn.com
-  reality-opts:
-    public-key: E9jzXHCYDPLcLAMFTq_KMa27JLmt5wn7FjZ76eFiKHU
-    short-id: '74334bde222cafd1'
-- name: 🌐 Неизвестно | 10ium_clash.yaml_190 | 4.94 Mbps 📺360p
-  type: vless
-  server: 141.0.187.7
-  port: 11443
-  uuid: df198807-16c0-4ad9-b6e5-db6e97f42b03
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: random
-  flow: xtls-rprx-vision
-  servername: 141.0.187.6
-  reality-opts:
-    public-key: 945vNebBQgPKkgABK0nHHRh35q3gVrmaUbShAVBRSWg
-    short-id: '21bb339df984afbd'
-- name: 🌐 Неизвестно | Arfench | 4.74 Mbps 📺360p
-  type: vless
-  server: 45.92.143.21
+  network: ws
+  client-fingerprint: chrome
+  servername: zoom.us
+  alpn:
+  - http/1.1
+  skip-cert-verify: true
+  ws-opts:
+    path: /
+    headers:
+      Host: zoom.us
+- name: 🇮🇷 Иран | aviamastersgh_verified_configs.txt_2_2 | 4.19 Mbps 📺360p
+  type: trojan
+  server: 176.122.173.224
   port: 443
-  uuid: a3b65e6f-da5e-408b-ad9a-e3f648e6ccec
+  password: a75243d0f5c2e31bd6c8c118b4f6442f81ad
   udp: true
-  tls: true
-  network: grpc
-  client-fingerprint: firefox
-  servername: bed8f3g.nl11.nodegate.club
-  reality-opts:
-    public-key: cTkhFCnIgor4T6jsRyvY2yAvHS_Ywdy4K1FqviR0cAU
-    short-id: 'e77b9448ee504ef2'
-  grpc-opts:
-    grpc-service-name: 1099de29debe
-- name: 🇪🇪 Эстония | kilib1k_subscription.txt | 4.29 Mbps 📺360p
-  type: vless
-  server: 64.188.82.69
-  port: 443
-  uuid: 68ace899-fe63-43d8-b0f2-9e24f9faa577
-  udp: true
-  tls: true
   network: tcp
-  client-fingerprint: firefox
-  servername: 212.192.156.15
-  reality-opts:
-    public-key: m3opvubdy_gjBiBkXnAw3eDUP4alVeVWxKkvZHIINjs
-    short-id: '426165a0badade80'
-- name: 🇮🇷 Иран | ChatGPT-053 | 4.23 Mbps 📺360p
-  type: vless
-  server: plh.sonicservice.digital
+  client-fingerprint: chrome
+  sni: www.cloudflare.com
+  skip-cert-verify: true
+- name: 🇮🇷 Иран | 10ium_clash.yaml_51_3 | 4.12 Mbps 📺360p
+  type: trojan
+  server: 176.122.173.224
   port: 443
-  uuid: f6294f81-067c-4359-9257-33f757c0f65b
+  password: a75243d0f5c2e31bd6c8c118b4f6442f81ad
   udp: true
-  tls: true
   network: tcp
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-  reality-opts:
-    public-key: 00FoP3xBqHTWSuabeNC1YcJSyD3t4T7l5m0qsIIp7l4
-    short-id: ''
-- name: 🇸🇪 Швеция | kilib1k_subscription.txt | 4.14 Mbps 📺360p
-  type: vless
-  server: 83.141.93.42
-  port: 443
-  uuid: 2667e839-24f1-4c80-b343-cdaf584ee79b
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  servername: play2.festroku.online
-  reality-opts:
-    public-key: XMvjM_-E4Xxa_XI0MkrCfaNLnIW-XpgZCiTzsOmFl3g
-    short-id: 'ee539ba3cb3a964f'
-- name: 🇦🇪 ОАЭ | kilib1k_subscription.txt | 4.05 Mbps 📺360p
+  client-fingerprint: chrome
+  sni: www.cloudflare.com
+  skip-cert-verify: true
+- name: 🇵🇱 Польша | kilib1k_subscription.txt | 4.21 Mbps 📺360p
   type: vless
   server: 94.183.167.218
   port: 443
@@ -268,84 +168,118 @@ proxies:
   reality-opts:
     public-key: fMMXVPGVZpa9k91FXxq2O-Kzo_Do9Jz6Cff_JxKM6Uw
     short-id: '7a9c4d1e2f3b8a6c'
-- name: 🌐 Неизвестно | igareck 2 | 3.22 Mbps 📺360p
+- name: 🇮🇷 Иран | ChatGPT-053 | 4.20 Mbps 📺360p
   type: vless
-  server: 188.132.174.237
-  port: 55164
-  uuid: 9cb270cb-c2c2-4a1b-bd89-6da68541f51f
-  udp: true
-  tls: false
-  network: tcp
-- name: 🇨🇭 Швейцария | kilib1k_subscription.txt | 3.17 Mbps 📺360p
-  type: vless
-  server: 5.42.120.56
+  server: plh.sonicservice.digital
   port: 443
-  uuid: 2667e839-24f1-4c80-b343-cdaf584ee79b
+  uuid: f6294f81-067c-4359-9257-33f757c0f65b
   udp: true
   tls: true
   network: tcp
   client-fingerprint: firefox
   flow: xtls-rprx-vision
-  servername: festroku.online
+  servername: cloudflare.com
   reality-opts:
-    public-key: EUtAPX6X62BPtqyrM8yDxFaz2hI2qAQnFCl4GGk5ZSI
-    short-id: 'b20e6efa91fa137e'
-- name: 🇵🇱 Польша | kilib1k_subscription.txt | 2.55 Mbps 📺360p
+    public-key: 00FoP3xBqHTWSuabeNC1YcJSyD3t4T7l5m0qsIIp7l4
+    short-id: ''
+- name: 🌐 Неизвестно | 10ium_clash.yaml_190 | 4.16 Mbps 📺360p
   type: vless
-  server: 89.125.234.247
+  server: 141.0.187.7
+  port: 11443
+  uuid: df198807-16c0-4ad9-b6e5-db6e97f42b03
+  udp: true
+  tls: true
+  network: tcp
+  client-fingerprint: random
+  flow: xtls-rprx-vision
+  servername: 141.0.187.6
+  reality-opts:
+    public-key: 945vNebBQgPKkgABK0nHHRh35q3gVrmaUbShAVBRSWg
+    short-id: '21bb339df984afbd'
+- name: 🇩🇪 Германия | api_alive_full.yaml | 2.79 Mbps 📺360p
+  type: vless
+  server: 188.225.78.144
   port: 443
-  uuid: a3b65e6f-da5e-408b-ad9a-e3f648e6ccec
+  uuid: c4df1af3-ef1d-489e-9e46-e000eb166471
   udp: true
   tls: true
   network: tcp
   client-fingerprint: firefox
   flow: xtls-rprx-vision
-  servername: ef5256t.fi23.hopnode.icu
+  servername: community-13b.paruscamp.com
   reality-opts:
-    public-key: 3BgFEQl-czjXj0uLNlLtNljoA1-X82fBL6wDozBsDi4
-    short-id: '0388c3e2dc1d1caf'
-- name: 🇫🇮 Финляндия | api_alive_bl.yaml | 1.44 Mbps 📺360p
+    public-key: UbG1bMl5ydXOlyk0kZ8mbFrQaenjoAM3wqcdWWp9TXc
+    short-id: 'c13b4e7a91d05f28'
+- name: 🇳🇱 Нидерланды | kilib1k_subscription.txt | 2.72 Mbps 📺360p
   type: vless
-  server: 93.152.207.129
-  port: 443
-  uuid: a3b65e6f-da5e-408b-ad9a-e3f648e6ccec
+  server: 48.103.233.13
+  port: 20443
+  uuid: 68ace899-fe63-43d8-b0f2-9e24f9faa577
   udp: true
   tls: true
   network: tcp
   client-fingerprint: firefox
   flow: xtls-rprx-vision
-  servername: 2b5eb2t.fi21.hopnode.icu
+  servername: nl.rawivpn.com
   reality-opts:
-    public-key: 9wwT8T4DM4yfTR9IqVd8pMBhQ3rha7qMB6CjtYBRjkM
-    short-id: '80515137ec27f99e'
-- name: 🇩🇪 Германия | api_alive_bl.yaml | 1.43 Mbps 📺360p
+    public-key: E9jzXHCYDPLcLAMFTq_KMa27JLmt5wn7FjZ76eFiKHU
+    short-id: '74334bde222cafd1'
+- name: 🌐 Неизвестно | Leon406_vless_2 | 2.00 Mbps 📺360p
   type: vless
-  server: ger1.nihaoschool.space
+  server: df1fa7t.fi6.hopnode.icu
   port: 443
-  uuid: dfcaf0b8-9391-4707-bc39-27f9f0ddc93b
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  servername: cavestory.one
-  reality-opts:
-    public-key: 0ssZDsKMewnItIntcbR0UAMhNlLWevalGX9t8QlLiic
-    short-id: '813ff385cdf4'
-- name: 🌐 Неизвестно | BIN-Network_all.txt | 0.76 Mbps 📺360p
-  type: vless
-  server: 48.102.176.179
-  port: 443
-  uuid: dfcaf0b8-9391-4707-bc39-27f9f0ddc93b
+  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
   udp: true
   tls: true
   network: tcp
   client-fingerprint: firefox
   flow: xtls-rprx-vision
-  servername: cavestory.one
+  servername: df1fa7t.fi6.hopnode.icu
   reality-opts:
-    public-key: 0ssZDsKMewnItIntcbR0UAMhNlLWevalGX9t8QlLiic
-    short-id: '813ff385cdf4'
+    public-key: ZekQDzATZuBXxxkszb01Z5Xy7Cmneyaf5e8LgWWmKi4
+    short-id: '371542a1abe2b9f7'
+- name: 🇧🇷 Бразилия | Diversan313_alive_AI.yaml | 1.99 Mbps 📺360p
+  type: vless
+  server: 168.113.143.80
+  port: 443
+  uuid: d6f86ea2-e932-1b62-aa54-e5203d42c173
+  udp: true
+  tls: true
+  network: tcp
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  servername: charts.larchstatic.com
+  reality-opts:
+    public-key: pI3tt1STrFmME-DWvLyRNkv1cOMvhjvZivgUUVb0uHw
+    short-id: '165001f96060b6bd'
+- name: 🇪🇪 Эстония | kilib1k_subscription.txt | 1.53 Mbps 📺360p
+  type: vless
+  server: 64.188.82.69
+  port: 443
+  uuid: 68ace899-fe63-43d8-b0f2-9e24f9faa577
+  udp: true
+  tls: true
+  network: tcp
+  client-fingerprint: firefox
+  servername: 212.192.156.15
+  reality-opts:
+    public-key: m3opvubdy_gjBiBkXnAw3eDUP4alVeVWxKkvZHIINjs
+    short-id: '426165a0badade80'
+- name: 🇳🇱 Нидерланды | Diversan313_alive_AI.txt | 0.97 Mbps 📺360p
+  type: vless
+  server: 185.211.170.72
+  port: 8444
+  uuid: 4d4da065-349b-4bdb-b705-a8bdb7a74f17
+  udp: true
+  tls: true
+  network: grpc
+  client-fingerprint: firefox
+  servername: nl.sosun4ik.top
+  reality-opts:
+    public-key: q4tx1Z-993Fgn36lXDzX_JN-0-oqmn1weQUyOEMENiw
+    short-id: '9c70cbbfe78c605b'
+  grpc-opts:
+    grpc-service-name: grpc
 proxy-providers:
   top_source:
     type: http
@@ -363,6 +297,7 @@ proxy-groups:
   - 🌐 Все серверы
   - 🌍 Без РФ
   - 🤖 ИИ
+  - 🎬 Flow
   - ❓ Страна не определена
   - 🌍 Страны
   - 🛡 Реклама
@@ -371,28 +306,22 @@ proxy-groups:
 - name: 🌐 Все серверы
   type: url-test
   proxies:
-  - 🇮🇷 Иран | aviamastersgh_verified_configs.txt_2_2 | 4.19 Mbps 📺360p
-  - 🇮🇷 Иран | 10ium_clash.yaml_51_3 | 4.12 Mbps 📺360p
   - 🇪🇪 Эстония | kilib1k_subscription.txt | 2.65 Mbps 📺360p
-  - 🇺🇸 США | ChatGPT-053 | 2.63 Mbps 📺360p
   - 🇳🇴 Норвегия | 10Dream_flaafix-AetrisVPN-white-list-lite-AetrisVPN.txt | 1.24 Mbps
     📺360p
   - 🇳🇴 Норвегия | 10Dream_mix.txt_2 | 1.17 Mbps 📺360p
-  - 🇩🇪 Германия | kilib1k_subscription.txt | 6.75 Mbps 📺360p
-  - 🇩🇪 Германия - Франкфурт | igareck 2 | 6.02 Mbps 📺360p
-  - 🇳🇱 Нидерланды | kilib1k_subscription.txt | 5.31 Mbps 📺360p
-  - 🌐 Неизвестно | 10ium_clash.yaml_190 | 4.94 Mbps 📺360p
-  - 🌐 Неизвестно | Arfench | 4.74 Mbps 📺360p
-  - 🇪🇪 Эстония | kilib1k_subscription.txt | 4.29 Mbps 📺360p
-  - 🇮🇷 Иран | ChatGPT-053 | 4.23 Mbps 📺360p
-  - 🇸🇪 Швеция | kilib1k_subscription.txt | 4.14 Mbps 📺360p
-  - 🇦🇪 ОАЭ | kilib1k_subscription.txt | 4.05 Mbps 📺360p
-  - 🌐 Неизвестно | igareck 2 | 3.22 Mbps 📺360p
-  - 🇨🇭 Швейцария | kilib1k_subscription.txt | 3.17 Mbps 📺360p
-  - 🇵🇱 Польша | kilib1k_subscription.txt | 2.55 Mbps 📺360p
-  - 🇫🇮 Финляндия | api_alive_bl.yaml | 1.44 Mbps 📺360p
-  - 🇩🇪 Германия | api_alive_bl.yaml | 1.43 Mbps 📺360p
-  - 🌐 Неизвестно | BIN-Network_all.txt | 0.76 Mbps 📺360p
+  - 🇺🇸 США | ChatGPT-053 | 2.63 Mbps 📺360p
+  - 🇮🇷 Иран | aviamastersgh_verified_configs.txt_2_2 | 4.19 Mbps 📺360p
+  - 🇮🇷 Иран | 10ium_clash.yaml_51_3 | 4.12 Mbps 📺360p
+  - 🇵🇱 Польша | kilib1k_subscription.txt | 4.21 Mbps 📺360p
+  - 🇮🇷 Иран | ChatGPT-053 | 4.20 Mbps 📺360p
+  - 🌐 Неизвестно | 10ium_clash.yaml_190 | 4.16 Mbps 📺360p
+  - 🇩🇪 Германия | api_alive_full.yaml | 2.79 Mbps 📺360p
+  - 🇳🇱 Нидерланды | kilib1k_subscription.txt | 2.72 Mbps 📺360p
+  - 🌐 Неизвестно | Leon406_vless_2 | 2.00 Mbps 📺360p
+  - 🇧🇷 Бразилия | Diversan313_alive_AI.yaml | 1.99 Mbps 📺360p
+  - 🇪🇪 Эстония | kilib1k_subscription.txt | 1.53 Mbps 📺360p
+  - 🇳🇱 Нидерланды | Diversan313_alive_AI.txt | 0.97 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -400,24 +329,20 @@ proxy-groups:
 - name: 🌍 Без РФ
   type: url-test
   proxies:
-  - 🇩🇪 Германия | kilib1k_subscription.txt | 6.75 Mbps 📺360p
-  - 🇩🇪 Германия - Франкфурт | igareck 2 | 6.02 Mbps 📺360p
-  - 🇳🇱 Нидерланды | kilib1k_subscription.txt | 5.31 Mbps 📺360p
-  - 🇪🇪 Эстония | kilib1k_subscription.txt | 4.29 Mbps 📺360p
-  - 🇮🇷 Иран | ChatGPT-053 | 4.23 Mbps 📺360p
+  - 🇵🇱 Польша | kilib1k_subscription.txt | 4.21 Mbps 📺360p
+  - 🇮🇷 Иран | ChatGPT-053 | 4.20 Mbps 📺360p
   - 🇮🇷 Иран | aviamastersgh_verified_configs.txt_2_2 | 4.19 Mbps 📺360p
-  - 🇸🇪 Швеция | kilib1k_subscription.txt | 4.14 Mbps 📺360p
   - 🇮🇷 Иран | 10ium_clash.yaml_51_3 | 4.12 Mbps 📺360p
-  - 🇦🇪 ОАЭ | kilib1k_subscription.txt | 4.05 Mbps 📺360p
-  - 🇨🇭 Швейцария | kilib1k_subscription.txt | 3.17 Mbps 📺360p
+  - 🇩🇪 Германия | api_alive_full.yaml | 2.79 Mbps 📺360p
+  - 🇳🇱 Нидерланды | kilib1k_subscription.txt | 2.72 Mbps 📺360p
   - 🇪🇪 Эстония | kilib1k_subscription.txt | 2.65 Mbps 📺360p
   - 🇺🇸 США | ChatGPT-053 | 2.63 Mbps 📺360p
-  - 🇵🇱 Польша | kilib1k_subscription.txt | 2.55 Mbps 📺360p
-  - 🇫🇮 Финляндия | api_alive_bl.yaml | 1.44 Mbps 📺360p
-  - 🇩🇪 Германия | api_alive_bl.yaml | 1.43 Mbps 📺360p
+  - 🇧🇷 Бразилия | Diversan313_alive_AI.yaml | 1.99 Mbps 📺360p
+  - 🇪🇪 Эстония | kilib1k_subscription.txt | 1.53 Mbps 📺360p
   - 🇳🇴 Норвегия | 10Dream_flaafix-AetrisVPN-white-list-lite-AetrisVPN.txt | 1.24 Mbps
     📺360p
   - 🇳🇴 Норвегия | 10Dream_mix.txt_2 | 1.17 Mbps 📺360p
+  - 🇳🇱 Нидерланды | Diversan313_alive_AI.txt | 0.97 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -437,13 +362,26 @@ proxy-groups:
   proxies:
   - 🇳🇴 Норвегия | 10Dream_flaafix-AetrisVPN-white-list-lite-AetrisVPN.txt | 1.24 Mbps
     📺360p
+- name: 🎬 Flow
+  type: select
+  proxies:
+  - ⚡ Авто Flow
+  - 🇳🇴 Норвегия | 10Dream_flaafix-AetrisVPN-white-list-lite-AetrisVPN.txt | 1.24 Mbps
+    📺360p
+- name: ⚡ Авто Flow
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 20
+  tolerance: 10
+  lazy: true
+  proxies:
+  - 🇳🇴 Норвегия | 10Dream_flaafix-AetrisVPN-white-list-lite-AetrisVPN.txt | 1.24 Mbps
+    📺360p
 - name: ❓ Страна не определена
   type: url-test
   proxies:
-  - 🌐 Неизвестно | 10ium_clash.yaml_190 | 4.94 Mbps 📺360p
-  - 🌐 Неизвестно | Arfench | 4.74 Mbps 📺360p
-  - 🌐 Неизвестно | igareck 2 | 3.22 Mbps 📺360p
-  - 🌐 Неизвестно | BIN-Network_all.txt | 0.76 Mbps 📺360p
+  - 🌐 Неизвестно | 10ium_clash.yaml_190 | 4.16 Mbps 📺360p
+  - 🌐 Неизвестно | Leon406_vless_2 | 2.00 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -451,19 +389,9 @@ proxy-groups:
 - name: 🗺 🇮🇷 Иран
   type: url-test
   proxies:
-  - 🇮🇷 Иран | ChatGPT-053 | 4.23 Mbps 📺360p
+  - 🇮🇷 Иран | ChatGPT-053 | 4.20 Mbps 📺360p
   - 🇮🇷 Иран | aviamastersgh_verified_configs.txt_2_2 | 4.19 Mbps 📺360p
   - 🇮🇷 Иран | 10ium_clash.yaml_51_3 | 4.12 Mbps 📺360p
-  url: https://www.gstatic.com/generate_204
-  interval: 20
-  tolerance: 10
-  lazy: true
-- name: 🗺 🇩🇪 Германия
-  type: url-test
-  proxies:
-  - 🇩🇪 Германия | kilib1k_subscription.txt | 6.75 Mbps 📺360p
-  - 🇩🇪 Германия - Франкфурт | igareck 2 | 6.02 Mbps 📺360p
-  - 🇩🇪 Германия | api_alive_bl.yaml | 1.43 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -471,8 +399,8 @@ proxy-groups:
 - name: 🗺 🇪🇪 Эстония
   type: url-test
   proxies:
-  - 🇪🇪 Эстония | kilib1k_subscription.txt | 4.29 Mbps 📺360p
   - 🇪🇪 Эстония | kilib1k_subscription.txt | 2.65 Mbps 📺360p
+  - 🇪🇪 Эстония | kilib1k_subscription.txt | 1.53 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -487,6 +415,15 @@ proxy-groups:
   interval: 20
   tolerance: 10
   lazy: true
+- name: 🗺 🇳🇱 Нидерланды
+  type: url-test
+  proxies:
+  - 🇳🇱 Нидерланды | kilib1k_subscription.txt | 2.72 Mbps 📺360p
+  - 🇳🇱 Нидерланды | Diversan313_alive_AI.txt | 0.97 Mbps 📺360p
+  url: https://www.gstatic.com/generate_204
+  interval: 20
+  tolerance: 10
+  lazy: true
 - name: 🗺 🇺🇸 США
   type: url-test
   proxies:
@@ -495,50 +432,26 @@ proxy-groups:
   interval: 20
   tolerance: 10
   lazy: true
-- name: 🗺 🇳🇱 Нидерланды
-  type: url-test
-  proxies:
-  - 🇳🇱 Нидерланды | kilib1k_subscription.txt | 5.31 Mbps 📺360p
-  url: https://www.gstatic.com/generate_204
-  interval: 20
-  tolerance: 10
-  lazy: true
-- name: 🗺 🇸🇪 Швеция
-  type: url-test
-  proxies:
-  - 🇸🇪 Швеция | kilib1k_subscription.txt | 4.14 Mbps 📺360p
-  url: https://www.gstatic.com/generate_204
-  interval: 20
-  tolerance: 10
-  lazy: true
-- name: 🗺 🇦🇪 ОАЭ
-  type: url-test
-  proxies:
-  - 🇦🇪 ОАЭ | kilib1k_subscription.txt | 4.05 Mbps 📺360p
-  url: https://www.gstatic.com/generate_204
-  interval: 20
-  tolerance: 10
-  lazy: true
-- name: 🗺 🇨🇭 Швейцария
-  type: url-test
-  proxies:
-  - 🇨🇭 Швейцария | kilib1k_subscription.txt | 3.17 Mbps 📺360p
-  url: https://www.gstatic.com/generate_204
-  interval: 20
-  tolerance: 10
-  lazy: true
 - name: 🗺 🇵🇱 Польша
   type: url-test
   proxies:
-  - 🇵🇱 Польша | kilib1k_subscription.txt | 2.55 Mbps 📺360p
+  - 🇵🇱 Польша | kilib1k_subscription.txt | 4.21 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
   lazy: true
-- name: 🗺 🇫🇮 Финляндия
+- name: 🗺 🇩🇪 Германия
   type: url-test
   proxies:
-  - 🇫🇮 Финляндия | api_alive_bl.yaml | 1.44 Mbps 📺360p
+  - 🇩🇪 Германия | api_alive_full.yaml | 2.79 Mbps 📺360p
+  url: https://www.gstatic.com/generate_204
+  interval: 20
+  tolerance: 10
+  lazy: true
+- name: 🗺 🇧🇷 Бразилия
+  type: url-test
+  proxies:
+  - 🇧🇷 Бразилия | Diversan313_alive_AI.yaml | 1.99 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -547,16 +460,13 @@ proxy-groups:
   type: select
   proxies:
   - 🗺 🇮🇷 Иран
-  - 🗺 🇩🇪 Германия
   - 🗺 🇪🇪 Эстония
   - 🗺 🇳🇴 Норвегия
-  - 🗺 🇺🇸 США
   - 🗺 🇳🇱 Нидерланды
-  - 🗺 🇸🇪 Швеция
-  - 🗺 🇦🇪 ОАЭ
-  - 🗺 🇨🇭 Швейцария
+  - 🗺 🇺🇸 США
   - 🗺 🇵🇱 Польша
-  - 🗺 🇫🇮 Финляндия
+  - 🗺 🇩🇪 Германия
+  - 🗺 🇧🇷 Бразилия
 - name: 🎯 Direct
   type: select
   proxies:
@@ -672,6 +582,8 @@ rules:
 - DOMAIN-SUFFIX,trafficjunky.net,🛡 Реклама
 - DOMAIN-SUFFIX,juicyads.com,🛡 Реклама
 - RULE-SET,oisd-nsfw-small,🔞 18+
+- DOMAIN-SUFFIX,flow.google.com,🎬 Flow
+- DOMAIN-SUFFIX,labs.google,🎬 Flow
 - DOMAIN-SUFFIX,gemini.google.com,🤖 ИИ
 - DOMAIN-SUFFIX,generativelanguage.googleapis.com,🤖 ИИ
 - DOMAIN-SUFFIX,aistudio.google.com,🤖 ИИ
@@ -681,5 +593,4 @@ rules:
 - DOMAIN-SUFFIX,anthropic.com,🤖 ИИ
 - DOMAIN-SUFFIX,claude.com,🤖 ИИ
 - DOMAIN-SUFFIX,api.anthropic.com,🤖 ИИ
-- GEOIP,CN,DIRECT
 - MATCH,🚀 Выбор

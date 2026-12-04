@@ -104,6 +104,35 @@
       "settings": {
         "vnext": [
           {
+            "address": "k7m2.mediastok.shop",
+            "port": 2407,
+            "users": [
+              {
+                "id": "71fc1517-a797-459d-9b01-ab495dbe17e6",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "k7m2.mediastok.shop",
+          "publicKey": "eqWWZM3cGV_71px_7TvdqJOrGfonr1apQ8E0cCwSwj4",
+          "shortId": "85a933120af08de3",
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "tag": "proxy-3",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
             "address": "c9na.mediastok.shop",
             "port": 2405,
             "users": [
@@ -128,7 +157,43 @@
       }
     },
     {
-      "tag": "proxy-3",
+      "tag": "proxy-4",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "n2bc.mediastok.shop",
+            "port": 2414,
+            "users": [
+              {
+                "id": "71fc1517-a797-459d-9b01-ab495dbe17e6",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "n2bc.mediastok.shop",
+          "publicKey": "eqWWZM3cGV_71px_7TvdqJOrGfonr1apQ8E0cCwSwj4",
+          "shortId": "85a933120af08de3",
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "protocol": "loopback",
+      "settings": {
+        "inboundTag": "from-failover"
+      },
+      "tag": "to-reserve"
+    },
+    {
+      "tag": "reserve",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -157,23 +222,16 @@
       }
     },
     {
-      "protocol": "loopback",
-      "settings": {
-        "inboundTag": "from-failover"
-      },
-      "tag": "to-reserve"
-    },
-    {
-      "tag": "reserve",
+      "tag": "reserve-2",
       "protocol": "vless",
       "settings": {
         "vnext": [
           {
-            "address": "pol.appict.vip",
-            "port": 3443,
+            "address": "q9rt.mediastok.shop",
+            "port": 2410,
             "users": [
               {
-                "id": "6b9e1acd-643a-446a-be0b-a59f85d8e9dc",
+                "id": "71fc1517-a797-459d-9b01-ab495dbe17e6",
                 "encryption": "none",
                 "flow": "xtls-rprx-vision"
               }
@@ -185,15 +243,15 @@
         "network": "tcp",
         "security": "reality",
         "realitySettings": {
-          "serverName": "pol.appict.vip",
-          "publicKey": "8vrfebXwswqYHW9h2ow520lF9zPiiIwItTYukK8UzmI",
-          "shortId": "79967aaf8d65ffbf",
+          "serverName": "q9rt.mediastok.shop",
+          "publicKey": "eqWWZM3cGV_71px_7TvdqJOrGfonr1apQ8E0cCwSwj4",
+          "shortId": "85a933120af08de3",
           "fingerprint": "firefox"
         }
       }
     },
     {
-      "tag": "reserve-2",
+      "tag": "reserve-3",
       "protocol": "vless",
       "settings": {
         "vnext": [

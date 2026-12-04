@@ -134,7 +134,21 @@ proxies:
   client-fingerprint: chrome
   sni: www.cloudflare.com
   skip-cert-verify: true
-- name: 🇵🇱 Польша | kilib1k_subscription.txt | 4.21 Mbps 📺360p
+- name: 🇹🇷 Турция | kilib1k_subscription.txt | 4.21 Mbps 📺360p
+  type: vless
+  server: 82.22.134.13
+  port: 25001
+  uuid: d6517c1d-f348-4435-a82d-a8c0f6ceef5a
+  udp: true
+  tls: true
+  network: tcp
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  servername: cdn.amplitude.com
+  reality-opts:
+    public-key: OJLt2sJ2yh3cjr4W-smWQyjguhhtBmHY4OD9XsQoVVY
+    short-id: '8fdcde3347a98cd6'
+- name: 🇦🇪 ОАЭ | kilib1k_subscription.txt | 4.21 Mbps 📺360p
   type: vless
   server: 94.183.167.218
   port: 443
@@ -289,7 +303,8 @@ proxy-groups:
   - 🇪🇪 Эстония | kilib1k_subscription.txt | 0.52 Mbps 📺360p
   - 🇮🇷 Иран | aviamastersgh_verified_configs.txt_2_2 | 4.04 Mbps 📺360p
   - 🇮🇷 Иран | 10ium_clash.yaml_51_3 | 3.65 Mbps 📺360p
-  - 🇵🇱 Польша | kilib1k_subscription.txt | 4.21 Mbps 📺360p
+  - 🇹🇷 Турция | kilib1k_subscription.txt | 4.21 Mbps 📺360p
+  - 🇦🇪 ОАЭ | kilib1k_subscription.txt | 4.21 Mbps 📺360p
   - 🇮🇷 Иран | ChatGPT-053 | 4.20 Mbps 📺360p
   - 🌐 Неизвестно | 10ium_clash.yaml_190 | 4.16 Mbps 📺360p
   - 🇩🇪 Германия | api_alive_full.yaml | 2.79 Mbps 📺360p
@@ -305,7 +320,8 @@ proxy-groups:
 - name: 🌍 Без РФ
   type: url-test
   proxies:
-  - 🇵🇱 Польша | kilib1k_subscription.txt | 4.21 Mbps 📺360p
+  - 🇹🇷 Турция | kilib1k_subscription.txt | 4.21 Mbps 📺360p
+  - 🇦🇪 ОАЭ | kilib1k_subscription.txt | 4.21 Mbps 📺360p
   - 🇮🇷 Иран | ChatGPT-053 | 4.20 Mbps 📺360p
   - 🇮🇷 Иран | aviamastersgh_verified_configs.txt_2_2 | 4.04 Mbps 📺360p
   - 🇮🇷 Иран | 10ium_clash.yaml_51_3 | 3.65 Mbps 📺360p
@@ -359,10 +375,18 @@ proxy-groups:
   interval: 20
   tolerance: 10
   lazy: true
-- name: 🗺 🇵🇱 Польша
+- name: 🗺 🇹🇷 Турция
   type: url-test
   proxies:
-  - 🇵🇱 Польша | kilib1k_subscription.txt | 4.21 Mbps 📺360p
+  - 🇹🇷 Турция | kilib1k_subscription.txt | 4.21 Mbps 📺360p
+  url: https://www.gstatic.com/generate_204
+  interval: 20
+  tolerance: 10
+  lazy: true
+- name: 🗺 🇦🇪 ОАЭ
+  type: url-test
+  proxies:
+  - 🇦🇪 ОАЭ | kilib1k_subscription.txt | 4.21 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -389,7 +413,8 @@ proxy-groups:
   - 🗺 🇳🇱 Нидерланды
   - 🗺 🇮🇷 Иран
   - 🗺 🇪🇪 Эстония
-  - 🗺 🇵🇱 Польша
+  - 🗺 🇹🇷 Турция
+  - 🗺 🇦🇪 ОАЭ
   - 🗺 🇩🇪 Германия
   - 🗺 🇧🇷 Бразилия
 - name: 🎯 Direct

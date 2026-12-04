@@ -69,7 +69,35 @@ dns:
     ipcidr:
     - 240.0.0.0/4
 proxies:
-- name: 🇪🇪 Эстония | kilib1k_subscription.txt | 2.65 Mbps 📺360p
+- name: 🇳🇱 Нидерланды | 0xRadikal_clash.yaml_3_2 | 0.92 Mbps 📺360p
+  type: vless
+  server: d6ae3ft.pl4.nodegate.club
+  port: 443
+  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
+  udp: true
+  tls: true
+  network: tcp
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  servername: d6ae3ft.pl4.nodegate.club
+  reality-opts:
+    public-key: Q5IWzeQE1M2PctmDG25MT_De3eMjeSryfUQR4mtsgw0
+    short-id: '187fa174c9540a27'
+- name: 🌐 Неизвестно | Leon406_vless_2 | 0.67 Mbps 📺360p
+  type: vless
+  server: df1fa7t.fi6.hopnode.icu
+  port: 443
+  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
+  udp: true
+  tls: true
+  network: tcp
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  servername: df1fa7t.fi6.hopnode.icu
+  reality-opts:
+    public-key: ZekQDzATZuBXxxkszb01Z5Xy7Cmneyaf5e8LgWWmKi4
+    short-id: '371542a1abe2b9f7'
+- name: 🇪🇪 Эстония | kilib1k_subscription.txt | 0.52 Mbps 📺360p
   type: vless
   server: 196.242.10.64
   port: 443
@@ -86,55 +114,7 @@ proxies:
     path: /16b910aa4002
     host: 0028c4x.il1.safetunn.shop
     mode: auto
-- name: 🇳🇴 Норвегия | 10Dream_flaafix-AetrisVPN-white-list-lite-AetrisVPN.txt | 1.24
-    Mbps 📺360p
-  type: vless
-  server: 176.108.243.97
-  port: 9881
-  uuid: 277dd0f2-2a43-43bd-b5f1-a5c5d44c3124
-  udp: true
-  tls: true
-  network: grpc
-  client-fingerprint: chrome
-  servername: dl.google.com
-  reality-opts:
-    public-key: Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0
-    short-id: 'aabb'
-  grpc-opts:
-    grpc-service-name: grpc-tunnel
-- name: 🇳🇴 Норвегия | 10Dream_mix.txt_2 | 1.17 Mbps 📺360p
-  type: vless
-  server: 176.108.243.97
-  port: 9881
-  uuid: 277dd0f2-2a43-43bd-b5f1-a5c5d44c3124
-  udp: true
-  tls: true
-  network: grpc
-  client-fingerprint: firefox
-  servername: dl.google.com
-  reality-opts:
-    public-key: Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0
-    short-id: 'aabb'
-  grpc-opts:
-    grpc-service-name: grpc-tunnel
-- name: 🇺🇸 США | ChatGPT-053 | 2.63 Mbps 📺360p
-  type: vless
-  server: sg2.encryzon.com
-  port: 443
-  uuid: 3ccd4868-0a8b-4896-9da4-a31db91f621b
-  udp: true
-  tls: true
-  network: ws
-  client-fingerprint: chrome
-  servername: zoom.us
-  alpn:
-  - http/1.1
-  skip-cert-verify: true
-  ws-opts:
-    path: /
-    headers:
-      Host: zoom.us
-- name: 🇮🇷 Иран | aviamastersgh_verified_configs.txt_2_2 | 4.19 Mbps 📺360p
+- name: 🇮🇷 Иран | aviamastersgh_verified_configs.txt_2_2 | 4.04 Mbps 📺360p
   type: trojan
   server: 176.122.173.224
   port: 443
@@ -144,7 +124,7 @@ proxies:
   client-fingerprint: chrome
   sni: www.cloudflare.com
   skip-cert-verify: true
-- name: 🇮🇷 Иран | 10ium_clash.yaml_51_3 | 4.12 Mbps 📺360p
+- name: 🇮🇷 Иран | 10ium_clash.yaml_51_3 | 3.65 Mbps 📺360p
   type: trojan
   server: 176.122.173.224
   port: 443
@@ -296,8 +276,6 @@ proxy-groups:
   proxies:
   - 🌐 Все серверы
   - 🌍 Без РФ
-  - 🤖 ИИ
-  - 🎬 Flow
   - ❓ Страна не определена
   - 🌍 Страны
   - 🛡 Реклама
@@ -306,13 +284,11 @@ proxy-groups:
 - name: 🌐 Все серверы
   type: url-test
   proxies:
-  - 🇪🇪 Эстония | kilib1k_subscription.txt | 2.65 Mbps 📺360p
-  - 🇳🇴 Норвегия | 10Dream_flaafix-AetrisVPN-white-list-lite-AetrisVPN.txt | 1.24 Mbps
-    📺360p
-  - 🇳🇴 Норвегия | 10Dream_mix.txt_2 | 1.17 Mbps 📺360p
-  - 🇺🇸 США | ChatGPT-053 | 2.63 Mbps 📺360p
-  - 🇮🇷 Иран | aviamastersgh_verified_configs.txt_2_2 | 4.19 Mbps 📺360p
-  - 🇮🇷 Иран | 10ium_clash.yaml_51_3 | 4.12 Mbps 📺360p
+  - 🇳🇱 Нидерланды | 0xRadikal_clash.yaml_3_2 | 0.92 Mbps 📺360p
+  - 🌐 Неизвестно | Leon406_vless_2 | 0.67 Mbps 📺360p
+  - 🇪🇪 Эстония | kilib1k_subscription.txt | 0.52 Mbps 📺360p
+  - 🇮🇷 Иран | aviamastersgh_verified_configs.txt_2_2 | 4.04 Mbps 📺360p
+  - 🇮🇷 Иран | 10ium_clash.yaml_51_3 | 3.65 Mbps 📺360p
   - 🇵🇱 Польша | kilib1k_subscription.txt | 4.21 Mbps 📺360p
   - 🇮🇷 Иран | ChatGPT-053 | 4.20 Mbps 📺360p
   - 🌐 Неизвестно | 10ium_clash.yaml_190 | 4.16 Mbps 📺360p
@@ -331,86 +307,25 @@ proxy-groups:
   proxies:
   - 🇵🇱 Польша | kilib1k_subscription.txt | 4.21 Mbps 📺360p
   - 🇮🇷 Иран | ChatGPT-053 | 4.20 Mbps 📺360p
-  - 🇮🇷 Иран | aviamastersgh_verified_configs.txt_2_2 | 4.19 Mbps 📺360p
-  - 🇮🇷 Иран | 10ium_clash.yaml_51_3 | 4.12 Mbps 📺360p
+  - 🇮🇷 Иран | aviamastersgh_verified_configs.txt_2_2 | 4.04 Mbps 📺360p
+  - 🇮🇷 Иран | 10ium_clash.yaml_51_3 | 3.65 Mbps 📺360p
   - 🇩🇪 Германия | api_alive_full.yaml | 2.79 Mbps 📺360p
   - 🇳🇱 Нидерланды | kilib1k_subscription.txt | 2.72 Mbps 📺360p
-  - 🇪🇪 Эстония | kilib1k_subscription.txt | 2.65 Mbps 📺360p
-  - 🇺🇸 США | ChatGPT-053 | 2.63 Mbps 📺360p
   - 🇧🇷 Бразилия | Diversan313_alive_AI.yaml | 1.99 Mbps 📺360p
   - 🇪🇪 Эстония | kilib1k_subscription.txt | 1.53 Mbps 📺360p
-  - 🇳🇴 Норвегия | 10Dream_flaafix-AetrisVPN-white-list-lite-AetrisVPN.txt | 1.24 Mbps
-    📺360p
-  - 🇳🇴 Норвегия | 10Dream_mix.txt_2 | 1.17 Mbps 📺360p
   - 🇳🇱 Нидерланды | Diversan313_alive_AI.txt | 0.97 Mbps 📺360p
+  - 🇳🇱 Нидерланды | 0xRadikal_clash.yaml_3_2 | 0.92 Mbps 📺360p
+  - 🇪🇪 Эстония | kilib1k_subscription.txt | 0.52 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
   lazy: true
-- name: 🤖 ИИ
-  type: select
-  proxies:
-  - ⚡ Авто ИИ
-  - 🇳🇴 Норвегия | 10Dream_flaafix-AetrisVPN-white-list-lite-AetrisVPN.txt | 1.24 Mbps
-    📺360p
-- name: ⚡ Авто ИИ
-  type: url-test
-  url: https://www.gstatic.com/generate_204
-  interval: 20
-  tolerance: 10
-  lazy: true
-  proxies:
-  - 🇳🇴 Норвегия | 10Dream_flaafix-AetrisVPN-white-list-lite-AetrisVPN.txt | 1.24 Mbps
-    📺360p
-- name: 🎬 Flow
-  type: select
-  proxies:
-  - ⚡ Авто Flow
-  - 🇳🇴 Норвегия | 10Dream_flaafix-AetrisVPN-white-list-lite-AetrisVPN.txt | 1.24 Mbps
-    📺360p
-- name: ⚡ Авто Flow
-  type: url-test
-  url: https://www.gstatic.com/generate_204
-  interval: 20
-  tolerance: 10
-  lazy: true
-  proxies:
-  - 🇳🇴 Норвегия | 10Dream_flaafix-AetrisVPN-white-list-lite-AetrisVPN.txt | 1.24 Mbps
-    📺360p
 - name: ❓ Страна не определена
   type: url-test
   proxies:
   - 🌐 Неизвестно | 10ium_clash.yaml_190 | 4.16 Mbps 📺360p
   - 🌐 Неизвестно | Leon406_vless_2 | 2.00 Mbps 📺360p
-  url: https://www.gstatic.com/generate_204
-  interval: 20
-  tolerance: 10
-  lazy: true
-- name: 🗺 🇮🇷 Иран
-  type: url-test
-  proxies:
-  - 🇮🇷 Иран | ChatGPT-053 | 4.20 Mbps 📺360p
-  - 🇮🇷 Иран | aviamastersgh_verified_configs.txt_2_2 | 4.19 Mbps 📺360p
-  - 🇮🇷 Иран | 10ium_clash.yaml_51_3 | 4.12 Mbps 📺360p
-  url: https://www.gstatic.com/generate_204
-  interval: 20
-  tolerance: 10
-  lazy: true
-- name: 🗺 🇪🇪 Эстония
-  type: url-test
-  proxies:
-  - 🇪🇪 Эстония | kilib1k_subscription.txt | 2.65 Mbps 📺360p
-  - 🇪🇪 Эстония | kilib1k_subscription.txt | 1.53 Mbps 📺360p
-  url: https://www.gstatic.com/generate_204
-  interval: 20
-  tolerance: 10
-  lazy: true
-- name: 🗺 🇳🇴 Норвегия
-  type: url-test
-  proxies:
-  - 🇳🇴 Норвегия | 10Dream_flaafix-AetrisVPN-white-list-lite-AetrisVPN.txt | 1.24 Mbps
-    📺360p
-  - 🇳🇴 Норвегия | 10Dream_mix.txt_2 | 1.17 Mbps 📺360p
+  - 🌐 Неизвестно | Leon406_vless_2 | 0.67 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -420,14 +335,26 @@ proxy-groups:
   proxies:
   - 🇳🇱 Нидерланды | kilib1k_subscription.txt | 2.72 Mbps 📺360p
   - 🇳🇱 Нидерланды | Diversan313_alive_AI.txt | 0.97 Mbps 📺360p
+  - 🇳🇱 Нидерланды | 0xRadikal_clash.yaml_3_2 | 0.92 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
   lazy: true
-- name: 🗺 🇺🇸 США
+- name: 🗺 🇮🇷 Иран
   type: url-test
   proxies:
-  - 🇺🇸 США | ChatGPT-053 | 2.63 Mbps 📺360p
+  - 🇮🇷 Иран | ChatGPT-053 | 4.20 Mbps 📺360p
+  - 🇮🇷 Иран | aviamastersgh_verified_configs.txt_2_2 | 4.04 Mbps 📺360p
+  - 🇮🇷 Иран | 10ium_clash.yaml_51_3 | 3.65 Mbps 📺360p
+  url: https://www.gstatic.com/generate_204
+  interval: 20
+  tolerance: 10
+  lazy: true
+- name: 🗺 🇪🇪 Эстония
+  type: url-test
+  proxies:
+  - 🇪🇪 Эстония | kilib1k_subscription.txt | 1.53 Mbps 📺360p
+  - 🇪🇪 Эстония | kilib1k_subscription.txt | 0.52 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -459,11 +386,9 @@ proxy-groups:
 - name: 🌍 Страны
   type: select
   proxies:
+  - 🗺 🇳🇱 Нидерланды
   - 🗺 🇮🇷 Иран
   - 🗺 🇪🇪 Эстония
-  - 🗺 🇳🇴 Норвегия
-  - 🗺 🇳🇱 Нидерланды
-  - 🗺 🇺🇸 США
   - 🗺 🇵🇱 Польша
   - 🗺 🇩🇪 Германия
   - 🗺 🇧🇷 Бразилия
@@ -582,15 +507,4 @@ rules:
 - DOMAIN-SUFFIX,trafficjunky.net,🛡 Реклама
 - DOMAIN-SUFFIX,juicyads.com,🛡 Реклама
 - RULE-SET,oisd-nsfw-small,🔞 18+
-- DOMAIN-SUFFIX,flow.google.com,🎬 Flow
-- DOMAIN-SUFFIX,labs.google,🎬 Flow
-- DOMAIN-SUFFIX,gemini.google.com,🤖 ИИ
-- DOMAIN-SUFFIX,generativelanguage.googleapis.com,🤖 ИИ
-- DOMAIN-SUFFIX,aistudio.google.com,🤖 ИИ
-- DOMAIN-SUFFIX,makersuite.google.com,🤖 ИИ
-- DOMAIN-SUFFIX,bard.google.com,🤖 ИИ
-- DOMAIN-SUFFIX,claude.ai,🤖 ИИ
-- DOMAIN-SUFFIX,anthropic.com,🤖 ИИ
-- DOMAIN-SUFFIX,claude.com,🤖 ИИ
-- DOMAIN-SUFFIX,api.anthropic.com,🤖 ИИ
 - MATCH,🚀 Выбор

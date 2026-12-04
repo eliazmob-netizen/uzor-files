@@ -72,6 +72,38 @@
       "settings": {
         "vnext": [
           {
+            "address": "ru6.staticlane.online",
+            "port": 8477,
+            "users": [
+              {
+                "id": "a1aab0f9-e1f7-4a6f-8040-119c463e1bd1",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "xhttp",
+        "xhttpSettings": {
+          "path": "/aca9016fb1ad",
+          "mode": "auto"
+        },
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "tropa.kedrovaya-polka.ru",
+          "publicKey": "KVPOBbxElru6SDn3NQz1cuANp7UQg07LSqRD9wbYawo",
+          "shortId": "938f1ac80348d9d0",
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "proxy-2",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
             "address": "141.0.187.7",
             "port": 11443,
             "users": [
@@ -96,7 +128,14 @@
       }
     },
     {
-      "tag": "proxy-2",
+      "protocol": "loopback",
+      "settings": {
+        "inboundTag": "from-failover"
+      },
+      "tag": "to-reserve"
+    },
+    {
+      "tag": "reserve",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -120,44 +159,6 @@
           "serverName": "cloudflare.com",
           "publicKey": "00FoP3xBqHTWSuabeNC1YcJSyD3t4T7l5m0qsIIp7l4",
           "shortId": "",
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "protocol": "loopback",
-      "settings": {
-        "inboundTag": "from-failover"
-      },
-      "tag": "to-reserve"
-    },
-    {
-      "tag": "reserve",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "89.125.234.247",
-            "port": 443,
-            "users": [
-              {
-                "id": "4a2dc751-4ca3-4f2e-be1c-4dbbb6b9e139",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "grpc",
-        "grpcSettings": {
-          "serviceName": "2ec0e3f634af"
-        },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "6abdd7g.fi23.hopnode.icu",
-          "publicKey": "7tddg6jeS4a81Ur5FmuV4JPk60fp9Q1KmtUtNXM32Ao",
-          "shortId": "220f4aa415ef97d1",
           "fingerprint": "firefox"
         }
       }

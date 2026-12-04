@@ -69,22 +69,24 @@ dns:
     ipcidr:
     - 240.0.0.0/4
 proxies:
-- name: 🇵🇱 Польша | 0xRadikal_configs.txt_4 | 7.30 Mbps 📺720p
+- name: 🇪🇪 Эстония | kilib1k_subscription.txt | 1.59 Mbps 📺360p
   type: vless
-  server: 89.125.234.247
+  server: 196.242.10.64
   port: 443
-  uuid: 4a2dc751-4ca3-4f2e-be1c-4dbbb6b9e139
+  uuid: f89f6a45-0ef5-463e-b0ce-10ceb7ba6044
   udp: true
   tls: true
-  network: grpc
+  network: xhttp
   client-fingerprint: firefox
-  servername: 6abdd7g.fi23.hopnode.icu
+  servername: 0028c4x.il1.safetunn.shop
   reality-opts:
-    public-key: 7tddg6jeS4a81Ur5FmuV4JPk60fp9Q1KmtUtNXM32Ao
-    short-id: '220f4aa415ef97d1'
-  grpc-opts:
-    grpc-service-name: 2ec0e3f634af
-- name: 🌐 Неизвестно | Leon406_vless_2 | 2.15 Mbps 📺360p
+    public-key: 5D7jMzwiQMNopsV1w_bitFWo5cqdHcmNpHjpMFcwwBU
+    short-id: 'f391858b92a10bb6'
+  xhttp-opts:
+    path: /16b910aa4002
+    host: 0028c4x.il1.safetunn.shop
+    mode: auto
+- name: 🇳🇱 Нидерланды | 0xRadikal_configs.txt_6 | 0.78 Mbps 📺360p
   type: vless
   server: df1fa7t.fi6.hopnode.icu
   port: 443
@@ -92,13 +94,13 @@ proxies:
   udp: true
   tls: true
   network: tcp
-  client-fingerprint: firefox
+  client-fingerprint: chrome
   flow: xtls-rprx-vision
   servername: df1fa7t.fi6.hopnode.icu
   reality-opts:
     public-key: ZekQDzATZuBXxxkszb01Z5Xy7Cmneyaf5e8LgWWmKi4
     short-id: '371542a1abe2b9f7'
-- name: 🇺🇸 США | Manual_Servers | 3.73 Mbps 📺360p
+- name: 🇺🇸 США | Manual_Servers | 3.58 Mbps 📺360p
   type: vless
   server: cdn2.staticlane.online
   port: 2053
@@ -115,22 +117,7 @@ proxies:
     path: /f62a8b444356
     headers:
       Host: cdn2.staticlane.online
-- name: 🇵🇱 Польша | 0xRadikal_configs.txt_4 | 4.92 Mbps 📺360p
-  type: vless
-  server: 89.125.234.247
-  port: 443
-  uuid: 4a2dc751-4ca3-4f2e-be1c-4dbbb6b9e139
-  udp: true
-  tls: true
-  network: grpc
-  client-fingerprint: firefox
-  servername: 6abdd7g.fi23.hopnode.icu
-  reality-opts:
-    public-key: 7tddg6jeS4a81Ur5FmuV4JPk60fp9Q1KmtUtNXM32Ao
-    short-id: '220f4aa415ef97d1'
-  grpc-opts:
-    grpc-service-name: 2ec0e3f634af
-- name: 🌐 Неизвестно | 10ium_clash.yaml_190 | 4.85 Mbps 📺360p
+- name: 🌐 Неизвестно | 10ium_clash.yaml_190 | 4.98 Mbps 📺360p
   type: vless
   server: 141.0.187.7
   port: 11443
@@ -144,7 +131,7 @@ proxies:
   reality-opts:
     public-key: 945vNebBQgPKkgABK0nHHRh35q3gVrmaUbShAVBRSWg
     short-id: '21bb339df984afbd'
-- name: 🇮🇷 Иран | ChatGPT-053 | 3.94 Mbps 📺360p
+- name: 🇮🇷 Иран | ChatGPT-053 | 4.25 Mbps 📺360p
   type: vless
   server: plh.sonicservice.digital
   port: 443
@@ -158,31 +145,24 @@ proxies:
   reality-opts:
     public-key: 00FoP3xBqHTWSuabeNC1YcJSyD3t4T7l5m0qsIIp7l4
     short-id: ''
-- name: 🇳🇱 Нидерланды | Diversan313_alive_AI.txt | 1.36 Mbps 📺360p
+- name: 🇺🇸 США | Manual_Servers | 2.04 Mbps 📺360p
   type: vless
-  server: 185.211.170.72
-  port: 8444
-  uuid: 4d4da065-349b-4bdb-b705-a8bdb7a74f17
+  server: ru6.staticlane.online
+  port: 8477
+  uuid: a1aab0f9-e1f7-4a6f-8040-119c463e1bd1
   udp: true
   tls: true
-  network: grpc
-  client-fingerprint: firefox
-  servername: nl.sosun4ik.top
+  network: xhttp
+  client-fingerprint: chrome
+  servername: tropa.kedrovaya-polka.ru
   reality-opts:
-    public-key: q4tx1Z-993Fgn36lXDzX_JN-0-oqmn1weQUyOEMENiw
-    short-id: '9c70cbbfe78c605b'
-  grpc-opts:
-    grpc-service-name: grpc
-proxy-providers:
-  top_source:
-    type: http
-    url: https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/secure/configs.txt
-    interval: 3600
-    path: ./providers/top_source.yaml
-    health-check:
-      enable: true
-      url: https://www.gstatic.com/generate_204
-      interval: 20
+    public-key: KVPOBbxElru6SDn3NQz1cuANp7UQg07LSqRD9wbYawo
+    short-id: '938f1ac80348d9d0'
+  xhttp-opts:
+    path: /aca9016fb1ad
+    host: tropa.kedrovaya-polka.ru
+    mode: auto
+proxy-providers: {}
 proxy-groups:
 - name: 🚀 Выбор
   type: select
@@ -199,13 +179,12 @@ proxy-groups:
 - name: 🌐 Все серверы
   type: url-test
   proxies:
-  - 🇵🇱 Польша | 0xRadikal_configs.txt_4 | 7.30 Mbps 📺720p
-  - 🌐 Неизвестно | Leon406_vless_2 | 2.15 Mbps 📺360p
-  - 🇺🇸 США | Manual_Servers | 3.73 Mbps 📺360p
-  - 🇵🇱 Польша | 0xRadikal_configs.txt_4 | 4.92 Mbps 📺360p
-  - 🌐 Неизвестно | 10ium_clash.yaml_190 | 4.85 Mbps 📺360p
-  - 🇮🇷 Иран | ChatGPT-053 | 3.94 Mbps 📺360p
-  - 🇳🇱 Нидерланды | Diversan313_alive_AI.txt | 1.36 Mbps 📺360p
+  - 🇪🇪 Эстония | kilib1k_subscription.txt | 1.59 Mbps 📺360p
+  - 🇳🇱 Нидерланды | 0xRadikal_configs.txt_6 | 0.78 Mbps 📺360p
+  - 🇺🇸 США | Manual_Servers | 3.58 Mbps 📺360p
+  - 🌐 Неизвестно | 10ium_clash.yaml_190 | 4.98 Mbps 📺360p
+  - 🇮🇷 Иран | ChatGPT-053 | 4.25 Mbps 📺360p
+  - 🇺🇸 США | Manual_Servers | 2.04 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -213,11 +192,11 @@ proxy-groups:
 - name: 🌍 Без РФ
   type: url-test
   proxies:
-  - 🇵🇱 Польша | 0xRadikal_configs.txt_4 | 7.30 Mbps 📺720p
-  - 🇵🇱 Польша | 0xRadikal_configs.txt_4 | 4.92 Mbps 📺360p
-  - 🇮🇷 Иран | ChatGPT-053 | 3.94 Mbps 📺360p
-  - 🇺🇸 США | Manual_Servers | 3.73 Mbps 📺360p
-  - 🇳🇱 Нидерланды | Diversan313_alive_AI.txt | 1.36 Mbps 📺360p
+  - 🇮🇷 Иран | ChatGPT-053 | 4.25 Mbps 📺360p
+  - 🇺🇸 США | Manual_Servers | 3.58 Mbps 📺360p
+  - 🇺🇸 США | Manual_Servers | 2.04 Mbps 📺360p
+  - 🇪🇪 Эстония | kilib1k_subscription.txt | 1.59 Mbps 📺360p
+  - 🇳🇱 Нидерланды | 0xRadikal_configs.txt_6 | 0.78 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -226,9 +205,7 @@ proxy-groups:
   type: select
   proxies:
   - ⚡ Авто ИИ
-  - 🇵🇱 Польша | 0xRadikal_configs.txt_4 | 7.30 Mbps 📺720p
-  - 🇵🇱 Польша | 0xRadikal_configs.txt_4 | 4.92 Mbps 📺360p
-  - 🇺🇸 США | Manual_Servers | 3.73 Mbps 📺360p
+  - 🇺🇸 США | Manual_Servers | 3.58 Mbps 📺360p
 - name: ⚡ Авто ИИ
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -236,16 +213,12 @@ proxy-groups:
   tolerance: 10
   lazy: true
   proxies:
-  - 🇵🇱 Польша | 0xRadikal_configs.txt_4 | 7.30 Mbps 📺720p
-  - 🇵🇱 Польша | 0xRadikal_configs.txt_4 | 4.92 Mbps 📺360p
-  - 🇺🇸 США | Manual_Servers | 3.73 Mbps 📺360p
+  - 🇺🇸 США | Manual_Servers | 3.58 Mbps 📺360p
 - name: 🎬 Flow
   type: select
   proxies:
   - ⚡ Авто Flow
-  - 🇵🇱 Польша | 0xRadikal_configs.txt_4 | 7.30 Mbps 📺720p
-  - 🇵🇱 Польша | 0xRadikal_configs.txt_4 | 4.92 Mbps 📺360p
-  - 🇺🇸 США | Manual_Servers | 3.73 Mbps 📺360p
+  - 🇺🇸 США | Manual_Servers | 3.58 Mbps 📺360p
 - name: ⚡ Авто Flow
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -253,23 +226,11 @@ proxy-groups:
   tolerance: 10
   lazy: true
   proxies:
-  - 🇵🇱 Польша | 0xRadikal_configs.txt_4 | 7.30 Mbps 📺720p
-  - 🇵🇱 Польша | 0xRadikal_configs.txt_4 | 4.92 Mbps 📺360p
-  - 🇺🇸 США | Manual_Servers | 3.73 Mbps 📺360p
+  - 🇺🇸 США | Manual_Servers | 3.58 Mbps 📺360p
 - name: ❓ Страна не определена
   type: url-test
   proxies:
-  - 🌐 Неизвестно | 10ium_clash.yaml_190 | 4.85 Mbps 📺360p
-  - 🌐 Неизвестно | Leon406_vless_2 | 2.15 Mbps 📺360p
-  url: https://www.gstatic.com/generate_204
-  interval: 20
-  tolerance: 10
-  lazy: true
-- name: 🗺 🇵🇱 Польша
-  type: url-test
-  proxies:
-  - 🇵🇱 Польша | 0xRadikal_configs.txt_4 | 7.30 Mbps 📺720p
-  - 🇵🇱 Польша | 0xRadikal_configs.txt_4 | 4.92 Mbps 📺360p
+  - 🌐 Неизвестно | 10ium_clash.yaml_190 | 4.98 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -277,15 +238,16 @@ proxy-groups:
 - name: 🗺 🇺🇸 США
   type: url-test
   proxies:
-  - 🇺🇸 США | Manual_Servers | 3.73 Mbps 📺360p
+  - 🇺🇸 США | Manual_Servers | 3.58 Mbps 📺360p
+  - 🇺🇸 США | Manual_Servers | 2.04 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
   lazy: true
-- name: 🗺 🇮🇷 Иран
+- name: 🗺 🇪🇪 Эстония
   type: url-test
   proxies:
-  - 🇮🇷 Иран | ChatGPT-053 | 3.94 Mbps 📺360p
+  - 🇪🇪 Эстония | kilib1k_subscription.txt | 1.59 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -293,7 +255,15 @@ proxy-groups:
 - name: 🗺 🇳🇱 Нидерланды
   type: url-test
   proxies:
-  - 🇳🇱 Нидерланды | Diversan313_alive_AI.txt | 1.36 Mbps 📺360p
+  - 🇳🇱 Нидерланды | 0xRadikal_configs.txt_6 | 0.78 Mbps 📺360p
+  url: https://www.gstatic.com/generate_204
+  interval: 20
+  tolerance: 10
+  lazy: true
+- name: 🗺 🇮🇷 Иран
+  type: url-test
+  proxies:
+  - 🇮🇷 Иран | ChatGPT-053 | 4.25 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -301,10 +271,10 @@ proxy-groups:
 - name: 🌍 Страны
   type: select
   proxies:
-  - 🗺 🇵🇱 Польша
   - 🗺 🇺🇸 США
-  - 🗺 🇮🇷 Иран
+  - 🗺 🇪🇪 Эстония
   - 🗺 🇳🇱 Нидерланды
+  - 🗺 🇮🇷 Иран
 - name: 🎯 Direct
   type: select
   proxies:

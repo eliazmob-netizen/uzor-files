@@ -8,7 +8,8 @@
       "timeout": "3s"
     },
     "subjectSelector": [
-      "proxy"
+      "proxy",
+      "reserve"
     ]
   },
   "dns": {
@@ -71,11 +72,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "89.125.234.247",
-            "port": 443,
+            "address": "ru6.staticlane.online",
+            "port": 8477,
             "users": [
               {
-                "id": "4a2dc751-4ca3-4f2e-be1c-4dbbb6b9e139",
+                "id": "a1aab0f9-e1f7-4a6f-8040-119c463e1bd1",
                 "encryption": "none"
               }
             ]
@@ -83,15 +84,110 @@
         ]
       },
       "streamSettings": {
-        "network": "grpc",
-        "grpcSettings": {
-          "serviceName": "2ec0e3f634af"
+        "network": "xhttp",
+        "xhttpSettings": {
+          "path": "/aca9016fb1ad",
+          "mode": "auto"
         },
         "security": "reality",
         "realitySettings": {
-          "serverName": "6abdd7g.fi23.hopnode.icu",
-          "publicKey": "7tddg6jeS4a81Ur5FmuV4JPk60fp9Q1KmtUtNXM32Ao",
-          "shortId": "220f4aa415ef97d1",
+          "serverName": "tropa.kedrovaya-polka.ru",
+          "publicKey": "KVPOBbxElru6SDn3NQz1cuANp7UQg07LSqRD9wbYawo",
+          "shortId": "938f1ac80348d9d0",
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "proxy-2",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "c9na.mediastok.shop",
+            "port": 2405,
+            "users": [
+              {
+                "id": "71fc1517-a797-459d-9b01-ab495dbe17e6",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "raw",
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "c9na.mediastok.shop",
+          "publicKey": "eqWWZM3cGV_71px_7TvdqJOrGfonr1apQ8E0cCwSwj4",
+          "shortId": "85a933120af08de3",
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "protocol": "loopback",
+      "settings": {
+        "inboundTag": "from-failover"
+      },
+      "tag": "to-reserve"
+    },
+    {
+      "tag": "reserve",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "w3nf.mediastok.shop",
+            "port": 2402,
+            "users": [
+              {
+                "id": "71fc1517-a797-459d-9b01-ab495dbe17e6",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "raw",
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "w3nf.mediastok.shop",
+          "publicKey": "eqWWZM3cGV_71px_7TvdqJOrGfonr1apQ8E0cCwSwj4",
+          "shortId": "85a933120af08de3",
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "tag": "reserve-2",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "pol.appict.vip",
+            "port": 3443,
+            "users": [
+              {
+                "id": "6b9e1acd-643a-446a-be0b-a59f85d8e9dc",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "pol.appict.vip",
+          "publicKey": "8vrfebXwswqYHW9h2ow520lF9zPiiIwItTYukK8UzmI",
+          "shortId": "79967aaf8d65ffbf",
           "fingerprint": "firefox"
         }
       }
@@ -109,7 +205,7 @@
   "routing": {
     "balancers": [
       {
-        "fallbackTag": "proxy",
+        "fallbackTag": "to-reserve",
         "selector": [
           "proxy"
         ],
@@ -117,6 +213,16 @@
           "type": "leastPing"
         },
         "tag": "auto_balancer"
+      },
+      {
+        "fallbackTag": "reserve",
+        "selector": [
+          "reserve"
+        ],
+        "strategy": {
+          "type": "leastPing"
+        },
+        "tag": "reserve_balancer"
       }
     ],
     "domainMatcher": "hybrid",
@@ -165,6 +271,13 @@
           "bittorrent"
         ],
         "outboundTag": "direct"
+      },
+      {
+        "type": "field",
+        "inboundTag": [
+          "from-failover"
+        ],
+        "balancerTag": "reserve_balancer"
       },
       {
         "type": "field",

@@ -72,11 +72,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "gr.federal-usa.com",
-            "port": 6443,
+            "address": "187.52.45.149",
+            "port": 443,
             "users": [
               {
-                "id": "c996ba3b-9426-41b5-a912-79e51d324779",
+                "id": "d4c62396-4c5c-4c0f-9864-535c9acf6729",
                 "encryption": "none"
               }
             ]
@@ -86,51 +86,20 @@
       "streamSettings": {
         "network": "xhttp",
         "xhttpSettings": {
-          "path": "/067d0a4b4e242e01cf58828e"
+          "path": "/api/v2/state",
+          "mode": "stream-one"
         },
         "security": "reality",
         "realitySettings": {
-          "serverName": "gr.federal-usa.com",
-          "publicKey": "J5ITJbg5FQFembAfkogKHHQB6DigsFXQxK7xu-QMWUs",
-          "shortId": "6b2f4e6ac9b1d2f0",
-          "fingerprint": "edge"
+          "serverName": "us3.edge-sync.one",
+          "publicKey": "J89V4GLvtedLOJSRj0MdCKObmUAtCoDcQXdcPu6kyx0",
+          "shortId": "64f304019774a534",
+          "fingerprint": "firefox"
         }
       }
     },
     {
       "tag": "proxy-2",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "109.122.195.183",
-            "port": 25565,
-            "users": [
-              {
-                "id": "06fcc3c9-1853-4eaa-8ba4-de6b9a798939",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "xhttp",
-        "xhttpSettings": {
-          "path": "/",
-          "mode": "auto"
-        },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "www.pinterest.com",
-          "publicKey": "SH1_0D6JE-K7bwRHK8vQGfFWv19R9vTH9IBrFm-VfWo",
-          "shortId": "fdf99d671c6af0",
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "tag": "proxy-3",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -158,6 +127,37 @@
           "publicKey": "KVPOBbxElru6SDn3NQz1cuANp7UQg07LSqRD9wbYawo",
           "shortId": "938f1ac80348d9d0",
           "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "proxy-3",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "gr.federal-usa.com",
+            "port": 6443,
+            "users": [
+              {
+                "id": "c996ba3b-9426-41b5-a912-79e51d324779",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "xhttp",
+        "xhttpSettings": {
+          "path": "/067d0a4b4e242e01cf58828e"
+        },
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "gr.federal-usa.com",
+          "publicKey": "J5ITJbg5FQFembAfkogKHHQB6DigsFXQxK7xu-QMWUs",
+          "shortId": "6b2f4e6ac9b1d2f0",
+          "fingerprint": "safari"
         }
       }
     },
@@ -228,6 +228,35 @@
     },
     {
       "tag": "reserve-2",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "201.24.204.71",
+            "port": 443,
+            "users": [
+              {
+                "id": "ae014c9d-b53d-493c-a7f3-341688d8cbc1",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "quill-marsh.cdn.cachefleet.com",
+          "publicKey": "xSdOk3W0M_3Cnu8rPipYoiwnw1DOkv8DfHwVLuAGMBA",
+          "shortId": "1cbb10b8b9e1b4b8",
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "tag": "reserve-3",
       "protocol": "shadowsocks",
       "settings": {
         "servers": [
@@ -238,33 +267,6 @@
             "password": "Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4="
           }
         ]
-      }
-    },
-    {
-      "tag": "reserve-3",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "support.zoom.us",
-            "port": 80,
-            "users": [
-              {
-                "id": "674a9b19-5c04-4041-a453-135d41eb8aae",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "ws",
-        "wsSettings": {
-          "path": "/@Mr_crazy_Heart_Hacker",
-          "headers": {
-            "Host": "lk-free.crazyhearthacker.store"
-          }
-        }
       }
     },
     {

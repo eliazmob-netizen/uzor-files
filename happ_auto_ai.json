@@ -72,6 +72,38 @@
       "settings": {
         "vnext": [
           {
+            "address": "187.52.45.149",
+            "port": 443,
+            "users": [
+              {
+                "id": "d4c62396-4c5c-4c0f-9864-535c9acf6729",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "xhttp",
+        "xhttpSettings": {
+          "path": "/api/v2/state",
+          "mode": "stream-one"
+        },
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "us3.edge-sync.one",
+          "publicKey": "J89V4GLvtedLOJSRj0MdCKObmUAtCoDcQXdcPu6kyx0",
+          "shortId": "64f304019774a534",
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "tag": "proxy-2",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
             "address": "ru6.staticlane.online",
             "port": 8477,
             "users": [
@@ -99,7 +131,7 @@
       }
     },
     {
-      "tag": "proxy-2",
+      "tag": "proxy-3",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -136,6 +168,35 @@
     },
     {
       "tag": "reserve",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "201.24.204.71",
+            "port": 443,
+            "users": [
+              {
+                "id": "ae014c9d-b53d-493c-a7f3-341688d8cbc1",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "quill-marsh.cdn.cachefleet.com",
+          "publicKey": "xSdOk3W0M_3Cnu8rPipYoiwnw1DOkv8DfHwVLuAGMBA",
+          "shortId": "1cbb10b8b9e1b4b8",
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "tag": "reserve-2",
       "protocol": "vless",
       "settings": {
         "vnext": [

@@ -104,38 +104,6 @@
         "settings": {
           "vnext": [
             {
-              "address": "ru6.staticlane.online",
-              "port": 8477,
-              "users": [
-                {
-                  "id": "a1aab0f9-e1f7-4a6f-8040-119c463e1bd1",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "xhttp",
-          "xhttpSettings": {
-            "path": "/aca9016fb1ad",
-            "mode": "auto"
-          },
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "tropa.kedrovaya-polka.ru",
-            "publicKey": "KVPOBbxElru6SDn3NQz1cuANp7UQg07LSqRD9wbYawo",
-            "shortId": "938f1ac80348d9d0",
-            "fingerprint": "chrome"
-          }
-        }
-      },
-      {
-        "tag": "proxy-3",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
               "address": "109.122.195.183",
               "port": 25565,
               "users": [
@@ -163,16 +131,16 @@
         }
       },
       {
-        "tag": "proxy-4",
+        "tag": "proxy-3",
         "protocol": "vless",
         "settings": {
           "vnext": [
             {
-              "address": "cdn-mow2.xecox.com",
-              "port": 2053,
+              "address": "ru6.staticlane.online",
+              "port": 8477,
               "users": [
                 {
-                  "id": "caae1933-40df-4835-914b-28548e98e320",
+                  "id": "a1aab0f9-e1f7-4a6f-8040-119c463e1bd1",
                   "encryption": "none"
                 }
               ]
@@ -182,56 +150,20 @@
         "streamSettings": {
           "network": "xhttp",
           "xhttpSettings": {
-            "path": "/cdn-edge",
+            "path": "/aca9016fb1ad",
             "mode": "auto"
           },
           "security": "reality",
           "realitySettings": {
-            "serverName": "cdn-ams1.xecox.com",
-            "publicKey": "s_-S_I1J2Y8qE6pq5_JjumaaajmO59f5AnMUj5EyunE",
-            "shortId": "6e73f574962fd13b",
-            "fingerprint": "firefox"
+            "serverName": "tropa.kedrovaya-polka.ru",
+            "publicKey": "KVPOBbxElru6SDn3NQz1cuANp7UQg07LSqRD9wbYawo",
+            "shortId": "938f1ac80348d9d0",
+            "fingerprint": "chrome"
           }
         }
       },
       {
-        "tag": "proxy-5",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "194.93.61.228",
-              "port": 2443,
-              "users": [
-                {
-                  "id": "9f0831c9-913f-42b4-aa6b-fe0cd728a152",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "nl2.hys.braidx.tech",
-            "publicKey": "dGvuz-qWbuDIWpKLQWN_Q7fpY7yKmV-6pWGsEJDlsko",
-            "shortId": "e24a307fc0080d93",
-            "fingerprint": "firefox"
-          }
-        }
-      },
-      {
-        "protocol": "loopback",
-        "settings": {
-          "inboundTag": "from-failover"
-        },
-        "tag": "to-reserve"
-      },
-      {
-        "tag": "reserve",
+        "tag": "proxy-4",
         "protocol": "vless",
         "settings": {
           "vnext": [
@@ -260,34 +192,53 @@
         }
       },
       {
-        "tag": "reserve-2",
+        "protocol": "loopback",
+        "settings": {
+          "inboundTag": "from-failover"
+        },
+        "tag": "to-reserve"
+      },
+      {
+        "tag": "reserve",
         "protocol": "vless",
         "settings": {
           "vnext": [
             {
-              "address": "31.59.155.39",
-              "port": 10446,
+              "address": "201.58.139.60",
+              "port": 35443,
               "users": [
                 {
-                  "id": "36c7a91d-d589-4c26-ac59-a4999d700eb2",
-                  "encryption": "none"
+                  "id": "fb079b64-bdad-4c31-804c-201f623c7d75",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
                 }
               ]
             }
           ]
         },
         "streamSettings": {
-          "network": "grpc",
-          "grpcSettings": {
-            "serviceName": "81a3e2c9f0"
-          },
+          "network": "raw",
           "security": "reality",
           "realitySettings": {
-            "serverName": "www.microsoft.com",
-            "publicKey": "IN8KfC6wN3Mxi842pVSMSURahYpfYT4wdF8nvyx280k",
-            "shortId": "d66f9ea5",
-            "fingerprint": "firefox"
+            "serverName": "esta2.skiki.pro",
+            "publicKey": "-QFFqNkdyiWdz8ipofRkrzYGDMubiu8jFt0U22eee2Q",
+            "shortId": "9fc3bd7cfb5bf8ff",
+            "fingerprint": "chrome"
           }
+        }
+      },
+      {
+        "tag": "reserve-2",
+        "protocol": "shadowsocks",
+        "settings": {
+          "servers": [
+            {
+              "address": "16.61.237.83",
+              "port": 443,
+              "method": "2022-blake3-chacha20-poly1305",
+              "password": "Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4="
+            }
+          ]
         }
       },
       {
@@ -296,73 +247,11 @@
         "settings": {
           "vnext": [
             {
-              "address": "177.202.65.183",
-              "port": 8443,
-              "users": [
-                {
-                  "id": "96c05d38-f509-4968-8970-4a11918983ec",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "grpc",
-          "grpcSettings": {
-            "serviceName": "api"
-          },
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "chatgpt.com",
-            "publicKey": "ACtNYtT9w2oh_-shJyT9eG-X_DzCy0MN2JIG4EUAwCw",
-            "shortId": "",
-            "fingerprint": "firefox"
-          }
-        }
-      },
-      {
-        "tag": "reserve-4",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "132.243.167.204",
-              "port": 8443,
-              "users": [
-                {
-                  "id": "96c05d38-f509-4968-8970-4a11918983ec",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "grpc",
-          "grpcSettings": {
-            "serviceName": "api"
-          },
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "chatgpt.com",
-            "publicKey": "IjBXHXzQqi_g7x3OPTVkoCRnne4SHm4WMWtWpDOk0ks",
-            "shortId": "",
-            "fingerprint": "chrome"
-          }
-        }
-      },
-      {
-        "tag": "reserve-5",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "38.107.232.36",
+              "address": "support.zoom.us",
               "port": 80,
               "users": [
                 {
-                  "id": "18cf8db1-9f86-43f7-baa0-382efb7f2dfa",
+                  "id": "674a9b19-5c04-4041-a453-135d41eb8aae",
                   "encryption": "none"
                 }
               ]
@@ -372,9 +261,9 @@
         "streamSettings": {
           "network": "ws",
           "wsSettings": {
-            "path": "/vless/",
+            "path": "/@Mr_crazy_Heart_Hacker",
             "headers": {
-              "Host": ""
+              "Host": "lk-free.crazyhearthacker.store"
             }
           }
         }
@@ -565,69 +454,6 @@
         "settings": {
           "vnext": [
             {
-              "address": "109.122.195.183",
-              "port": 25565,
-              "users": [
-                {
-                  "id": "06fcc3c9-1853-4eaa-8ba4-de6b9a798939",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "xhttp",
-          "xhttpSettings": {
-            "path": "/",
-            "mode": "auto"
-          },
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "www.pinterest.com",
-            "publicKey": "SH1_0D6JE-K7bwRHK8vQGfFWv19R9vTH9IBrFm-VfWo",
-            "shortId": "fdf99d671c6af0",
-            "fingerprint": "chrome"
-          }
-        }
-      },
-      {
-        "tag": "proxy-2",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "gr.federal-usa.com",
-              "port": 6443,
-              "users": [
-                {
-                  "id": "c996ba3b-9426-41b5-a912-79e51d324779",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "xhttp",
-          "xhttpSettings": {
-            "path": "/067d0a4b4e242e01cf58828e"
-          },
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "gr.federal-usa.com",
-            "publicKey": "J5ITJbg5FQFembAfkogKHHQB6DigsFXQxK7xu-QMWUs",
-            "shortId": "6b2f4e6ac9b1d2f0",
-            "fingerprint": "edge"
-          }
-        }
-      },
-      {
-        "tag": "proxy-3",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
               "address": "ru6.staticlane.online",
               "port": 8477,
               "users": [
@@ -655,7 +481,7 @@
         }
       },
       {
-        "tag": "proxy-4",
+        "tag": "proxy-2",
         "protocol": "vless",
         "settings": {
           "vnext": [
@@ -696,90 +522,26 @@
         "settings": {
           "vnext": [
             {
-              "address": "132.243.167.204",
-              "port": 8443,
+              "address": "201.58.139.60",
+              "port": 35443,
               "users": [
                 {
-                  "id": "96c05d38-f509-4968-8970-4a11918983ec",
-                  "encryption": "none"
+                  "id": "fb079b64-bdad-4c31-804c-201f623c7d75",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
                 }
               ]
             }
           ]
         },
         "streamSettings": {
-          "network": "grpc",
-          "grpcSettings": {
-            "serviceName": "api"
-          },
+          "network": "raw",
           "security": "reality",
           "realitySettings": {
-            "serverName": "chatgpt.com",
-            "publicKey": "IjBXHXzQqi_g7x3OPTVkoCRnne4SHm4WMWtWpDOk0ks",
-            "shortId": "",
+            "serverName": "esta2.skiki.pro",
+            "publicKey": "-QFFqNkdyiWdz8ipofRkrzYGDMubiu8jFt0U22eee2Q",
+            "shortId": "9fc3bd7cfb5bf8ff",
             "fingerprint": "chrome"
-          }
-        }
-      },
-      {
-        "tag": "reserve-2",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "177.202.65.183",
-              "port": 8443,
-              "users": [
-                {
-                  "id": "96c05d38-f509-4968-8970-4a11918983ec",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "grpc",
-          "grpcSettings": {
-            "serviceName": "api"
-          },
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "chatgpt.com",
-            "publicKey": "ACtNYtT9w2oh_-shJyT9eG-X_DzCy0MN2JIG4EUAwCw",
-            "shortId": "",
-            "fingerprint": "firefox"
-          }
-        }
-      },
-      {
-        "tag": "reserve-3",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "31.59.155.39",
-              "port": 10446,
-              "users": [
-                {
-                  "id": "36c7a91d-d589-4c26-ac59-a4999d700eb2",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "grpc",
-          "grpcSettings": {
-            "serviceName": "81a3e2c9f0"
-          },
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "www.microsoft.com",
-            "publicKey": "IN8KfC6wN3Mxi842pVSMSURahYpfYT4wdF8nvyx280k",
-            "shortId": "d66f9ea5",
-            "fingerprint": "firefox"
           }
         }
       },
@@ -952,69 +714,6 @@
         "settings": {
           "vnext": [
             {
-              "address": "109.122.195.183",
-              "port": 25565,
-              "users": [
-                {
-                  "id": "06fcc3c9-1853-4eaa-8ba4-de6b9a798939",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "xhttp",
-          "xhttpSettings": {
-            "path": "/",
-            "mode": "auto"
-          },
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "www.pinterest.com",
-            "publicKey": "SH1_0D6JE-K7bwRHK8vQGfFWv19R9vTH9IBrFm-VfWo",
-            "shortId": "fdf99d671c6af0",
-            "fingerprint": "chrome"
-          }
-        }
-      },
-      {
-        "tag": "proxy-2",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "gr.federal-usa.com",
-              "port": 6443,
-              "users": [
-                {
-                  "id": "c996ba3b-9426-41b5-a912-79e51d324779",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "xhttp",
-          "xhttpSettings": {
-            "path": "/067d0a4b4e242e01cf58828e"
-          },
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "gr.federal-usa.com",
-            "publicKey": "J5ITJbg5FQFembAfkogKHHQB6DigsFXQxK7xu-QMWUs",
-            "shortId": "6b2f4e6ac9b1d2f0",
-            "fingerprint": "edge"
-          }
-        }
-      },
-      {
-        "tag": "proxy-3",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
               "address": "ru6.staticlane.online",
               "port": 8477,
               "users": [
@@ -1042,7 +741,7 @@
         }
       },
       {
-        "tag": "proxy-4",
+        "tag": "proxy-2",
         "protocol": "vless",
         "settings": {
           "vnext": [
@@ -1083,90 +782,26 @@
         "settings": {
           "vnext": [
             {
-              "address": "132.243.167.204",
-              "port": 8443,
+              "address": "201.58.139.60",
+              "port": 35443,
               "users": [
                 {
-                  "id": "96c05d38-f509-4968-8970-4a11918983ec",
-                  "encryption": "none"
+                  "id": "fb079b64-bdad-4c31-804c-201f623c7d75",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
                 }
               ]
             }
           ]
         },
         "streamSettings": {
-          "network": "grpc",
-          "grpcSettings": {
-            "serviceName": "api"
-          },
+          "network": "raw",
           "security": "reality",
           "realitySettings": {
-            "serverName": "chatgpt.com",
-            "publicKey": "IjBXHXzQqi_g7x3OPTVkoCRnne4SHm4WMWtWpDOk0ks",
-            "shortId": "",
+            "serverName": "esta2.skiki.pro",
+            "publicKey": "-QFFqNkdyiWdz8ipofRkrzYGDMubiu8jFt0U22eee2Q",
+            "shortId": "9fc3bd7cfb5bf8ff",
             "fingerprint": "chrome"
-          }
-        }
-      },
-      {
-        "tag": "reserve-2",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "177.202.65.183",
-              "port": 8443,
-              "users": [
-                {
-                  "id": "96c05d38-f509-4968-8970-4a11918983ec",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "grpc",
-          "grpcSettings": {
-            "serviceName": "api"
-          },
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "chatgpt.com",
-            "publicKey": "ACtNYtT9w2oh_-shJyT9eG-X_DzCy0MN2JIG4EUAwCw",
-            "shortId": "",
-            "fingerprint": "firefox"
-          }
-        }
-      },
-      {
-        "tag": "reserve-3",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "31.59.155.39",
-              "port": 10446,
-              "users": [
-                {
-                  "id": "36c7a91d-d589-4c26-ac59-a4999d700eb2",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "grpc",
-          "grpcSettings": {
-            "serviceName": "81a3e2c9f0"
-          },
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "www.microsoft.com",
-            "publicKey": "IN8KfC6wN3Mxi842pVSMSURahYpfYT4wdF8nvyx280k",
-            "shortId": "d66f9ea5",
-            "fingerprint": "firefox"
           }
         }
       },

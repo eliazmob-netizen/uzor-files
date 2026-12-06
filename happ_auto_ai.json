@@ -104,38 +104,6 @@
       "settings": {
         "vnext": [
           {
-            "address": "187.52.45.149",
-            "port": 443,
-            "users": [
-              {
-                "id": "d4c62396-4c5c-4c0f-9864-535c9acf6729",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "xhttp",
-        "xhttpSettings": {
-          "path": "/api/v2/state",
-          "mode": "stream-one"
-        },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "us3.edge-sync.one",
-          "publicKey": "J89V4GLvtedLOJSRj0MdCKObmUAtCoDcQXdcPu6kyx0",
-          "shortId": "64f304019774a534",
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "tag": "proxy-3",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
             "address": "ru6.staticlane.online",
             "port": 8477,
             "users": [
@@ -163,7 +131,7 @@
       }
     },
     {
-      "tag": "proxy-4",
+      "tag": "proxy-3",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -192,7 +160,7 @@
       }
     },
     {
-      "tag": "proxy-5",
+      "tag": "proxy-4",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -221,42 +189,7 @@
       }
     },
     {
-      "tag": "proxy-6",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "136.148.211.30",
-            "port": 443,
-            "users": [
-              {
-                "id": "2d0e52a0-2600-46a2-9b98-14ac868ce341",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "6d0d3ct.se5.h1clayd.shop",
-          "publicKey": "N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k",
-          "shortId": "5d790b096b251cd7",
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "protocol": "loopback",
-      "settings": {
-        "inboundTag": "from-failover"
-      },
-      "tag": "to-reserve"
-    },
-    {
-      "tag": "reserve",
+      "tag": "proxy-5",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -285,7 +218,36 @@
       }
     },
     {
-      "tag": "reserve-2",
+      "tag": "proxy-6",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "13.143.137.15",
+            "port": 31010,
+            "users": [
+              {
+                "id": "400a220c-4092-4a6c-96e5-55d63d88eb67",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "raw",
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "a7e9803d2255.j.cloudfront.hls.ttvnw.net",
+          "publicKey": "KawfTtg-gA1i0gYyhnYOJqJ2a2ccAdWg-UajwqdMv0E",
+          "shortId": "2fb1f0c5f355bb10",
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "tag": "proxy-7",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -309,6 +271,70 @@
           "serverName": "a7e9803d2255.j.cloudfront.hls.ttvnw.net",
           "publicKey": "KawfTtg-gA1i0gYyhnYOJqJ2a2ccAdWg-UajwqdMv0E",
           "shortId": "2fb1f0c5f355bb10",
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "protocol": "loopback",
+      "settings": {
+        "inboundTag": "from-failover"
+      },
+      "tag": "to-reserve"
+    },
+    {
+      "tag": "reserve",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "201.24.204.71",
+            "port": 443,
+            "users": [
+              {
+                "id": "ae014c9d-b53d-493c-a7f3-341688d8cbc1",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "quill-marsh.cdn.cachefleet.com",
+          "publicKey": "xSdOk3W0M_3Cnu8rPipYoiwnw1DOkv8DfHwVLuAGMBA",
+          "shortId": "1cbb10b8b9e1b4b8",
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "tag": "reserve-2",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "136.148.211.30",
+            "port": 443,
+            "users": [
+              {
+                "id": "2d0e52a0-2600-46a2-9b98-14ac868ce341",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "6d0d3ct.se5.h1clayd.shop",
+          "publicKey": "N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k",
+          "shortId": "5d790b096b251cd7",
           "fingerprint": "firefox"
         }
       }
@@ -348,11 +374,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "2dfe33t.de9.hopnode.icu",
-            "port": 443,
+            "address": "31.129.97.113",
+            "port": 2053,
             "users": [
               {
-                "id": "bce0bca0-e75a-466c-b660-911a0f656586",
+                "id": "d4c62396-4c5c-4c0f-9864-535c9acf6729",
                 "encryption": "none",
                 "flow": "xtls-rprx-vision"
               }
@@ -364,9 +390,9 @@
         "network": "tcp",
         "security": "reality",
         "realitySettings": {
-          "serverName": "2dfe33t.de9.hopnode.icu",
-          "publicKey": "ALRtUb9faEZlCRWEsoTcfWoQQps_xb6VQGgBgXV32W8",
-          "shortId": "644974a8892e1c7a",
+          "serverName": "us2.edge-sync.one",
+          "publicKey": "J89V4GLvtedLOJSRj0MdCKObmUAtCoDcQXdcPu6kyx0",
+          "shortId": "64f304019774a534",
           "fingerprint": "firefox"
         }
       }
@@ -377,12 +403,13 @@
       "settings": {
         "vnext": [
           {
-            "address": "138.124.26.116",
-            "port": 8880,
+            "address": "194.87.138.206",
+            "port": 443,
             "users": [
               {
-                "id": "31e34c54-4980-49ac-bc5d-c765fe8d5d68",
-                "encryption": "none"
+                "id": "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
               }
             ]
           }
@@ -392,9 +419,9 @@
         "network": "tcp",
         "security": "reality",
         "realitySettings": {
-          "serverName": "stage.partners.nvbugs.nvidia.com",
-          "publicKey": "DjfogSJGYLFcYrXArooP3QAApuHNJERdTSGVP-8m9V4",
-          "shortId": "3d97b991",
+          "serverName": "kz4.nfnpx.online",
+          "publicKey": "dtNbSE_g8j7maCUvjpFgaqn9X7040zWVorfne-0s418",
+          "shortId": "c47eebaddf019503",
           "fingerprint": "firefox"
         }
       }

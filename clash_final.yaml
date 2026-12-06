@@ -69,6 +69,23 @@ dns:
     ipcidr:
     - 240.0.0.0/4
 proxies:
+- name: 🇺🇸 США | Manual_Servers | 4.31 Mbps 📺360p
+  type: vless
+  server: cdn2.staticlane.online
+  port: 2053
+  uuid: a1aab0f9-e1f7-4a6f-8040-119c463e1bd1
+  udp: true
+  tls: true
+  network: ws
+  client-fingerprint: chrome
+  servername: cdn2.staticlane.online
+  alpn:
+  - http/1.1
+  skip-cert-verify: true
+  ws-opts:
+    path: /f62a8b444356
+    headers:
+      Host: cdn2.staticlane.online
 - name: 🇨🇿 Чехия | https:_config.yaml | 16.28 Mbps 📺720p
   type: vless
   server: 136.234.36.211
@@ -126,7 +143,7 @@ proxies:
     short-id: 'f385d1e19e771e35'
   grpc-opts:
     grpc-service-name: fbc9077ac9ef
-- name: 🇨🇭 Швейцария | gh_alive_AI.txt | 11.83 Mbps 📺720p
+- name: 🌐 Неизвестно | gh_alive_AI.txt | 11.83 Mbps 📺720p
   type: vless
   server: 136.234.20.131
   port: 443
@@ -182,7 +199,7 @@ proxies:
   reality-opts:
     public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
     short-id: 'db04ce8bdb8900f1'
-- name: 🇺🇸 США | nichecer_nodes.txt | 10.43 Mbps 📺360p
+- name: 🇦🇹 Австрия | nichecer_nodes.txt | 10.43 Mbps 📺360p
   type: vless
   server: 13.143.137.15
   port: 31010
@@ -211,7 +228,6 @@ proxies:
     short-id: 'fdf99d671c6af0'
   xhttp-opts:
     path: /
-    host: www.pinterest.com
     mode: auto
 - name: 🌐 Неизвестно | morpheusadam_iran.txt | 9.02 Mbps 📺360p
   type: vless
@@ -253,7 +269,7 @@ proxies:
   reality-opts:
     public-key: puA6wr7eUr7UW86-jB1tmHznY1D9t-utAQ9nOi9QzSI
     short-id: '0c519095'
-- name: 🌐 Неизвестно | Mr-Meshky_clash.yaml_12 | 6.60 Mbps 📺360p
+- name: 🇬🇧 Великобритания | Mr-Meshky_clash.yaml_12 | 6.60 Mbps 📺360p
   type: vless
   server: 136.148.211.30
   port: 443
@@ -281,8 +297,22 @@ proxies:
     short-id: '64f304019774a534'
   xhttp-opts:
     path: /api/v2/state
-    host: us3.edge-sync.one
     mode: stream-one
+- name: 🇫🇮 Финляндия | peweza_PewezaVPNPubSUB | 4.31 Mbps 📺360p
+  type: vless
+  server: 177.202.65.183
+  port: 8443
+  uuid: 96c05d38-f509-4968-8970-4a11918983ec
+  udp: true
+  tls: true
+  network: grpc
+  client-fingerprint: firefox
+  servername: chatgpt.com
+  reality-opts:
+    public-key: ACtNYtT9w2oh_-shJyT9eG-X_DzCy0MN2JIG4EUAwCw
+    short-id: ''
+  grpc-opts:
+    grpc-service-name: api
 - name: 🌐 Неизвестно | pie-with-jam_12.txt | 3.55 Mbps 📺360p
   type: vless
   server: 147.93.173.45
@@ -297,7 +327,7 @@ proxies:
   reality-opts:
     public-key: 0oTkcqwLTUNLnSOP-VUWErmy6usAIg-biBE6ioZO-Vo
     short-id: '8debcf36f1cc69ff'
-- name: 🌐 Неизвестно | nikita29a_1.txt | 3.50 Mbps 📺360p
+- name: 🇩🇪 Германия | nikita29a_1.txt | 3.50 Mbps 📺360p
   type: vless
   server: 147.93.173.45
   port: 10444
@@ -326,7 +356,6 @@ proxies:
     short-id: '7b2b1a14a6e0630d'
   xhttp-opts:
     path: /0616f2d729aa
-    host: fc82dfx.nl8.h1clayd.click
 - name: 🌐 Неизвестно | nikita29a_1.txt | 2.81 Mbps 📺360p
   type: vless
   server: leviko-se1541.shopingggg.ir
@@ -344,7 +373,7 @@ proxies:
     path: /xh
     host: www.amd.com
     mode: stream-one
-- name: 🇮🇷 Иран | pie-with-jam_10.txt | 2.75 Mbps 📺360p
+- name: 🇷🇺 Россия | pie-with-jam_10.txt | 2.75 Mbps 📺360p
   type: vless
   server: dsafdsdfg.whitenw.net
   port: 12349
@@ -373,7 +402,6 @@ proxies:
     short-id: '890d6e860def038e'
   xhttp-opts:
     path: /8f389f2531b4
-    host: jp.jetstoreapp.ru
     mode: auto
 - name: 🇳🇱 Нидерланды | onlyactions_allxray.txt | 2.27 Mbps 📺360p
   type: vless
@@ -403,7 +431,6 @@ proxies:
     short-id: '7b2b1a14a6e0630d'
   xhttp-opts:
     path: /0616f2d729aa
-    host: fc82dfx.nl8.h1clayd.click
 - name: 🇬🇧 Великобритания | nikita29a_1.txt | 1.58 Mbps 📺360p
   type: vless
   server: 31.77.144.255
@@ -451,22 +478,7 @@ proxies:
     short-id: 'd3bd772514c87d28'
   grpc-opts:
     grpc-service-name: 204adda7e3da
-- name: 🇫🇮 Финляндия | peweza_PewezaVPNPubSUB | 1.08 Mbps 📺360p
-  type: vless
-  server: 177.202.65.183
-  port: 8443
-  uuid: 96c05d38-f509-4968-8970-4a11918983ec
-  udp: true
-  tls: true
-  network: grpc
-  client-fingerprint: firefox
-  servername: chatgpt.com
-  reality-opts:
-    public-key: ACtNYtT9w2oh_-shJyT9eG-X_DzCy0MN2JIG4EUAwCw
-    short-id: ''
-  grpc-opts:
-    grpc-service-name: api
-- name: 🇳🇱 Нидерланды | mohammadaz2_configs.txt_13 | 0.97 Mbps 📺360p
+- name: 🌐 Неизвестно | mohammadaz2_configs.txt_13 | 0.97 Mbps 📺360p
   type: vless
   server: 132.243.163.174
   port: 443
@@ -479,6 +491,22 @@ proxies:
   reality-opts:
     public-key: xv6OUZcyzEHXFMTfumuJH-1Rd4NQ0cdmWikek4mm0m4
     short-id: 'c71118d9399fb8c2'
+- name: 🇺🇸 США | 10Dream_mix.txt_2 | 0.97 Mbps 📺360p
+  type: vless
+  server: 13.143.137.100
+  port: 443
+  uuid: 7f99eb58-5983-00aa-9c02-d8cea49f7074
+  udp: true
+  tls: true
+  network: xhttp
+  client-fingerprint: chrome
+  servername: ozon.ru
+  reality-opts:
+    public-key: 0omtLHQHyKnV7w05maiOqvL5PvxdCQKw_zDqqgR28X8
+    short-id: '8d0ff3d6ec629371'
+  xhttp-opts:
+    path: /aqkk8j6ayx76aw67mb
+    host: 13.143.137.100
 - name: 🇩🇪 Германия | pie-with-jam_23.txt | 13.10 Mbps 📺720p
   type: vless
   server: 162.159.152.118
@@ -695,7 +723,6 @@ proxies:
   skip-cert-verify: true
   xhttp-opts:
     path: /3d1dff6cb6b2
-    host: ru1.meowcat.me
 - name: 🇨🇦 Канада | pie-with-jam_23.txt | 12.05 Mbps 📺360p
   type: vless
   server: 2.26.3.55
@@ -759,23 +786,6 @@ proxies:
     path: /SiNAVM-SiNAVM-SiNAVM-SiNAVM
     headers:
       Host: sinavm2.soft10.ir
-- name: 🇺🇸 США | Manual_Servers | 4.31 Mbps 📺360p
-  type: vless
-  server: cdn2.staticlane.online
-  port: 2053
-  uuid: a1aab0f9-e1f7-4a6f-8040-119c463e1bd1
-  udp: true
-  tls: true
-  network: ws
-  client-fingerprint: chrome
-  servername: cdn2.staticlane.online
-  alpn:
-  - http/1.1
-  skip-cert-verify: true
-  ws-opts:
-    path: /f62a8b444356
-    headers:
-      Host: cdn2.staticlane.online
 - name: 🌐 Неизвестно | nikita29a_2.txt | 4.02 Mbps 📺360p
   type: vless
   server: 3h-unitedstates3.09vpn.com
@@ -971,7 +981,6 @@ proxies:
   network: xhttp
   xhttp-opts:
     path: /
-    host: leviko-by4671.shopingggg.ir
     mode: auto
 - name: 🌐 Неизвестно | pie-with-jam_13.txt | 5.92 Mbps 📺360p
   type: vless
@@ -1190,7 +1199,7 @@ proxies:
     headers:
       Host: free.nadun.store
   skip-cert-verify: true
-- name: 🇬🇧 Великобритания | nikita29a_1.txt | 2.44 Mbps 📺360p
+- name: 🇸🇪 Швеция | nikita29a_1.txt | 2.44 Mbps 📺360p
   type: trojan
   server: 159.194.246.98
   port: 2095
@@ -1280,7 +1289,7 @@ proxies:
     headers:
       Host: free.nadun.store
   skip-cert-verify: true
-- name: 🇧🇾 Беларусь - Минск | nikita29a_1.txt | 1.39 Mbps 📺360p
+- name: 🌐 Неизвестно | nikita29a_1.txt | 1.39 Mbps 📺360p
   type: vless
   server: leviko-by4671.shopingggg.ir
   port: 8080
@@ -1290,9 +1299,8 @@ proxies:
   network: xhttp
   xhttp-opts:
     path: /
-    host: leviko-by4671.shopingggg.ir
     mode: auto
-- name: 🇷🇺 Россия | nikita29a_1.txt | 5.87 Mbps 📺360p
+- name: 🇷🇺 Россия | nikita29a_1.txt | 4.97 Mbps 📺360p
   type: vless
   server: 185.134.203.106
   port: 443
@@ -1306,7 +1314,7 @@ proxies:
   reality-opts:
     public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
     short-id: 'db04ce8bdb8900f1'
-- name: 🌐 Неизвестно | HadiDastangoo | 4.84 Mbps 📺360p
+- name: 🇫🇮 Финляндия | nyeinkokoaung404 | 4.49 Mbps 📺360p
   type: vless
   server: 109.122.195.183
   port: 25565
@@ -1320,58 +1328,9 @@ proxies:
     public-key: SH1_0D6JE-K7bwRHK8vQGfFWv19R9vTH9IBrFm-VfWo
     short-id: 'fdf99d671c6af0'
   xhttp-opts:
-    path: /
-    host: www.pinterest.com
+    path: /?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM
     mode: auto
-- name: 🇳🇱 Нидерланды | MustafaBaqer_vless.txt | 4.29 Mbps 📺360p
-  type: vless
-  server: 94.183.221.207
-  port: 443
-  uuid: 86420b69-84f9-4726-ab17-fb0a7bc05d8f
-  udp: true
-  tls: true
-  network: xhttp
-  client-fingerprint: chrome
-  servername: n3.fernstatic.com
-  reality-opts:
-    public-key: LGj0rJ5R28CbD24VRc5nCpNg-2EMU85fmUZNdrZ6CWI
-    short-id: 'bc7b676b8ed7b300'
-  xhttp-opts:
-    path: /
-    host: n3.fernstatic.com
-    mode: auto
-- name: '🇳🇱 Нидерланды | MustafaBaqer_vless.txt | 4.29 Mbps 📺360p #1'
-  type: vless
-  server: 31.58.191.93
-  port: 443
-  uuid: 86420b69-84f9-4726-ab17-fb0a7bc05d8f
-  udp: true
-  tls: true
-  network: xhttp
-  client-fingerprint: chrome
-  servername: n4.fernstatic.com
-  reality-opts:
-    public-key: 0MSoevDfxrS1SB5IVdzFT2sMmicWY3Q1FjgZWbqsvXo
-    short-id: '3b1a6acf74e481e7'
-  xhttp-opts:
-    path: /
-    host: n4.fernstatic.com
-    mode: auto
-- name: 🇫🇮 Финляндия | mani-moh_all.txt | 4.22 Mbps 📺360p
-  type: vless
-  server: 201.24.204.71
-  port: 443
-  uuid: ae014c9d-b53d-493c-a7f3-341688d8cbc1
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  servername: quill-marsh.cdn.cachefleet.com
-  reality-opts:
-    public-key: xSdOk3W0M_3Cnu8rPipYoiwnw1DOkv8DfHwVLuAGMBA
-    short-id: '1cbb10b8b9e1b4b8'
-- name: 🇫🇮 Финляндия | gh_derafsh_sub.txt | 3.91 Mbps 📺360p
+- name: 🇫🇮 Финляндия - Хельсинки | gh_derafsh_sub.txt | 4.32 Mbps 📺360p
   type: vless
   server: 177.202.65.183
   port: 8443
@@ -1386,7 +1345,36 @@ proxies:
     short-id: ''
   grpc-opts:
     grpc-service-name: api
-- name: 🇵🇱 Польша | kilib1k_subscription.txt | 3.48 Mbps 📺360p
+- name: 🇫🇮 Финляндия | mani-moh_all.txt | 3.88 Mbps 📺360p
+  type: vless
+  server: 201.24.204.71
+  port: 443
+  uuid: ae014c9d-b53d-493c-a7f3-341688d8cbc1
+  udp: true
+  tls: true
+  network: tcp
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  servername: quill-marsh.cdn.cachefleet.com
+  reality-opts:
+    public-key: xSdOk3W0M_3Cnu8rPipYoiwnw1DOkv8DfHwVLuAGMBA
+    short-id: '1cbb10b8b9e1b4b8'
+- name: 🇫🇮 Финляндия | onlyactions_allxray.txt | 3.86 Mbps 📺360p
+  type: vless
+  server: fi.alderfield.apruxdomain.xyz
+  port: 8443
+  uuid: 96c05d38-f509-4968-8970-4a11918983ec
+  udp: true
+  tls: true
+  network: grpc
+  client-fingerprint: chrome
+  servername: chatgpt.com
+  reality-opts:
+    public-key: ACtNYtT9w2oh_-shJyT9eG-X_DzCy0MN2JIG4EUAwCw
+    short-id: ''
+  grpc-opts:
+    grpc-service-name: api
+- name: 🇵🇱 Польша | kilib1k_subscription.txt | 3.50 Mbps 📺360p
   type: vless
   server: 48.103.203.13
   port: 20443
@@ -1400,20 +1388,7 @@ proxies:
   reality-opts:
     public-key: lXrqRfJ5ZvhpST2GUvhLLAGTaAkIQqV-4qLYuO9620E
     short-id: 'b3acdce4e71e4082'
-- name: 🌐 Неизвестно | pie-with-jam_10.txt | 3.45 Mbps 📺360p
-  type: vless
-  server: 93.77.191.33
-  port: 8553
-  uuid: c9c0a897-3a9a-461d-9185-50654ed88180
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: chrome
-  servername: www.samsung.com
-  reality-opts:
-    public-key: puA6wr7eUr7UW86-jB1tmHznY1D9t-utAQ9nOi9QzSI
-    short-id: '0c519095'
-- name: 🇺🇸 США | kilib1k_subscription.txt | 3.18 Mbps 📺360p
+- name: 🇺🇸 США | kilib1k_subscription.txt | 2.98 Mbps 📺360p
   type: vless
   server: 201.58.139.60
   port: 35443
@@ -1427,162 +1402,7 @@ proxies:
   reality-opts:
     public-key: -QFFqNkdyiWdz8ipofRkrzYGDMubiu8jFt0U22eee2Q
     short-id: '9fc3bd7cfb5bf8ff'
-- name: 🌐 Неизвестно | Arfench | 2.88 Mbps 📺360p
-  type: vless
-  server: cdn-mow2.xecox.com
-  port: 2053
-  uuid: caae1933-40df-4835-914b-28548e98e320
-  udp: true
-  tls: true
-  network: xhttp
-  client-fingerprint: firefox
-  servername: cdn-ams1.xecox.com
-  reality-opts:
-    public-key: s_-S_I1J2Y8qE6pq5_JjumaaajmO59f5AnMUj5EyunE
-    short-id: '6e73f574962fd13b'
-  xhttp-opts:
-    path: /cdn-edge
-    host: cdn-ams1.xecox.com
-    mode: auto
-- name: 🇺🇸 США | kilib1k_subscription.txt | 2.19 Mbps 📺360p
-  type: vless
-  server: 31.129.97.113
-  port: 2053
-  uuid: d4c62396-4c5c-4c0f-9864-535c9acf6729
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  servername: us2.edge-sync.one
-  reality-opts:
-    public-key: J89V4GLvtedLOJSRj0MdCKObmUAtCoDcQXdcPu6kyx0
-    short-id: '64f304019774a534'
-- name: 🇵🇱 Польша | kilib1k_subscription.txt | 2.19 Mbps 📺360p
-  type: vless
-  server: 187.52.45.149
-  port: 443
-  uuid: d4c62396-4c5c-4c0f-9864-535c9acf6729
-  udp: true
-  tls: true
-  network: xhttp
-  client-fingerprint: firefox
-  servername: us3.edge-sync.one
-  reality-opts:
-    public-key: J89V4GLvtedLOJSRj0MdCKObmUAtCoDcQXdcPu6kyx0
-    short-id: '64f304019774a534'
-  xhttp-opts:
-    path: /api/v2/state
-    host: us3.edge-sync.one
-    mode: stream-one
-- name: 🌐 Неизвестно | Arfench | 1.92 Mbps 📺360p
-  type: vless
-  server: 188.225.35.207
-  port: 443
-  uuid: ab439f3f-f2be-40f5-8035-09c5ca9a84d1
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  servername: ag.coffeezavr.online
-  reality-opts:
-    public-key: I0be_SbeuM5NBPLgafibWYEpxYUDux_Kbq0j3kggQUE
-    short-id: '1276479846f68521'
-- name: 🇭🇺 Венгрия | 3inker_all_not_ru.txt | 1.74 Mbps 📺360p
-  type: vless
-  server: 85.155.246.170
-  port: 2053
-  uuid: caae1933-40df-4835-914b-28548e98e320
-  udp: true
-  tls: true
-  network: xhttp
-  client-fingerprint: firefox
-  servername: cdn-ams1.xecox.com
-  reality-opts:
-    public-key: s_-S_I1J2Y8qE6pq5_JjumaaajmO59f5AnMUj5EyunE
-    short-id: '6e73f574962fd13b'
-  xhttp-opts:
-    path: /cdn-edge
-    host: cdn-ams1.xecox.com
-- name: '🇭🇺 Венгрия | 3inker_all_not_ru.txt | 1.74 Mbps 📺360p #1'
-  type: vless
-  server: 85.155.243.124
-  port: 2053
-  uuid: caae1933-40df-4835-914b-28548e98e320
-  udp: true
-  tls: true
-  network: xhttp
-  client-fingerprint: firefox
-  servername: cdn-ams1.xecox.com
-  reality-opts:
-    public-key: s_-S_I1J2Y8qE6pq5_JjumaaajmO59f5AnMUj5EyunE
-    short-id: '6e73f574962fd13b'
-  xhttp-opts:
-    path: /cdn-edge
-    host: cdn-eu2.xecox.com
-    mode: auto
-- name: 🇫🇮 Финляндия | FLAT447_BLACK_FULL.txt | 1.54 Mbps 📺360p
-  type: vless
-  server: 164.5.225.144
-  port: 443
-  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
-  udp: true
-  tls: true
-  network: xhttp
-  client-fingerprint: firefox
-  servername: ba59b8x.nl9.hopnode.icu
-  reality-opts:
-    public-key: 9hv51kDf_B2pB8ngeWb_Pjgcm9FazlEQbTwAE0-UH18
-    short-id: '316b961d2852d759'
-  xhttp-opts:
-    path: /62dd00a41072
-    host: ba59b8x.nl9.hopnode.icu
-- name: '🇫🇮 Финляндия | FLAT447_BLACK_FULL.txt | 1.54 Mbps 📺360p #1'
-  type: vless
-  server: 164.5.225.125
-  port: 443
-  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: firefox
-  servername: 55661dt.nl9.hopnode.icu
-  reality-opts:
-    public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
-    short-id: 'e1fe01eaac657173'
-- name: 🌐 Неизвестно | Arfench | 1.44 Mbps 📺360p
-  type: vless
-  server: 185.42.24.140
-  port: 2053
-  uuid: caae1933-40df-4835-914b-28548e98e320
-  udp: true
-  tls: true
-  network: xhttp
-  client-fingerprint: firefox
-  servername: cdn-ams1.xecox.com
-  reality-opts:
-    public-key: s_-S_I1J2Y8qE6pq5_JjumaaajmO59f5AnMUj5EyunE
-    short-id: '6e73f574962fd13b'
-  xhttp-opts:
-    path: /cdn-edge
-    host: cdn-ams1.xecox.com
-    mode: auto
-- name: 🇮🇷 Иран | pie-with-jam_10.txt | 1.29 Mbps 📺360p
-  type: vless
-  server: dsafdsdfg.whitenw.net
-  port: 12349
-  uuid: de587e69-c294-4c6f-b529-0f40607b8838
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: safari
-  flow: xtls-rprx-vision
-  servername: ligastavok.ru
-  reality-opts:
-    public-key: mt7XdGPn1lYjNFEgI70w2ojlqYtCUuBiPchraqmeh3s
-    short-id: 'c9f29eea'
-- name: 🌐 Неизвестно | nikita29a_1.txt | 1.18 Mbps 📺360p
+- name: 🌐 Неизвестно | nikita29a_1.txt | 1.82 Mbps 📺360p
   type: vless
   server: leviko-se1541.shopingggg.ir
   port: 8444
@@ -1599,70 +1419,162 @@ proxies:
     path: /xh
     host: www.amd.com
     mode: stream-one
-- name: 🇫🇮 Финляндия | onlyactions_allxray.txt | 1.03 Mbps 📺360p
+- name: 🇹🇷 Турция | nikita29a_1.txt | 1.40 Mbps 📺360p
   type: vless
-  server: fi.alderfield.apruxdomain.xyz
-  port: 8443
-  uuid: 96c05d38-f509-4968-8970-4a11918983ec
+  server: 31.58.191.93
+  port: 443
+  uuid: 86420b69-84f9-4726-ab17-fb0a7bc05d8f
   udp: true
   tls: true
-  network: grpc
-  client-fingerprint: chrome
-  servername: chatgpt.com
+  network: xhttp
+  client-fingerprint: firefox
+  servername: n4.fernstatic.com
   reality-opts:
-    public-key: ACtNYtT9w2oh_-shJyT9eG-X_DzCy0MN2JIG4EUAwCw
-    short-id: ''
-  grpc-opts:
-    grpc-service-name: api
-- name: 🇩🇪 Германия | MohammadBahemmat_all_servers.txt | 5.05 Mbps 📺360p
-  type: ss
-  server: 107.151.141.233
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: hoP8ftzPtTdmxjHsMrlUUfttNki14By/4IjOBl8mF0o=
+    public-key: 0MSoevDfxrS1SB5IVdzFT2sMmicWY3Q1FjgZWbqsvXo
+    short-id: '3b1a6acf74e481e7'
+  xhttp-opts:
+    path: /
+- name: 🌐 Неизвестно | pie-with-jam_10.txt | 1.32 Mbps 📺360p
+  type: vless
+  server: leviko-se3019.shopingggg.ir
+  port: 8444
+  uuid: 95580a09-cce7-4b62-af74-a514083ba9e4
   udp: true
-- name: 🌐 Неизвестно | MohammadBahemmat_all_servers.txt | 5.05 Mbps 📺360p
-  type: ss
-  server: 107.151.141.97
+  tls: true
+  network: xhttp
+  client-fingerprint: chrome
+  servername: www.amd.com
+  reality-opts:
+    public-key: jgf0wWpgkEJZzu9wu45Ms33SNZpibtx507rpvzfz3mQ
+    short-id: '635a76c25a4b1820'
+  xhttp-opts:
+    path: /xh
+    mode: auto
+- name: 🇷🇺 Россия | api_alive_plain_bs.txt | 1.22 Mbps 📺360p
+  type: vless
+  server: orbit884.quorven.org
   port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: hoP8ftzPtTdmxjHsMrlUUfttNki14By/4IjOBl8mF0o=
+  uuid: 97d77144-5d92-41dd-994c-c4a3004fe4f0
   udp: true
-- name: 🇩🇪 Германия | NiREvil | 4.65 Mbps 📺360p
-  type: ss
-  server: 47.91.91.123
+  tls: true
+  network: tcp
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  servername: orbit884.quorven.org
+  reality-opts:
+    public-key: 1xXhY9uJz_9I2GiTBtwDAGWhC5cQvqTTx8KICtPXhQI
+    short-id: 'e6ceaacce552a2fc'
+- name: 🇮🇷 Иран | pie-with-jam_10.txt | 1.06 Mbps 📺360p
+  type: vless
+  server: dsafdsdfg.whitenw.net
+  port: 12349
+  uuid: de587e69-c294-4c6f-b529-0f40607b8838
+  udp: true
+  tls: true
+  network: tcp
+  client-fingerprint: safari
+  flow: xtls-rprx-vision
+  servername: ligastavok.ru
+  reality-opts:
+    public-key: mt7XdGPn1lYjNFEgI70w2ojlqYtCUuBiPchraqmeh3s
+    short-id: 'c9f29eea'
+- name: 🇷🇺 Россия | 10Dream_mix.txt_2 | 0.97 Mbps 📺360p
+  type: vless
+  server: 45.8.99.5
   port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  uuid: 7f99eb58-5983-006e-9c02-d8cea49f7074
   udp: true
-- name: 🇩🇪 Германия | NiREvil | 4.17 Mbps 📺360p
+  tls: true
+  network: xhttp
+  client-fingerprint: firefox
+  servername: ozon.ru
+  reality-opts:
+    public-key: 0omtLHQHyKnV7w05maiOqvL5PvxdCQKw_zDqqgR28X8
+    short-id: '8d0ff3d6ec629371'
+  xhttp-opts:
+    path: /aqkk8j6ayx76aw67mb
+- name: 🇬🇧 Великобритания | nikita29a_1.txt | 0.94 Mbps 📺360p
+  type: vless
+  server: 31.77.144.255
+  port: 8444
+  uuid: 95580a09-cce7-4b62-af74-a514083ba9e4
+  udp: true
+  tls: true
+  network: xhttp
+  client-fingerprint: chrome
+  servername: www.amd.com
+  reality-opts:
+    public-key: jgf0wWpgkEJZzu9wu45Ms33SNZpibtx507rpvzfz3mQ
+    short-id: '635a76c25a4b1820'
+  xhttp-opts:
+    path: /xh
+    host: www.amd.com
+    mode: stream-one
+- name: 🇺🇸 США | nikita29a_1.txt | 0.91 Mbps 📺360p
+  type: vless
+  server: 13.143.137.100
+  port: 443
+  uuid: 7f99eb58-5983-00aa-9c02-d8cea49f7074
+  udp: true
+  tls: true
+  network: xhttp
+  client-fingerprint: chrome
+  servername: ozon.ru
+  reality-opts:
+    public-key: 0omtLHQHyKnV7w05maiOqvL5PvxdCQKw_zDqqgR28X8
+    short-id: '8d0ff3d6ec629371'
+  xhttp-opts:
+    path: /aqkk8j6ayx76aw67mb
+    host: 13.143.137.100
+- name: 🇺🇸 США | Diversan313_alive_AI.yaml | 0.76 Mbps 📺360p
+  type: vless
+  server: 138.124.26.116
+  port: 8880
+  uuid: 31e34c54-4980-49ac-bc5d-c765fe8d5d68
+  udp: true
+  tls: true
+  network: tcp
+  client-fingerprint: firefox
+  servername: stage.partners.nvbugs.nvidia.com
+  reality-opts:
+    public-key: DjfogSJGYLFcYrXArooP3QAApuHNJERdTSGVP-8m9V4
+    short-id: '3d97b991'
+- name: 🇩🇪 Германия | NiREvil | 4.57 Mbps 📺360p
   type: ss
   server: 18.132.41.122
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
   udp: true
-- name: 🇩🇪 Германия | NiREvil | 2.26 Mbps 📺360p
+- name: 🇩🇪 Германия | NiREvil | 4.11 Mbps 📺360p
   type: ss
   server: 8.211.14.247
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   udp: true
-- name: 🌐 CDN — гео скрыто | mohammadaz2_configs.txt_2 | 1.18 Mbps 📺360p
-  type: vless
-  server: 188.114.98.0
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+- name: 🌐 Неизвестно | MohammadBahemmat_all_servers.txt | 4.08 Mbps 📺360p
+  type: ss
+  server: 107.151.141.5
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: hoP8ftzPtTdmxjHsMrlUUfttNki14By/4IjOBl8mF0o=
   udp: true
-  tls: false
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-  skip-cert-verify: true
-- name: 🌐 CDN — гео скрыто | nikita29a_1.txt | 1.08 Mbps 📺360p
+- name: '🌐 Неизвестно | MohammadBahemmat_all_servers.txt | 4.08 Mbps 📺360p #1'
+  type: ss
+  server: 107.151.141.97
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: hoP8ftzPtTdmxjHsMrlUUfttNki14By/4IjOBl8mF0o=
+  udp: true
+- name: 🇩🇪 Германия | NiREvil | 2.83 Mbps 📺360p
+  type: ss
+  server: 47.91.91.123
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  udp: true
+- name: 🌐 CDN — гео скрыто | nikita29a_1.txt | 1.46 Mbps 📺360p
   type: vless
   server: 104.19.229.21
   port: 8080
@@ -1675,22 +1587,113 @@ proxies:
     headers:
       Host: free.nadun.store
   skip-cert-verify: true
-- name: 🌐 Неизвестно | gh_all.yaml_2 | 0.98 Mbps 📺360p
+- name: 🇬🇧 Великобритания | nikita29a_1.txt | 1.42 Mbps 📺360p
   type: vless
-  server: support.zoom.us
-  port: 80
-  uuid: 674a9b19-5c04-4041-a453-135d41eb8aae
+  server: 185.193.30.94
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
   tls: false
   network: ws
   ws-opts:
-    path: /@Mr_crazy_Heart_Hacker
+    path: /
     headers:
-      Host: lk-free.crazyhearthacker.store
+      Host: free.nadun.store
   skip-cert-verify: true
-- name: 🌐 CDN — гео скрыто | nikita29a_1.txt | 0.86 Mbps 📺360p
+- name: 🇸🇬 Сингапур | https:_V2Ray.yml | 1.28 Mbps 📺360p
+  type: vless
+  server: 104.18.33.45
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+  skip-cert-verify: true
+- name: 🌐 CDN — гео скрыто | nikita29a_1.txt | 1.25 Mbps 📺360p
+  type: vless
+  server: 104.16.80.73
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+  skip-cert-verify: true
+- name: 🌐 CDN — гео скрыто | nikita29a_1.txt | 1.21 Mbps 📺360p
   type: vless
   server: 104.17.21.111
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+  skip-cert-verify: true
+- name: 🌐 CDN — гео скрыто | nyeinkokoaung404 | 1.13 Mbps 📺360p
+  type: vless
+  server: 172.64.154.211
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+  skip-cert-verify: true
+- name: 🌐 CDN — гео скрыто | mohammadaz2_configs.txt_2 | 1.08 Mbps 📺360p
+  type: vless
+  server: 188.114.98.0
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+  skip-cert-verify: true
+- name: 🇺🇸 США | gh_derafsh_sub.txt | 1.03 Mbps 📺360p
+  type: vless
+  server: 38.107.232.36
+  port: 80
+  uuid: 18cf8db1-9f86-43f7-baa0-382efb7f2dfa
+  udp: true
+  tls: false
+  network: ws
+  ws-opts:
+    path: /vless/
+    headers:
+      Host: 38.107.232.36
+  skip-cert-verify: true
+- name: 🌐 CDN — гео скрыто | nyeinkokoaung404 | 0.93 Mbps 📺360p
+  type: vless
+  server: 104.17.0.1
+  port: 2052
+  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
+  udp: true
+  tls: false
+  network: ws
+  ws-opts:
+    path: /rain1226
+    headers:
+      Host: eu02.123450908.xyz
+  skip-cert-verify: true
+- name: 🇸🇬 Сингапур | mani-moh_all.txt | 0.89 Mbps 📺360p
+  type: vless
+  server: 170.114.45.6
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -1719,43 +1722,41 @@ proxy-groups:
   - 🇷🇺 Только РФ
   - 🌍 Без РФ
   - 🤖 ИИ
-  - 🎬 Flow
   - ❓ Страна не определена
   - 🌍 Страны
-  - 🛡 Реклама
-  - 🔞 18+
-  - 🎯 Direct
 - name: 🌐 Все серверы
   type: url-test
   proxies:
+  - 🇺🇸 США | Manual_Servers | 4.31 Mbps 📺360p
   - 🇨🇿 Чехия | https:_config.yaml | 16.28 Mbps 📺720p
   - 🌐 Неизвестно | pie-with-jam_15.txt | 14.61 Mbps 📺720p
   - 🌐 Неизвестно | LalatinaHub Nodes | 13.33 Mbps 📺720p
   - 🇨🇭 Швейцария | pie-with-jam_23.txt | 12.06 Mbps 📺720p
-  - 🇨🇭 Швейцария | gh_alive_AI.txt | 11.83 Mbps 📺720p
+  - 🌐 Неизвестно | gh_alive_AI.txt | 11.83 Mbps 📺720p
   - 🇳🇱 Нидерланды | onlyactions_allxray.txt | 12.50 Mbps 📺360p
   - 🇳🇱 Нидерланды | peweza_PewezaVPNPubSUB | 12.04 Mbps 📺360p
   - 🇷🇺 Россия | nikita29a_1.txt | 11.92 Mbps 📺360p
-  - 🇺🇸 США | nichecer_nodes.txt | 10.43 Mbps 📺360p
+  - 🇦🇹 Австрия | nichecer_nodes.txt | 10.43 Mbps 📺360p
   - 🌐 Неизвестно | pie-with-jam_10.txt | 9.10 Mbps 📺360p
   - 🌐 Неизвестно | morpheusadam_iran.txt | 9.02 Mbps 📺360p
   - 🇺🇸 США | nikita29a_1.txt | 8.55 Mbps 📺360p
   - 🌐 Неизвестно | pie-with-jam_10.txt | 7.59 Mbps 📺360p
-  - 🌐 Неизвестно | Mr-Meshky_clash.yaml_12 | 6.60 Mbps 📺360p
+  - 🇬🇧 Великобритания | Mr-Meshky_clash.yaml_12 | 6.60 Mbps 📺360p
   - 🇵🇱 Польша | kilib1k_subscription.txt | 4.74 Mbps 📺360p
+  - 🇫🇮 Финляндия | peweza_PewezaVPNPubSUB | 4.31 Mbps 📺360p
   - 🌐 Неизвестно | pie-with-jam_12.txt | 3.55 Mbps 📺360p
-  - 🌐 Неизвестно | nikita29a_1.txt | 3.50 Mbps 📺360p
+  - 🇩🇪 Германия | nikita29a_1.txt | 3.50 Mbps 📺360p
   - 🌐 Неизвестно | mohammadaz2_configs.txt_2 | 3.04 Mbps 📺360p
   - 🌐 Неизвестно | nikita29a_1.txt | 2.81 Mbps 📺360p
-  - 🇮🇷 Иран | pie-with-jam_10.txt | 2.75 Mbps 📺360p
+  - 🇷🇺 Россия | pie-with-jam_10.txt | 2.75 Mbps 📺360p
   - 🇧🇷 Бразилия | nikita29a_1.txt | 2.34 Mbps 📺360p
   - 🇳🇱 Нидерланды | onlyactions_allxray.txt | 2.27 Mbps 📺360p
   - 🌐 Неизвестно | nyeinkokoaung404 | 2.11 Mbps 📺360p
   - 🇬🇧 Великобритания | nikita29a_1.txt | 1.58 Mbps 📺360p
   - 🇵🇱 Польша | kilib1k_subscription.txt | 1.23 Mbps 📺360p
   - 🇳🇱 Нидерланды | onlyactions_allxray.txt | 1.18 Mbps 📺360p
-  - 🇫🇮 Финляндия | peweza_PewezaVPNPubSUB | 1.08 Mbps 📺360p
-  - 🇳🇱 Нидерланды | mohammadaz2_configs.txt_13 | 0.97 Mbps 📺360p
+  - 🌐 Неизвестно | mohammadaz2_configs.txt_13 | 0.97 Mbps 📺360p
+  - 🇺🇸 США | 10Dream_mix.txt_2 | 0.97 Mbps 📺360p
   - 🇩🇪 Германия | pie-with-jam_23.txt | 13.10 Mbps 📺720p
   - 🇩🇪 Германия | pie-with-jam_23.txt | 9.87 Mbps 📺720p
   - 🇩🇪 Германия | pie-with-jam_23.txt | 9.64 Mbps 📺720p
@@ -1773,7 +1774,6 @@ proxy-groups:
   - 🇵🇱 Польша | looomix_AllProtocols.txt | 11.81 Mbps 📺360p
   - 🇳🇱 Нидерланды | mani-moh_all.txt | 8.00 Mbps 📺360p
   - 🌐 CDN — гео скрыто | nikita29a_1.txt | 7.12 Mbps 📺360p
-  - 🇺🇸 США | Manual_Servers | 4.31 Mbps 📺360p
   - 🌐 Неизвестно | nikita29a_2.txt | 4.02 Mbps 📺360p
   - 🌐 Неизвестно | nikita29a_2.txt | 3.91 Mbps 📺360p
   - 🌐 Неизвестно | nikita29a_1.txt | 2.72 Mbps 📺360p
@@ -1807,44 +1807,45 @@ proxy-groups:
   - 🇸🇬 Сингапур | https:_V2Ray.yml | 3.11 Mbps 📺360p
   - 🌐 CDN — гео скрыто | pie-with-jam_13.txt | 3.04 Mbps 📺360p
   - 🇺🇸 США | nikita29a_1.txt | 2.74 Mbps 📺360p
-  - 🇬🇧 Великобритания | nikita29a_1.txt | 2.44 Mbps 📺360p
+  - 🇸🇪 Швеция | nikita29a_1.txt | 2.44 Mbps 📺360p
   - 🌐 CDN — гео скрыто | nikita29a_1.txt | 2.40 Mbps 📺360p
   - 🇸🇬 Сингапур | mani-moh_all.txt | 2.32 Mbps 📺360p
   - 🌐 CDN — гео скрыто | nyeinkokoaung404 | 2.22 Mbps 📺360p
   - 🌐 Неизвестно | mohammadaz2_configs.txt_2 | 2.05 Mbps 📺360p
   - 🇸🇬 Сингапур | mani-moh_all.txt | 2.04 Mbps 📺360p
   - 🇺🇸 США | nikita29a_1.txt | 1.85 Mbps 📺360p
-  - 🇧🇾 Беларусь - Минск | nikita29a_1.txt | 1.39 Mbps 📺360p
-  - 🇷🇺 Россия | nikita29a_1.txt | 5.87 Mbps 📺360p
-  - 🌐 Неизвестно | HadiDastangoo | 4.84 Mbps 📺360p
-  - 🇳🇱 Нидерланды | MustafaBaqer_vless.txt | 4.29 Mbps 📺360p
-  - '🇳🇱 Нидерланды | MustafaBaqer_vless.txt | 4.29 Mbps 📺360p #1'
-  - 🇫🇮 Финляндия | mani-moh_all.txt | 4.22 Mbps 📺360p
-  - 🇫🇮 Финляндия | gh_derafsh_sub.txt | 3.91 Mbps 📺360p
-  - 🇵🇱 Польша | kilib1k_subscription.txt | 3.48 Mbps 📺360p
-  - 🌐 Неизвестно | pie-with-jam_10.txt | 3.45 Mbps 📺360p
-  - 🇺🇸 США | kilib1k_subscription.txt | 3.18 Mbps 📺360p
-  - 🌐 Неизвестно | Arfench | 2.88 Mbps 📺360p
-  - 🇺🇸 США | kilib1k_subscription.txt | 2.19 Mbps 📺360p
-  - 🇵🇱 Польша | kilib1k_subscription.txt | 2.19 Mbps 📺360p
-  - 🌐 Неизвестно | Arfench | 1.92 Mbps 📺360p
-  - 🇭🇺 Венгрия | 3inker_all_not_ru.txt | 1.74 Mbps 📺360p
-  - '🇭🇺 Венгрия | 3inker_all_not_ru.txt | 1.74 Mbps 📺360p #1'
-  - 🇫🇮 Финляндия | FLAT447_BLACK_FULL.txt | 1.54 Mbps 📺360p
-  - '🇫🇮 Финляндия | FLAT447_BLACK_FULL.txt | 1.54 Mbps 📺360p #1'
-  - 🌐 Неизвестно | Arfench | 1.44 Mbps 📺360p
-  - 🇮🇷 Иран | pie-with-jam_10.txt | 1.29 Mbps 📺360p
-  - 🌐 Неизвестно | nikita29a_1.txt | 1.18 Mbps 📺360p
-  - 🇫🇮 Финляндия | onlyactions_allxray.txt | 1.03 Mbps 📺360p
-  - 🇩🇪 Германия | MohammadBahemmat_all_servers.txt | 5.05 Mbps 📺360p
-  - 🌐 Неизвестно | MohammadBahemmat_all_servers.txt | 5.05 Mbps 📺360p
-  - 🇩🇪 Германия | NiREvil | 4.65 Mbps 📺360p
-  - 🇩🇪 Германия | NiREvil | 4.17 Mbps 📺360p
-  - 🇩🇪 Германия | NiREvil | 2.26 Mbps 📺360p
-  - 🌐 CDN — гео скрыто | mohammadaz2_configs.txt_2 | 1.18 Mbps 📺360p
-  - 🌐 CDN — гео скрыто | nikita29a_1.txt | 1.08 Mbps 📺360p
-  - 🌐 Неизвестно | gh_all.yaml_2 | 0.98 Mbps 📺360p
-  - 🌐 CDN — гео скрыто | nikita29a_1.txt | 0.86 Mbps 📺360p
+  - 🌐 Неизвестно | nikita29a_1.txt | 1.39 Mbps 📺360p
+  - 🇷🇺 Россия | nikita29a_1.txt | 4.97 Mbps 📺360p
+  - 🇫🇮 Финляндия | nyeinkokoaung404 | 4.49 Mbps 📺360p
+  - 🇫🇮 Финляндия - Хельсинки | gh_derafsh_sub.txt | 4.32 Mbps 📺360p
+  - 🇫🇮 Финляндия | mani-moh_all.txt | 3.88 Mbps 📺360p
+  - 🇫🇮 Финляндия | onlyactions_allxray.txt | 3.86 Mbps 📺360p
+  - 🇵🇱 Польша | kilib1k_subscription.txt | 3.50 Mbps 📺360p
+  - 🇺🇸 США | kilib1k_subscription.txt | 2.98 Mbps 📺360p
+  - 🌐 Неизвестно | nikita29a_1.txt | 1.82 Mbps 📺360p
+  - 🇹🇷 Турция | nikita29a_1.txt | 1.40 Mbps 📺360p
+  - 🌐 Неизвестно | pie-with-jam_10.txt | 1.32 Mbps 📺360p
+  - 🇷🇺 Россия | api_alive_plain_bs.txt | 1.22 Mbps 📺360p
+  - 🇮🇷 Иран | pie-with-jam_10.txt | 1.06 Mbps 📺360p
+  - 🇷🇺 Россия | 10Dream_mix.txt_2 | 0.97 Mbps 📺360p
+  - 🇬🇧 Великобритания | nikita29a_1.txt | 0.94 Mbps 📺360p
+  - 🇺🇸 США | nikita29a_1.txt | 0.91 Mbps 📺360p
+  - 🇺🇸 США | Diversan313_alive_AI.yaml | 0.76 Mbps 📺360p
+  - 🇩🇪 Германия | NiREvil | 4.57 Mbps 📺360p
+  - 🇩🇪 Германия | NiREvil | 4.11 Mbps 📺360p
+  - 🌐 Неизвестно | MohammadBahemmat_all_servers.txt | 4.08 Mbps 📺360p
+  - '🌐 Неизвестно | MohammadBahemmat_all_servers.txt | 4.08 Mbps 📺360p #1'
+  - 🇩🇪 Германия | NiREvil | 2.83 Mbps 📺360p
+  - 🌐 CDN — гео скрыто | nikita29a_1.txt | 1.46 Mbps 📺360p
+  - 🇬🇧 Великобритания | nikita29a_1.txt | 1.42 Mbps 📺360p
+  - 🇸🇬 Сингапур | https:_V2Ray.yml | 1.28 Mbps 📺360p
+  - 🌐 CDN — гео скрыто | nikita29a_1.txt | 1.25 Mbps 📺360p
+  - 🌐 CDN — гео скрыто | nikita29a_1.txt | 1.21 Mbps 📺360p
+  - 🌐 CDN — гео скрыто | nyeinkokoaung404 | 1.13 Mbps 📺360p
+  - 🌐 CDN — гео скрыто | mohammadaz2_configs.txt_2 | 1.08 Mbps 📺360p
+  - 🇺🇸 США | gh_derafsh_sub.txt | 1.03 Mbps 📺360p
+  - 🌐 CDN — гео скрыто | nyeinkokoaung404 | 0.93 Mbps 📺360p
+  - 🇸🇬 Сингапур | mani-moh_all.txt | 0.89 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -1853,7 +1854,10 @@ proxy-groups:
   type: url-test
   proxies:
   - 🇷🇺 Россия | nikita29a_1.txt | 11.92 Mbps 📺360p
-  - 🇷🇺 Россия | nikita29a_1.txt | 5.87 Mbps 📺360p
+  - 🇷🇺 Россия | nikita29a_1.txt | 4.97 Mbps 📺360p
+  - 🇷🇺 Россия | pie-with-jam_10.txt | 2.75 Mbps 📺360p
+  - 🇷🇺 Россия | api_alive_plain_bs.txt | 1.22 Mbps 📺360p
+  - 🇷🇺 Россия | 10Dream_mix.txt_2 | 0.97 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -1869,9 +1873,8 @@ proxy-groups:
   - 🇨🇭 Швейцария | pie-with-jam_23.txt | 12.06 Mbps 📺720p
   - 🇨🇦 Канада | pie-with-jam_23.txt | 12.05 Mbps 📺360p
   - 🇳🇱 Нидерланды | peweza_PewezaVPNPubSUB | 12.04 Mbps 📺360p
-  - 🇨🇭 Швейцария | gh_alive_AI.txt | 11.83 Mbps 📺720p
   - 🇵🇱 Польша | looomix_AllProtocols.txt | 11.81 Mbps 📺360p
-  - 🇺🇸 США | nichecer_nodes.txt | 10.43 Mbps 📺360p
+  - 🇦🇹 Австрия | nichecer_nodes.txt | 10.43 Mbps 📺360p
   - 🇩🇪 Германия | pie-with-jam_23.txt | 9.87 Mbps 📺720p
   - 🇩🇪 Германия | pie-with-jam_23.txt | 9.64 Mbps 📺720p
   - 🇩🇪 Германия | pie-with-jam_26.txt | 9.60 Mbps 📺720p
@@ -1884,173 +1887,88 @@ proxy-groups:
   - 🇩🇪 Германия | pie-with-jam_23.txt | 8.15 Mbps 📺720p
   - 🇩🇪 Германия | pie-with-jam_23.txt | 8.13 Mbps 📺720p
   - 🇳🇱 Нидерланды | mani-moh_all.txt | 8.00 Mbps 📺360p
+  - 🇬🇧 Великобритания | Mr-Meshky_clash.yaml_12 | 6.60 Mbps 📺360p
   - 🇨🇦 Канада | pie-with-jam_18.txt | 6.26 Mbps 📺720p
   - 🇧🇾 Беларусь - Минск | gh_derafsh_sub.txt | 6.00 Mbps 📺360p
   - 🇬🇧 Великобритания | peasoft_2 | 5.49 Mbps 📺360p
-  - 🇩🇪 Германия | MohammadBahemmat_all_servers.txt | 5.05 Mbps 📺360p
   - 🇩🇪 Германия | mani-moh_all.txt | 5.01 Mbps 📺360p
   - 🇵🇱 Польша | kilib1k_subscription.txt | 4.74 Mbps 📺360p
-  - 🇩🇪 Германия | NiREvil | 4.65 Mbps 📺360p
+  - 🇩🇪 Германия | NiREvil | 4.57 Mbps 📺360p
+  - 🇫🇮 Финляндия | nyeinkokoaung404 | 4.49 Mbps 📺360p
   - 🇺🇸 США | pie-with-jam_13.txt | 4.32 Mbps 📺360p
+  - 🇫🇮 Финляндия - Хельсинки | gh_derafsh_sub.txt | 4.32 Mbps 📺360p
   - 🇺🇸 США | Manual_Servers | 4.31 Mbps 📺360p
-  - 🇳🇱 Нидерланды | MustafaBaqer_vless.txt | 4.29 Mbps 📺360p
-  - '🇳🇱 Нидерланды | MustafaBaqer_vless.txt | 4.29 Mbps 📺360p #1'
-  - 🇫🇮 Финляндия | mani-moh_all.txt | 4.22 Mbps 📺360p
-  - 🇩🇪 Германия | NiREvil | 4.17 Mbps 📺360p
+  - 🇫🇮 Финляндия | peweza_PewezaVPNPubSUB | 4.31 Mbps 📺360p
   - 🇹🇷 Турция | pie-with-jam_13.txt | 4.11 Mbps 📺360p
-  - 🇫🇮 Финляндия | gh_derafsh_sub.txt | 3.91 Mbps 📺360p
+  - 🇩🇪 Германия | NiREvil | 4.11 Mbps 📺360p
+  - 🇫🇮 Финляндия | mani-moh_all.txt | 3.88 Mbps 📺360p
+  - 🇫🇮 Финляндия | onlyactions_allxray.txt | 3.86 Mbps 📺360p
   - 🇩🇪 Германия | NiREvil | 3.72 Mbps 📺360p
-  - 🇵🇱 Польша | kilib1k_subscription.txt | 3.48 Mbps 📺360p
-  - 🇺🇸 США | kilib1k_subscription.txt | 3.18 Mbps 📺360p
+  - 🇩🇪 Германия | nikita29a_1.txt | 3.50 Mbps 📺360p
+  - 🇵🇱 Польша | kilib1k_subscription.txt | 3.50 Mbps 📺360p
   - 🇬🇧 Великобритания | nikita29a_1.txt | 3.17 Mbps 📺360p
   - 🇸🇬 Сингапур | https:_V2Ray.yml | 3.11 Mbps 📺360p
-  - 🇮🇷 Иран | pie-with-jam_10.txt | 2.75 Mbps 📺360p
+  - 🇺🇸 США | kilib1k_subscription.txt | 2.98 Mbps 📺360p
+  - 🇩🇪 Германия | NiREvil | 2.83 Mbps 📺360p
   - 🇺🇸 США | nikita29a_1.txt | 2.74 Mbps 📺360p
-  - 🇬🇧 Великобритания | nikita29a_1.txt | 2.44 Mbps 📺360p
+  - 🇸🇪 Швеция | nikita29a_1.txt | 2.44 Mbps 📺360p
   - 🇧🇷 Бразилия | nikita29a_1.txt | 2.34 Mbps 📺360p
   - 🇸🇬 Сингапур | mani-moh_all.txt | 2.32 Mbps 📺360p
   - 🇳🇱 Нидерланды | onlyactions_allxray.txt | 2.27 Mbps 📺360p
-  - 🇩🇪 Германия | NiREvil | 2.26 Mbps 📺360p
-  - 🇺🇸 США | kilib1k_subscription.txt | 2.19 Mbps 📺360p
-  - 🇵🇱 Польша | kilib1k_subscription.txt | 2.19 Mbps 📺360p
   - 🇸🇪 Швеция | nikita29a_1.txt | 2.11 Mbps 📺360p
   - 🇸🇬 Сингапур | mani-moh_all.txt | 2.04 Mbps 📺360p
   - 🇺🇸 США | nikita29a_1.txt | 1.85 Mbps 📺360p
-  - 🇭🇺 Венгрия | 3inker_all_not_ru.txt | 1.74 Mbps 📺360p
-  - '🇭🇺 Венгрия | 3inker_all_not_ru.txt | 1.74 Mbps 📺360p #1'
   - 🇸🇬 Сингапур - Сингапур | pie-with-jam_23.txt | 1.61 Mbps 📺360p
   - 🇸🇬 Сингапур - Сингапур | onlyactions_allxray.txt | 1.59 Mbps 📺360p
   - 🇬🇧 Великобритания | nikita29a_1.txt | 1.58 Mbps 📺360p
-  - 🇫🇮 Финляндия | FLAT447_BLACK_FULL.txt | 1.54 Mbps 📺360p
-  - '🇫🇮 Финляндия | FLAT447_BLACK_FULL.txt | 1.54 Mbps 📺360p #1'
   - 🇳🇱 Нидерланды | mani-moh_all.txt | 1.52 Mbps 📺360p
-  - 🇧🇾 Беларусь - Минск | nikita29a_1.txt | 1.39 Mbps 📺360p
-  - 🇮🇷 Иран | pie-with-jam_10.txt | 1.29 Mbps 📺360p
+  - 🇬🇧 Великобритания | nikita29a_1.txt | 1.42 Mbps 📺360p
+  - 🇹🇷 Турция | nikita29a_1.txt | 1.40 Mbps 📺360p
+  - 🇸🇬 Сингапур | https:_V2Ray.yml | 1.28 Mbps 📺360p
   - 🇵🇱 Польша | kilib1k_subscription.txt | 1.23 Mbps 📺360p
   - 🇳🇱 Нидерланды | onlyactions_allxray.txt | 1.18 Mbps 📺360p
-  - 🇫🇮 Финляндия | peweza_PewezaVPNPubSUB | 1.08 Mbps 📺360p
-  - 🇫🇮 Финляндия | onlyactions_allxray.txt | 1.03 Mbps 📺360p
-  - 🇳🇱 Нидерланды | mohammadaz2_configs.txt_13 | 0.97 Mbps 📺360p
+  - 🇮🇷 Иран | pie-with-jam_10.txt | 1.06 Mbps 📺360p
+  - 🇺🇸 США | gh_derafsh_sub.txt | 1.03 Mbps 📺360p
+  - 🇺🇸 США | 10Dream_mix.txt_2 | 0.97 Mbps 📺360p
+  - 🇬🇧 Великобритания | nikita29a_1.txt | 0.94 Mbps 📺360p
+  - 🇺🇸 США | nikita29a_1.txt | 0.91 Mbps 📺360p
+  - 🇸🇬 Сингапур | mani-moh_all.txt | 0.89 Mbps 📺360p
+  - 🇺🇸 США | Diversan313_alive_AI.yaml | 0.76 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
   lazy: true
 - name: 🤖 ИИ
-  type: select
-  proxies:
-  - ⚡ Авто ИИ
-  - 🇳🇱 Нидерланды | mani-moh_all.txt | 1.52 Mbps 📺360p
-  - 🇨🇿 Чехия | https:_config.yaml | 16.28 Mbps 📺720p
-  - 🇨🇭 Швейцария | gh_alive_AI.txt | 11.83 Mbps 📺720p
-  - 🇨🇭 Швейцария | pie-with-jam_23.txt | 12.06 Mbps 📺720p
-  - 🇵🇱 Польша | looomix_AllProtocols.txt | 11.81 Mbps 📺360p
-  - 🇨🇦 Канада | pie-with-jam_23.txt | 12.05 Mbps 📺360p
-  - 🇳🇱 Нидерланды | peweza_PewezaVPNPubSUB | 12.04 Mbps 📺360p
-  - 🇳🇱 Нидерланды | mani-moh_all.txt | 8.00 Mbps 📺360p
-  - 🇳🇱 Нидерланды | onlyactions_allxray.txt | 12.50 Mbps 📺360p
-  - 🇺🇸 США | nichecer_nodes.txt | 10.43 Mbps 📺360p
-  - 🇨🇦 Канада | pie-with-jam_23.txt | 17.34 Mbps 📺360p
-  - 🇺🇸 США | nikita29a_1.txt | 8.55 Mbps 📺360p
-  - 🇺🇸 США | kilib1k_subscription.txt | 2.19 Mbps 📺360p
-  - 🇹🇷 Турция | pie-with-jam_13.txt | 4.11 Mbps 📺360p
-  - 🇵🇱 Польша | kilib1k_subscription.txt | 4.74 Mbps 📺360p
-  - 🇵🇱 Польша | kilib1k_subscription.txt | 2.19 Mbps 📺360p
-  - 🇵🇱 Польша | kilib1k_subscription.txt | 1.23 Mbps 📺360p
-  - 🇳🇱 Нидерланды | mohammadaz2_configs.txt_13 | 0.97 Mbps 📺360p
-  - 🇺🇸 США | Manual_Servers | 4.31 Mbps 📺360p
-  - 🇧🇷 Бразилия | nikita29a_1.txt | 2.34 Mbps 📺360p
-  - 🇸🇪 Швеция | nikita29a_1.txt | 2.11 Mbps 📺360p
-  - 🇬🇧 Великобритания | peasoft_2 | 5.49 Mbps 📺360p
-  - 🇳🇱 Нидерланды | onlyactions_allxray.txt | 1.18 Mbps 📺360p
-  - 🇳🇱 Нидерланды | onlyactions_allxray.txt | 2.27 Mbps 📺360p
-  - 🇬🇧 Великобритания | nikita29a_1.txt | 1.58 Mbps 📺360p
-- name: ⚡ Авто ИИ
-  type: url-test
-  url: https://www.gstatic.com/generate_204
-  interval: 20
-  tolerance: 10
+  type: fallback
+  url: https://flow.google.com/
+  interval: 300
+  timeout: 5000
+  max-failed-times: 2
   lazy: true
+  expected-status: '200'
   proxies:
   - 🇳🇱 Нидерланды | mani-moh_all.txt | 1.52 Mbps 📺360p
   - 🇨🇿 Чехия | https:_config.yaml | 16.28 Mbps 📺720p
-  - 🇨🇭 Швейцария | gh_alive_AI.txt | 11.83 Mbps 📺720p
-  - 🇨🇭 Швейцария | pie-with-jam_23.txt | 12.06 Mbps 📺720p
-  - 🇵🇱 Польша | looomix_AllProtocols.txt | 11.81 Mbps 📺360p
-  - 🇨🇦 Канада | pie-with-jam_23.txt | 12.05 Mbps 📺360p
-  - 🇳🇱 Нидерланды | peweza_PewezaVPNPubSUB | 12.04 Mbps 📺360p
-  - 🇳🇱 Нидерланды | mani-moh_all.txt | 8.00 Mbps 📺360p
   - 🇳🇱 Нидерланды | onlyactions_allxray.txt | 12.50 Mbps 📺360p
-  - 🇺🇸 США | nichecer_nodes.txt | 10.43 Mbps 📺360p
-  - 🇨🇦 Канада | pie-with-jam_23.txt | 17.34 Mbps 📺360p
+  - 🇳🇱 Нидерланды | mani-moh_all.txt | 8.00 Mbps 📺360p
+  - 🇵🇱 Польша | looomix_AllProtocols.txt | 11.81 Mbps 📺360p
+  - 🇬🇧 Великобритания | Mr-Meshky_clash.yaml_12 | 6.60 Mbps 📺360p
+  - 🇨🇭 Швейцария | pie-with-jam_23.txt | 12.06 Mbps 📺720p
+  - 🇳🇱 Нидерланды | peweza_PewezaVPNPubSUB | 12.04 Mbps 📺360p
+  - 🇨🇦 Канада | pie-with-jam_23.txt | 12.05 Mbps 📺360p
+  - 🇦🇹 Австрия | nichecer_nodes.txt | 10.43 Mbps 📺360p
   - 🇺🇸 США | nikita29a_1.txt | 8.55 Mbps 📺360p
-  - 🇺🇸 США | kilib1k_subscription.txt | 2.19 Mbps 📺360p
-  - 🇹🇷 Турция | pie-with-jam_13.txt | 4.11 Mbps 📺360p
-  - 🇵🇱 Польша | kilib1k_subscription.txt | 4.74 Mbps 📺360p
-  - 🇵🇱 Польша | kilib1k_subscription.txt | 2.19 Mbps 📺360p
-  - 🇵🇱 Польша | kilib1k_subscription.txt | 1.23 Mbps 📺360p
-  - 🇳🇱 Нидерланды | mohammadaz2_configs.txt_13 | 0.97 Mbps 📺360p
-  - 🇺🇸 США | Manual_Servers | 4.31 Mbps 📺360p
-  - 🇧🇷 Бразилия | nikita29a_1.txt | 2.34 Mbps 📺360p
-  - 🇸🇪 Швеция | nikita29a_1.txt | 2.11 Mbps 📺360p
-  - 🇬🇧 Великобритания | peasoft_2 | 5.49 Mbps 📺360p
+  - 🇨🇦 Канада | pie-with-jam_18.txt | 6.26 Mbps 📺720p
+  - 🇬🇧 Великобритания | nikita29a_1.txt | 0.94 Mbps 📺360p
+  - 🇺🇸 США | pie-with-jam_13.txt | 4.32 Mbps 📺360p
   - 🇳🇱 Нидерланды | onlyactions_allxray.txt | 1.18 Mbps 📺360p
+  - 🇬🇧 Великобритания | nikita29a_1.txt | 1.58 Mbps 📺360p
+  - 🇵🇱 Польша | kilib1k_subscription.txt | 4.74 Mbps 📺360p
+  - 🇸🇪 Швеция | nikita29a_1.txt | 2.11 Mbps 📺360p
+  - 🇹🇷 Турция | pie-with-jam_13.txt | 4.11 Mbps 📺360p
+  - 🇩🇪 Германия | nikita29a_1.txt | 3.50 Mbps 📺360p
+  - 🇧🇷 Бразилия | nikita29a_1.txt | 2.34 Mbps 📺360p
   - 🇳🇱 Нидерланды | onlyactions_allxray.txt | 2.27 Mbps 📺360p
-  - 🇬🇧 Великобритания | nikita29a_1.txt | 1.58 Mbps 📺360p
-- name: 🎬 Flow
-  type: select
-  proxies:
-  - ⚡ Авто Flow
-  - 🇳🇱 Нидерланды | mani-moh_all.txt | 1.52 Mbps 📺360p
-  - 🇨🇭 Швейцария | gh_alive_AI.txt | 11.83 Mbps 📺720p
-  - 🇨🇭 Швейцария | pie-with-jam_23.txt | 12.06 Mbps 📺720p
-  - 🇵🇱 Польша | looomix_AllProtocols.txt | 11.81 Mbps 📺360p
-  - 🇨🇦 Канада | pie-with-jam_23.txt | 12.05 Mbps 📺360p
-  - 🇳🇱 Нидерланды | peweza_PewezaVPNPubSUB | 12.04 Mbps 📺360p
-  - 🇳🇱 Нидерланды | mani-moh_all.txt | 8.00 Mbps 📺360p
-  - 🇳🇱 Нидерланды | onlyactions_allxray.txt | 12.50 Mbps 📺360p
-  - 🇺🇸 США | nichecer_nodes.txt | 10.43 Mbps 📺360p
-  - 🇨🇦 Канада | pie-with-jam_23.txt | 17.34 Mbps 📺360p
-  - 🇺🇸 США | nikita29a_1.txt | 8.55 Mbps 📺360p
-  - 🇺🇸 США | kilib1k_subscription.txt | 2.19 Mbps 📺360p
-  - 🇹🇷 Турция | pie-with-jam_13.txt | 4.11 Mbps 📺360p
-  - 🇵🇱 Польша | kilib1k_subscription.txt | 4.74 Mbps 📺360p
-  - 🇵🇱 Польша | kilib1k_subscription.txt | 2.19 Mbps 📺360p
-  - 🇵🇱 Польша | kilib1k_subscription.txt | 1.23 Mbps 📺360p
-  - 🇺🇸 США | Manual_Servers | 4.31 Mbps 📺360p
-  - 🇧🇷 Бразилия | nikita29a_1.txt | 2.34 Mbps 📺360p
-  - 🇸🇪 Швеция | nikita29a_1.txt | 2.11 Mbps 📺360p
-  - 🇬🇧 Великобритания | peasoft_2 | 5.49 Mbps 📺360p
-  - 🇳🇱 Нидерланды | onlyactions_allxray.txt | 1.18 Mbps 📺360p
-  - 🇬🇧 Великобритания | nikita29a_1.txt | 1.58 Mbps 📺360p
-- name: ⚡ Авто Flow
-  type: url-test
-  url: https://www.gstatic.com/generate_204
-  interval: 20
-  tolerance: 10
-  lazy: true
-  proxies:
-  - 🇳🇱 Нидерланды | mani-moh_all.txt | 1.52 Mbps 📺360p
-  - 🇨🇭 Швейцария | gh_alive_AI.txt | 11.83 Mbps 📺720p
-  - 🇨🇭 Швейцария | pie-with-jam_23.txt | 12.06 Mbps 📺720p
-  - 🇵🇱 Польша | looomix_AllProtocols.txt | 11.81 Mbps 📺360p
-  - 🇨🇦 Канада | pie-with-jam_23.txt | 12.05 Mbps 📺360p
-  - 🇳🇱 Нидерланды | peweza_PewezaVPNPubSUB | 12.04 Mbps 📺360p
-  - 🇳🇱 Нидерланды | mani-moh_all.txt | 8.00 Mbps 📺360p
-  - 🇳🇱 Нидерланды | onlyactions_allxray.txt | 12.50 Mbps 📺360p
-  - 🇺🇸 США | nichecer_nodes.txt | 10.43 Mbps 📺360p
-  - 🇨🇦 Канада | pie-with-jam_23.txt | 17.34 Mbps 📺360p
-  - 🇺🇸 США | nikita29a_1.txt | 8.55 Mbps 📺360p
-  - 🇺🇸 США | kilib1k_subscription.txt | 2.19 Mbps 📺360p
-  - 🇹🇷 Турция | pie-with-jam_13.txt | 4.11 Mbps 📺360p
-  - 🇵🇱 Польша | kilib1k_subscription.txt | 4.74 Mbps 📺360p
-  - 🇵🇱 Польша | kilib1k_subscription.txt | 2.19 Mbps 📺360p
-  - 🇵🇱 Польша | kilib1k_subscription.txt | 1.23 Mbps 📺360p
-  - 🇺🇸 США | Manual_Servers | 4.31 Mbps 📺360p
-  - 🇧🇷 Бразилия | nikita29a_1.txt | 2.34 Mbps 📺360p
-  - 🇸🇪 Швеция | nikita29a_1.txt | 2.11 Mbps 📺360p
-  - 🇬🇧 Великобритания | peasoft_2 | 5.49 Mbps 📺360p
-  - 🇳🇱 Нидерланды | onlyactions_allxray.txt | 1.18 Mbps 📺360p
-  - 🇬🇧 Великобритания | nikita29a_1.txt | 1.58 Mbps 📺360p
 - name: ❓ Страна не определена
   type: url-test
   proxies:
@@ -2060,45 +1978,45 @@ proxy-groups:
   - 🌐 Неизвестно | LalatinaHub Nodes | 13.33 Mbps 📺720p
   - 🌐 Неизвестно | nikita29a_1.txt | 13.22 Mbps 📺360p
   - 🌐 Неизвестно | MustafaBaqer_vless.txt | 12.95 Mbps 📺720p
+  - 🌐 Неизвестно | gh_alive_AI.txt | 11.83 Mbps 📺720p
   - 🌐 Неизвестно | MohammadBahemmat_all_servers.txt | 10.13 Mbps 📺360p
   - 🌐 Неизвестно | pie-with-jam_10.txt | 9.10 Mbps 📺360p
   - 🌐 Неизвестно | morpheusadam_iran.txt | 9.02 Mbps 📺360p
   - 🌐 Неизвестно | pie-with-jam_10.txt | 7.59 Mbps 📺360p
   - 🌐 CDN — гео скрыто | nikita29a_1.txt | 7.12 Mbps 📺360p
-  - 🌐 Неизвестно | Mr-Meshky_clash.yaml_12 | 6.60 Mbps 📺360p
   - 🌐 CDN — гео скрыто | MustafaBaqer_vless.txt | 6.50 Mbps 📺360p
   - 🌐 Неизвестно | pie-with-jam_13.txt | 5.92 Mbps 📺360p
-  - 🌐 Неизвестно | MohammadBahemmat_all_servers.txt | 5.05 Mbps 📺360p
-  - 🌐 Неизвестно | HadiDastangoo | 4.84 Mbps 📺360p
   - 🌐 Неизвестно | MustafaBaqer_vless.txt | 4.17 Mbps 📺360p
+  - 🌐 Неизвестно | MohammadBahemmat_all_servers.txt | 4.08 Mbps 📺360p
+  - '🌐 Неизвестно | MohammadBahemmat_all_servers.txt | 4.08 Mbps 📺360p #1'
   - 🌐 Неизвестно | nikita29a_2.txt | 4.02 Mbps 📺360p
   - 🌐 Неизвестно | nikita29a_2.txt | 3.91 Mbps 📺360p
   - 🌐 CDN — гео скрыто | mohammadaz2_configs.txt_2 | 3.89 Mbps 📺360p
   - 🌐 CDN — гео скрыто | nikita29a_1.txt | 3.85 Mbps 📺360p
   - 🌐 Неизвестно | pie-with-jam_12.txt | 3.55 Mbps 📺360p
-  - 🌐 Неизвестно | nikita29a_1.txt | 3.50 Mbps 📺360p
   - 🌐 Неизвестно | mheidari98_vless | 3.46 Mbps 📺360p
-  - 🌐 Неизвестно | pie-with-jam_10.txt | 3.45 Mbps 📺360p
   - 🌐 CDN — гео скрыто | nikita29a_1.txt | 3.33 Mbps 📺360p
   - 🌐 CDN — гео скрыто | morpheusadam_all.txt_7 | 3.26 Mbps 📺360p
   - 🌐 CDN — гео скрыто | gh_all.yaml_2 | 3.24 Mbps 📺360p
   - 🌐 CDN — гео скрыто | nikita29a_1.txt | 3.13 Mbps 📺360p
   - 🌐 Неизвестно | mohammadaz2_configs.txt_2 | 3.04 Mbps 📺360p
   - 🌐 CDN — гео скрыто | pie-with-jam_13.txt | 3.04 Mbps 📺360p
-  - 🌐 Неизвестно | Arfench | 2.88 Mbps 📺360p
   - 🌐 Неизвестно | nikita29a_1.txt | 2.81 Mbps 📺360p
   - 🌐 Неизвестно | nikita29a_1.txt | 2.72 Mbps 📺360p
   - 🌐 CDN — гео скрыто | nikita29a_1.txt | 2.40 Mbps 📺360p
   - 🌐 CDN — гео скрыто | nyeinkokoaung404 | 2.22 Mbps 📺360p
   - 🌐 Неизвестно | nyeinkokoaung404 | 2.11 Mbps 📺360p
   - 🌐 Неизвестно | mohammadaz2_configs.txt_2 | 2.05 Mbps 📺360p
-  - 🌐 Неизвестно | Arfench | 1.92 Mbps 📺360p
-  - 🌐 Неизвестно | Arfench | 1.44 Mbps 📺360p
-  - 🌐 Неизвестно | nikita29a_1.txt | 1.18 Mbps 📺360p
-  - 🌐 CDN — гео скрыто | mohammadaz2_configs.txt_2 | 1.18 Mbps 📺360p
-  - 🌐 CDN — гео скрыто | nikita29a_1.txt | 1.08 Mbps 📺360p
-  - 🌐 Неизвестно | gh_all.yaml_2 | 0.98 Mbps 📺360p
-  - 🌐 CDN — гео скрыто | nikita29a_1.txt | 0.86 Mbps 📺360p
+  - 🌐 Неизвестно | nikita29a_1.txt | 1.82 Mbps 📺360p
+  - 🌐 CDN — гео скрыто | nikita29a_1.txt | 1.46 Mbps 📺360p
+  - 🌐 Неизвестно | nikita29a_1.txt | 1.39 Mbps 📺360p
+  - 🌐 Неизвестно | pie-with-jam_10.txt | 1.32 Mbps 📺360p
+  - 🌐 CDN — гео скрыто | nikita29a_1.txt | 1.25 Mbps 📺360p
+  - 🌐 CDN — гео скрыто | nikita29a_1.txt | 1.21 Mbps 📺360p
+  - 🌐 CDN — гео скрыто | nyeinkokoaung404 | 1.13 Mbps 📺360p
+  - 🌐 CDN — гео скрыто | mohammadaz2_configs.txt_2 | 1.08 Mbps 📺360p
+  - 🌐 Неизвестно | mohammadaz2_configs.txt_13 | 0.97 Mbps 📺360p
+  - 🌐 CDN — гео скрыто | nyeinkokoaung404 | 0.93 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -2118,28 +2036,12 @@ proxy-groups:
   - 🇩🇪 Германия | NiREvil | 8.30 Mbps 📺360p
   - 🇩🇪 Германия | pie-with-jam_23.txt | 8.15 Mbps 📺720p
   - 🇩🇪 Германия | pie-with-jam_23.txt | 8.13 Mbps 📺720p
-  - 🇩🇪 Германия | MohammadBahemmat_all_servers.txt | 5.05 Mbps 📺360p
   - 🇩🇪 Германия | mani-moh_all.txt | 5.01 Mbps 📺360p
-  - 🇩🇪 Германия | NiREvil | 4.65 Mbps 📺360p
-  - 🇩🇪 Германия | NiREvil | 4.17 Mbps 📺360p
+  - 🇩🇪 Германия | NiREvil | 4.57 Mbps 📺360p
+  - 🇩🇪 Германия | NiREvil | 4.11 Mbps 📺360p
   - 🇩🇪 Германия | NiREvil | 3.72 Mbps 📺360p
-  - 🇩🇪 Германия | NiREvil | 2.26 Mbps 📺360p
-  url: https://www.gstatic.com/generate_204
-  interval: 20
-  tolerance: 10
-  lazy: true
-- name: 🗺 🇳🇱 Нидерланды
-  type: url-test
-  proxies:
-  - 🇳🇱 Нидерланды | onlyactions_allxray.txt | 12.50 Mbps 📺360p
-  - 🇳🇱 Нидерланды | peweza_PewezaVPNPubSUB | 12.04 Mbps 📺360p
-  - 🇳🇱 Нидерланды | mani-moh_all.txt | 8.00 Mbps 📺360p
-  - 🇳🇱 Нидерланды | MustafaBaqer_vless.txt | 4.29 Mbps 📺360p
-  - '🇳🇱 Нидерланды | MustafaBaqer_vless.txt | 4.29 Mbps 📺360p #1'
-  - 🇳🇱 Нидерланды | onlyactions_allxray.txt | 2.27 Mbps 📺360p
-  - 🇳🇱 Нидерланды | mani-moh_all.txt | 1.52 Mbps 📺360p
-  - 🇳🇱 Нидерланды | onlyactions_allxray.txt | 1.18 Mbps 📺360p
-  - 🇳🇱 Нидерланды | mohammadaz2_configs.txt_13 | 0.97 Mbps 📺360p
+  - 🇩🇪 Германия | nikita29a_1.txt | 3.50 Mbps 📺360p
+  - 🇩🇪 Германия | NiREvil | 2.83 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -2147,39 +2049,16 @@ proxy-groups:
 - name: 🗺 🇺🇸 США
   type: url-test
   proxies:
-  - 🇺🇸 США | nichecer_nodes.txt | 10.43 Mbps 📺360p
   - 🇺🇸 США | nikita29a_1.txt | 8.55 Mbps 📺360p
   - 🇺🇸 США | pie-with-jam_13.txt | 4.32 Mbps 📺360p
   - 🇺🇸 США | Manual_Servers | 4.31 Mbps 📺360p
-  - 🇺🇸 США | kilib1k_subscription.txt | 3.18 Mbps 📺360p
+  - 🇺🇸 США | kilib1k_subscription.txt | 2.98 Mbps 📺360p
   - 🇺🇸 США | nikita29a_1.txt | 2.74 Mbps 📺360p
-  - 🇺🇸 США | kilib1k_subscription.txt | 2.19 Mbps 📺360p
   - 🇺🇸 США | nikita29a_1.txt | 1.85 Mbps 📺360p
-  url: https://www.gstatic.com/generate_204
-  interval: 20
-  tolerance: 10
-  lazy: true
-- name: 🗺 🇫🇮 Финляндия
-  type: url-test
-  proxies:
-  - 🇫🇮 Финляндия | mani-moh_all.txt | 4.22 Mbps 📺360p
-  - 🇫🇮 Финляндия | gh_derafsh_sub.txt | 3.91 Mbps 📺360p
-  - 🇫🇮 Финляндия | FLAT447_BLACK_FULL.txt | 1.54 Mbps 📺360p
-  - '🇫🇮 Финляндия | FLAT447_BLACK_FULL.txt | 1.54 Mbps 📺360p #1'
-  - 🇫🇮 Финляндия | peweza_PewezaVPNPubSUB | 1.08 Mbps 📺360p
-  - 🇫🇮 Финляндия | onlyactions_allxray.txt | 1.03 Mbps 📺360p
-  url: https://www.gstatic.com/generate_204
-  interval: 20
-  tolerance: 10
-  lazy: true
-- name: 🗺 🇵🇱 Польша
-  type: url-test
-  proxies:
-  - 🇵🇱 Польша | looomix_AllProtocols.txt | 11.81 Mbps 📺360p
-  - 🇵🇱 Польша | kilib1k_subscription.txt | 4.74 Mbps 📺360p
-  - 🇵🇱 Польша | kilib1k_subscription.txt | 3.48 Mbps 📺360p
-  - 🇵🇱 Польша | kilib1k_subscription.txt | 2.19 Mbps 📺360p
-  - 🇵🇱 Польша | kilib1k_subscription.txt | 1.23 Mbps 📺360p
+  - 🇺🇸 США | gh_derafsh_sub.txt | 1.03 Mbps 📺360p
+  - 🇺🇸 США | 10Dream_mix.txt_2 | 0.97 Mbps 📺360p
+  - 🇺🇸 США | nikita29a_1.txt | 0.91 Mbps 📺360p
+  - 🇺🇸 США | Diversan313_alive_AI.yaml | 0.76 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -2192,6 +2071,21 @@ proxy-groups:
   - 🇸🇬 Сингапур | mani-moh_all.txt | 2.04 Mbps 📺360p
   - 🇸🇬 Сингапур - Сингапур | pie-with-jam_23.txt | 1.61 Mbps 📺360p
   - 🇸🇬 Сингапур - Сингапур | onlyactions_allxray.txt | 1.59 Mbps 📺360p
+  - 🇸🇬 Сингапур | https:_V2Ray.yml | 1.28 Mbps 📺360p
+  - 🇸🇬 Сингапур | mani-moh_all.txt | 0.89 Mbps 📺360p
+  url: https://www.gstatic.com/generate_204
+  interval: 20
+  tolerance: 10
+  lazy: true
+- name: 🗺 🇳🇱 Нидерланды
+  type: url-test
+  proxies:
+  - 🇳🇱 Нидерланды | onlyactions_allxray.txt | 12.50 Mbps 📺360p
+  - 🇳🇱 Нидерланды | peweza_PewezaVPNPubSUB | 12.04 Mbps 📺360p
+  - 🇳🇱 Нидерланды | mani-moh_all.txt | 8.00 Mbps 📺360p
+  - 🇳🇱 Нидерланды | onlyactions_allxray.txt | 2.27 Mbps 📺360p
+  - 🇳🇱 Нидерланды | mani-moh_all.txt | 1.52 Mbps 📺360p
+  - 🇳🇱 Нидерланды | onlyactions_allxray.txt | 1.18 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -2199,10 +2093,35 @@ proxy-groups:
 - name: 🗺 🇬🇧 Великобритания
   type: url-test
   proxies:
+  - 🇬🇧 Великобритания | Mr-Meshky_clash.yaml_12 | 6.60 Mbps 📺360p
   - 🇬🇧 Великобритания | peasoft_2 | 5.49 Mbps 📺360p
   - 🇬🇧 Великобритания | nikita29a_1.txt | 3.17 Mbps 📺360p
-  - 🇬🇧 Великобритания | nikita29a_1.txt | 2.44 Mbps 📺360p
   - 🇬🇧 Великобритания | nikita29a_1.txt | 1.58 Mbps 📺360p
+  - 🇬🇧 Великобритания | nikita29a_1.txt | 1.42 Mbps 📺360p
+  - 🇬🇧 Великобритания | nikita29a_1.txt | 0.94 Mbps 📺360p
+  url: https://www.gstatic.com/generate_204
+  interval: 20
+  tolerance: 10
+  lazy: true
+- name: 🗺 🇫🇮 Финляндия
+  type: url-test
+  proxies:
+  - 🇫🇮 Финляндия | nyeinkokoaung404 | 4.49 Mbps 📺360p
+  - 🇫🇮 Финляндия - Хельсинки | gh_derafsh_sub.txt | 4.32 Mbps 📺360p
+  - 🇫🇮 Финляндия | peweza_PewezaVPNPubSUB | 4.31 Mbps 📺360p
+  - 🇫🇮 Финляндия | mani-moh_all.txt | 3.88 Mbps 📺360p
+  - 🇫🇮 Финляндия | onlyactions_allxray.txt | 3.86 Mbps 📺360p
+  url: https://www.gstatic.com/generate_204
+  interval: 20
+  tolerance: 10
+  lazy: true
+- name: 🗺 🇵🇱 Польша
+  type: url-test
+  proxies:
+  - 🇵🇱 Польша | looomix_AllProtocols.txt | 11.81 Mbps 📺360p
+  - 🇵🇱 Польша | kilib1k_subscription.txt | 4.74 Mbps 📺360p
+  - 🇵🇱 Польша | kilib1k_subscription.txt | 3.50 Mbps 📺360p
+  - 🇵🇱 Польша | kilib1k_subscription.txt | 1.23 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -2217,38 +2136,20 @@ proxy-groups:
   interval: 20
   tolerance: 10
   lazy: true
-- name: 🗺 🇨🇭 Швейцария
+- name: 🗺 🇸🇪 Швеция
   type: url-test
   proxies:
-  - 🇨🇭 Швейцария | pie-with-jam_23.txt | 12.06 Mbps 📺720p
-  - 🇨🇭 Швейцария | gh_alive_AI.txt | 11.83 Mbps 📺720p
+  - 🇸🇪 Швеция | nikita29a_1.txt | 2.44 Mbps 📺360p
+  - 🇸🇪 Швеция | nikita29a_1.txt | 2.11 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
   lazy: true
-- name: 🗺 🇮🇷 Иран
+- name: 🗺 🇹🇷 Турция
   type: url-test
   proxies:
-  - 🇮🇷 Иран | pie-with-jam_10.txt | 2.75 Mbps 📺360p
-  - 🇮🇷 Иран | pie-with-jam_10.txt | 1.29 Mbps 📺360p
-  url: https://www.gstatic.com/generate_204
-  interval: 20
-  tolerance: 10
-  lazy: true
-- name: 🗺 🇧🇾 Беларусь
-  type: url-test
-  proxies:
-  - 🇧🇾 Беларусь - Минск | gh_derafsh_sub.txt | 6.00 Mbps 📺360p
-  - 🇧🇾 Беларусь - Минск | nikita29a_1.txt | 1.39 Mbps 📺360p
-  url: https://www.gstatic.com/generate_204
-  interval: 20
-  tolerance: 10
-  lazy: true
-- name: 🗺 🇭🇺 Венгрия
-  type: url-test
-  proxies:
-  - 🇭🇺 Венгрия | 3inker_all_not_ru.txt | 1.74 Mbps 📺360p
-  - '🇭🇺 Венгрия | 3inker_all_not_ru.txt | 1.74 Mbps 📺360p #1'
+  - 🇹🇷 Турция | pie-with-jam_13.txt | 4.11 Mbps 📺360p
+  - 🇹🇷 Турция | nikita29a_1.txt | 1.40 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -2261,6 +2162,22 @@ proxy-groups:
   interval: 20
   tolerance: 10
   lazy: true
+- name: 🗺 🇨🇭 Швейцария
+  type: url-test
+  proxies:
+  - 🇨🇭 Швейцария | pie-with-jam_23.txt | 12.06 Mbps 📺720p
+  url: https://www.gstatic.com/generate_204
+  interval: 20
+  tolerance: 10
+  lazy: true
+- name: 🗺 🇦🇹 Австрия
+  type: url-test
+  proxies:
+  - 🇦🇹 Австрия | nichecer_nodes.txt | 10.43 Mbps 📺360p
+  url: https://www.gstatic.com/generate_204
+  interval: 20
+  tolerance: 10
+  lazy: true
 - name: 🗺 🇧🇷 Бразилия
   type: url-test
   proxies:
@@ -2269,18 +2186,18 @@ proxy-groups:
   interval: 20
   tolerance: 10
   lazy: true
-- name: 🗺 🇸🇪 Швеция
+- name: 🗺 🇧🇾 Беларусь
   type: url-test
   proxies:
-  - 🇸🇪 Швеция | nikita29a_1.txt | 2.11 Mbps 📺360p
+  - 🇧🇾 Беларусь - Минск | gh_derafsh_sub.txt | 6.00 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
   lazy: true
-- name: 🗺 🇹🇷 Турция
+- name: 🗺 🇮🇷 Иран
   type: url-test
   proxies:
-  - 🇹🇷 Турция | pie-with-jam_13.txt | 4.11 Mbps 📺360p
+  - 🇮🇷 Иран | pie-with-jam_10.txt | 1.06 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -2289,35 +2206,38 @@ proxy-groups:
   type: select
   proxies:
   - 🗺 🇩🇪 Германия
-  - 🗺 🇳🇱 Нидерланды
   - 🗺 🇺🇸 США
+  - 🗺 🇸🇬 Сингапур
+  - 🗺 🇳🇱 Нидерланды
+  - 🗺 🇬🇧 Великобритания
   - 🗺 🇫🇮 Финляндия
   - 🗺 🇵🇱 Польша
-  - 🗺 🇸🇬 Сингапур
-  - 🗺 🇬🇧 Великобритания
   - 🗺 🇨🇦 Канада
-  - 🗺 🇨🇭 Швейцария
-  - 🗺 🇮🇷 Иран
-  - 🗺 🇧🇾 Беларусь
-  - 🗺 🇭🇺 Венгрия
-  - 🗺 🇨🇿 Чехия
-  - 🗺 🇧🇷 Бразилия
   - 🗺 🇸🇪 Швеция
   - 🗺 🇹🇷 Турция
+  - 🗺 🇨🇿 Чехия
+  - 🗺 🇨🇭 Швейцария
+  - 🗺 🇦🇹 Австрия
+  - 🗺 🇧🇷 Бразилия
+  - 🗺 🇧🇾 Беларусь
+  - 🗺 🇮🇷 Иран
 - name: 🎯 Direct
   type: select
   proxies:
   - DIRECT
+  hidden: true
 - name: 🛡 Реклама
   type: select
   proxies:
   - REJECT
   - DIRECT
+  hidden: true
 - name: 🔞 18+
   type: select
   proxies:
   - REJECT
   - DIRECT
+  hidden: true
 rule-providers:
   oisd-big:
     type: http
@@ -2419,8 +2339,6 @@ rules:
 - DOMAIN-SUFFIX,trafficjunky.net,🛡 Реклама
 - DOMAIN-SUFFIX,juicyads.com,🛡 Реклама
 - RULE-SET,oisd-nsfw-small,🔞 18+
-- DOMAIN-SUFFIX,flow.google.com,🎬 Flow
-- DOMAIN-SUFFIX,labs.google,🎬 Flow
 - DOMAIN-SUFFIX,gemini.google.com,🤖 ИИ
 - DOMAIN-SUFFIX,generativelanguage.googleapis.com,🤖 ИИ
 - DOMAIN-SUFFIX,aistudio.google.com,🤖 ИИ
@@ -2430,4 +2348,6 @@ rules:
 - DOMAIN-SUFFIX,anthropic.com,🤖 ИИ
 - DOMAIN-SUFFIX,claude.com,🤖 ИИ
 - DOMAIN-SUFFIX,api.anthropic.com,🤖 ИИ
+- DOMAIN-SUFFIX,flow.google.com,🤖 ИИ
+- DOMAIN-SUFFIX,labs.google,🤖 ИИ
 - MATCH,🚀 Выбор

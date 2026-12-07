@@ -4445,10 +4445,10 @@ proxies:
   skip-cert-verify: true
 - name: 🌐 Неизвестно | MohammadBahemmat_all_servers.txt | 5.28 Mbps 📺360p
   type: ss
-  server: 107.151.141.5
+  server: 107.151.141.238
   port: 443
-  cipher: MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6aG9QOGZ0elB0VGRteGpIc01ybFVVZnR0TmtpMTRCeS80SWpPQmw4bUYwbz0%3D
-  password: ''
+  cipher: 2022-blake3-chacha20-poly1305
+  password: hoP8ftzPtTdmxjHsMrlUUfttNki14By/4IjOBl8mF0o=
   udp: true
 - name: 🇩🇪 Германия | 0xRadikal_clash.yaml_7 | 5.09 Mbps 📺360p
   type: ss
@@ -4758,7 +4758,6 @@ proxy-groups:
   - 🌐 Все серверы
   - 🇷🇺 Только РФ
   - 🌍 Без РФ
-  - 🤖 ИИ
   - ❓ Страна не определена
   - 🌍 Страны
 - name: 🌐 Все серверы
@@ -5542,78 +5541,6 @@ proxy-groups:
   interval: 20
   tolerance: 10
   lazy: true
-- name: 🤖 ИИ
-  type: fallback
-  url: https://flow.google.com/
-  interval: 300
-  timeout: 5000
-  max-failed-times: 2
-  lazy: true
-  expected-status: '200'
-  proxies:
-  - 🇫🇮 Финляндия | 10Dream_10ium-VpnClashFaCollector-mixed.txt | 20.67 Mbps 📺720p
-  - 🇫🇮 Финляндия | 10Dream_flaafix-AetrisVPN-white-list-lite-AetrisVPN.txt | 18.66
-    Mbps 📺720p
-  - 🇫🇮 Финляндия | alireza786786_3inker-v2ray-subscription-all_not_ru.yaml | 23.57
-    Mbps 📺720p
-  - 🇳🇱 Нидерланды | 10Dream_whoahaow-rjsxrd-bypass-all.yaml | 18.67 Mbps 📺720p
-  - 🇫🇮 Финляндия | 0xRadikal_configs.txt_6 | 10.89 Mbps 📺360p
-  - 🇳🇱 Нидерланды | 10Dream_10Dream-VpnClashFaCollector-mixed.txt | 13.05 Mbps 📺720p
-  - 🇿🇦 ЮАР | 10Dream_mix.txt_2 | 12.76 Mbps 📺360p
-  - 🇨🇭 Швейцария | pie-with-jam_23.txt | 15.59 Mbps 📺720p
-  - 🇩🇪 Германия | 10Dream_mix.txt_2 | 11.45 Mbps 📺360p
-  - 🇨🇦 Канада | pie-with-jam_23.txt | 8.99 Mbps 📺360p
-  - 🇨🇭 Швейцария | 10Dream_mix.txt_2 | 10.48 Mbps 📺360p
-  - 🇦🇹 Австрия | 10Dream_flaafix-AetrisVPN-AetrisVPN.txt_2 | 2.60 Mbps 📺360p
-  - 🇨🇭 Швейцария | 10Dream_mix.txt_2 | 8.39 Mbps 📺360p
-  - 🇵🇱 Польша | 10Dream_flaafix-AetrisVPN-black-list-configs.txt | 3.22 Mbps 📺360p
-  - 🇫🇮 Финляндия | 10Dream_10Dream-VpnClashFaCollector-mixed.txt | 21.60 Mbps 📺720p
-  - 🇳🇱 Нидерланды | 10Dream_10ium-VpnClashFaCollector-ping_passed.txt_2 | 9.44 Mbps
-    📺360p
-  - 🇬🇧 Великобритания | 10Dream_mix.txt_2 | 5.72 Mbps 📺360p
-  - 🇳🇱 Нидерланды | 10Dream_mix.txt_2 | 4.11 Mbps 📺360p
-  - 🇬🇧 Великобритания | Mr-Meshky_clash.yaml_12 | 2.39 Mbps 📺360p
-  - 🇸🇪 Швеция | 10Dream_flaafix-AetrisVPN-white-list-lite-AetrisVPN.txt | 1.62 Mbps
-    📺360p
-  - 🇵🇱 Польша | 10Dream_flaafix-AetrisVPN-black-list-configs_unlimited.yaml | 8.09
-    Mbps 📺360p
-  - 🇺🇸 США | 0xRadikal_clash.yaml_3_2 | 4.50 Mbps 📺360p
-  - 🇺🇸 США | 0xRadikal_configs.txt_6 | 4.33 Mbps 📺360p
-  - 🇵🇱 Польша | kilib1k_subscription.txt | 6.64 Mbps 📺360p
-  - 🇹🇷 Турция | pie-with-jam_13.txt | 4.02 Mbps 📺360p
-  - 🇿🇦 ЮАР | 0xRadikal_clash.yaml_15 | 4.10 Mbps 📺360p
-  - 🇵🇱 Польша | 10Dream_gheychiamoozesh_mix_count_500 | 0.80 Mbps 📺360p
-  - 🇨🇦 Канада | alireza786786_CA.txt | 2.53 Mbps 📺360p
-  - 🇨🇦 Канада | alireza786786_CA.yaml | 2.73 Mbps 📺360p
-  - 🇺🇸 США | 0xRadikal_clash.yaml_15 | 4.87 Mbps 📺360p
-  - 🇰🇷 Корея | 0xRadikal_clash.yaml_7 | 3.49 Mbps 📺360p
-  - 🇵🇱 Польша | 10Dream_zieng2-wl-vless_universal_unlimited.yaml | 0.58 Mbps 📺360p
-  - 🇱🇹 Литва | 10Dream_0xRadikal-Free-v2ray-secure.yaml | 0.47 Mbps 📺360p
-  - 🇺🇸 США | 10Dream_10ium-telegram-configs-collector-tls_unlimited.yaml | 4.07 Mbps
-    📺360p
-  - 🇲🇽 Мексика | 10Dream_Delta_Kronecker_vless_unlimited.yaml | 2.67 Mbps 📺360p
-  - 🇲🇽 Мексика | 10Dream_Delta_Kronecker_vless_unlimited.yaml | 2.73 Mbps 📺360p
-  - 🇲🇽 Мексика | alireza786786_alireza786786-ai-driven-v2ray-all_servers.txt_2 | 3.52
-    Mbps 📺360p
-  - 🇨🇦 Канада | alireza786786_alireza786786-ai-driven-v2ray-all_servers.txt_2 | 3.74
-    Mbps 📺360p
-  - 🇫🇮 Финляндия | alireza786786_3inker-v2ray-subscription-all_not_ru.yaml | 20.20
-    Mbps 📺720p
-  - 🇺🇸 США | 10Dream_ipv4_unlimited.yaml | 2.97 Mbps 📺360p
-  - 🇺🇸 США | 10Dream_mix.txt_2 | 3.18 Mbps 📺360p
-  - 🇺🇸 США | alireza786786_0xRadikal-Free-v2ray-secure_unlimited.yaml | 3.20 Mbps
-    📺360p
-  - 🇵🇱 Польша | 10Dream_flaafix-AetrisVPN-white-list-lite-AetrisVPN.txt | 1.04 Mbps
-    📺360p
-  - 🇧🇷 Бразилия | nikita29a_1.txt | 1.03 Mbps 📺360p
-  - 🇺🇸 США | 0xRadikal_configs.txt_38 | 4.45 Mbps 📺360p
-  - 🇸🇰 Словакия | 0xRadikal_configs.txt_19 | 2.79 Mbps 📺360p
-  - 🇲🇽 Мексика | alireza786786_alireza786786-ai-driven-v2ray-all_servers.txt_2 | 3.03
-    Mbps 📺360p
-  - 🇬🇧 Великобритания | 10Dream_flaafix-AetrisVPN-AetrisVPN.txt_2 | 2.19 Mbps 📺360p
-  - 🇬🇧 Великобритания | 10Dream_flaafix-AetrisVPN-AetrisVPN.txt_2 | 1.22 Mbps 📺360p
-  - 🇺🇸 США | 0xRadikal_clash.yaml_20 | 2.76 Mbps 📺360p
-  - 🇸🇪 Швеция | 0xRadikal_configs.txt_64 | 0.99 Mbps 📺360p
 - name: ❓ Страна не определена
   type: url-test
   proxies:
@@ -6416,15 +6343,4 @@ rules:
 - DOMAIN-SUFFIX,trafficjunky.net,🛡 Реклама
 - DOMAIN-SUFFIX,juicyads.com,🛡 Реклама
 - RULE-SET,oisd-nsfw-small,🔞 18+
-- DOMAIN-SUFFIX,gemini.google.com,🤖 ИИ
-- DOMAIN-SUFFIX,generativelanguage.googleapis.com,🤖 ИИ
-- DOMAIN-SUFFIX,aistudio.google.com,🤖 ИИ
-- DOMAIN-SUFFIX,makersuite.google.com,🤖 ИИ
-- DOMAIN-SUFFIX,bard.google.com,🤖 ИИ
-- DOMAIN-SUFFIX,claude.ai,🤖 ИИ
-- DOMAIN-SUFFIX,anthropic.com,🤖 ИИ
-- DOMAIN-SUFFIX,claude.com,🤖 ИИ
-- DOMAIN-SUFFIX,api.anthropic.com,🤖 ИИ
-- DOMAIN-SUFFIX,flow.google.com,🤖 ИИ
-- DOMAIN-SUFFIX,labs.google,🤖 ИИ
 - MATCH,🚀 Выбор

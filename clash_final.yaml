@@ -69,6 +69,23 @@ dns:
     ipcidr:
     - 240.0.0.0/4
 proxies:
+- name: 🇳🇱 Нидерланды | 10Dream_10ium-VpnClashFaCollector-mixed.txt | 4.37 Mbps 📺360p
+  type: vless
+  server: 94.156.117.24
+  port: 443
+  uuid: 9e5c3057-1ee5-420b-9bdf-4d85d4b81790
+  udp: true
+  tls: true
+  network: xhttp
+  client-fingerprint: chrome
+  servername: www.google.com
+  reality-opts:
+    public-key: H_r0aNSJpwtE5qVyYymI0bQt2p3FA6OWfwEss7Qo734
+    short-id: 'e4099734fd'
+  xhttp-opts:
+    path: /
+    host: www.apple.com
+    mode: auto
 - name: 🇲🇩 Молдова | api_alive_vless.txt | 2.90 Mbps 📺360p
   type: vless
   server: 83.141.79.213
@@ -86,24 +103,7 @@ proxies:
     path: /xmpp-websocket/
     host: jitsi.cfdatasync.ru
     mode: packet-up
-- name: 🇳🇱 Нидерланды | 10Dream_10ium-VpnClashFaCollector-mixed.txt | 1.91 Mbps 📺360p
-  type: vless
-  server: 94.156.117.24
-  port: 443
-  uuid: 9e5c3057-1ee5-420b-9bdf-4d85d4b81790
-  udp: true
-  tls: true
-  network: xhttp
-  client-fingerprint: chrome
-  servername: www.google.com
-  reality-opts:
-    public-key: H_r0aNSJpwtE5qVyYymI0bQt2p3FA6OWfwEss7Qo734
-    short-id: 'e4099734fd'
-  xhttp-opts:
-    path: /
-    host: www.apple.com
-    mode: auto
-- name: 🇪🇪 Эстония | 10Dream_10ium-V2rayCollectorLite-mixed_iran.txt | 1.21 Mbps 📺360p
+- name: 🇪🇪 Эстония | 10Dream_10ium-V2rayCollectorLite-mixed_iran.txt | 2.55 Mbps 📺360p
   type: vless
   server: ee-tcp.h1.vpnprime.ru
   port: 443
@@ -116,6 +116,40 @@ proxies:
   reality-opts:
     public-key: ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI
     short-id: 'e8295d03424ff37a'
+- name: 🇵🇱 Польша | alireza786786_mix.txt_2 | 4.51 Mbps 📺360p
+  type: vless
+  server: 185.178.208.140
+  port: 443
+  uuid: c63fbb55-fe82-482c-9b87-7d250ac58a39
+  udp: true
+  tls: true
+  network: ws
+  client-fingerprint: firefox
+  servername: cubeland.top
+  alpn:
+  - http/1.1
+  skip-cert-verify: true
+  ws-opts:
+    path: /api/v2/client/session/connect
+    headers:
+      Host: cubeland.top
+- name: 🇵🇱 Польша | alireza786786_mix.txt_2 | 2.05 Mbps 📺360p
+  type: vless
+  server: 185.178.208.140
+  port: 443
+  uuid: 90dff88b-715c-46e9-b3e1-3752582a4163
+  udp: true
+  tls: true
+  network: ws
+  client-fingerprint: firefox
+  servername: cubeland.top
+  alpn:
+  - http/1.1
+  skip-cert-verify: true
+  ws-opts:
+    path: /api/v2/client/session/connect
+    headers:
+      Host: cubeland.top
 - name: ❓ Страна не определена | alireza786786_3inker-v2ray-subscription-all_not_ru.yaml
     | 4.70 Mbps 📺360p
   type: vless
@@ -219,7 +253,7 @@ proxies:
 proxy-providers:
   top_source:
     type: http
-    url: https://raw.githubusercontent.com/alireza786786/V2RAY-BREACHING-THE-BARRIERS/main/sub/clash/3inker-v2ray-subscription-all_not_ru.yaml
+    url: https://raw.githubusercontent.com/alireza786786/V2RAY-BREACHING-THE-BARRIERS/main/sub/normal/mix.txt
     interval: 3600
     path: ./providers/top_source.yaml
     health-check:
@@ -237,13 +271,15 @@ proxy-groups:
 - name: 🌍 Без РФ
   type: url-test
   proxies:
+  - 🇵🇱 Польша | alireza786786_mix.txt_2 | 4.51 Mbps 📺360p
   - 🇫🇮 Финляндия | Diversan313_alive_AI.yaml | 4.42 Mbps 📺360p
+  - 🇳🇱 Нидерланды | 10Dream_10ium-VpnClashFaCollector-mixed.txt | 4.37 Mbps 📺360p
   - 🇲🇩 Молдова | api_alive_vless.txt | 2.90 Mbps 📺360p
   - 🇲🇩 Молдова | api_alive_vless.txt | 2.90 Mbps 📺360p
-  - 🇳🇱 Нидерланды | 10Dream_10ium-VpnClashFaCollector-mixed.txt | 1.91 Mbps 📺360p
+  - 🇪🇪 Эстония | 10Dream_10ium-V2rayCollectorLite-mixed_iran.txt | 2.55 Mbps 📺360p
+  - 🇵🇱 Польша | alireza786786_mix.txt_2 | 2.05 Mbps 📺360p
   - 🇫🇮 Финляндия | gh_all.yaml_2 | 1.77 Mbps 📺360p
   - 🇸🇬 Сингапур | aviamastersgh_all_configs.txt_2 | 1.31 Mbps 📺360p
-  - 🇪🇪 Эстония | 10Dream_10ium-V2rayCollectorLite-mixed_iran.txt | 1.21 Mbps 📺360p
   - 🇩🇪 Германия | 10Dream_flaafix-AetrisVPN-AetrisVPN.yaml | 0.86 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
@@ -255,15 +291,18 @@ proxy-groups:
   - 🗺 🇩🇪 Германия
   - 🗺 🇲🇩 Молдова
   - 🗺 🇳🇱 Нидерланды
+  - 🗺 🇵🇱 Польша
   - 🗺 🇸🇬 Сингапур
   - 🗺 🇫🇮 Финляндия
   - 🗺 🇪🇪 Эстония
 - name: 🌐 Все серверы
   type: url-test
   proxies:
+  - 🇳🇱 Нидерланды | 10Dream_10ium-VpnClashFaCollector-mixed.txt | 4.37 Mbps 📺360p
   - 🇲🇩 Молдова | api_alive_vless.txt | 2.90 Mbps 📺360p
-  - 🇳🇱 Нидерланды | 10Dream_10ium-VpnClashFaCollector-mixed.txt | 1.91 Mbps 📺360p
-  - 🇪🇪 Эстония | 10Dream_10ium-V2rayCollectorLite-mixed_iran.txt | 1.21 Mbps 📺360p
+  - 🇪🇪 Эстония | 10Dream_10ium-V2rayCollectorLite-mixed_iran.txt | 2.55 Mbps 📺360p
+  - 🇵🇱 Польша | alireza786786_mix.txt_2 | 4.51 Mbps 📺360p
+  - 🇵🇱 Польша | alireza786786_mix.txt_2 | 2.05 Mbps 📺360p
   - ❓ Страна не определена | alireza786786_3inker-v2ray-subscription-all_not_ru.yaml
     | 4.70 Mbps 📺360p
   - '❓ Страна не определена | alireza786786_3inker-v2ray-subscription-all_not_ru.yaml
@@ -297,7 +336,16 @@ proxy-groups:
 - name: 🗺 🇳🇱 Нидерланды
   type: url-test
   proxies:
-  - 🇳🇱 Нидерланды | 10Dream_10ium-VpnClashFaCollector-mixed.txt | 1.91 Mbps 📺360p
+  - 🇳🇱 Нидерланды | 10Dream_10ium-VpnClashFaCollector-mixed.txt | 4.37 Mbps 📺360p
+  url: https://www.gstatic.com/generate_204
+  interval: 20
+  tolerance: 10
+  lazy: true
+- name: 🗺 🇵🇱 Польша
+  type: url-test
+  proxies:
+  - 🇵🇱 Польша | alireza786786_mix.txt_2 | 4.51 Mbps 📺360p
+  - 🇵🇱 Польша | alireza786786_mix.txt_2 | 2.05 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -322,7 +370,7 @@ proxy-groups:
 - name: 🗺 🇪🇪 Эстония
   type: url-test
   proxies:
-  - 🇪🇪 Эстония | 10Dream_10ium-V2rayCollectorLite-mixed_iran.txt | 1.21 Mbps 📺360p
+  - 🇪🇪 Эстония | 10Dream_10ium-V2rayCollectorLite-mixed_iran.txt | 2.55 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10

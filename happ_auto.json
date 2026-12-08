@@ -129,7 +129,36 @@
             "serverName": "jitsi.cfdatasync.ru",
             "publicKey": "mTQ8wOdfbwu2HaCzdKs2gKjFo1OE8o8vaturCrOpI1c",
             "shortId": "84049cca0dcba66b",
-            "fingerprint": "safari"
+            "fingerprint": "firefox"
+          }
+        }
+      },
+      {
+        "tag": "proxy-3",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "153.80.241.241",
+              "port": 443,
+              "users": [
+                {
+                  "id": "f7b5d933-d966-46f2-bf16-7824eeb41dfc",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "fl01.oasisv.su",
+            "publicKey": "mv_C6anmb0xLo3au9iO2ScAXg6VUM2e-44mRk76yhhs",
+            "shortId": "e632bdae512b4ccc",
+            "fingerprint": "firefox"
           }
         }
       },
@@ -175,26 +204,28 @@
         "settings": {
           "vnext": [
             {
-              "address": "153.80.241.241",
-              "port": 443,
+              "address": "176.108.243.97",
+              "port": 9881,
               "users": [
                 {
-                  "id": "f7b5d933-d966-46f2-bf16-7824eeb41dfc",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
+                  "id": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
+                  "encryption": "none"
                 }
               ]
             }
           ]
         },
         "streamSettings": {
-          "network": "tcp",
+          "network": "grpc",
+          "grpcSettings": {
+            "serviceName": "grpc-tunnel"
+          },
           "security": "reality",
           "realitySettings": {
-            "serverName": "fl01.oasisv.su",
-            "publicKey": "mv_C6anmb0xLo3au9iO2ScAXg6VUM2e-44mRk76yhhs",
-            "shortId": "e632bdae512b4ccc",
-            "fingerprint": "firefox"
+            "serverName": "dl.google.com",
+            "publicKey": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
+            "shortId": "aabb",
+            "fingerprint": "edge"
           }
         }
       },

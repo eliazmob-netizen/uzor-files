@@ -69,7 +69,7 @@ dns:
     ipcidr:
     - 240.0.0.0/4
 proxies:
-- name: 🇷🇺 Россия | 0xRadikal_configs.txt_6 | 1.87 Mbps 📺360p
+- name: 🇲🇩 Молдова | api_alive_vless.txt | 2.90 Mbps 📺360p
   type: vless
   server: 83.141.79.213
   port: 443
@@ -86,67 +86,38 @@ proxies:
     path: /xmpp-websocket/
     host: jitsi.cfdatasync.ru
     mode: packet-up
-- name: 🇸🇬 Сингапур | 0xRadikal_configs.txt_58 | 3.03 Mbps 📺360p
+- name: 🇳🇱 Нидерланды | 10Dream_10ium-VpnClashFaCollector-mixed.txt | 1.91 Mbps 📺360p
   type: vless
-  server: support.zoom.us
-  port: 80
-  uuid: 018a0a24-2004-4a65-9a84-45b90773ba2a
-  udp: true
-  tls: false
-  network: ws
-  servername: support.zoom.us
-  ws-opts:
-    path: /
-    headers:
-      Host: sg2.encryzon.com
-  skip-cert-verify: true
-- name: 🇸🇬 Сингапур | 0xRadikal_configs.txt_58 | 3.03 Mbps 📺360p
-  type: vless
-  server: support.zoom.us
-  port: 80
-  uuid: 018a0a24-2004-4a65-9a84-45b90773ba2a
-  udp: true
-  tls: false
-  network: ws
-  servername: support.zoom.us
-  ws-opts:
-    path: /
-    headers:
-      Host: sg2.encryzon.com
-  skip-cert-verify: true
-- name: 🇫🇮 Финляндия | Diversan313_alive_AI.yaml | 4.08 Mbps 📺360p
-  type: vless
-  server: 153.80.241.241
+  server: 94.156.117.24
   port: 443
-  uuid: f7b5d933-d966-46f2-bf16-7824eeb41dfc
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  servername: fl01.oasisv.su
-  reality-opts:
-    public-key: mv_C6anmb0xLo3au9iO2ScAXg6VUM2e-44mRk76yhhs
-    short-id: 'e632bdae512b4ccc'
-- name: 🇲🇩 Молдова | Diversan313_alive_bl.txt | 3.00 Mbps 📺360p
-  type: vless
-  server: 83.141.79.213
-  port: 443
-  uuid: 02760a90-7bd9-428f-8232-e2f470a776e5
+  uuid: 9e5c3057-1ee5-420b-9bdf-4d85d4b81790
   udp: true
   tls: true
   network: xhttp
-  client-fingerprint: safari
-  servername: jitsi.cfdatasync.ru
+  client-fingerprint: chrome
+  servername: www.google.com
   reality-opts:
-    public-key: mTQ8wOdfbwu2HaCzdKs2gKjFo1OE8o8vaturCrOpI1c
-    short-id: '84049cca0dcba66b'
+    public-key: H_r0aNSJpwtE5qVyYymI0bQt2p3FA6OWfwEss7Qo734
+    short-id: 'e4099734fd'
   xhttp-opts:
-    path: /xmpp-websocket/
-    host: jitsi.cfdatasync.ru
-    mode: packet-up
+    path: /
+    host: www.apple.com
+    mode: auto
+- name: 🇪🇪 Эстония | 10Dream_10ium-V2rayCollectorLite-mixed_iran.txt | 1.21 Mbps 📺360p
+  type: vless
+  server: ee-tcp.h1.vpnprime.ru
+  port: 443
+  uuid: 63752397-93b6-4508-960e-d02af372e220
+  udp: true
+  tls: true
+  network: tcp
+  client-fingerprint: chrome
+  servername: 4d4f0et.ee5.safetunn.shop
+  reality-opts:
+    public-key: ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI
+    short-id: 'e8295d03424ff37a'
 - name: ❓ Страна не определена | alireza786786_3inker-v2ray-subscription-all_not_ru.yaml
-    | 1.55 Mbps 📺360p
+    | 4.70 Mbps 📺360p
   type: vless
   server: 95.163.232.8
   port: 555
@@ -160,7 +131,7 @@ proxies:
     public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
     short-id: 'db04ce8bdb8900f1'
 - name: '❓ Страна не определена | alireza786786_3inker-v2ray-subscription-all_not_ru.yaml
-    | 1.55 Mbps 📺360p #2'
+    | 4.70 Mbps 📺360p #2'
   type: vless
   server: 79.174.92.188
   port: 555
@@ -173,21 +144,38 @@ proxies:
   reality-opts:
     public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
     short-id: 'db04ce8bdb8900f1'
-- name: 🇸🇬 Сингапур | 0xRadikal_configs_base64.txt_5 | 1.06 Mbps 📺360p
+- name: 🇫🇮 Финляндия | Diversan313_alive_AI.yaml | 4.42 Mbps 📺360p
   type: vless
-  server: 163.128.98.245
+  server: 153.80.241.241
   port: 443
-  uuid: 999ccd5a-7f5d-4cd2-8686-176bb0dc507b
+  uuid: f7b5d933-d966-46f2-bf16-7824eeb41dfc
   udp: true
   tls: true
   network: tcp
-  client-fingerprint: safari
+  client-fingerprint: firefox
   flow: xtls-rprx-vision
-  servername: www.apple.com
+  servername: fl01.oasisv.su
   reality-opts:
-    public-key: ttU-Vneu-8G5Msy0QXGSfzwRILjC-bdAKAzkqZQjZVM
-    short-id: 'f85930b7b7fd1b57'
-- name: 🇫🇮 Финляндия | gh_all.yaml_2 | 0.91 Mbps 📺360p
+    public-key: mv_C6anmb0xLo3au9iO2ScAXg6VUM2e-44mRk76yhhs
+    short-id: 'e632bdae512b4ccc'
+- name: 🇲🇩 Молдова | api_alive_vless.txt | 2.90 Mbps 📺360p
+  type: vless
+  server: 83.141.79.213
+  port: 443
+  uuid: 02760a90-7bd9-428f-8232-e2f470a776e5
+  udp: true
+  tls: true
+  network: xhttp
+  client-fingerprint: firefox
+  servername: jitsi.cfdatasync.ru
+  reality-opts:
+    public-key: mTQ8wOdfbwu2HaCzdKs2gKjFo1OE8o8vaturCrOpI1c
+    short-id: '84049cca0dcba66b'
+  xhttp-opts:
+    path: /xmpp-websocket/
+    host: jitsi.cfdatasync.ru
+    mode: packet-up
+- name: 🇫🇮 Финляндия | gh_all.yaml_2 | 1.77 Mbps 📺360p
   type: vless
   server: 87.121.89.165
   port: 443
@@ -201,10 +189,37 @@ proxies:
   reality-opts:
     public-key: eHdHpA-hKq3aXoVTW_ysflcYKmNbuCSExN167jKtnAY
     short-id: 'fa6ca0ce38e58033'
+- name: 🇩🇪 Германия | 10Dream_flaafix-AetrisVPN-AetrisVPN.yaml | 0.86 Mbps 📺360p
+  type: vless
+  server: 176.108.243.97
+  port: 9881
+  uuid: 277dd0f2-2a43-43bd-b5f1-a5c5d44c3124
+  udp: true
+  tls: true
+  network: grpc
+  client-fingerprint: edge
+  servername: dl.google.com
+  reality-opts:
+    public-key: Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0
+    short-id: 'aabb'
+  grpc-opts:
+    grpc-service-name: grpc-tunnel
+- name: 🇸🇬 Сингапур | aviamastersgh_all_configs.txt_2 | 1.31 Mbps 📺360p
+  type: vless
+  server: support.zoom.us
+  port: 80
+  uuid: 018a0a24-2004-4a65-9a84-45b90773ba2a
+  udp: true
+  tls: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: sg2.encryzon.com
 proxy-providers:
   top_source:
     type: http
-    url: https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/2703f9ad1af771297eb73616fec5eaeef71638f6/verified/configs.txt
+    url: https://raw.githubusercontent.com/alireza786786/V2RAY-BREACHING-THE-BARRIERS/main/sub/clash/3inker-v2ray-subscription-all_not_ru.yaml
     interval: 3600
     path: ./providers/top_source.yaml
     health-check:
@@ -217,18 +232,19 @@ proxy-groups:
   proxies:
   - 🌍 Без РФ
   - 🌍 Страны
-  - 🇷🇺 Только РФ
   - 🌐 Все серверы
   - ❓ Страна не определена
 - name: 🌍 Без РФ
   type: url-test
   proxies:
-  - 🇫🇮 Финляндия | Diversan313_alive_AI.yaml | 4.08 Mbps 📺360p
-  - 🇸🇬 Сингапур | 0xRadikal_configs.txt_58 | 3.03 Mbps 📺360p
-  - 🇸🇬 Сингапур | 0xRadikal_configs.txt_58 | 3.03 Mbps 📺360p
-  - 🇲🇩 Молдова | Diversan313_alive_bl.txt | 3.00 Mbps 📺360p
-  - 🇸🇬 Сингапур | 0xRadikal_configs_base64.txt_5 | 1.06 Mbps 📺360p
-  - 🇫🇮 Финляндия | gh_all.yaml_2 | 0.91 Mbps 📺360p
+  - 🇫🇮 Финляндия | Diversan313_alive_AI.yaml | 4.42 Mbps 📺360p
+  - 🇲🇩 Молдова | api_alive_vless.txt | 2.90 Mbps 📺360p
+  - 🇲🇩 Молдова | api_alive_vless.txt | 2.90 Mbps 📺360p
+  - 🇳🇱 Нидерланды | 10Dream_10ium-VpnClashFaCollector-mixed.txt | 1.91 Mbps 📺360p
+  - 🇫🇮 Финляндия | gh_all.yaml_2 | 1.77 Mbps 📺360p
+  - 🇸🇬 Сингапур | aviamastersgh_all_configs.txt_2 | 1.31 Mbps 📺360p
+  - 🇪🇪 Эстония | 10Dream_10ium-V2rayCollectorLite-mixed_iran.txt | 1.21 Mbps 📺360p
+  - 🇩🇪 Германия | 10Dream_flaafix-AetrisVPN-AetrisVPN.yaml | 0.86 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -236,31 +252,35 @@ proxy-groups:
 - name: 🌍 Страны
   type: select
   proxies:
+  - 🗺 🇩🇪 Германия
   - 🗺 🇲🇩 Молдова
+  - 🗺 🇳🇱 Нидерланды
   - 🗺 🇸🇬 Сингапур
   - 🗺 🇫🇮 Финляндия
-- name: 🇷🇺 Только РФ
+  - 🗺 🇪🇪 Эстония
+- name: 🌐 Все серверы
   type: url-test
   proxies:
-  - 🇷🇺 Россия | 0xRadikal_configs.txt_6 | 1.87 Mbps 📺360p
+  - 🇲🇩 Молдова | api_alive_vless.txt | 2.90 Mbps 📺360p
+  - 🇳🇱 Нидерланды | 10Dream_10ium-VpnClashFaCollector-mixed.txt | 1.91 Mbps 📺360p
+  - 🇪🇪 Эстония | 10Dream_10ium-V2rayCollectorLite-mixed_iran.txt | 1.21 Mbps 📺360p
+  - ❓ Страна не определена | alireza786786_3inker-v2ray-subscription-all_not_ru.yaml
+    | 4.70 Mbps 📺360p
+  - '❓ Страна не определена | alireza786786_3inker-v2ray-subscription-all_not_ru.yaml
+    | 4.70 Mbps 📺360p #2'
+  - 🇫🇮 Финляндия | Diversan313_alive_AI.yaml | 4.42 Mbps 📺360p
+  - 🇲🇩 Молдова | api_alive_vless.txt | 2.90 Mbps 📺360p
+  - 🇫🇮 Финляндия | gh_all.yaml_2 | 1.77 Mbps 📺360p
+  - 🇩🇪 Германия | 10Dream_flaafix-AetrisVPN-AetrisVPN.yaml | 0.86 Mbps 📺360p
+  - 🇸🇬 Сингапур | aviamastersgh_all_configs.txt_2 | 1.31 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
   lazy: true
-- name: 🌐 Все серверы
+- name: 🗺 🇩🇪 Германия
   type: url-test
   proxies:
-  - 🇷🇺 Россия | 0xRadikal_configs.txt_6 | 1.87 Mbps 📺360p
-  - 🇸🇬 Сингапур | 0xRadikal_configs.txt_58 | 3.03 Mbps 📺360p
-  - 🇸🇬 Сингапур | 0xRadikal_configs.txt_58 | 3.03 Mbps 📺360p
-  - 🇫🇮 Финляндия | Diversan313_alive_AI.yaml | 4.08 Mbps 📺360p
-  - 🇲🇩 Молдова | Diversan313_alive_bl.txt | 3.00 Mbps 📺360p
-  - ❓ Страна не определена | alireza786786_3inker-v2ray-subscription-all_not_ru.yaml
-    | 1.55 Mbps 📺360p
-  - '❓ Страна не определена | alireza786786_3inker-v2ray-subscription-all_not_ru.yaml
-    | 1.55 Mbps 📺360p #2'
-  - 🇸🇬 Сингапур | 0xRadikal_configs_base64.txt_5 | 1.06 Mbps 📺360p
-  - 🇫🇮 Финляндия | gh_all.yaml_2 | 0.91 Mbps 📺360p
+  - 🇩🇪 Германия | 10Dream_flaafix-AetrisVPN-AetrisVPN.yaml | 0.86 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -268,7 +288,16 @@ proxy-groups:
 - name: 🗺 🇲🇩 Молдова
   type: url-test
   proxies:
-  - 🇲🇩 Молдова | Diversan313_alive_bl.txt | 3.00 Mbps 📺360p
+  - 🇲🇩 Молдова | api_alive_vless.txt | 2.90 Mbps 📺360p
+  - 🇲🇩 Молдова | api_alive_vless.txt | 2.90 Mbps 📺360p
+  url: https://www.gstatic.com/generate_204
+  interval: 20
+  tolerance: 10
+  lazy: true
+- name: 🗺 🇳🇱 Нидерланды
+  type: url-test
+  proxies:
+  - 🇳🇱 Нидерланды | 10Dream_10ium-VpnClashFaCollector-mixed.txt | 1.91 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -276,9 +305,7 @@ proxy-groups:
 - name: 🗺 🇸🇬 Сингапур
   type: url-test
   proxies:
-  - 🇸🇬 Сингапур | 0xRadikal_configs.txt_58 | 3.03 Mbps 📺360p
-  - 🇸🇬 Сингапур | 0xRadikal_configs.txt_58 | 3.03 Mbps 📺360p
-  - 🇸🇬 Сингапур | 0xRadikal_configs_base64.txt_5 | 1.06 Mbps 📺360p
+  - 🇸🇬 Сингапур | aviamastersgh_all_configs.txt_2 | 1.31 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -286,8 +313,16 @@ proxy-groups:
 - name: 🗺 🇫🇮 Финляндия
   type: url-test
   proxies:
-  - 🇫🇮 Финляндия | Diversan313_alive_AI.yaml | 4.08 Mbps 📺360p
-  - 🇫🇮 Финляндия | gh_all.yaml_2 | 0.91 Mbps 📺360p
+  - 🇫🇮 Финляндия | Diversan313_alive_AI.yaml | 4.42 Mbps 📺360p
+  - 🇫🇮 Финляндия | gh_all.yaml_2 | 1.77 Mbps 📺360p
+  url: https://www.gstatic.com/generate_204
+  interval: 20
+  tolerance: 10
+  lazy: true
+- name: 🗺 🇪🇪 Эстония
+  type: url-test
+  proxies:
+  - 🇪🇪 Эстония | 10Dream_10ium-V2rayCollectorLite-mixed_iran.txt | 1.21 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -296,9 +331,9 @@ proxy-groups:
   type: url-test
   proxies:
   - ❓ Страна не определена | alireza786786_3inker-v2ray-subscription-all_not_ru.yaml
-    | 1.55 Mbps 📺360p
+    | 4.70 Mbps 📺360p
   - '❓ Страна не определена | alireza786786_3inker-v2ray-subscription-all_not_ru.yaml
-    | 1.55 Mbps 📺360p #2'
+    | 4.70 Mbps 📺360p #2'
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10

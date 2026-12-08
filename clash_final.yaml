@@ -69,22 +69,7 @@ dns:
     ipcidr:
     - 240.0.0.0/4
 proxies:
-- name: 🇵🇱 Польша | gh_all.txt_3 | 22.00 Mbps 📺360p
-  type: vless
-  server: 82.40.62.137
-  port: 8443
-  uuid: d7111544-b755-5ee9-9e1e-97faf99bc6a0
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  servername: pl.illusion-vpn.ru
-  reality-opts:
-    public-key: CrczD7yTgleZrusuQSxwWtW9UB6xdwLbz-36XUsIf3A
-    short-id: '52c92aac1925af3b'
-- name: 🇲🇩 Молдова | alireza786786_luxxuria-harvester-ping_tested.txt_2 | 2.37 Mbps
-    📺360p
+- name: 🇷🇺 Россия | 0xRadikal_configs.txt_6 | 1.87 Mbps 📺360p
   type: vless
   server: 83.141.79.213
   port: 443
@@ -101,45 +86,7 @@ proxies:
     path: /xmpp-websocket/
     host: jitsi.cfdatasync.ru
     mode: packet-up
-- name: 🇺🇸 США | 0xRadikal_clash.yaml_3_2 | 4.04 Mbps 📺360p
-  type: vless
-  server: 47.77.239.41
-  port: 443
-  uuid: cb42c4e1-bf58-4236-b2ca-80683b1f2562
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  servername: 47.77.239.41
-  skip-cert-verify: true
-- name: 🇩🇪 Германия | asgharkapk_NiREvil_SSTime.yaml_4 | 3.01 Mbps 📺360p
-  type: ss
-  server: 47.254.148.169
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
-- name: 🇩🇪 Германия | ChatGPT-002 | 3.75 Mbps 📺360p
-  type: ss
-  server: 34.251.50.14
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
-  udp: true
-- name: 🇸🇬 Сингапур | aviamastersgh_all_configs.txt_2 | 1.88 Mbps 📺360p
-  type: vless
-  server: support.zoom.us
-  port: 80
-  uuid: 018a0a24-2004-4a65-9a84-45b90773ba2a
-  udp: true
-  tls: false
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: sg2.encryzon.com
-- name: 🇸🇬 Сингапур | aviamastersgh_all_configs.txt_2 | 1.74 Mbps 📺360p
+- name: 🇸🇬 Сингапур | 0xRadikal_configs.txt_58 | 3.03 Mbps 📺360p
   type: vless
   server: support.zoom.us
   port: 80
@@ -153,94 +100,53 @@ proxies:
     headers:
       Host: sg2.encryzon.com
   skip-cert-verify: true
-- name: ❓ Страна не определена | gh_all.yaml_2 | 15.18 Mbps 📺360p
+- name: 🇸🇬 Сингапур | 0xRadikal_configs.txt_58 | 3.03 Mbps 📺360p
   type: vless
-  server: 81.177.220.97
-  port: 8443
-  uuid: 9acefc01-f649-42f8-a09e-9d62414f140b
+  server: support.zoom.us
+  port: 80
+  uuid: 018a0a24-2004-4a65-9a84-45b90773ba2a
   udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  servername: s3.storage.selcloud.ru
-  reality-opts:
-    public-key: XRhDQ9GSGfSQ_A_c8eIwgVmCu78XUHq49f3xbpvB2Xc
-    short-id: '5ae2728a338a03ce'
-- name: 🇷🇺 Россия | gh_all.yaml_2 | 10.74 Mbps 📺360p
+  tls: false
+  network: ws
+  servername: support.zoom.us
+  ws-opts:
+    path: /
+    headers:
+      Host: sg2.encryzon.com
+  skip-cert-verify: true
+- name: 🇫🇮 Финляндия | Diversan313_alive_AI.yaml | 4.08 Mbps 📺360p
   type: vless
-  server: 9a7c6ct.msk5.hopnode.icu
+  server: 153.80.241.241
   port: 443
-  uuid: 45e66283-51ea-4184-8104-bef27b73b989
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  servername: 9a7c6ct.msk5.hopnode.icu
-  reality-opts:
-    public-key: lVM40OLZvRWajtVCTFyPY7fZpy0xtAO_w39kNS52Wj4
-    short-id: '2c88f347d4db6b6c'
-- name: 🇪🇪 Эстония | Diversan313_alive_plain_full.txt_2 | 6.06 Mbps 📺360p
-  type: vless
-  server: base.shelter-vpn.site
-  port: 5443
-  uuid: d5b9b669-40f8-4cbb-9920-073e63301391
+  uuid: f7b5d933-d966-46f2-bf16-7824eeb41dfc
   udp: true
   tls: true
   network: tcp
   client-fingerprint: firefox
   flow: xtls-rprx-vision
-  servername: base.shelter-vpn.site
+  servername: fl01.oasisv.su
   reality-opts:
-    public-key: no1buWo2tdiPBskMfYNJHHHTMtuSUC1jn2tpTGaZ7RE
-    short-id: '6fd3615f858c3e4c'
-- name: 🇪🇪 Эстония - Таллин | Diversan313_alive_plain_full.txt_2 | 6.06 Mbps 📺360p
+    public-key: mv_C6anmb0xLo3au9iO2ScAXg6VUM2e-44mRk76yhhs
+    short-id: 'e632bdae512b4ccc'
+- name: 🇲🇩 Молдова | Diversan313_alive_bl.txt | 3.00 Mbps 📺360p
   type: vless
-  server: 84.38.177.178
-  port: 5443
-  uuid: d5b9b669-40f8-4cbb-9920-073e63301391
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  servername: base.shelter-vpn.site
-  reality-opts:
-    public-key: no1buWo2tdiPBskMfYNJHHHTMtuSUC1jn2tpTGaZ7RE
-    short-id: '6fd3615f858c3e4c'
-- name: 🇩🇪 Германия | gh_all.yaml_2 | 4.44 Mbps 📺360p
-  type: vless
-  server: 195.133.93.227
-  port: 9543
-  uuid: 54b7761a-113d-4f4c-8552-95cf3e314f15
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  servername: storage.yandexcloud.net
-  reality-opts:
-    public-key: M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc
-    short-id: '123abcdf'
-- name: 🇫🇮 Финляндия | 0xRadikal_configs.txt_60 | 4.40 Mbps 📺360p
-  type: vless
-  server: 109.122.195.183
-  port: 25565
-  uuid: 06fcc3c9-1853-4eaa-8ba4-de6b9a798939
+  server: 83.141.79.213
+  port: 443
+  uuid: 02760a90-7bd9-428f-8232-e2f470a776e5
   udp: true
   tls: true
   network: xhttp
-  client-fingerprint: chrome
-  servername: www.pinterest.com
+  client-fingerprint: safari
+  servername: jitsi.cfdatasync.ru
   reality-opts:
-    public-key: SH1_0D6JE-K7bwRHK8vQGfFWv19R9vTH9IBrFm-VfWo
-    short-id: 'fdf99d671c6af0'
+    public-key: mTQ8wOdfbwu2HaCzdKs2gKjFo1OE8o8vaturCrOpI1c
+    short-id: '84049cca0dcba66b'
   xhttp-opts:
-    path: /
-    mode: auto
-- name: 🇵🇱 Польша | alireza786786_3inker-v2ray-subscription-all_not_ru.yaml | 4.36
-    Mbps 📺360p
+    path: /xmpp-websocket/
+    host: jitsi.cfdatasync.ru
+    mode: packet-up
+- name: ❓ Страна не определена | alireza786786_3inker-v2ray-subscription-all_not_ru.yaml
+    | 1.55 Mbps 📺360p
   type: vless
   server: 95.163.232.8
   port: 555
@@ -253,8 +159,8 @@ proxies:
   reality-opts:
     public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
     short-id: 'db04ce8bdb8900f1'
-- name: 🇵🇱 Польша - Варшава | alireza786786_3inker-v2ray-subscription-all_not_ru.yaml
-    | 4.36 Mbps 📺360p
+- name: '❓ Страна не определена | alireza786786_3inker-v2ray-subscription-all_not_ru.yaml
+    | 1.55 Mbps 📺360p #2'
   type: vless
   server: 79.174.92.188
   port: 555
@@ -267,252 +173,21 @@ proxies:
   reality-opts:
     public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
     short-id: 'db04ce8bdb8900f1'
-- name: 🇳🇱 Нидерланды | 0xRadikal_clash.yaml_14 | 4.04 Mbps 📺360p
+- name: 🇸🇬 Сингапур | 0xRadikal_configs_base64.txt_5 | 1.06 Mbps 📺360p
   type: vless
-  server: 148.135.208.211
-  port: 24471
-  uuid: f89f6a45-0ef5-463e-b0ce-10ceb7ba6044
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  servername: golubka-kzn.ru
-  reality-opts:
-    public-key: _Dw5-iVhzv4hG9nVX530fvVuGUbYnZD1U9s17CJoqio
-    short-id: 'a8a92bcc6870ff9d'
-- name: 🇩🇪 Германия - Франкфурт | gh_all.yaml_2 | 4.03 Mbps 📺360p
-  type: vless
-  server: 46.182.24.234
+  server: 163.128.98.245
   port: 443
-  uuid: 5c44c7a4-327d-45d3-8dc1-d9a1c0da993b
+  uuid: 999ccd5a-7f5d-4cd2-8686-176bb0dc507b
   udp: true
   tls: true
   network: tcp
-  client-fingerprint: chrome
+  client-fingerprint: safari
   flow: xtls-rprx-vision
-  servername: helper.x5.ru
+  servername: www.apple.com
   reality-opts:
-    public-key: 0kNvgruPzd9u70wqDKOBeSTGkg-xp80cNoQtbkqWm00
-    short-id: 'a931c1b4e496caa2'
-- name: 🇩🇪 Германия | Diversan313_alive_bs.yaml | 4.02 Mbps 📺360p
-  type: vless
-  server: 72.56.243.30
-  port: 25566
-  uuid: d0b49e09-bcc1-4536-8940-25ed01d9e8de
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  servername: kookas.fi
-  reality-opts:
-    public-key: qB_eMu3ZO_wGITnyIqJ7Kt39-h9oHFnHlQQEqA-r3VA
-    short-id: '43dcff53849b81e6'
-- name: 🇩🇪 Германия | gh_all.txt_3 | 3.92 Mbps 📺360p
-  type: vless
-  server: 37.252.23.227
-  port: 25566
-  uuid: bebe1aaa-edf0-4d6d-a067-7f9c041f3606
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  servername: kookas.fi
-  reality-opts:
-    public-key: qB_eMu3ZO_wGITnyIqJ7Kt39-h9oHFnHlQQEqA-r3VA
-    short-id: '43dcff53849b81e6'
-- name: 🇵🇱 Польша | gh_configs_base64.txt | 3.91 Mbps 📺360p
-  type: vless
-  server: 2.56.125.121
-  port: 2066
-  uuid: e41cbdee-c936-4004-bff2-cfe71b5e3255
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  servername: google.com
-  reality-opts:
-    public-key: 1L354xE6TuVUBF92bNUJ2pNLfAV9dFXym41Pcebu3GI
-    short-id: '1b2a3f'
-- name: 🇨🇭 Швейцария | 0xRadikal_clash.yaml_24 | 3.86 Mbps 📺360p
-  type: vless
-  server: 85.208.69.43
-  port: 33055
-  uuid: ce8faf30-b1d6-4a53-95a0-8520dc609db3
-  udp: true
-  tls: true
-  network: xhttp
-  client-fingerprint: chrome
-  servername: yandex.ru
-  reality-opts:
-    public-key: 1rvxGeCvBMccFM2LKGJ4SqezdkMxS4ZZagHR1MGdCgo
-    short-id: '77'
-  xhttp-opts:
-    path: /
-- name: 🇫🇮 Финляндия | gh_all.yaml_2 | 3.73 Mbps 📺360p
-  type: vless
-  server: 201.24.125.191
-  port: 25570
-  uuid: 740b9c33-3f1a-4269-bd09-a9fa7e4a80c1
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  servername: kookas.fi
-  reality-opts:
-    public-key: qB_eMu3ZO_wGITnyIqJ7Kt39-h9oHFnHlQQEqA-r3VA
-    short-id: '43dcff53849b81e6'
-- name: 🇫🇮 Финляндия | 0xRadikal_configs.txt_60 | 3.43 Mbps 📺360p
-  type: vless
-  server: 193.233.199.233
-  port: 8443
-  uuid: aefad5ba-0f2f-4ff9-bbb6-33c3c954efce
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  servername: gateway.icloud.com
-  reality-opts:
-    public-key: G-gvvhMGDyYjowI5r23AuPbWe4INjqIAIZCFN5lCI2M
-    short-id: '5f72ca3cb6ccd3f7'
-- name: 🇪🇸 Испания | gh_all.txt_3 | 3.36 Mbps 📺360p
-  type: vless
-  server: 46.28.71.247
-  port: 443
-  uuid: 12c53e32-e589-47d6-b857-e4132294f767
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  servername: www.cloudflare.com
-  reality-opts:
-    public-key: v4MuZIvFrTPT5GHMSaPryUAbIZlLstmsUTzmC1E-JTE
-    short-id: '0dfc23fe80778c00'
-- name: 🇹🇷 Турция | Diversan313_alive_AI.txt | 3.20 Mbps 📺360p
-  type: vless
-  server: 131.123.13.211
-  port: 2096
-  uuid: d5b9b669-40f8-4cbb-9920-073e63301391
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  servername: fi-sn.shelter-vpn.site
-  reality-opts:
-    public-key: CrbrmnQIxwg3zNLzvT6D1osJg9Q_wDCYSFWtRL4GbS0
-    short-id: '34c1b24258bd35f4'
-- name: 🇪🇸 Испания | Diversan313_alive_AI.txt | 3.20 Mbps 📺360p
-  type: vless
-  server: 84.38.177.178
-  port: 6443
-  uuid: d5b9b669-40f8-4cbb-9920-073e63301391
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  servername: base.shelter-vpn.site
-  reality-opts:
-    public-key: no1buWo2tdiPBskMfYNJHHHTMtuSUC1jn2tpTGaZ7RE
-    short-id: '6fd3615f858c3e4c'
-- name: 🇺🇸 США | Diversan313_alive_bl.yaml | 3.19 Mbps 📺360p
-  type: vless
-  server: usa.shelter-vpn.site
-  port: 443
-  uuid: d5b9b669-40f8-4cbb-9920-073e63301391
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  servername: usa.shelter-vpn.site
-  reality-opts:
-    public-key: mJ4_-Px5cdwZ9V-8GoItgND3_60Y9Cui0G9jQgxGFQc
-    short-id: '2123454689abcdef'
-- name: 🇪🇸 Испания | Diversan313_alive_bl.yaml | 3.19 Mbps 📺360p
-  type: vless
-  server: base.shelter-vpn.site
-  port: 6443
-  uuid: d5b9b669-40f8-4cbb-9920-073e63301391
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  servername: base.shelter-vpn.site
-  reality-opts:
-    public-key: no1buWo2tdiPBskMfYNJHHHTMtuSUC1jn2tpTGaZ7RE
-    short-id: '6fd3615f858c3e4c'
-- name: 🇩🇪 Германия | api_alive_vless.txt | 2.56 Mbps 📺360p
-  type: vless
-  server: 130.78.23.2
-  port: 443
-  uuid: 60fd22ae-bae4-4813-9232-398b22652bd8
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  servername: de3.global-cdn.org
-  reality-opts:
-    public-key: bg_o5_i-5MSy-t3CB3iyqIeI8Uqyy_wTP2kheJCXngg
-    short-id: 'f7d0420b8ab26060'
-- name: 🇲🇩 Молдова | alireza786786_luxxuria-harvester-ping_tested.txt_2 | 2.37 Mbps
-    📺360p
-  type: vless
-  server: 83.141.79.213
-  port: 443
-  uuid: 02760a90-7bd9-428f-8232-e2f470a776e5
-  udp: true
-  tls: true
-  network: xhttp
-  client-fingerprint: firefox
-  servername: jitsi.cfdatasync.ru
-  reality-opts:
-    public-key: mTQ8wOdfbwu2HaCzdKs2gKjFo1OE8o8vaturCrOpI1c
-    short-id: '84049cca0dcba66b'
-  xhttp-opts:
-    path: /xmpp-websocket/
-    host: jitsi.cfdatasync.ru
-    mode: packet-up
-- name: 🇰🇿 Казахстан | Diversan313_alive_bs.txt | 2.33 Mbps 📺360p
-  type: vless
-  server: 45.8.98.30
-  port: 443
-  uuid: ea3aea03-9b34-4e4f-b65a-c6845db78b46
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  servername: stats.vk-portal.net
-  reality-opts:
-    public-key: 6eN2NciEaZis5J4muRRqpfLQ1OglI3A8lNSTmAGo6Do
-    short-id: '3c6fc84d'
-- name: 🇳🇱 Нидерланды | Diversan313_alive_bl.txt | 2.32 Mbps 📺360p
-  type: vless
-  server: 45.88.176.232
-  port: 45126
-  uuid: f89f6a45-0ef5-463e-b0ce-10ceb7ba6044
-  udp: true
-  tls: true
-  network: xhttp
-  client-fingerprint: chrome
-  servername: golubka-kzn.ru
-  reality-opts:
-    public-key: _Dw5-iVhzv4hG9nVX530fvVuGUbYnZD1U9s17CJoqio
-    short-id: 'a8a92bcc6870ff9d'
-  xhttp-opts:
-    path: /alfa
-    mode: auto
-- name: 🇫🇮 Финляндия | gh_all.yaml_2 | 2.10 Mbps 📺360p
+    public-key: ttU-Vneu-8G5Msy0QXGSfzwRILjC-bdAKAzkqZQjZVM
+    short-id: 'f85930b7b7fd1b57'
+- name: 🇫🇮 Финляндия | gh_all.yaml_2 | 0.91 Mbps 📺360p
   type: vless
   server: 87.121.89.165
   port: 443
@@ -526,533 +201,10 @@ proxies:
   reality-opts:
     public-key: eHdHpA-hKq3aXoVTW_ysflcYKmNbuCSExN167jKtnAY
     short-id: 'fa6ca0ce38e58033'
-- name: 🇰🇿 Казахстан | ChatGPT-053 | 1.81 Mbps 📺360p
-  type: vless
-  server: 194.87.138.206
-  port: 443
-  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  servername: kz4.nfnpx.online
-  reality-opts:
-    public-key: dtNbSE_g8j7maCUvjpFgaqn9X7040zWVorfne-0s418
-    short-id: 'c47eebaddf019503'
-- name: 🇵🇱 Польша | Diversan313_alive_AI.txt | 1.25 Mbps 📺360p
-  type: vless
-  server: 45.151.182.38
-  port: 31812
-  uuid: e12d6313-f094-484d-9bb7-7d232cc2eea3
-  udp: true
-  tls: true
-  network: grpc
-  client-fingerprint: firefox
-  servername: pl.jetstoreapp.ru
-  reality-opts:
-    public-key: rQ9qSUUEQCECErU7IKTfEg_EQ1ZSyQUoSxiOLACaJ0E
-    short-id: 'd43a51d6b0196f97'
-  grpc-opts:
-    grpc-service-name: 9d0812dacc59
-- name: 🇩🇪 Германия | Diversan313_alive_AI.txt | 1.04 Mbps 📺360p
-  type: vless
-  server: 78.137.109.20
-  port: 8501
-  uuid: 5a65c79c-13b4-41ea-ad5b-6c8b784b3e62
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  servername: www.microsoft.com
-  reality-opts:
-    public-key: XZa7f7bABj7lY4HuLopVCBBBYTu-RB7QyIZ96njvYwo
-    short-id: '7bcfc0bc'
-- name: 🇩🇪 Германия | gh_all.yaml_2 | 0.96 Mbps 📺360p
-  type: vless
-  server: 212.192.3.237
-  port: 9543
-  uuid: 54b7761a-113d-4f4c-8552-95cf3e314f15
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  servername: storage.yandexcloud.net
-  reality-opts:
-    public-key: M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc
-    short-id: '123abcdf'
-- name: 🇫🇮 Финляндия | gh_all.yaml_2 | 0.79 Mbps 📺360p
-  type: vless
-  server: 201.24.125.191
-  port: 25570
-  uuid: 4411b617-20d4-4cae-a7d9-15012bfa847b
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  servername: kookas.fi
-  reality-opts:
-    public-key: qB_eMu3ZO_wGITnyIqJ7Kt39-h9oHFnHlQQEqA-r3VA
-    short-id: '43dcff53849b81e6'
-- name: 🇬🇧 Великобритания | gh_alive_bl.txt | 0.74 Mbps 📺360p
-  type: vless
-  server: 109.248.59.57
-  port: 9444
-  uuid: 7ac9ebfc-2c32-4087-ab11-8728d2b004f9
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: safari
-  flow: xtls-rprx-vision
-  servername: www.samsung.com
-  reality-opts:
-    public-key: htINA4Zb6S3P27PI8IJDwIm9FvB9ooasZY7sKLFdmRY
-    short-id: '4d5a8177213c0979'
-- name: 🇵🇱 Польша | Diversan313_alive_bl.txt | 0.64 Mbps 📺360p
-  type: vless
-  server: 45.92.143.22
-  port: 443
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: chrome
-  servername: 95e489t.pl17.hopnode.icu
-  reality-opts:
-    public-key: tLuVW5LqFhQhjS23o7qxFzBABF_wqm_IOz_G9oKcoz4
-    short-id: '1463e3da6fb051f8'
-- name: 🇩🇪 Германия | gh_all.txt_3 | 5.47 Mbps 📺360p
-  type: vless
-  server: 104.19.45.195
-  port: 2052
-  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
-  udp: true
-  tls: false
-  network: ws
-  servername: 172.67.146.84
-  ws-opts:
-    path: /rain1226
-    headers:
-      Host: eu02.123450908.xyz
-  skip-cert-verify: true
-- name: 🇩🇪 Германия | 0xRadikal_clash.yaml_3_2 | 5.43 Mbps 📺360p
-  type: ss
-  server: 8.209.100.119
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
-- name: 🇩🇪 Германия | ChatGPT-053 | 5.13 Mbps 📺360p
-  type: vless
-  server: 172.64.229.129
-  port: 2052
-  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
-  udp: true
-  tls: false
-  network: ws
-  ws-opts:
-    path: /rain1226
-    headers:
-      Host: eu02.123450908.xyz
-  skip-cert-verify: true
-- name: 🇩🇪 Германия | 0xRadikal_clash.yaml_3_2 | 5.11 Mbps 📺360p
-  type: ss
-  server: 47.91.75.127
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
-- name: 🇩🇪 Германия | 0xRadikal_clash.yaml_3_2 | 5.02 Mbps 📺360p
-  type: ss
-  server: 47.245.160.112
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
-- name: 🇫🇷 Франция | 0xRadikal_configs_base64.txt_5 | 4.99 Mbps 📺360p
-  type: ss
-  server: 15.188.83.244
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
-  udp: true
-- name: 🇩🇪 Германия - Франкфурт | 0xRadikal_clash.yaml_3_2 | 4.54 Mbps 📺360p
-  type: ss
-  server: 15.237.182.42
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
-  udp: true
-- name: 🇩🇪 Германия | 0xRadikal_configs.txt_37 | 4.12 Mbps 📺360p
-  type: vless
-  server: 172.64.150.43
-  port: 2052
-  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
-  udp: true
-  tls: false
-  network: ws
-  servername: eu02.123450908.xyz
-  ws-opts:
-    path: /rain1226
-    headers:
-      Host: eu02.123450908.xyz
-  skip-cert-verify: true
-- name: 🇩🇪 Германия | ChatGPT-002 | 3.75 Mbps 📺360p
-  type: ss
-  server: 34.251.50.14
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
-  udp: true
-- name: '🇩🇪 Германия | ChatGPT-002 | 3.75 Mbps 📺360p #2'
-  type: ss
-  server: 54.216.85.209
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
-  udp: true
-- name: 🇫🇮 Финляндия | 0xRadikal_clash.yaml_7_2 | 3.53 Mbps 📺360p
-  type: vless
-  server: 45.144.234.157
-  port: 14430
-  uuid: 59b0d30e-9b29-4fda-a35c-b2901ec32db7
-  udp: true
-  tls: false
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: 45.144.234.157
-  skip-cert-verify: true
-- name: ❓ Страна не определена | gh_all.txt_3 | 3.06 Mbps 📺360p
-  type: vless
-  server: 104.19.45.205
-  port: 2052
-  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
-  udp: true
-  tls: false
-  network: ws
-  ws-opts:
-    path: /rain1226
-    headers:
-      Host: eu02.123450908.xyz
-  skip-cert-verify: true
-- name: 🇩🇪 Германия | asgharkapk_NiREvil_SSTime.yaml_4 | 3.01 Mbps 📺360p
-  type: ss
-  server: 47.254.148.169
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
-- name: 🇷🇺 Россия - Москва | alireza786786_Au1rxx-free-vpn-subscriptions-v2ray-base64-0002.txt_2
-    | 2.91 Mbps 📺360p
-  type: vless
-  server: 194.26.229.207
-  port: 4100
-  uuid: 026ecbd6-2838-40f6-b530-d2c303c4f629
-  udp: true
-  tls: false
-  network: ws
-  ws-opts:
-    path: /v1
-    headers:
-      Host: live.ok.ru
-  skip-cert-verify: true
-- name: 🇩🇪 Германия | NiREvil | 2.86 Mbps 📺360p
-  type: ss
-  server: 47.91.91.123
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
-- name: 🇩🇪 Германия | gh_all.txt_3 | 2.24 Mbps 📺360p
-  type: vless
-  server: 104.16.0.1
-  port: 2052
-  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
-  udp: true
-  tls: false
-  network: ws
-  ws-opts:
-    path: /rain1226
-    headers:
-      Host: eu02.123450908.xyz
-  skip-cert-verify: true
-- name: 🇩🇪 Германия | 0xRadikal_clash.yaml_3_2 | 2.23 Mbps 📺360p
-  type: ss
-  server: 15.188.78.80
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
-  udp: true
-- name: 🇺🇸 США | 0xRadikal_clash.yaml_10 | 2.00 Mbps 📺360p
-  type: vless
-  server: 38.107.232.36
-  port: 80
-  uuid: 18cf8db1-9f86-43f7-baa0-382efb7f2dfa
-  udp: true
-  tls: false
-  network: ws
-  servername: 38.107.232.36
-  ws-opts:
-    path: /vless/
-    headers:
-      Host: 38.107.232.36
-  skip-cert-verify: true
-- name: 🇺🇸 США | 0xRadikal_clash.yaml_14 | 1.32 Mbps 📺360p
-  type: vless
-  server: aisplay.ais.co.th
-  port: 80
-  uuid: fdc365c0-74bf-4b7e-960c-21f5975127be
-  udp: true
-  tls: false
-  network: ws
-  servername: aisplay.ais.co.th
-  ws-opts:
-    path: /atm
-    headers:
-      Host: d3saayob5cvi7l.cloudfront.net
-  skip-cert-verify: true
-- name: 🇷🇺 Россия | gh_all.txt_3 | 1.30 Mbps 📺360p
-  type: vless
-  server: 194.26.229.207
-  port: 2200
-  uuid: f2d2907c-1d74-43eb-8fd2-fc55dfd92427
-  udp: true
-  tls: false
-  network: ws
-  ws-opts:
-    path: /v1
-    headers:
-      Host: 194.26.229.207
-  skip-cert-verify: true
-- name: 🇺🇸 США | 0xRadikal_clash.yaml_14 | 1.26 Mbps 📺360p
-  type: vless
-  server: aisplay.ais.co.th
-  port: 80
-  uuid: 75af387f-99c5-47a8-9f1b-1eb9703a5707
-  udp: true
-  tls: false
-  network: ws
-  servername: d3ovxdam53bl8f.cloudfront.net
-  ws-opts:
-    path: /pro
-    headers:
-      Host: d3ovxdam53bl8f.cloudfront.net
-  skip-cert-verify: true
-- name: 🇯🇵 Япония | 0xRadikal_clash.yaml_18 | 1.07 Mbps 📺360p
-  type: ss
-  server: 84.247.155.196
-  port: 80
-  cipher: aes-256-gcm
-  password: 3eOFeNssde7PYYMv
-  udp: true
-- name: 🇧🇷 Бразилия | 10Dream_10ium-telegram-configs-collector-vless | 1.02 Mbps 📺360p
-  type: vless
-  server: 202.61.73.123
-  port: 80
-  uuid: e13cf851-b4fd-413b-8d49-146e6eb8e5d4
-  udp: true
-  tls: false
-  network: ws
-  ws-opts:
-    path: /platform109
-    headers:
-      Host: platform109.halalkhor.info
-  skip-cert-verify: true
-- name: 🇧🇷 Бразилия | 10Dream_10ium-telegram-configs-collector-non-tls_2 | 1.02 Mbps
-    📺360p
-  type: vless
-  server: 202.61.73.205
-  port: 80
-  uuid: e13cf851-b4fd-413b-8d49-146e6eb8e5d4
-  udp: true
-  tls: false
-  network: ws
-  ws-opts:
-    path: /platform117
-    headers:
-      Host: platform117.halalkhor.info
-  skip-cert-verify: true
-- name: 🇮🇷 Иран | 0xRadikal_clash.yaml_6_2 | 1.02 Mbps 📺360p
-  type: ss
-  server: netherlandemg.zeromusix.top
-  port: 6464
-  cipher: chacha20-ietf-poly1305
-  password: I2a_NSONeVOie_XwIv6nNs5aZrqFpGgM
-  udp: true
-- name: ❓ Страна не определена | gh_all.txt_3 | 1.01 Mbps 📺360p
-  type: vless
-  server: platform107.golnamakcert.top
-  port: 80
-  uuid: e13cf851-b4fd-413b-8d49-146e6eb8e5d4
-  udp: true
-  tls: false
-  network: ws
-  ws-opts:
-    path: /platform107
-    headers:
-      Host: platform107.halalkhor.info
-  skip-cert-verify: true
-- name: '❓ Страна не определена | gh_all.txt_3 | 1.01 Mbps 📺360p #2'
-  type: vless
-  server: platform109.golnamakcert.top
-  port: 80
-  uuid: e13cf851-b4fd-413b-8d49-146e6eb8e5d4
-  udp: true
-  tls: false
-  network: ws
-  ws-opts:
-    path: /platform109
-    headers:
-      Host: '[''platform109.halalkhor.info'']'
-  skip-cert-verify: true
-- name: '❓ Страна не определена | gh_all.txt_3 | 1.01 Mbps 📺360p #3'
-  type: vless
-  server: platform102.golnamakcert.top
-  port: 80
-  uuid: e13cf851-b4fd-413b-8d49-146e6eb8e5d4
-  udp: true
-  tls: false
-  network: ws
-  ws-opts:
-    path: /platform102
-    headers:
-      Host: platform102.golnamakcert.top
-  skip-cert-verify: true
-- name: ❓ Страна не определена | 10Dream_Delta_Kronecker_vless.yaml | 1.01 Mbps 📺360p
-  type: vless
-  server: platform108.golnamakcert.top
-  port: 80
-  uuid: e13cf851-b4fd-413b-8d49-146e6eb8e5d4
-  udp: true
-  tls: false
-  network: ws
-  ws-opts:
-    path: /platform108
-    headers:
-      Host: platform108.halalkhor.info
-  skip-cert-verify: true
-- name: ❓ Страна не определена | gh_all.txt_3 | 1.00 Mbps 📺360p
-  type: vless
-  server: platform115.golnamakcert.top
-  port: 80
-  uuid: e13cf851-b4fd-413b-8d49-146e6eb8e5d4
-  udp: true
-  tls: false
-  network: ws
-  ws-opts:
-    path: /platform115
-    headers:
-      Host: platform115.halalkhor.info
-  skip-cert-verify: true
-- name: ❓ Страна не определена | 10Dream_Delta_Kronecker_vless.yaml | 1.00 Mbps 📺360p
-  type: vless
-  server: platform101.golnamakcert.top
-  port: 80
-  uuid: e13cf851-b4fd-413b-8d49-146e6eb8e5d4
-  udp: true
-  tls: false
-  network: ws
-  ws-opts:
-    path: /platform101
-    headers:
-      Host: platform101.halalkhor.info
-  skip-cert-verify: true
-- name: ❓ Страна не определена | 10Dream_Delta_Kronecker_vless_unlimited.yaml | 0.99
-    Mbps 📺360p
-  type: vless
-  server: 202.61.73.152
-  port: 80
-  uuid: e13cf851-b4fd-413b-8d49-146e6eb8e5d4
-  udp: true
-  tls: false
-  network: ws
-  ws-opts:
-    path: platform102
-    headers:
-      Host: platform102.halalkhor.info
-  skip-cert-verify: true
-- name: '❓ Страна не определена | 10Dream_Delta_Kronecker_vless_unlimited.yaml | 0.99
-    Mbps 📺360p #2'
-  type: vless
-  server: platform106.golnamakcert.top
-  port: 80
-  uuid: e13cf851-b4fd-413b-8d49-146e6eb8e5d4
-  udp: true
-  tls: false
-  network: ws
-  ws-opts:
-    path: /platform106
-    headers:
-      Host: platform106.halalkhor.info
-  skip-cert-verify: true
-- name: ❓ Страна не определена | 10Dream_Delta_Kronecker_vless | 0.98 Mbps 📺360p
-  type: vless
-  server: platform117.golnamakcert.top
-  port: 80
-  uuid: e13cf851-b4fd-413b-8d49-146e6eb8e5d4
-  udp: true
-  tls: false
-  network: ws
-  ws-opts:
-    path: /platform117
-    headers:
-      Host: platform117.halalkhor.info
-  skip-cert-verify: true
-- name: ❓ Страна не определена | gh_all.txt_3 | 0.94 Mbps 📺360p
-  type: vless
-  server: platform103.golnamakcert.top
-  port: 80
-  uuid: e13cf851-b4fd-413b-8d49-146e6eb8e5d4
-  udp: true
-  tls: false
-  network: ws
-  ws-opts:
-    path: /platform103
-    headers:
-      Host: platform103.halalkhor.info
-  skip-cert-verify: true
-- name: ❓ Страна не определена | 10Dream_Delta_Kronecker_vless.yaml | 0.91 Mbps 📺360p
-  type: vless
-  server: platform113.golnamakcert.top
-  port: 80
-  uuid: e13cf851-b4fd-413b-8d49-146e6eb8e5d4
-  udp: true
-  tls: false
-  network: ws
-  ws-opts:
-    path: /platform113
-    headers:
-      Host: platform113.halalkhor.info
-  skip-cert-verify: true
-- name: 🇯🇵 Япония | 0xRadikal_clash.yaml_18 | 0.87 Mbps 📺360p
-  type: ss
-  server: 84.247.155.196
-  port: 443
-  cipher: aes-256-gcm
-  password: 3eOFeNssde7PYYMv
-  udp: true
-- name: 🇩🇪 Германия | gh_all.txt_3 | 0.82 Mbps 📺360p
-  type: vless
-  server: 104.19.9.47
-  port: 2052
-  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
-  udp: true
-  tls: false
-  network: ws
-  ws-opts:
-    path: /rain1226
-    headers:
-      Host: eu02.123450908.xyz
-  skip-cert-verify: true
 proxy-providers:
   top_source:
     type: http
-    url: https://cdn.jsdelivr.net/gh/LeilaoMi/AutoMergePublicNodes-Optimized@data/output/all.txt
+    url: https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/2703f9ad1af771297eb73616fec5eaeef71638f6/verified/configs.txt
     interval: 3600
     path: ./providers/top_source.yaml
     health-check:
@@ -1064,7 +216,6 @@ proxy-groups:
   type: select
   proxies:
   - 🌍 Без РФ
-  - 🤖 ИИ
   - 🌍 Страны
   - 🇷🇺 Только РФ
   - 🌐 Все серверы
@@ -1072,111 +223,26 @@ proxy-groups:
 - name: 🌍 Без РФ
   type: url-test
   proxies:
-  - 🇵🇱 Польша | gh_all.txt_3 | 22.00 Mbps 📺360p
-  - 🇪🇪 Эстония | Diversan313_alive_plain_full.txt_2 | 6.06 Mbps 📺360p
-  - 🇪🇪 Эстония - Таллин | Diversan313_alive_plain_full.txt_2 | 6.06 Mbps 📺360p
-  - 🇩🇪 Германия | gh_all.txt_3 | 5.47 Mbps 📺360p
-  - 🇩🇪 Германия | 0xRadikal_clash.yaml_3_2 | 5.43 Mbps 📺360p
-  - 🇩🇪 Германия | ChatGPT-053 | 5.13 Mbps 📺360p
-  - 🇩🇪 Германия | 0xRadikal_clash.yaml_3_2 | 5.11 Mbps 📺360p
-  - 🇩🇪 Германия | 0xRadikal_clash.yaml_3_2 | 5.02 Mbps 📺360p
-  - 🇫🇷 Франция | 0xRadikal_configs_base64.txt_5 | 4.99 Mbps 📺360p
-  - 🇩🇪 Германия - Франкфурт | 0xRadikal_clash.yaml_3_2 | 4.54 Mbps 📺360p
-  - 🇩🇪 Германия | asgharkapk_NiREvil_SSTime.yaml_4 | 3.01 Mbps 📺360p
-  - 🇩🇪 Германия | gh_all.yaml_2 | 4.44 Mbps 📺360p
-  - 🇫🇮 Финляндия | 0xRadikal_configs.txt_60 | 4.40 Mbps 📺360p
-  - 🇵🇱 Польша | alireza786786_3inker-v2ray-subscription-all_not_ru.yaml | 4.36 Mbps
-    📺360p
-  - 🇵🇱 Польша - Варшава | alireza786786_3inker-v2ray-subscription-all_not_ru.yaml
-    | 4.36 Mbps 📺360p
-  - 🇩🇪 Германия | 0xRadikal_configs.txt_37 | 4.12 Mbps 📺360p
-  - 🇺🇸 США | 0xRadikal_clash.yaml_3_2 | 4.04 Mbps 📺360p
-  - 🇳🇱 Нидерланды | 0xRadikal_clash.yaml_14 | 4.04 Mbps 📺360p
-  - 🇩🇪 Германия - Франкфурт | gh_all.yaml_2 | 4.03 Mbps 📺360p
-  - 🇩🇪 Германия | Diversan313_alive_bs.yaml | 4.02 Mbps 📺360p
-  - 🇩🇪 Германия | gh_all.txt_3 | 3.92 Mbps 📺360p
-  - 🇵🇱 Польша | gh_configs_base64.txt | 3.91 Mbps 📺360p
-  - 🇨🇭 Швейцария | 0xRadikal_clash.yaml_24 | 3.86 Mbps 📺360p
-  - 🇩🇪 Германия | ChatGPT-002 | 3.75 Mbps 📺360p
-  - 🇩🇪 Германия | ChatGPT-002 | 3.75 Mbps 📺360p
-  - '🇩🇪 Германия | ChatGPT-002 | 3.75 Mbps 📺360p #2'
-  - 🇫🇮 Финляндия | gh_all.yaml_2 | 3.73 Mbps 📺360p
-  - 🇫🇮 Финляндия | 0xRadikal_clash.yaml_7_2 | 3.53 Mbps 📺360p
-  - 🇫🇮 Финляндия | 0xRadikal_configs.txt_60 | 3.43 Mbps 📺360p
-  - 🇪🇸 Испания | gh_all.txt_3 | 3.36 Mbps 📺360p
-  - 🇹🇷 Турция | Diversan313_alive_AI.txt | 3.20 Mbps 📺360p
-  - 🇪🇸 Испания | Diversan313_alive_AI.txt | 3.20 Mbps 📺360p
-  - 🇺🇸 США | Diversan313_alive_bl.yaml | 3.19 Mbps 📺360p
-  - 🇪🇸 Испания | Diversan313_alive_bl.yaml | 3.19 Mbps 📺360p
-  - 🇩🇪 Германия | asgharkapk_NiREvil_SSTime.yaml_4 | 3.01 Mbps 📺360p
-  - 🇩🇪 Германия | NiREvil | 2.86 Mbps 📺360p
-  - 🇩🇪 Германия | api_alive_vless.txt | 2.56 Mbps 📺360p
-  - 🇲🇩 Молдова | alireza786786_luxxuria-harvester-ping_tested.txt_2 | 2.37 Mbps 📺360p
-  - 🇰🇿 Казахстан | Diversan313_alive_bs.txt | 2.33 Mbps 📺360p
-  - 🇳🇱 Нидерланды | Diversan313_alive_bl.txt | 2.32 Mbps 📺360p
-  - 🇩🇪 Германия | gh_all.txt_3 | 2.24 Mbps 📺360p
-  - 🇩🇪 Германия | 0xRadikal_clash.yaml_3_2 | 2.23 Mbps 📺360p
-  - 🇫🇮 Финляндия | gh_all.yaml_2 | 2.10 Mbps 📺360p
-  - 🇺🇸 США | 0xRadikal_clash.yaml_10 | 2.00 Mbps 📺360p
-  - 🇸🇬 Сингапур | aviamastersgh_all_configs.txt_2 | 1.88 Mbps 📺360p
-  - 🇰🇿 Казахстан | ChatGPT-053 | 1.81 Mbps 📺360p
-  - 🇸🇬 Сингапур | aviamastersgh_all_configs.txt_2 | 1.74 Mbps 📺360p
-  - 🇺🇸 США | 0xRadikal_clash.yaml_14 | 1.32 Mbps 📺360p
-  - 🇺🇸 США | 0xRadikal_clash.yaml_14 | 1.26 Mbps 📺360p
-  - 🇵🇱 Польша | Diversan313_alive_AI.txt | 1.25 Mbps 📺360p
-  - 🇲🇩 Молдова | alireza786786_luxxuria-harvester-ping_tested.txt_2 | 2.37 Mbps 📺360p
-  - 🇯🇵 Япония | 0xRadikal_clash.yaml_18 | 1.07 Mbps 📺360p
-  - 🇩🇪 Германия | Diversan313_alive_AI.txt | 1.04 Mbps 📺360p
-  - 🇧🇷 Бразилия | 10Dream_10ium-telegram-configs-collector-vless | 1.02 Mbps 📺360p
-  - 🇧🇷 Бразилия | 10Dream_10ium-telegram-configs-collector-non-tls_2 | 1.02 Mbps 📺360p
-  - 🇮🇷 Иран | 0xRadikal_clash.yaml_6_2 | 1.02 Mbps 📺360p
-  - 🇩🇪 Германия | gh_all.yaml_2 | 0.96 Mbps 📺360p
-  - 🇯🇵 Япония | 0xRadikal_clash.yaml_18 | 0.87 Mbps 📺360p
-  - 🇩🇪 Германия | gh_all.txt_3 | 0.82 Mbps 📺360p
-  - 🇫🇮 Финляндия | gh_all.yaml_2 | 0.79 Mbps 📺360p
-  - 🇬🇧 Великобритания | gh_alive_bl.txt | 0.74 Mbps 📺360p
-  - 🇵🇱 Польша | Diversan313_alive_bl.txt | 0.64 Mbps 📺360p
+  - 🇫🇮 Финляндия | Diversan313_alive_AI.yaml | 4.08 Mbps 📺360p
+  - 🇸🇬 Сингапур | 0xRadikal_configs.txt_58 | 3.03 Mbps 📺360p
+  - 🇸🇬 Сингапур | 0xRadikal_configs.txt_58 | 3.03 Mbps 📺360p
+  - 🇲🇩 Молдова | Diversan313_alive_bl.txt | 3.00 Mbps 📺360p
+  - 🇸🇬 Сингапур | 0xRadikal_configs_base64.txt_5 | 1.06 Mbps 📺360p
+  - 🇫🇮 Финляндия | gh_all.yaml_2 | 0.91 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
   lazy: true
-- name: 🤖 ИИ
-  type: fallback
-  url: https://flow.google.com/
-  interval: 300
-  timeout: 5000
-  max-failed-times: 2
-  lazy: true
-  expected-status: '200'
-  proxies:
-  - 🇺🇸 США | 0xRadikal_clash.yaml_3_2 | 4.04 Mbps 📺360p
 - name: 🌍 Страны
   type: select
   proxies:
-  - 🗺 🇧🇷 Бразилия
-  - 🗺 🇬🇧 Великобритания
-  - 🗺 🇩🇪 Германия
-  - 🗺 🇮🇷 Иран
-  - 🗺 🇪🇸 Испания
-  - 🗺 🇰🇿 Казахстан
   - 🗺 🇲🇩 Молдова
-  - 🗺 🇳🇱 Нидерланды
-  - 🗺 🇵🇱 Польша
   - 🗺 🇸🇬 Сингапур
-  - 🗺 🇺🇸 США
-  - 🗺 🇹🇷 Турция
   - 🗺 🇫🇮 Финляндия
-  - 🗺 🇫🇷 Франция
-  - 🗺 🇨🇭 Швейцария
-  - 🗺 🇪🇪 Эстония
-  - 🗺 🇯🇵 Япония
 - name: 🇷🇺 Только РФ
   type: url-test
   proxies:
-  - 🇷🇺 Россия | gh_all.yaml_2 | 10.74 Mbps 📺360p
-  - 🇷🇺 Россия - Москва | alireza786786_Au1rxx-free-vpn-subscriptions-v2ray-base64-0002.txt_2
-    | 2.91 Mbps 📺360p
-  - 🇷🇺 Россия | gh_all.txt_3 | 1.30 Mbps 📺360p
+  - 🇷🇺 Россия | 0xRadikal_configs.txt_6 | 1.87 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -1184,163 +250,17 @@ proxy-groups:
 - name: 🌐 Все серверы
   type: url-test
   proxies:
-  - 🇵🇱 Польша | gh_all.txt_3 | 22.00 Mbps 📺360p
-  - 🇲🇩 Молдова | alireza786786_luxxuria-harvester-ping_tested.txt_2 | 2.37 Mbps 📺360p
-  - 🇺🇸 США | 0xRadikal_clash.yaml_3_2 | 4.04 Mbps 📺360p
-  - 🇩🇪 Германия | asgharkapk_NiREvil_SSTime.yaml_4 | 3.01 Mbps 📺360p
-  - 🇩🇪 Германия | ChatGPT-002 | 3.75 Mbps 📺360p
-  - 🇸🇬 Сингапур | aviamastersgh_all_configs.txt_2 | 1.88 Mbps 📺360p
-  - 🇸🇬 Сингапур | aviamastersgh_all_configs.txt_2 | 1.74 Mbps 📺360p
-  - ❓ Страна не определена | gh_all.yaml_2 | 15.18 Mbps 📺360p
-  - 🇷🇺 Россия | gh_all.yaml_2 | 10.74 Mbps 📺360p
-  - 🇪🇪 Эстония | Diversan313_alive_plain_full.txt_2 | 6.06 Mbps 📺360p
-  - 🇪🇪 Эстония - Таллин | Diversan313_alive_plain_full.txt_2 | 6.06 Mbps 📺360p
-  - 🇩🇪 Германия | gh_all.yaml_2 | 4.44 Mbps 📺360p
-  - 🇫🇮 Финляндия | 0xRadikal_configs.txt_60 | 4.40 Mbps 📺360p
-  - 🇵🇱 Польша | alireza786786_3inker-v2ray-subscription-all_not_ru.yaml | 4.36 Mbps
-    📺360p
-  - 🇵🇱 Польша - Варшава | alireza786786_3inker-v2ray-subscription-all_not_ru.yaml
-    | 4.36 Mbps 📺360p
-  - 🇳🇱 Нидерланды | 0xRadikal_clash.yaml_14 | 4.04 Mbps 📺360p
-  - 🇩🇪 Германия - Франкфурт | gh_all.yaml_2 | 4.03 Mbps 📺360p
-  - 🇩🇪 Германия | Diversan313_alive_bs.yaml | 4.02 Mbps 📺360p
-  - 🇩🇪 Германия | gh_all.txt_3 | 3.92 Mbps 📺360p
-  - 🇵🇱 Польша | gh_configs_base64.txt | 3.91 Mbps 📺360p
-  - 🇨🇭 Швейцария | 0xRadikal_clash.yaml_24 | 3.86 Mbps 📺360p
-  - 🇫🇮 Финляндия | gh_all.yaml_2 | 3.73 Mbps 📺360p
-  - 🇫🇮 Финляндия | 0xRadikal_configs.txt_60 | 3.43 Mbps 📺360p
-  - 🇪🇸 Испания | gh_all.txt_3 | 3.36 Mbps 📺360p
-  - 🇹🇷 Турция | Diversan313_alive_AI.txt | 3.20 Mbps 📺360p
-  - 🇪🇸 Испания | Diversan313_alive_AI.txt | 3.20 Mbps 📺360p
-  - 🇺🇸 США | Diversan313_alive_bl.yaml | 3.19 Mbps 📺360p
-  - 🇪🇸 Испания | Diversan313_alive_bl.yaml | 3.19 Mbps 📺360p
-  - 🇩🇪 Германия | api_alive_vless.txt | 2.56 Mbps 📺360p
-  - 🇲🇩 Молдова | alireza786786_luxxuria-harvester-ping_tested.txt_2 | 2.37 Mbps 📺360p
-  - 🇰🇿 Казахстан | Diversan313_alive_bs.txt | 2.33 Mbps 📺360p
-  - 🇳🇱 Нидерланды | Diversan313_alive_bl.txt | 2.32 Mbps 📺360p
-  - 🇫🇮 Финляндия | gh_all.yaml_2 | 2.10 Mbps 📺360p
-  - 🇰🇿 Казахстан | ChatGPT-053 | 1.81 Mbps 📺360p
-  - 🇵🇱 Польша | Diversan313_alive_AI.txt | 1.25 Mbps 📺360p
-  - 🇩🇪 Германия | Diversan313_alive_AI.txt | 1.04 Mbps 📺360p
-  - 🇩🇪 Германия | gh_all.yaml_2 | 0.96 Mbps 📺360p
-  - 🇫🇮 Финляндия | gh_all.yaml_2 | 0.79 Mbps 📺360p
-  - 🇬🇧 Великобритания | gh_alive_bl.txt | 0.74 Mbps 📺360p
-  - 🇵🇱 Польша | Diversan313_alive_bl.txt | 0.64 Mbps 📺360p
-  - 🇩🇪 Германия | gh_all.txt_3 | 5.47 Mbps 📺360p
-  - 🇩🇪 Германия | 0xRadikal_clash.yaml_3_2 | 5.43 Mbps 📺360p
-  - 🇩🇪 Германия | ChatGPT-053 | 5.13 Mbps 📺360p
-  - 🇩🇪 Германия | 0xRadikal_clash.yaml_3_2 | 5.11 Mbps 📺360p
-  - 🇩🇪 Германия | 0xRadikal_clash.yaml_3_2 | 5.02 Mbps 📺360p
-  - 🇫🇷 Франция | 0xRadikal_configs_base64.txt_5 | 4.99 Mbps 📺360p
-  - 🇩🇪 Германия - Франкфурт | 0xRadikal_clash.yaml_3_2 | 4.54 Mbps 📺360p
-  - 🇩🇪 Германия | 0xRadikal_configs.txt_37 | 4.12 Mbps 📺360p
-  - 🇩🇪 Германия | ChatGPT-002 | 3.75 Mbps 📺360p
-  - '🇩🇪 Германия | ChatGPT-002 | 3.75 Mbps 📺360p #2'
-  - 🇫🇮 Финляндия | 0xRadikal_clash.yaml_7_2 | 3.53 Mbps 📺360p
-  - ❓ Страна не определена | gh_all.txt_3 | 3.06 Mbps 📺360p
-  - 🇩🇪 Германия | asgharkapk_NiREvil_SSTime.yaml_4 | 3.01 Mbps 📺360p
-  - 🇷🇺 Россия - Москва | alireza786786_Au1rxx-free-vpn-subscriptions-v2ray-base64-0002.txt_2
-    | 2.91 Mbps 📺360p
-  - 🇩🇪 Германия | NiREvil | 2.86 Mbps 📺360p
-  - 🇩🇪 Германия | gh_all.txt_3 | 2.24 Mbps 📺360p
-  - 🇩🇪 Германия | 0xRadikal_clash.yaml_3_2 | 2.23 Mbps 📺360p
-  - 🇺🇸 США | 0xRadikal_clash.yaml_10 | 2.00 Mbps 📺360p
-  - 🇺🇸 США | 0xRadikal_clash.yaml_14 | 1.32 Mbps 📺360p
-  - 🇷🇺 Россия | gh_all.txt_3 | 1.30 Mbps 📺360p
-  - 🇺🇸 США | 0xRadikal_clash.yaml_14 | 1.26 Mbps 📺360p
-  - 🇯🇵 Япония | 0xRadikal_clash.yaml_18 | 1.07 Mbps 📺360p
-  - 🇧🇷 Бразилия | 10Dream_10ium-telegram-configs-collector-vless | 1.02 Mbps 📺360p
-  - 🇧🇷 Бразилия | 10Dream_10ium-telegram-configs-collector-non-tls_2 | 1.02 Mbps 📺360p
-  - 🇮🇷 Иран | 0xRadikal_clash.yaml_6_2 | 1.02 Mbps 📺360p
-  - ❓ Страна не определена | gh_all.txt_3 | 1.01 Mbps 📺360p
-  - '❓ Страна не определена | gh_all.txt_3 | 1.01 Mbps 📺360p #2'
-  - '❓ Страна не определена | gh_all.txt_3 | 1.01 Mbps 📺360p #3'
-  - ❓ Страна не определена | 10Dream_Delta_Kronecker_vless.yaml | 1.01 Mbps 📺360p
-  - ❓ Страна не определена | gh_all.txt_3 | 1.00 Mbps 📺360p
-  - ❓ Страна не определена | 10Dream_Delta_Kronecker_vless.yaml | 1.00 Mbps 📺360p
-  - ❓ Страна не определена | 10Dream_Delta_Kronecker_vless_unlimited.yaml | 0.99 Mbps
-    📺360p
-  - '❓ Страна не определена | 10Dream_Delta_Kronecker_vless_unlimited.yaml | 0.99
-    Mbps 📺360p #2'
-  - ❓ Страна не определена | 10Dream_Delta_Kronecker_vless | 0.98 Mbps 📺360p
-  - ❓ Страна не определена | gh_all.txt_3 | 0.94 Mbps 📺360p
-  - ❓ Страна не определена | 10Dream_Delta_Kronecker_vless.yaml | 0.91 Mbps 📺360p
-  - 🇯🇵 Япония | 0xRadikal_clash.yaml_18 | 0.87 Mbps 📺360p
-  - 🇩🇪 Германия | gh_all.txt_3 | 0.82 Mbps 📺360p
-  url: https://www.gstatic.com/generate_204
-  interval: 20
-  tolerance: 10
-  lazy: true
-- name: 🗺 🇧🇷 Бразилия
-  type: url-test
-  proxies:
-  - 🇧🇷 Бразилия | 10Dream_10ium-telegram-configs-collector-vless | 1.02 Mbps 📺360p
-  - 🇧🇷 Бразилия | 10Dream_10ium-telegram-configs-collector-non-tls_2 | 1.02 Mbps 📺360p
-  url: https://www.gstatic.com/generate_204
-  interval: 20
-  tolerance: 10
-  lazy: true
-- name: 🗺 🇬🇧 Великобритания
-  type: url-test
-  proxies:
-  - 🇬🇧 Великобритания | gh_alive_bl.txt | 0.74 Mbps 📺360p
-  url: https://www.gstatic.com/generate_204
-  interval: 20
-  tolerance: 10
-  lazy: true
-- name: 🗺 🇩🇪 Германия
-  type: url-test
-  proxies:
-  - 🇩🇪 Германия | gh_all.txt_3 | 5.47 Mbps 📺360p
-  - 🇩🇪 Германия | 0xRadikal_clash.yaml_3_2 | 5.43 Mbps 📺360p
-  - 🇩🇪 Германия | ChatGPT-053 | 5.13 Mbps 📺360p
-  - 🇩🇪 Германия | 0xRadikal_clash.yaml_3_2 | 5.11 Mbps 📺360p
-  - 🇩🇪 Германия | 0xRadikal_clash.yaml_3_2 | 5.02 Mbps 📺360p
-  - 🇩🇪 Германия - Франкфурт | 0xRadikal_clash.yaml_3_2 | 4.54 Mbps 📺360p
-  - 🇩🇪 Германия | asgharkapk_NiREvil_SSTime.yaml_4 | 3.01 Mbps 📺360p
-  - 🇩🇪 Германия | gh_all.yaml_2 | 4.44 Mbps 📺360p
-  - 🇩🇪 Германия | 0xRadikal_configs.txt_37 | 4.12 Mbps 📺360p
-  - 🇩🇪 Германия - Франкфурт | gh_all.yaml_2 | 4.03 Mbps 📺360p
-  - 🇩🇪 Германия | Diversan313_alive_bs.yaml | 4.02 Mbps 📺360p
-  - 🇩🇪 Германия | gh_all.txt_3 | 3.92 Mbps 📺360p
-  - 🇩🇪 Германия | ChatGPT-002 | 3.75 Mbps 📺360p
-  - 🇩🇪 Германия | ChatGPT-002 | 3.75 Mbps 📺360p
-  - '🇩🇪 Германия | ChatGPT-002 | 3.75 Mbps 📺360p #2'
-  - 🇩🇪 Германия | asgharkapk_NiREvil_SSTime.yaml_4 | 3.01 Mbps 📺360p
-  - 🇩🇪 Германия | NiREvil | 2.86 Mbps 📺360p
-  - 🇩🇪 Германия | api_alive_vless.txt | 2.56 Mbps 📺360p
-  - 🇩🇪 Германия | gh_all.txt_3 | 2.24 Mbps 📺360p
-  - 🇩🇪 Германия | 0xRadikal_clash.yaml_3_2 | 2.23 Mbps 📺360p
-  - 🇩🇪 Германия | Diversan313_alive_AI.txt | 1.04 Mbps 📺360p
-  - 🇩🇪 Германия | gh_all.yaml_2 | 0.96 Mbps 📺360p
-  - 🇩🇪 Германия | gh_all.txt_3 | 0.82 Mbps 📺360p
-  url: https://www.gstatic.com/generate_204
-  interval: 20
-  tolerance: 10
-  lazy: true
-- name: 🗺 🇮🇷 Иран
-  type: url-test
-  proxies:
-  - 🇮🇷 Иран | 0xRadikal_clash.yaml_6_2 | 1.02 Mbps 📺360p
-  url: https://www.gstatic.com/generate_204
-  interval: 20
-  tolerance: 10
-  lazy: true
-- name: 🗺 🇪🇸 Испания
-  type: url-test
-  proxies:
-  - 🇪🇸 Испания | gh_all.txt_3 | 3.36 Mbps 📺360p
-  - 🇪🇸 Испания | Diversan313_alive_AI.txt | 3.20 Mbps 📺360p
-  - 🇪🇸 Испания | Diversan313_alive_bl.yaml | 3.19 Mbps 📺360p
-  url: https://www.gstatic.com/generate_204
-  interval: 20
-  tolerance: 10
-  lazy: true
-- name: 🗺 🇰🇿 Казахстан
-  type: url-test
-  proxies:
-  - 🇰🇿 Казахстан | Diversan313_alive_bs.txt | 2.33 Mbps 📺360p
-  - 🇰🇿 Казахстан | ChatGPT-053 | 1.81 Mbps 📺360p
+  - 🇷🇺 Россия | 0xRadikal_configs.txt_6 | 1.87 Mbps 📺360p
+  - 🇸🇬 Сингапур | 0xRadikal_configs.txt_58 | 3.03 Mbps 📺360p
+  - 🇸🇬 Сингапур | 0xRadikal_configs.txt_58 | 3.03 Mbps 📺360p
+  - 🇫🇮 Финляндия | Diversan313_alive_AI.yaml | 4.08 Mbps 📺360p
+  - 🇲🇩 Молдова | Diversan313_alive_bl.txt | 3.00 Mbps 📺360p
+  - ❓ Страна не определена | alireza786786_3inker-v2ray-subscription-all_not_ru.yaml
+    | 1.55 Mbps 📺360p
+  - '❓ Страна не определена | alireza786786_3inker-v2ray-subscription-all_not_ru.yaml
+    | 1.55 Mbps 📺360p #2'
+  - 🇸🇬 Сингапур | 0xRadikal_configs_base64.txt_5 | 1.06 Mbps 📺360p
+  - 🇫🇮 Финляндия | gh_all.yaml_2 | 0.91 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -1348,32 +268,7 @@ proxy-groups:
 - name: 🗺 🇲🇩 Молдова
   type: url-test
   proxies:
-  - 🇲🇩 Молдова | alireza786786_luxxuria-harvester-ping_tested.txt_2 | 2.37 Mbps 📺360p
-  - 🇲🇩 Молдова | alireza786786_luxxuria-harvester-ping_tested.txt_2 | 2.37 Mbps 📺360p
-  url: https://www.gstatic.com/generate_204
-  interval: 20
-  tolerance: 10
-  lazy: true
-- name: 🗺 🇳🇱 Нидерланды
-  type: url-test
-  proxies:
-  - 🇳🇱 Нидерланды | 0xRadikal_clash.yaml_14 | 4.04 Mbps 📺360p
-  - 🇳🇱 Нидерланды | Diversan313_alive_bl.txt | 2.32 Mbps 📺360p
-  url: https://www.gstatic.com/generate_204
-  interval: 20
-  tolerance: 10
-  lazy: true
-- name: 🗺 🇵🇱 Польша
-  type: url-test
-  proxies:
-  - 🇵🇱 Польша | gh_all.txt_3 | 22.00 Mbps 📺360p
-  - 🇵🇱 Польша | alireza786786_3inker-v2ray-subscription-all_not_ru.yaml | 4.36 Mbps
-    📺360p
-  - 🇵🇱 Польша - Варшава | alireza786786_3inker-v2ray-subscription-all_not_ru.yaml
-    | 4.36 Mbps 📺360p
-  - 🇵🇱 Польша | gh_configs_base64.txt | 3.91 Mbps 📺360p
-  - 🇵🇱 Польша | Diversan313_alive_AI.txt | 1.25 Mbps 📺360p
-  - 🇵🇱 Польша | Diversan313_alive_bl.txt | 0.64 Mbps 📺360p
+  - 🇲🇩 Молдова | Diversan313_alive_bl.txt | 3.00 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -1381,28 +276,9 @@ proxy-groups:
 - name: 🗺 🇸🇬 Сингапур
   type: url-test
   proxies:
-  - 🇸🇬 Сингапур | aviamastersgh_all_configs.txt_2 | 1.88 Mbps 📺360p
-  - 🇸🇬 Сингапур | aviamastersgh_all_configs.txt_2 | 1.74 Mbps 📺360p
-  url: https://www.gstatic.com/generate_204
-  interval: 20
-  tolerance: 10
-  lazy: true
-- name: 🗺 🇺🇸 США
-  type: url-test
-  proxies:
-  - 🇺🇸 США | 0xRadikal_clash.yaml_3_2 | 4.04 Mbps 📺360p
-  - 🇺🇸 США | Diversan313_alive_bl.yaml | 3.19 Mbps 📺360p
-  - 🇺🇸 США | 0xRadikal_clash.yaml_10 | 2.00 Mbps 📺360p
-  - 🇺🇸 США | 0xRadikal_clash.yaml_14 | 1.32 Mbps 📺360p
-  - 🇺🇸 США | 0xRadikal_clash.yaml_14 | 1.26 Mbps 📺360p
-  url: https://www.gstatic.com/generate_204
-  interval: 20
-  tolerance: 10
-  lazy: true
-- name: 🗺 🇹🇷 Турция
-  type: url-test
-  proxies:
-  - 🇹🇷 Турция | Diversan313_alive_AI.txt | 3.20 Mbps 📺360p
+  - 🇸🇬 Сингапур | 0xRadikal_configs.txt_58 | 3.03 Mbps 📺360p
+  - 🇸🇬 Сингапур | 0xRadikal_configs.txt_58 | 3.03 Mbps 📺360p
+  - 🇸🇬 Сингапур | 0xRadikal_configs_base64.txt_5 | 1.06 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -1410,46 +286,8 @@ proxy-groups:
 - name: 🗺 🇫🇮 Финляндия
   type: url-test
   proxies:
-  - 🇫🇮 Финляндия | 0xRadikal_configs.txt_60 | 4.40 Mbps 📺360p
-  - 🇫🇮 Финляндия | gh_all.yaml_2 | 3.73 Mbps 📺360p
-  - 🇫🇮 Финляндия | 0xRadikal_clash.yaml_7_2 | 3.53 Mbps 📺360p
-  - 🇫🇮 Финляндия | 0xRadikal_configs.txt_60 | 3.43 Mbps 📺360p
-  - 🇫🇮 Финляндия | gh_all.yaml_2 | 2.10 Mbps 📺360p
-  - 🇫🇮 Финляндия | gh_all.yaml_2 | 0.79 Mbps 📺360p
-  url: https://www.gstatic.com/generate_204
-  interval: 20
-  tolerance: 10
-  lazy: true
-- name: 🗺 🇫🇷 Франция
-  type: url-test
-  proxies:
-  - 🇫🇷 Франция | 0xRadikal_configs_base64.txt_5 | 4.99 Mbps 📺360p
-  url: https://www.gstatic.com/generate_204
-  interval: 20
-  tolerance: 10
-  lazy: true
-- name: 🗺 🇨🇭 Швейцария
-  type: url-test
-  proxies:
-  - 🇨🇭 Швейцария | 0xRadikal_clash.yaml_24 | 3.86 Mbps 📺360p
-  url: https://www.gstatic.com/generate_204
-  interval: 20
-  tolerance: 10
-  lazy: true
-- name: 🗺 🇪🇪 Эстония
-  type: url-test
-  proxies:
-  - 🇪🇪 Эстония | Diversan313_alive_plain_full.txt_2 | 6.06 Mbps 📺360p
-  - 🇪🇪 Эстония - Таллин | Diversan313_alive_plain_full.txt_2 | 6.06 Mbps 📺360p
-  url: https://www.gstatic.com/generate_204
-  interval: 20
-  tolerance: 10
-  lazy: true
-- name: 🗺 🇯🇵 Япония
-  type: url-test
-  proxies:
-  - 🇯🇵 Япония | 0xRadikal_clash.yaml_18 | 1.07 Mbps 📺360p
-  - 🇯🇵 Япония | 0xRadikal_clash.yaml_18 | 0.87 Mbps 📺360p
+  - 🇫🇮 Финляндия | Diversan313_alive_AI.yaml | 4.08 Mbps 📺360p
+  - 🇫🇮 Финляндия | gh_all.yaml_2 | 0.91 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -1457,21 +295,10 @@ proxy-groups:
 - name: ❓ Страна не определена
   type: url-test
   proxies:
-  - ❓ Страна не определена | gh_all.yaml_2 | 15.18 Mbps 📺360p
-  - ❓ Страна не определена | gh_all.txt_3 | 3.06 Mbps 📺360p
-  - ❓ Страна не определена | gh_all.txt_3 | 1.01 Mbps 📺360p
-  - '❓ Страна не определена | gh_all.txt_3 | 1.01 Mbps 📺360p #2'
-  - '❓ Страна не определена | gh_all.txt_3 | 1.01 Mbps 📺360p #3'
-  - ❓ Страна не определена | 10Dream_Delta_Kronecker_vless.yaml | 1.01 Mbps 📺360p
-  - ❓ Страна не определена | gh_all.txt_3 | 1.00 Mbps 📺360p
-  - ❓ Страна не определена | 10Dream_Delta_Kronecker_vless.yaml | 1.00 Mbps 📺360p
-  - ❓ Страна не определена | 10Dream_Delta_Kronecker_vless_unlimited.yaml | 0.99 Mbps
-    📺360p
-  - '❓ Страна не определена | 10Dream_Delta_Kronecker_vless_unlimited.yaml | 0.99
-    Mbps 📺360p #2'
-  - ❓ Страна не определена | 10Dream_Delta_Kronecker_vless | 0.98 Mbps 📺360p
-  - ❓ Страна не определена | gh_all.txt_3 | 0.94 Mbps 📺360p
-  - ❓ Страна не определена | 10Dream_Delta_Kronecker_vless.yaml | 0.91 Mbps 📺360p
+  - ❓ Страна не определена | alireza786786_3inker-v2ray-subscription-all_not_ru.yaml
+    | 1.55 Mbps 📺360p
+  - '❓ Страна не определена | alireza786786_3inker-v2ray-subscription-all_not_ru.yaml
+    | 1.55 Mbps 📺360p #2'
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -1594,31 +421,4 @@ rules:
 - DOMAIN-SUFFIX,trafficjunky.net,🛡 Реклама
 - DOMAIN-SUFFIX,juicyads.com,🛡 Реклама
 - RULE-SET,oisd-nsfw-small,🔞 18+
-- DOMAIN-SUFFIX,gemini.google.com,🤖 ИИ
-- DOMAIN-SUFFIX,generativelanguage.googleapis.com,🤖 ИИ
-- DOMAIN-SUFFIX,aistudio.google.com,🤖 ИИ
-- DOMAIN-SUFFIX,makersuite.google.com,🤖 ИИ
-- DOMAIN-SUFFIX,bard.google.com,🤖 ИИ
-- DOMAIN-SUFFIX,geminiweb-pa.clients6.google.com,🤖 ИИ
-- DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com,🤖 ИИ
-- DOMAIN-SUFFIX,proactivebackend-pa.clients6.google.com,🤖 ИИ
-- DOMAIN-SUFFIX,alkalimakersuite-pa.clients6.google.com,🤖 ИИ
-- DOMAIN-SUFFIX,alkalimining-pa.googleapis.com,🤖 ИИ
-- DOMAIN-SUFFIX,geller-pa.googleapis.com,🤖 ИИ
-- DOMAIN-SUFFIX,waa-pa.clients6.google.com,🤖 ИИ
-- DOMAIN-SUFFIX,ai.google.dev,🤖 ИИ
-- DOMAIN-SUFFIX,gemini.gstatic.com,🤖 ИИ
-- DOMAIN-SUFFIX,accounts.google.com,🤖 ИИ
-- DOMAIN-SUFFIX,oauth2.googleapis.com,🤖 ИИ
-- DOMAIN-SUFFIX,apis.google.com,🤖 ИИ
-- DOMAIN-SUFFIX,signaler-pa.clients6.google.com,🤖 ИИ
-- DOMAIN-SUFFIX,claude.ai,🤖 ИИ
-- DOMAIN-SUFFIX,anthropic.com,🤖 ИИ
-- DOMAIN-SUFFIX,claude.com,🤖 ИИ
-- DOMAIN-SUFFIX,api.anthropic.com,🤖 ИИ
-- DOMAIN-SUFFIX,flow.google.com,🤖 ИИ
-- DOMAIN-SUFFIX,labs.google,🤖 ИИ
-- DOMAIN-SUFFIX,labs.google.com,🤖 ИИ
-- DOMAIN-SUFFIX,aisandbox-pa.googleapis.com,🤖 ИИ
-- DOMAIN-SUFFIX,aisandbox-pa-webchannel.clients6.google.com,🤖 ИИ
 - MATCH,🚀 Выбор

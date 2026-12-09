@@ -73,7 +73,72 @@
         "vnext": [
           {
             "address": "45.141.76.7",
-            "port": 8443,
+            "port": 2087,
+            "users": [
+              {
+                "id": "4e72fa59-c7ba-4616-bd4a-8699f113d52b",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "raw",
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "tse1.hat.onl",
+          "publicKey": "8Wm7HmrEFFmPb1YBujIdnoV2ebynl1wBMJp_v2oiwiM",
+          "shortId": "ce680883ad484149",
+          "fingerprint": "qq"
+        }
+      }
+    },
+    {
+      "tag": "proxy-2",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "155.212.145.89",
+            "port": 4443,
+            "users": [
+              {
+                "id": "4e72fa59-c7ba-4616-bd4a-8699f113d52b",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "raw",
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "tse1.hat.onl",
+          "publicKey": "8Wm7HmrEFFmPb1YBujIdnoV2ebynl1wBMJp_v2oiwiM",
+          "shortId": "ce680883ad484149",
+          "fingerprint": "qq"
+        }
+      }
+    },
+    {
+      "protocol": "loopback",
+      "settings": {
+        "inboundTag": "from-failover"
+      },
+      "tag": "to-reserve"
+    },
+    {
+      "tag": "reserve",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "45.141.76.7",
+            "port": 9443,
             "users": [
               {
                 "id": "4e72fa59-c7ba-4616-bd4a-8699f113d52b",
@@ -96,13 +161,13 @@
       }
     },
     {
-      "tag": "proxy-2",
+      "tag": "reserve-2",
       "protocol": "vless",
       "settings": {
         "vnext": [
           {
             "address": "155.212.145.89",
-            "port": 2083,
+            "port": 2052,
             "users": [
               {
                 "id": "4e72fa59-c7ba-4616-bd4a-8699f113d52b",
@@ -117,43 +182,7 @@
         "network": "raw",
         "security": "reality",
         "realitySettings": {
-          "serverName": "tpl1.hat.onl",
-          "publicKey": "8Wm7HmrEFFmPb1YBujIdnoV2ebynl1wBMJp_v2oiwiM",
-          "shortId": "ce680883ad484149",
-          "fingerprint": "qq"
-        }
-      }
-    },
-    {
-      "protocol": "loopback",
-      "settings": {
-        "inboundTag": "from-failover"
-      },
-      "tag": "to-reserve"
-    },
-    {
-      "tag": "reserve",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "155.212.145.89",
-            "port": 4443,
-            "users": [
-              {
-                "id": "4e72fa59-c7ba-4616-bd4a-8699f113d52b",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "raw",
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "tse1.hat.onl",
+          "serverName": "tee1.hat.onl",
           "publicKey": "8Wm7HmrEFFmPb1YBujIdnoV2ebynl1wBMJp_v2oiwiM",
           "shortId": "ce680883ad484149",
           "fingerprint": "qq"

@@ -69,23 +69,53 @@ dns:
     ipcidr:
     - 240.0.0.0/4
 proxies:
-- name: 🇳🇱 Нидерланды | 10Dream_ipv4.txt | 5.02 Mbps 📺720p
+- name: 🇲🇩 Молдова | 3inker_all_not_ru.txt | 2.90 Mbps 📺360p
   type: vless
-  server: 94.156.117.24
+  server: 83.141.79.213
   port: 443
-  uuid: 9e5c3057-1ee5-420b-9bdf-4d85d4b81790
+  uuid: 02760a90-7bd9-428f-8232-e2f470a776e5
   udp: true
   tls: true
   network: xhttp
-  client-fingerprint: chrome
-  servername: www.google.com
+  client-fingerprint: firefox
+  servername: jitsi.cfdatasync.ru
   reality-opts:
-    public-key: H_r0aNSJpwtE5qVyYymI0bQt2p3FA6OWfwEss7Qo734
-    short-id: 'e4099734fd'
+    public-key: mTQ8wOdfbwu2HaCzdKs2gKjFo1OE8o8vaturCrOpI1c
+    short-id: '84049cca0dcba66b'
   xhttp-opts:
-    path: /
-    host: www.apple.com
-- name: 🇳🇱 Нидерланды | 10Dream_10ium-VpnClashFaCollector-mixed.txt | 9.10 Mbps 📺360p
+    path: /xmpp-websocket/
+    host: jitsi.cfdatasync.ru
+    mode: packet-up
+- name: 🇺🇸 США | 10Dream_flaafix-AetrisVPN-black-list-configs.txt | 2.22 Mbps 📺360p
+  type: vless
+  server: 147.45.48.4
+  port: 8457
+  uuid: db8494dd-389e-4bda-985a-14f79ccabe79
+  udp: true
+  tls: true
+  network: tcp
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  servername: browser.yandex.com
+  reality-opts:
+    public-key: U_YTB9NDjCJgw3-JCxDh69zVDs0yHwogQ7Fj746NxFw
+    short-id: ''
+- name: '🇺🇸 США | 10Dream_flaafix-AetrisVPN-black-list-configs.txt | 2.22 Mbps 📺360p
+    #2'
+  type: vless
+  server: 147.45.48.4
+  port: 8457
+  uuid: db8494dd-389e-4bda-985a-14f79ccabe79
+  udp: true
+  tls: true
+  network: tcp
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  servername: browser.yandex.com
+  reality-opts:
+    public-key: U_YTB9NDjCJgw3-JCxDh69zVDs0yHwogQ7Fj746NxFw
+    short-id: ''
+- name: 🇳🇱 Нидерланды | 10Dream_flaafix-AetrisVPN-AetrisVPN.txt_2 | 1.36 Mbps 📺360p
   type: vless
   server: 94.156.117.24
   port: 443
@@ -102,65 +132,53 @@ proxies:
     path: /
     host: www.apple.com
     mode: auto
-- name: 🇺🇸 США | 10Dream_flaafix-AetrisVPN-black-list-configs.yaml | 0.89 Mbps 📺360p
+- name: '🇳🇱 Нидерланды | 10Dream_flaafix-AetrisVPN-AetrisVPN.txt_2 | 1.36 Mbps 📺360p
+    #2'
   type: vless
-  server: 147.45.48.4
-  port: 8457
-  uuid: db8494dd-389e-4bda-985a-14f79ccabe79
+  server: 94.156.117.24
+  port: 443
+  uuid: 9e5c3057-1ee5-420b-9bdf-4d85d4b81790
   udp: true
   tls: true
-  network: tcp
+  network: xhttp
   client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  servername: browser.yandex.com
+  servername: www.google.com
   reality-opts:
-    public-key: U_YTB9NDjCJgw3-JCxDh69zVDs0yHwogQ7Fj746NxFw
-    short-id: ''
-- name: 🇳🇱 Нидерланды | 10Dream_flaafix-AetrisVPN-black-list-configs.yaml | 3.43 Mbps
-    📺360p
+    public-key: H_r0aNSJpwtE5qVyYymI0bQt2p3FA6OWfwEss7Qo734
+    short-id: 'e4099734fd'
+  xhttp-opts:
+    path: /
+    host: www.apple.com
+    mode: auto
+- name: 🇷🇺 Россия | 10Dream_flaafix-AetrisVPN-white-list-lite-AetrisVPN.txt | 18.56
+    Mbps 📺720p
   type: vless
-  server: atelier.marmeliones.ru
-  port: 30123
-  uuid: b214c5ce-6da1-492d-a166-da051607878b
+  server: 78.159.240.148
+  port: 2083
+  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
   udp: true
   tls: true
-  network: grpc
+  network: xhttp
   client-fingerprint: firefox
-  servername: atelier.marmeliones.ru
+  servername: warmgull.com
   skip-cert-verify: true
-  grpc-opts:
-    grpc-service-name: studio.asset.v2.SyncService
-- name: 🇳🇱 Нидерланды | 10Dream_flaafix-AetrisVPN-black-list-configs.txt | 3.00 Mbps
-    📺360p
+  xhttp-opts:
+    path: /api/v1/upload
+    host: warmgull.com
+    mode: auto
+- name: 🇸🇬 Сингапур - Сингапур | aviamastersgh_all_configs.txt_2 | 3.62 Mbps 📺360p
   type: vless
-  server: atelier.marmeliones.ru
-  port: 30123
-  uuid: b214c5ce-6da1-492d-a166-da051607878b
+  server: support.zoom.us
+  port: 80
+  uuid: 018a0a24-2004-4a65-9a84-45b90773ba2a
   udp: true
-  tls: true
-  network: grpc
-  client-fingerprint: firefox
-  servername: atelier.marmeliones.ru
-  alpn:
-  - h2
-  skip-cert-verify: true
-  grpc-opts:
-    grpc-service-name: studio.asset.v2.SyncService
-- name: 🇳🇱 Нидерланды | alireza786786_3inker-v2ray-subscription-all_not_ru.yaml |
-    2.09 Mbps 📺360p
-  type: vless
-  server: 45.9.14.2
-  port: 30123
-  uuid: b214c5ce-6da1-492d-a166-da051607878b
-  udp: true
-  tls: true
-  network: grpc
-  client-fingerprint: firefox
-  servername: atelier.marmeliones.ru
-  skip-cert-verify: true
-  grpc-opts:
-    grpc-service-name: studio.asset.v2.SyncService
-- name: 🇸🇬 Сингапур | 0xRadikal_configs.txt_58 | 2.64 Mbps 📺360p
+  tls: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: sg2.encryzon.com
+- name: 🇸🇬 Сингапур | 0xRadikal_configs.txt_58 | 3.08 Mbps 📺360p
   type: vless
   server: support.zoom.us
   port: 80
@@ -174,18 +192,15 @@ proxies:
     headers:
       Host: sg2.encryzon.com
   skip-cert-verify: true
-- name: 🇸🇬 Сингапур - Сингапур | 0xRadikal_configs.txt_58 | 2.29 Mbps 📺360p
-  type: vless
-  server: support.zoom.us
-  port: 80
-  uuid: 018a0a24-2004-4a65-9a84-45b90773ba2a
+- name: ❓ Страна не определена | 10Dream_Delta-Kronecker_trojan_2 | 0.75 Mbps 📺360p
+  type: trojan
+  server: 193.123.160.109
+  port: 8443
+  password: F3NzMNuYnG7akU2mSlBY
   udp: true
-  tls: false
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: sg2.encryzon.com
+  network: tcp
+  client-fingerprint: chrome
+  sni: www.microsoft.com
   skip-cert-verify: true
 - name: 🇩🇪 Германия | Diversan313_alive_bl.txt_2 | 8.06 Mbps 📺360p
   type: vless
@@ -245,7 +260,7 @@ proxies:
   reality-opts:
     public-key: mv_C6anmb0xLo3au9iO2ScAXg6VUM2e-44mRk76yhhs
     short-id: 'e632bdae512b4ccc'
-- name: 🇲🇩 Молдова | 3inker_all_not_ru.txt | 2.90 Mbps 📺360p
+- name: 🇲🇩 Молдова | 0xRadikal_configs.txt_6 | 2.88 Mbps 📺360p
   type: vless
   server: 83.141.79.213
   port: 443
@@ -253,7 +268,7 @@ proxies:
   udp: true
   tls: true
   network: xhttp
-  client-fingerprint: firefox
+  client-fingerprint: chrome
   servername: jitsi.cfdatasync.ru
   reality-opts:
     public-key: mTQ8wOdfbwu2HaCzdKs2gKjFo1OE8o8vaturCrOpI1c
@@ -262,6 +277,21 @@ proxies:
     path: /xmpp-websocket/
     host: jitsi.cfdatasync.ru
     mode: packet-up
+- name: 🇩🇪 Германия | 10Dream_flaafix-AetrisVPN-AetrisVPN.yaml | 0.82 Mbps 📺360p
+  type: vless
+  server: 176.108.243.97
+  port: 9881
+  uuid: 277dd0f2-2a43-43bd-b5f1-a5c5d44c3124
+  udp: true
+  tls: true
+  network: grpc
+  client-fingerprint: edge
+  servername: dl.google.com
+  reality-opts:
+    public-key: Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0
+    short-id: 'aabb'
+  grpc-opts:
+    grpc-service-name: grpc-tunnel
 - name: 🇫🇷 Франция | 3inker_all_not_ru.txt | 0.70 Mbps 📺360p
   type: vless
   server: 212.193.162.88
@@ -293,25 +323,25 @@ proxy-groups:
   proxies:
   - 🌍 Без РФ
   - 🌍 Страны
+  - 🇷🇺 Только РФ
   - 🌐 Все серверы
+  - ❓ Страна не определена
 - name: 🌍 Без РФ
   type: url-test
   proxies:
-  - 🇳🇱 Нидерланды | 10Dream_10ium-VpnClashFaCollector-mixed.txt | 9.10 Mbps 📺360p
   - 🇩🇪 Германия | Diversan313_alive_bl.txt_2 | 8.06 Mbps 📺360p
   - 🇩🇪 Германия | 3inker_all_not_ru.txt | 5.12 Mbps 📺360p
-  - 🇳🇱 Нидерланды | 10Dream_ipv4.txt | 5.02 Mbps 📺720p
   - 🇩🇪 Германия | 3inker_all_not_ru.txt | 4.45 Mbps 📺360p
   - 🇫🇮 Финляндия | Diversan313_alive_AI.yaml | 4.40 Mbps 📺360p
-  - 🇳🇱 Нидерланды | 10Dream_flaafix-AetrisVPN-black-list-configs.yaml | 3.43 Mbps
-    📺360p
-  - 🇳🇱 Нидерланды | 10Dream_flaafix-AetrisVPN-black-list-configs.txt | 3.00 Mbps 📺360p
+  - 🇸🇬 Сингапур - Сингапур | aviamastersgh_all_configs.txt_2 | 3.62 Mbps 📺360p
+  - 🇸🇬 Сингапур | 0xRadikal_configs.txt_58 | 3.08 Mbps 📺360p
   - 🇲🇩 Молдова | 3inker_all_not_ru.txt | 2.90 Mbps 📺360p
-  - 🇸🇬 Сингапур | 0xRadikal_configs.txt_58 | 2.64 Mbps 📺360p
-  - 🇸🇬 Сингапур - Сингапур | 0xRadikal_configs.txt_58 | 2.29 Mbps 📺360p
-  - 🇳🇱 Нидерланды | alireza786786_3inker-v2ray-subscription-all_not_ru.yaml | 2.09
-    Mbps 📺360p
-  - 🇺🇸 США | 10Dream_flaafix-AetrisVPN-black-list-configs.yaml | 0.89 Mbps 📺360p
+  - 🇲🇩 Молдова | 0xRadikal_configs.txt_6 | 2.88 Mbps 📺360p
+  - 🇺🇸 США | 10Dream_flaafix-AetrisVPN-black-list-configs.txt | 2.22 Mbps 📺360p
+  - '🇺🇸 США | 10Dream_flaafix-AetrisVPN-black-list-configs.txt | 2.22 Mbps 📺360p #2'
+  - 🇳🇱 Нидерланды | 10Dream_flaafix-AetrisVPN-AetrisVPN.txt_2 | 1.36 Mbps 📺360p
+  - '🇳🇱 Нидерланды | 10Dream_flaafix-AetrisVPN-AetrisVPN.txt_2 | 1.36 Mbps 📺360p #2'
+  - 🇩🇪 Германия | 10Dream_flaafix-AetrisVPN-AetrisVPN.yaml | 0.82 Mbps 📺360p
   - 🇫🇷 Франция | 3inker_all_not_ru.txt | 0.70 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
@@ -327,24 +357,34 @@ proxy-groups:
   - 🗺 🇺🇸 США
   - 🗺 🇫🇮 Финляндия
   - 🗺 🇫🇷 Франция
+- name: 🇷🇺 Только РФ
+  type: url-test
+  proxies:
+  - 🇷🇺 Россия | 10Dream_flaafix-AetrisVPN-white-list-lite-AetrisVPN.txt | 18.56 Mbps
+    📺720p
+  url: https://www.gstatic.com/generate_204
+  interval: 20
+  tolerance: 10
+  lazy: true
 - name: 🌐 Все серверы
   type: url-test
   proxies:
-  - 🇳🇱 Нидерланды | 10Dream_ipv4.txt | 5.02 Mbps 📺720p
-  - 🇳🇱 Нидерланды | 10Dream_10ium-VpnClashFaCollector-mixed.txt | 9.10 Mbps 📺360p
-  - 🇺🇸 США | 10Dream_flaafix-AetrisVPN-black-list-configs.yaml | 0.89 Mbps 📺360p
-  - 🇳🇱 Нидерланды | 10Dream_flaafix-AetrisVPN-black-list-configs.yaml | 3.43 Mbps
-    📺360p
-  - 🇳🇱 Нидерланды | 10Dream_flaafix-AetrisVPN-black-list-configs.txt | 3.00 Mbps 📺360p
-  - 🇳🇱 Нидерланды | alireza786786_3inker-v2ray-subscription-all_not_ru.yaml | 2.09
-    Mbps 📺360p
-  - 🇸🇬 Сингапур | 0xRadikal_configs.txt_58 | 2.64 Mbps 📺360p
-  - 🇸🇬 Сингапур - Сингапур | 0xRadikal_configs.txt_58 | 2.29 Mbps 📺360p
+  - 🇲🇩 Молдова | 3inker_all_not_ru.txt | 2.90 Mbps 📺360p
+  - 🇺🇸 США | 10Dream_flaafix-AetrisVPN-black-list-configs.txt | 2.22 Mbps 📺360p
+  - '🇺🇸 США | 10Dream_flaafix-AetrisVPN-black-list-configs.txt | 2.22 Mbps 📺360p #2'
+  - 🇳🇱 Нидерланды | 10Dream_flaafix-AetrisVPN-AetrisVPN.txt_2 | 1.36 Mbps 📺360p
+  - '🇳🇱 Нидерланды | 10Dream_flaafix-AetrisVPN-AetrisVPN.txt_2 | 1.36 Mbps 📺360p #2'
+  - 🇷🇺 Россия | 10Dream_flaafix-AetrisVPN-white-list-lite-AetrisVPN.txt | 18.56 Mbps
+    📺720p
+  - 🇸🇬 Сингапур - Сингапур | aviamastersgh_all_configs.txt_2 | 3.62 Mbps 📺360p
+  - 🇸🇬 Сингапур | 0xRadikal_configs.txt_58 | 3.08 Mbps 📺360p
+  - ❓ Страна не определена | 10Dream_Delta-Kronecker_trojan_2 | 0.75 Mbps 📺360p
   - 🇩🇪 Германия | Diversan313_alive_bl.txt_2 | 8.06 Mbps 📺360p
   - 🇩🇪 Германия | 3inker_all_not_ru.txt | 5.12 Mbps 📺360p
   - 🇩🇪 Германия | 3inker_all_not_ru.txt | 4.45 Mbps 📺360p
   - 🇫🇮 Финляндия | Diversan313_alive_AI.yaml | 4.40 Mbps 📺360p
-  - 🇲🇩 Молдова | 3inker_all_not_ru.txt | 2.90 Mbps 📺360p
+  - 🇲🇩 Молдова | 0xRadikal_configs.txt_6 | 2.88 Mbps 📺360p
+  - 🇩🇪 Германия | 10Dream_flaafix-AetrisVPN-AetrisVPN.yaml | 0.82 Mbps 📺360p
   - 🇫🇷 Франция | 3inker_all_not_ru.txt | 0.70 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
@@ -356,6 +396,7 @@ proxy-groups:
   - 🇩🇪 Германия | Diversan313_alive_bl.txt_2 | 8.06 Mbps 📺360p
   - 🇩🇪 Германия | 3inker_all_not_ru.txt | 5.12 Mbps 📺360p
   - 🇩🇪 Германия | 3inker_all_not_ru.txt | 4.45 Mbps 📺360p
+  - 🇩🇪 Германия | 10Dream_flaafix-AetrisVPN-AetrisVPN.yaml | 0.82 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -364,6 +405,7 @@ proxy-groups:
   type: url-test
   proxies:
   - 🇲🇩 Молдова | 3inker_all_not_ru.txt | 2.90 Mbps 📺360p
+  - 🇲🇩 Молдова | 0xRadikal_configs.txt_6 | 2.88 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -371,13 +413,8 @@ proxy-groups:
 - name: 🗺 🇳🇱 Нидерланды
   type: url-test
   proxies:
-  - 🇳🇱 Нидерланды | 10Dream_10ium-VpnClashFaCollector-mixed.txt | 9.10 Mbps 📺360p
-  - 🇳🇱 Нидерланды | 10Dream_ipv4.txt | 5.02 Mbps 📺720p
-  - 🇳🇱 Нидерланды | 10Dream_flaafix-AetrisVPN-black-list-configs.yaml | 3.43 Mbps
-    📺360p
-  - 🇳🇱 Нидерланды | 10Dream_flaafix-AetrisVPN-black-list-configs.txt | 3.00 Mbps 📺360p
-  - 🇳🇱 Нидерланды | alireza786786_3inker-v2ray-subscription-all_not_ru.yaml | 2.09
-    Mbps 📺360p
+  - 🇳🇱 Нидерланды | 10Dream_flaafix-AetrisVPN-AetrisVPN.txt_2 | 1.36 Mbps 📺360p
+  - '🇳🇱 Нидерланды | 10Dream_flaafix-AetrisVPN-AetrisVPN.txt_2 | 1.36 Mbps 📺360p #2'
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -385,8 +422,8 @@ proxy-groups:
 - name: 🗺 🇸🇬 Сингапур
   type: url-test
   proxies:
-  - 🇸🇬 Сингапур | 0xRadikal_configs.txt_58 | 2.64 Mbps 📺360p
-  - 🇸🇬 Сингапур - Сингапур | 0xRadikal_configs.txt_58 | 2.29 Mbps 📺360p
+  - 🇸🇬 Сингапур - Сингапур | aviamastersgh_all_configs.txt_2 | 3.62 Mbps 📺360p
+  - 🇸🇬 Сингапур | 0xRadikal_configs.txt_58 | 3.08 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -394,7 +431,8 @@ proxy-groups:
 - name: 🗺 🇺🇸 США
   type: url-test
   proxies:
-  - 🇺🇸 США | 10Dream_flaafix-AetrisVPN-black-list-configs.yaml | 0.89 Mbps 📺360p
+  - 🇺🇸 США | 10Dream_flaafix-AetrisVPN-black-list-configs.txt | 2.22 Mbps 📺360p
+  - '🇺🇸 США | 10Dream_flaafix-AetrisVPN-black-list-configs.txt | 2.22 Mbps 📺360p #2'
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -411,6 +449,14 @@ proxy-groups:
   type: url-test
   proxies:
   - 🇫🇷 Франция | 3inker_all_not_ru.txt | 0.70 Mbps 📺360p
+  url: https://www.gstatic.com/generate_204
+  interval: 20
+  tolerance: 10
+  lazy: true
+- name: ❓ Страна не определена
+  type: url-test
+  proxies:
+  - ❓ Страна не определена | 10Dream_Delta-Kronecker_trojan_2 | 0.75 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10

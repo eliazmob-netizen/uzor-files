@@ -69,20 +69,94 @@ dns:
     ipcidr:
     - 240.0.0.0/4
 proxies:
-- name: 🇪🇪 Эстония | api_alive_plain_full.txt | 6.94 Mbps 📺360p
+- name: 🇷🇴 Румыния | Arfench | 5.50 Mbps 📺720p
   type: vless
-  server: 31.77.68.110
-  port: 443
-  uuid: fcf6d83c-e8a0-4afa-ac4a-0e2109f7f241
+  server: 109.69.17.23
+  port: 2095
+  uuid: ebaf39ae-45e8-445e-ac5e-c563792486f8
   udp: true
   tls: true
   network: tcp
   client-fingerprint: firefox
-  servername: www.yahoo.com
+  flow: xtls-rprx-vision
+  servername: ro1.corgi-community.com
   reality-opts:
-    public-key: uVwRV31gpiGSl0EpHof_vtK8HW0I2K6Cd_DTBDfjrGQ
-    short-id: 'cd02457b7409923f'
-- name: 🇺🇸 США | api_alive_plain_full.txt | 3.95 Mbps 📺360p
+    public-key: 5BNeFgWttb0E-m_GyTLlzhs_m9dG4mcHO4AkIH-siAY
+    short-id: 'ee0a56b36e7012c1'
+- name: 🇫🇷 Франция | api_alive_plain_full.txt | 6.81 Mbps 📺360p
+  type: vless
+  server: 109.69.17.23
+  port: 2052
+  uuid: c192fe07-2ff9-466f-8932-88bafd5c5598
+  udp: true
+  tls: true
+  network: tcp
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  servername: fr3.corgi-community.com
+  reality-opts:
+    public-key: m0OaiFkHnME2gUgVPxeyfzi4cufMpAhV9bPq2FzxNU0
+    short-id: 'b7cf008eae103b7f'
+- name: 🇪🇪 Эстония - Таллин | BIN-Network_all.txt | 2.83 Mbps 📺360p
+  type: vless
+  server: 84.75.64.201
+  port: 443
+  uuid: 0c68b325-5c39-4b0d-b528-cdab82fc767e
+  udp: true
+  tls: true
+  network: tcp
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  servername: 6afe6ft.ee1.hopnode.icu
+  reality-opts:
+    public-key: 8qiB_dtt6ydzp1NL6gz5lv5fhqD3ETXara54NDCUsTU
+    short-id: '83ccdf1a74af46f1'
+- name: 🇺🇸 США | BIN-Network_all.txt | 5.81 Mbps 📺360p
+  type: vless
+  server: 84.75.64.113
+  port: 443
+  uuid: 19966bd7-d1a3-4d3f-927c-a2ffa701e948
+  udp: true
+  tls: true
+  network: xhttp
+  client-fingerprint: firefox
+  servername: 4e5a25x.nl12.hopnode.icu
+  reality-opts:
+    public-key: HNfGiPB8BUxHk98fVH9RyPnYPyxITFQJ06DgpbWJS1Y
+    short-id: '63b9a2834476a06b'
+  xhttp-opts:
+    path: /a0c959ca64eb
+    mode: auto
+- name: 🇱🇹 Литва | BIN-Network_all.txt | 5.67 Mbps 📺360p
+  type: vless
+  server: 84.32.215.132
+  port: 443
+  uuid: aeb891b8-defc-4148-5355-b078eefc9a58
+  udp: true
+  tls: true
+  network: grpc
+  client-fingerprint: firefox
+  servername: ufw.org
+  reality-opts:
+    public-key: crrfc5CMT2oRHKZ0HIGB8MyOrfN3aFw36eIi6_VIYCs
+    short-id: '595704f74eb6'
+  grpc-opts:
+    grpc-service-name: UserService
+- name: 🇩🇪 Германия | BIN-Network_all.txt | 4.75 Mbps 📺360p
+  type: vless
+  server: 185.126.67.23
+  port: 443
+  uuid: 06285b43-b428-4512-9e49-715154406d4a
+  udp: true
+  tls: true
+  network: tcp
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  servername: de.ultrafastcloud.msemse.ru
+  reality-opts:
+    public-key: 7OJRfg7ziORdZcaKy-2NwWQ2euoWxi4hFl3buDUW4io
+    short-id: '4e9596da6fca2aa2'
+- name: 🇺🇸 США | api_alive_plain_full.txt | 3.19 Mbps 📺360p
   type: vless
   server: 113.20.5.153
   port: 46977
@@ -96,94 +170,36 @@ proxies:
   reality-opts:
     public-key: RWTIBtxJhuppZnWJWtQqYNlAIwHGPJt5m52lLdMLBB0
     short-id: ''
-- name: 🇳🇱 Нидерланды | api_alive_plain_full.txt | 3.32 Mbps 📺360p
+- name: 🇺🇸 США | 10Dream_flaafix-AetrisVPN-black-list-configs.txt | 2.87 Mbps 📺360p
   type: vless
-  server: 217.69.167.109
-  port: 43000
-  uuid: 2dad0a95-42cd-4c80-8f8f-41b34277afc0
+  server: 147.45.48.4
+  port: 8457
+  uuid: db8494dd-389e-4bda-985a-14f79ccabe79
   udp: true
   tls: true
   network: tcp
-  client-fingerprint: firefox
+  client-fingerprint: chrome
   flow: xtls-rprx-vision
-  servername: 217.69.167.109
+  servername: browser.yandex.com
   reality-opts:
-    public-key: ZO-6cvZcKAXa-bYkxsn8BK1wYxRl61kSjSLIiF8bYTY
-    short-id: '574be2b6'
-- name: 🇨🇭 Швейцария | Arfench | 3.26 Mbps 📺360p
-  type: vless
-  server: 176.108.248.88
-  port: 443
-  uuid: 851608cf-695a-000a-856c-9459172a3798
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  servername: cloud.somoni-network.work
-  reality-opts:
-    public-key: F50kBpSzEPB_qLPOTgh2DJqy0fsG1ELdC2Sz13eH5x4
+    public-key: U_YTB9NDjCJgw3-JCxDh69zVDs0yHwogQ7Fj746NxFw
     short-id: ''
-- name: 🇬🇧 Великобритания | api_alive_plain_full.txt | 3.19 Mbps 📺360p
+- name: '🇪🇪 Эстония - Таллин | BIN-Network_all.txt | 2.83 Mbps 📺360p #2'
   type: vless
-  server: 147.45.213.191
+  server: 84.75.64.201
   port: 443
-  uuid: 3e58f3a5-aac5-44a9-8187-ef13de47d5e7
+  uuid: 0c68b325-5c39-4b0d-b528-cdab82fc767e
   udp: true
   tls: true
   network: tcp
   client-fingerprint: firefox
   flow: xtls-rprx-vision
-  servername: folio245.illustrates.help
+  servername: 6afe6ft.ee1.hopnode.icu
   reality-opts:
-    public-key: uhcRwQcGh05zciiwy1ztguXPDYpoulyjTlq3zlJbE0Y
-    short-id: 'db45c4b584b4c3d8'
-- name: 🇳🇱 Нидерланды | api_alive_plain_full.txt | 3.17 Mbps 📺360p
-  type: vless
-  server: status.kwaratskhelia.top
-  port: 4443
-  uuid: 106a7dd1-8701-4016-82fb-eb75226390ff
-  udp: true
-  tls: true
-  network: xhttp
-  client-fingerprint: firefox
-  servername: status.kwaratskhelia.top
-  reality-opts:
-    public-key: 22mH2kO_6Q43slZjf-njD9TMv9xeYMA1P28PzEtqOWo
-    short-id: ''
-  xhttp-opts:
-    path: /api/v2/sync
-    mode: stream-one
-- name: 🇭🇰 Гонконг | Arfench | 3.06 Mbps 📺360p
-  type: vless
-  server: 176.108.248.88
-  port: 443
-  uuid: 851608cf-695a-0009-856c-9459172a3798
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  servername: cloud.somoni-network.work
-  reality-opts:
-    public-key: F50kBpSzEPB_qLPOTgh2DJqy0fsG1ELdC2Sz13eH5x4
-    short-id: ''
-- name: 🇺🇸 США | api_alive_plain_full.txt | 3.01 Mbps 📺360p
-  type: vless
-  server: 182.255.94.9
-  port: 443
-  uuid: c9b3f02b-3d7f-4b69-b00f-7872c9608d5b
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  servername: gateway.icloud.com
-  reality-opts:
-    public-key: 3cVOaCX8vwQzAlIy1L8-lwc01WCx2oaWvi06zI6gIiU
-    short-id: '19d8c94b5d362b3c'
+    public-key: 8qiB_dtt6ydzp1NL6gz5lv5fhqD3ETXara54NDCUsTU
+    short-id: '83ccdf1a74af46f1'
 - name: 🇲🇩 Молдова - Centru | alireza786786_luxxuria-harvester-ping_tested.txt_2 |
-    0.78 Mbps 📺360p
+    2.01 Mbps 📺360p
   type: vless
   server: 83.141.79.213
   port: 443
@@ -200,7 +216,7 @@ proxies:
     path: /xmpp-websocket/
     host: jitsi.cfdatasync.ru
     mode: packet-up
-- name: 🇺🇸 США | 10Dream_flaafix-AetrisVPN-black-list-configs.txt | 2.34 Mbps 📺360p
+- name: 🇺🇸 США | 10Dream_flaafix-AetrisVPN-black-list-configs.txt | 1.87 Mbps 📺360p
   type: vless
   server: 147.45.48.4
   port: 8457
@@ -214,64 +230,21 @@ proxies:
   reality-opts:
     public-key: U_YTB9NDjCJgw3-JCxDh69zVDs0yHwogQ7Fj746NxFw
     short-id: ''
-- name: '🇺🇸 США | 10Dream_flaafix-AetrisVPN-black-list-configs.txt | 2.34 Mbps 📺360p
-    #2'
+- name: 🇳🇱 Нидерланды | api_alive_plain_full.txt | 0.58 Mbps 📺360p
   type: vless
-  server: 147.45.48.4
-  port: 8457
-  uuid: db8494dd-389e-4bda-985a-14f79ccabe79
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  servername: browser.yandex.com
-  reality-opts:
-    public-key: U_YTB9NDjCJgw3-JCxDh69zVDs0yHwogQ7Fj746NxFw
-    short-id: ''
-- name: 🇪🇪 Эстония - Таллин | Arfench | 1.63 Mbps 📺360p
-  type: vless
-  server: 84.75.64.201
-  port: 443
-  uuid: 0c68b325-5c39-4b0d-b528-cdab82fc767e
+  server: 217.69.167.109
+  port: 43000
+  uuid: 2dad0a95-42cd-4c80-8f8f-41b34277afc0
   udp: true
   tls: true
   network: tcp
   client-fingerprint: firefox
   flow: xtls-rprx-vision
-  servername: 6afe6ft.ee1.hopnode.icu
+  servername: 217.69.167.109
   reality-opts:
-    public-key: 8qiB_dtt6ydzp1NL6gz5lv5fhqD3ETXara54NDCUsTU
-    short-id: '83ccdf1a74af46f1'
-- name: 🇩🇪 Германия | api_alive_plain_full.txt | 1.08 Mbps 📺360p
-  type: vless
-  server: drive-germany.peregrine-sub.net
-  port: 25534
-  uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  servername: drive-germany.peregrine-sub.net
-  reality-opts:
-    public-key: tNmq69p6JX3oCQ7elt29-My1HQVuoMo1TikbDIjWhDs
-    short-id: '115d5661e69741c5'
-- name: 🇵🇱 Польша - Варшава | api_alive_plain_full.txt | 1.05 Mbps 📺360p
-  type: vless
-  server: 82.22.41.62
-  port: 443
-  uuid: 06285b43-b428-4512-9e49-715154406d4a
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  servername: usher.ttvnw.net
-  reality-opts:
-    public-key: HceWPISvmIXkrF7LdkHgBvnTP2wScV7veWbEpODRTQM
-    short-id: 'db6c5ea1b87e1f59'
-- name: 🇷🇺 Россия | 10Dream_flaafix-AetrisVPN-white-list-lite-AetrisVPN.txt | 12.20
+    public-key: ZO-6cvZcKAXa-bYkxsn8BK1wYxRl61kSjSLIiF8bYTY
+    short-id: '574be2b6'
+- name: 🇷🇺 Россия | 10Dream_flaafix-AetrisVPN-white-list-lite-AetrisVPN.txt | 16.59
     Mbps 📺720p
   type: vless
   server: 78.159.240.148
@@ -287,31 +260,49 @@ proxies:
     path: /api/v1/upload
     host: warmgull.com
     mode: auto
-- name: 🇵🇱 Польша | api_alive_plain_full.txt | 11.36 Mbps 📺360p
+- name: 🇳🇱 Нидерланды | BIN-Network_all.txt | 4.72 Mbps 📺360p
   type: vless
-  server: 185.32.6.143
-  port: 443
-  uuid: 9cd226a1-f055-4389-b1f4-5918ef77d773
+  server: 177.202.118.32
+  port: 3019
+  uuid: c10d882e-f5e0-4015-9987-c566e43ef8ad
   udp: true
   tls: true
-  network: tcp
+  network: grpc
   client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  servername: star-kpl1.dombyt.uk
+  servername: nl3-g6k.wcloud.su
+  alpn:
+  - h2
   skip-cert-verify: true
-- name: '🇵🇱 Польша | api_alive_plain_full.txt | 11.36 Mbps 📺360p #2'
+  grpc-opts:
+    grpc-service-name: grpc
+- name: '🇳🇱 Нидерланды | BIN-Network_all.txt | 4.72 Mbps 📺360p #2'
   type: vless
-  server: 185.32.6.143
-  port: 443
-  uuid: 9cd226a1-f055-4389-b1f4-5918ef77d773
+  server: 177.202.118.32
+  port: 3019
+  uuid: c10d882e-f5e0-4015-9987-c566e43ef8ad
   udp: true
   tls: true
-  network: tcp
+  network: grpc
   client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  servername: star-kpl1.dombyt.uk
+  servername: nl3-g6k.wcloud.su
   skip-cert-verify: true
-- name: 🇫🇮 Финляндия | Arfench | 3.35 Mbps 📺360p
+  grpc-opts:
+    grpc-service-name: grpc
+- name: 🇳🇱 Нидерланды | BIN-Network_all.txt | 7.46 Mbps 📺360p
+  type: trojan
+  server: 31.77.13.118
+  port: 443
+  password: JQpmyRAQPhwTYTLRcBttwL1ARmE-3V-1
+  udp: true
+  network: grpc
+  client-fingerprint: firefox
+  sni: smotry.sream-video.shop
+  alpn:
+  - h2
+  skip-cert-verify: true
+  grpc-opts:
+    grpc-service-name: 3ac4c20043
+- name: 🇫🇮 Финляндия | Arfench | 2.78 Mbps 📺360p
   type: trojan
   server: 45.15.141.189
   port: 443
@@ -325,7 +316,7 @@ proxies:
   skip-cert-verify: true
   grpc-opts:
     grpc-service-name: trgrpc
-- name: 🇺🇸 США | 0xRadikal_configs.txt_58 | 3.28 Mbps 📺360p
+- name: 🇺🇸 США | 0xRadikal_clash.yaml_6_2 | 2.06 Mbps 📺360p
   type: vless
   server: support.zoom.us
   port: 80
@@ -339,7 +330,7 @@ proxies:
     headers:
       Host: sg2.encryzon.com
   skip-cert-verify: true
-- name: 🇸🇬 Сингапур - Сингапур | aviamastersgh_all_configs.txt_2 | 2.32 Mbps 📺360p
+- name: 🇺🇸 США | 0xRadikal_configs.txt_58 | 2.04 Mbps 📺360p
   type: vless
   server: support.zoom.us
   port: 80
@@ -347,27 +338,46 @@ proxies:
   udp: true
   tls: false
   network: ws
+  servername: support.zoom.us
   ws-opts:
     path: /
     headers:
       Host: sg2.encryzon.com
-- name: 🇩🇪 Германия | Diversan313_alive_bl.txt_2 | 7.06 Mbps 📺360p
+  skip-cert-verify: true
+- name: '🇺🇸 США | BIN-Network_all.txt | 5.81 Mbps 📺360p #2'
   type: vless
-  server: 31.76.3.205
+  server: 84.75.64.113
   port: 443
-  uuid: 043f6fbf-9310-4079-9f0f-08c01c01b0e0
+  uuid: 19966bd7-d1a3-4d3f-927c-a2ffa701e948
   udp: true
   tls: true
-  network: tcp
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  servername: sww.netgridflow.com
+  network: xhttp
+  client-fingerprint: firefox
+  servername: 4e5a25x.nl12.hopnode.icu
   reality-opts:
-    public-key: nilJ07r1KZ0-KhmRNYeICXGhM9HeG9uxnRaqjYz3fWg
-    short-id: 'bbe7cea59ba5fc76'
-- name: 🇳🇱 Нидерланды - Амстердам | api_alive_plain_full.txt | 5.23 Mbps 📺360p
+    public-key: HNfGiPB8BUxHk98fVH9RyPnYPyxITFQJ06DgpbWJS1Y
+    short-id: '63b9a2834476a06b'
+  xhttp-opts:
+    path: /a0c959ca64eb
+    mode: auto
+- name: '🇱🇹 Литва | BIN-Network_all.txt | 5.67 Mbps 📺360p #2'
   type: vless
-  server: nl-globalcdn.msemse.ru
+  server: 84.32.215.132
+  port: 443
+  uuid: aeb891b8-defc-4148-5355-b078eefc9a58
+  udp: true
+  tls: true
+  network: grpc
+  client-fingerprint: firefox
+  servername: ufw.org
+  reality-opts:
+    public-key: crrfc5CMT2oRHKZ0HIGB8MyOrfN3aFw36eIi6_VIYCs
+    short-id: '595704f74eb6'
+  grpc-opts:
+    grpc-service-name: UserService
+- name: 🇩🇪 Германия | BIN-Network_all.txt | 4.52 Mbps 📺360p
+  type: vless
+  server: 185.126.67.23
   port: 443
   uuid: 06285b43-b428-4512-9e49-715154406d4a
   udp: true
@@ -375,25 +385,11 @@ proxies:
   network: tcp
   client-fingerprint: firefox
   flow: xtls-rprx-vision
-  servername: nl-globalcdn.msemse.ru
+  servername: de.ultrafastcloud.msemse.ru
   reality-opts:
-    public-key: uFBRHtAheJie6q5FT2yUwIPslSOBwoZb9uZzsolSKTE
-    short-id: 'c68cb2aa8432aeb8'
-- name: 🇳🇱 Нидерланды - Амстердам | api_alive_plain_full.txt | 5.04 Mbps 📺360p
-  type: vless
-  server: 37.49.225.71
-  port: 443
-  uuid: 06285b43-b428-4512-9e49-715154406d4a
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  servername: nl-globalcdn.msemse.ru
-  reality-opts:
-    public-key: uFBRHtAheJie6q5FT2yUwIPslSOBwoZb9uZzsolSKTE
-    short-id: 'c68cb2aa8432aeb8'
-- name: 🇳🇱 Нидерланды - Амстердам | api_alive_plain_full.txt | 4.79 Mbps 📺360p
+    public-key: 7OJRfg7ziORdZcaKy-2NwWQ2euoWxi4hFl3buDUW4io
+    short-id: '4e9596da6fca2aa2'
+- name: 🇳🇱 Нидерланды - Амстердам | api_alive_plain_full.txt | 4.50 Mbps 📺360p
   type: vless
   server: 187.55.160.245
   port: 443
@@ -407,35 +403,35 @@ proxies:
   reality-opts:
     public-key: I_hEH6BHjo46GkEzhsRGei-uJFjI3xXyZ8ZglZWVxlY
     short-id: '2ac86ae9bdf0329f'
-- name: 🇳🇱 Нидерланды | Arfench | 4.73 Mbps 📺360p
+- name: 🇩🇪 Германия | api_alive_plain_full.txt | 4.44 Mbps 📺360p
   type: vless
-  server: 45.82.13.86
-  port: 443
-  uuid: 72ea2b0f-7958-4089-90bf-d9e6a3e00ca8
+  server: drive-germany.peregrine-sub.net
+  port: 25534
+  uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
   udp: true
   tls: true
   network: tcp
   client-fingerprint: firefox
   flow: xtls-rprx-vision
-  servername: nl02.oasisv.su
+  servername: drive-germany.peregrine-sub.net
   reality-opts:
-    public-key: mv_C6anmb0xLo3au9iO2ScAXg6VUM2e-44mRk76yhhs
-    short-id: 'e632bdae512b4ccc'
-- name: 🇵🇱 Польша | api_alive_plain_full.txt | 4.13 Mbps 📺360p
+    public-key: tNmq69p6JX3oCQ7elt29-My1HQVuoMo1TikbDIjWhDs
+    short-id: '115d5661e69741c5'
+- name: 🇳🇱 Нидерланды - Амстердам | BIN-Network_all.txt | 4.25 Mbps 📺360p
   type: vless
-  server: 132.243.212.91
+  server: 94.249.225.164
   port: 443
-  uuid: 7d63243c-983e-44db-a1b8-13dc3fd6f7a2
+  uuid: 106a7dd1-8701-4016-82fb-eb75226390ff
   udp: true
   tls: true
   network: tcp
-  client-fingerprint: safari
+  client-fingerprint: firefox
   flow: xtls-rprx-vision
-  servername: pol2.baterium.space
+  servername: beeswithreceipts.wiki
   reality-opts:
-    public-key: 2oHHIkllgatDlo7SyQYmffMt1ADF9sbkIeO9Agnrh1I
+    public-key: 22mH2kO_6Q43slZjf-njD9TMv9xeYMA1P28PzEtqOWo
     short-id: ''
-- name: 🇵🇱 Польша | api_alive_plain_full.txt | 4.01 Mbps 📺360p
+- name: 🇵🇱 Польша | api_alive_plain_full.txt | 3.90 Mbps 📺360p
   type: vless
   server: 31.128.40.80
   port: 443
@@ -449,7 +445,7 @@ proxies:
   reality-opts:
     public-key: V-cWjK_GZ0PTJ3wnUHgwey_dNWI6_QNXsC9CdmA0mVI
     short-id: '408c85938839e89f'
-- name: 🇹🇷 Турция | api_alive_plain_full.txt | 3.81 Mbps 📺360p
+- name: 🇹🇷 Турция | api_alive_plain_full.txt | 3.62 Mbps 📺360p
   type: vless
   server: 13.143.254.117
   port: 8445
@@ -462,92 +458,7 @@ proxies:
   reality-opts:
     public-key: whxIDBa2rUSXNRt4-4QDFRrek94i9z3nSe9wHXinfzY
     short-id: '3f8ad1'
-- name: 🇪🇸 Испания | api_alive_plain_full.txt | 3.79 Mbps 📺360p
-  type: vless
-  server: 135.136.190.158
-  port: 443
-  uuid: c0e61190-d8be-49e5-ac13-d8b321110774
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  servername: img-f9q8w7h-0qw9ef8.datahubfiles.com
-  reality-opts:
-    public-key: DRl1xoiklTtkIqb--rx3PUJSmQTOUkS7idY7uF02XVc
-    short-id: '538a4190e54e8b5f'
-- name: 🇩🇪 Германия | api_alive_plain_full.txt | 3.75 Mbps 📺360p
-  type: vless
-  server: 191.40.4.89
-  port: 443
-  uuid: a0cbcae7-53b0-5972-a140-c896694207c2
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: firefox
-  servername: de02.nube.mirrorspeed.com
-  reality-opts:
-    public-key: kHiXYqKKAc0jEBNFIWDsQQ6KQcERRgXh5sbnVzoGlUs
-    short-id: '6fc40306e98dd78f'
-- name: 🇳🇱 Нидерланды | 3inker_all_not_ru.txt | 3.73 Mbps 📺360p
-  type: vless
-  server: 91.107.122.74
-  port: 13919
-  uuid: 9be16b8a-41c9-4c85-b317-74410633a06a
-  udp: true
-  tls: true
-  network: xhttp
-  client-fingerprint: firefox
-  servername: live.vkvideo.ru
-  reality-opts:
-    public-key: FPTo02FgWc1qSzWTqPFEdOS9A9NN9ps6KttGvu5YcgI
-    short-id: 'acbbf43494088ac2'
-  xhttp-opts:
-    path: /
-    mode: auto
-- name: 🇳🇱 Нидерланды | api_alive_plain_full.txt | 3.49 Mbps 📺360p
-  type: vless
-  server: 31.58.213.138
-  port: 443
-  uuid: 0d937ecd-e91e-441e-b7f1-fd42dbfb8009
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: edge
-  flow: xtls-rprx-vision
-  servername: de2.hys.braidx.tech
-  reality-opts:
-    public-key: gMkxxxFo7F0gLBe93tRyfDKFSH0YlfTFPd7X-fHfJ1s
-    short-id: 'abcded1950c35dcc'
-- name: 🇰🇿 Казахстан | Arfench | 3.36 Mbps 📺360p
-  type: vless
-  server: kaz01.stillgrid.net
-  port: 44444
-  uuid: 696a23e6-12b3-43e6-bdfe-e5c0a9d21242
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  servername: kaz01.stillgrid.net
-  reality-opts:
-    public-key: 2vftF-6DBvA_YW5FwiSTWamAvZWwNNFmNHCNoQGYxCE
-    short-id: '54e6b22bb76580ce'
-- name: 🇰🇿 Казахстан | api_alive_plain_full.txt | 3.34 Mbps 📺360p
-  type: vless
-  server: kaz02.stillgrid.net
-  port: 44444
-  uuid: 696a23e6-12b3-43e6-bdfe-e5c0a9d21242
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  servername: kaz02.stillgrid.net
-  reality-opts:
-    public-key: 2vftF-6DBvA_YW5FwiSTWamAvZWwNNFmNHCNoQGYxCE
-    short-id: '54e6b22bb76580ce'
-- name: 🇵🇱 Польша | 10Dream_flaafix-AetrisVPN-black-list-configs.yaml | 3.16 Mbps
+- name: 🇵🇱 Польша | 10Dream_flaafix-AetrisVPN-black-list-configs.yaml | 3.54 Mbps
     📺360p
   type: vless
   server: 48.102.174.250
@@ -562,7 +473,7 @@ proxies:
   reality-opts:
     public-key: HGwLnD81W3kirwOIVkzZ72peZ8Vu4SQ7kYh_xfoy2Tk
     short-id: ''
-- name: 🇨🇿 Чехия | 10Dream_flaafix-AetrisVPN-black-list-configs.yaml | 3.16 Mbps 📺360p
+- name: 🇨🇿 Чехия | 10Dream_flaafix-AetrisVPN-black-list-configs.yaml | 3.54 Mbps 📺360p
   type: vless
   server: cz1.baterium.space
   port: 443
@@ -576,189 +487,35 @@ proxies:
   reality-opts:
     public-key: Q42RRmSmyw9-VktqWUZnXCPZIPwKTsc1pa3--AhxVA8
     short-id: ''
-- name: 🇳🇱 Нидерланды | Arfench | 3.11 Mbps 📺360p
+- name: 🇩🇪 Германия | Diversan313_alive_bl.txt_2 | 3.44 Mbps 📺360p
   type: vless
-  server: status.kwaratskhelia.top
-  port: 4443
-  uuid: 106a7dd1-8701-4016-82fb-eb75226390ff
-  udp: true
-  tls: true
-  network: xhttp
-  client-fingerprint: firefox
-  servername: status.kwaratskhelia.top
-  reality-opts:
-    public-key: 22mH2kO_6Q43slZjf-njD9TMv9xeYMA1P28PzEtqOWo
-    short-id: ''
-  xhttp-opts:
-    path: /api/v2/sync
-    mode: stream-one
-- name: 🇪🇪 Эстония - Таллин | api_alive_plain_full.txt | 2.99 Mbps 📺360p
-  type: vless
-  server: 94.183.170.199
+  server: 31.76.3.205
   port: 443
-  uuid: 2f41268c-bbfd-42bf-9888-a591d08c6638
+  uuid: 043f6fbf-9310-4079-9f0f-08c01c01b0e0
   udp: true
   tls: true
   network: tcp
-  client-fingerprint: firefox
+  client-fingerprint: chrome
   flow: xtls-rprx-vision
-  servername: api.b00b1.static-pulse.uk
+  servername: sww.netgridflow.com
   reality-opts:
-    public-key: 2zlxDexIJMc3vHGkQPMZ6v1fCH9mFRINMlV0o1_Y9nU
-    short-id: '558cc4bd033ec30b'
-- name: 🇬🇧 Великобритания | api_alive_plain_full.txt | 2.29 Mbps 📺360p
+    public-key: nilJ07r1KZ0-KhmRNYeICXGhM9HeG9uxnRaqjYz3fWg
+    short-id: 'bbe7cea59ba5fc76'
+- name: 🇳🇱 Нидерланды | Diversan313_alive_bl.yaml | 3.33 Mbps 📺360p
   type: vless
-  server: 157.228.64.73
+  server: 178.130.46.232
   port: 443
-  uuid: aa96f68a-f7db-5d37-a071-de1e5216228e
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: firefox
-  servername: aera-reserve.duckdns.org
-  reality-opts:
-    public-key: 2YpmJrld7oOhI76U0LaU-orxCmPiyWKztRZctECUSR8
-    short-id: '6bd1201dde9fb11c'
-- name: 🇩🇪 Германия | api_alive_plain_full.txt | 2.02 Mbps 📺360p
-  type: vless
-  server: 84.32.100.219
-  port: 443
-  uuid: aeb891b8-defc-4148-5355-b078eefc9a58
+  uuid: f7b5d933-d966-46f2-bf16-7824eeb41dfc
   udp: true
   tls: true
   network: tcp
   client-fingerprint: firefox
   flow: xtls-rprx-vision
-  servername: usw.org
+  servername: nl01.oasisv.su
   reality-opts:
-    public-key: gCKnSh8NVHxZ9G1H6yJk2V8c1PgsKe69JM1kT9l0GlQ
-    short-id: '3c49'
-- name: 🇳🇱 Нидерланды | api_alive_plain_full.txt | 1.63 Mbps 📺360p
-  type: vless
-  server: 217.69.167.109
-  port: 43000
-  uuid: 2dad0a95-42cd-4c80-8f8f-41b34277afc0
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  servername: 217.69.167.109
-  reality-opts:
-    public-key: ZO-6cvZcKAXa-bYkxsn8BK1wYxRl61kSjSLIiF8bYTY
-    short-id: '574be2b6'
-- name: '🇪🇪 Эстония - Таллин | Arfench | 1.63 Mbps 📺360p #2'
-  type: vless
-  server: 84.75.64.201
-  port: 443
-  uuid: 0c68b325-5c39-4b0d-b528-cdab82fc767e
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  servername: 6afe6ft.ee1.hopnode.icu
-  reality-opts:
-    public-key: 8qiB_dtt6ydzp1NL6gz5lv5fhqD3ETXara54NDCUsTU
-    short-id: '83ccdf1a74af46f1'
-- name: 🇰🇿 Казахстан | api_alive_plain_full.txt | 1.59 Mbps 📺360p
-  type: vless
-  server: 5.180.21.37
-  port: 44444
-  uuid: 696a23e6-12b3-43e6-bdfe-e5c0a9d21242
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  servername: kaz02.stillgrid.net
-  reality-opts:
-    public-key: 2vftF-6DBvA_YW5FwiSTWamAvZWwNNFmNHCNoQGYxCE
-    short-id: '54e6b22bb76580ce'
-- name: 🇬🇧 Великобритания | api_alive_plain_full.txt | 1.57 Mbps 📺360p
-  type: vless
-  server: 62.217.181.74
-  port: 443
-  uuid: 29989195-d07e-4f3f-8176-1384c54b65b1
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  servername: m2t7y4bs8k.kaspers.icu
-  reality-opts:
-    public-key: uhiwcJ3Tq2vWBa44ocGfaS2TfFXda0UDcrTrsSVuP0A
-    short-id: ''
-- name: 🇪🇪 Эстония | api_alive_plain_full.txt | 1.56 Mbps 📺360p
-  type: vless
-  server: 31.77.68.110
-  port: 443
-  uuid: fcf6d83c-e8a0-4afa-ac4a-0e2109f7f241
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: firefox
-  servername: www.yahoo.com
-  reality-opts:
-    public-key: uVwRV31gpiGSl0EpHof_vtK8HW0I2K6Cd_DTBDfjrGQ
-    short-id: 'cd02457b7409923f'
-- name: 🇪🇸 Испания | api_alive_plain_full.txt | 1.49 Mbps 📺360p
-  type: vless
-  server: 83.147.242.230
-  port: 443
-  uuid: c0e61190-d8be-49e5-ac13-d8b321110774
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  servername: h8wfq9h89fqwhq8wf9.datahubfiles.com
-  reality-opts:
-    public-key: mg2URd06-rc-sNNFMNjJDtihZS8mKWMkEjvBsIw_1hA
-    short-id: '496ec87bcb686a66'
-- name: 🇺🇸 США | Arfench | 1.20 Mbps 📺360p
-  type: vless
-  server: us01.stillgrid.net
-  port: 44444
-  uuid: 696a23e6-12b3-43e6-bdfe-e5c0a9d21242
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  servername: us01.stillgrid.net
-  reality-opts:
-    public-key: 2vftF-6DBvA_YW5FwiSTWamAvZWwNNFmNHCNoQGYxCE
-    short-id: '54e6b22bb76580ce'
-- name: 🇺🇸 США | api_alive_plain_full.txt | 1.20 Mbps 📺360p
-  type: vless
-  server: 91.193.19.164
-  port: 44444
-  uuid: 696a23e6-12b3-43e6-bdfe-e5c0a9d21242
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  servername: us01.stillgrid.net
-  reality-opts:
-    public-key: 2vftF-6DBvA_YW5FwiSTWamAvZWwNNFmNHCNoQGYxCE
-    short-id: '54e6b22bb76580ce'
-- name: 🇺🇸 США | api_alive_plain_full.txt | 1.09 Mbps 📺360p
-  type: vless
-  server: 113.20.5.153
-  port: 46977
-  uuid: 00c97b16-a2a2-4ed8-be63-67ca6a6163d4
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  servername: www.amazon.com
-  reality-opts:
-    public-key: RWTIBtxJhuppZnWJWtQqYNlAIwHGPJt5m52lLdMLBB0
-    short-id: ''
-- name: 🇳🇱 Нидерланды | Diversan313_alive_bl.yaml | 1.07 Mbps 📺360p
+    public-key: mv_C6anmb0xLo3au9iO2ScAXg6VUM2e-44mRk76yhhs
+    short-id: 'e632bdae512b4ccc'
+- name: '🇳🇱 Нидерланды | Diversan313_alive_bl.yaml | 3.33 Mbps 📺360p #2'
   type: vless
   server: nl03.oasisv.su
   port: 8445
@@ -772,36 +529,106 @@ proxies:
   reality-opts:
     public-key: mv_C6anmb0xLo3au9iO2ScAXg6VUM2e-44mRk76yhhs
     short-id: 'e632bdae512b4ccc'
-- name: 🇵🇱 Польша - Wyszków | api_alive_plain_full.txt | 1.02 Mbps 📺360p
+- name: 🇪🇸 Испания | api_alive_plain_full.txt | 3.21 Mbps 📺360p
   type: vless
-  server: 94.183.209.39
+  server: 83.147.242.230
   port: 443
-  uuid: ec7555c5-5827-486c-adbc-5b0584e01a88
+  uuid: c0e61190-d8be-49e5-ac13-d8b321110774
   udp: true
   tls: true
   network: tcp
   client-fingerprint: firefox
   flow: xtls-rprx-vision
-  servername: edge-70c92a.cdn-edge-cache.art
+  servername: h8wfq9h89fqwhq8wf9.datahubfiles.com
   reality-opts:
-    public-key: _DGWZQ4zhNofSvUlOPT5yhiuuRepvNeUlcIZQLj8qmk
-    short-id: '35be62f32dff1481'
-- name: 🇩🇪 Германия - Франкфурт | api_alive_plain_full.txt | 0.80 Mbps 📺360p
+    public-key: mg2URd06-rc-sNNFMNjJDtihZS8mKWMkEjvBsIw_1hA
+    short-id: '496ec87bcb686a66'
+- name: 🇳🇱 Нидерланды - Амстердам | api_alive_plain_full.txt | 2.89 Mbps 📺360p
   type: vless
-  server: sports.tvoevremya.sbs
+  server: 37.49.225.71
   port: 443
-  uuid: 07c8370f-1070-4142-825a-8ebeb90e2af7
+  uuid: 06285b43-b428-4512-9e49-715154406d4a
   udp: true
   tls: true
   network: tcp
   client-fingerprint: firefox
   flow: xtls-rprx-vision
-  servername: sports.tvoevremya.sbs
+  servername: nl-globalcdn.msemse.ru
   reality-opts:
-    public-key: JNoGe6SIrG2tXDZ-Tpck4QRTT-di_sEfHpWuYbjU6Dk
+    public-key: uFBRHtAheJie6q5FT2yUwIPslSOBwoZb9uZzsolSKTE
+    short-id: 'c68cb2aa8432aeb8'
+- name: 🇰🇿 Казахстан | Arfench | 2.38 Mbps 📺360p
+  type: vless
+  server: kaz01.stillgrid.net
+  port: 44444
+  uuid: 696a23e6-12b3-43e6-bdfe-e5c0a9d21242
+  udp: true
+  tls: true
+  network: tcp
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  servername: kaz01.stillgrid.net
+  reality-opts:
+    public-key: 2vftF-6DBvA_YW5FwiSTWamAvZWwNNFmNHCNoQGYxCE
+    short-id: '54e6b22bb76580ce'
+- name: 🇪🇪 Эстония | api_alive_plain_full.txt | 2.36 Mbps 📺360p
+  type: vless
+  server: 31.77.68.110
+  port: 443
+  uuid: fcf6d83c-e8a0-4afa-ac4a-0e2109f7f241
+  udp: true
+  tls: true
+  network: tcp
+  client-fingerprint: firefox
+  servername: www.yahoo.com
+  reality-opts:
+    public-key: uVwRV31gpiGSl0EpHof_vtK8HW0I2K6Cd_DTBDfjrGQ
+    short-id: 'cd02457b7409923f'
+- name: 🇬🇧 Великобритания | api_alive_plain_full.txt | 2.07 Mbps 📺360p
+  type: vless
+  server: 62.217.181.74
+  port: 443
+  uuid: 29989195-d07e-4f3f-8176-1384c54b65b1
+  udp: true
+  tls: true
+  network: tcp
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  servername: m2t7y4bs8k.kaspers.icu
+  reality-opts:
+    public-key: uhiwcJ3Tq2vWBa44ocGfaS2TfFXda0UDcrTrsSVuP0A
     short-id: ''
+- name: 🇩🇪 Германия | 10Dream_flaafix-AetrisVPN-black-list-configs.yaml | 2.03 Mbps
+    📺360p
+  type: vless
+  server: ger3.nihaoschool.space
+  port: 443
+  uuid: 0456b119-77f5-4262-9220-a4ce928de66a
+  udp: true
+  tls: true
+  network: tcp
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  servername: cavestory.one
+  reality-opts:
+    public-key: 7rJYzNjhk38XMG6Oainze07J6QBVYMqnA6un-2u7cVw
+    short-id: '68e4afce'
+- name: 🇪🇪 Эстония - Таллин | api_alive_plain_full.txt | 2.01 Mbps 📺360p
+  type: vless
+  server: 94.183.170.199
+  port: 443
+  uuid: 2f41268c-bbfd-42bf-9888-a591d08c6638
+  udp: true
+  tls: true
+  network: tcp
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  servername: api.b00b1.static-pulse.uk
+  reality-opts:
+    public-key: 2zlxDexIJMc3vHGkQPMZ6v1fCH9mFRINMlV0o1_Y9nU
+    short-id: '558cc4bd033ec30b'
 - name: '🇲🇩 Молдова - Centru | alireza786786_luxxuria-harvester-ping_tested.txt_2
-    | 0.78 Mbps 📺360p #2'
+    | 2.01 Mbps 📺360p #2'
   type: vless
   server: 83.141.79.213
   port: 443
@@ -818,7 +645,134 @@ proxies:
     path: /xmpp-websocket/
     host: jitsi.cfdatasync.ru
     mode: packet-up
-- name: 🇵🇱 Польша | api_alive_plain_full.txt | 0.78 Mbps 📺360p
+- name: 🇫🇷 Франция | 3inker_all_not_ru.txt | 1.90 Mbps 📺360p
+  type: vless
+  server: 212.193.162.88
+  port: 4053
+  uuid: 96544c2f-2199-4cf2-bffc-df7e0105051e
+  udp: true
+  tls: true
+  network: grpc
+  client-fingerprint: firefox
+  servername: dzen.ru
+  reality-opts:
+    public-key: n6_DOqb7eFbKW-fCiy4slU072LLdyF710Xgm2c0ioT8
+    short-id: 'c9feee60'
+  grpc-opts:
+    grpc-service-name: sx2053
+- name: 🇳🇱 Нидерланды | api_alive_plain_full.txt | 1.84 Mbps 📺360p
+  type: vless
+  server: 31.58.213.138
+  port: 443
+  uuid: 0d937ecd-e91e-441e-b7f1-fd42dbfb8009
+  udp: true
+  tls: true
+  network: tcp
+  client-fingerprint: edge
+  flow: xtls-rprx-vision
+  servername: de2.hys.braidx.tech
+  reality-opts:
+    public-key: gMkxxxFo7F0gLBe93tRyfDKFSH0YlfTFPd7X-fHfJ1s
+    short-id: 'abcded1950c35dcc'
+- name: 🇪🇸 Испания | api_alive_plain_full.txt | 1.45 Mbps 📺360p
+  type: vless
+  server: 135.136.190.158
+  port: 443
+  uuid: c0e61190-d8be-49e5-ac13-d8b321110774
+  udp: true
+  tls: true
+  network: tcp
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  servername: img-f9q8w7h-0qw9ef8.datahubfiles.com
+  reality-opts:
+    public-key: DRl1xoiklTtkIqb--rx3PUJSmQTOUkS7idY7uF02XVc
+    short-id: '538a4190e54e8b5f'
+- name: 🇺🇸 США | api_alive_plain_full.txt | 1.26 Mbps 📺360p
+  type: vless
+  server: 91.193.19.164
+  port: 44444
+  uuid: 696a23e6-12b3-43e6-bdfe-e5c0a9d21242
+  udp: true
+  tls: true
+  network: tcp
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  servername: us01.stillgrid.net
+  reality-opts:
+    public-key: 2vftF-6DBvA_YW5FwiSTWamAvZWwNNFmNHCNoQGYxCE
+    short-id: '54e6b22bb76580ce'
+- name: 🇰🇿 Казахстан | api_alive_plain_full.txt | 1.25 Mbps 📺360p
+  type: vless
+  server: 5.180.21.37
+  port: 44444
+  uuid: 696a23e6-12b3-43e6-bdfe-e5c0a9d21242
+  udp: true
+  tls: true
+  network: tcp
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  servername: kaz02.stillgrid.net
+  reality-opts:
+    public-key: 2vftF-6DBvA_YW5FwiSTWamAvZWwNNFmNHCNoQGYxCE
+    short-id: '54e6b22bb76580ce'
+- name: 🇳🇱 Нидерланды | api_alive_plain_full.txt | 1.21 Mbps 📺360p
+  type: vless
+  server: 217.69.167.109
+  port: 43000
+  uuid: 2dad0a95-42cd-4c80-8f8f-41b34277afc0
+  udp: true
+  tls: true
+  network: tcp
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  servername: 217.69.167.109
+  reality-opts:
+    public-key: ZO-6cvZcKAXa-bYkxsn8BK1wYxRl61kSjSLIiF8bYTY
+    short-id: '574be2b6'
+- name: 🇵🇱 Польша | api_alive_plain_full.txt | 1.10 Mbps 📺360p
+  type: vless
+  server: 132.243.212.91
+  port: 443
+  uuid: 7d63243c-983e-44db-a1b8-13dc3fd6f7a2
+  udp: true
+  tls: true
+  network: tcp
+  client-fingerprint: safari
+  flow: xtls-rprx-vision
+  servername: pol2.baterium.space
+  reality-opts:
+    public-key: 2oHHIkllgatDlo7SyQYmffMt1ADF9sbkIeO9Agnrh1I
+    short-id: ''
+- name: 🇺🇸 США | Arfench | 0.96 Mbps 📺360p
+  type: vless
+  server: us01.stillgrid.net
+  port: 44444
+  uuid: 696a23e6-12b3-43e6-bdfe-e5c0a9d21242
+  udp: true
+  tls: true
+  network: tcp
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  servername: us01.stillgrid.net
+  reality-opts:
+    public-key: 2vftF-6DBvA_YW5FwiSTWamAvZWwNNFmNHCNoQGYxCE
+    short-id: '54e6b22bb76580ce'
+- name: 🇰🇿 Казахстан | api_alive_plain_full.txt | 0.79 Mbps 📺360p
+  type: vless
+  server: kaz02.stillgrid.net
+  port: 44444
+  uuid: 696a23e6-12b3-43e6-bdfe-e5c0a9d21242
+  udp: true
+  tls: true
+  network: tcp
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  servername: kaz02.stillgrid.net
+  reality-opts:
+    public-key: 2vftF-6DBvA_YW5FwiSTWamAvZWwNNFmNHCNoQGYxCE
+    short-id: '54e6b22bb76580ce'
+- name: 🇵🇱 Польша | api_alive_plain_full.txt | 0.77 Mbps 📺360p
   type: vless
   server: 213.109.106.170
   port: 8443
@@ -833,7 +787,21 @@ proxies:
     short-id: ''
   grpc-opts:
     grpc-service-name: cdnsyncv2
-- name: 🇵🇱 Польша | Arfench | 0.76 Mbps 📺360p
+- name: 🇺🇸 США | api_alive_plain_full.txt | 0.69 Mbps 📺360p
+  type: vless
+  server: 113.20.5.153
+  port: 46977
+  uuid: 00c97b16-a2a2-4ed8-be63-67ca6a6163d4
+  udp: true
+  tls: true
+  network: tcp
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  servername: www.amazon.com
+  reality-opts:
+    public-key: RWTIBtxJhuppZnWJWtQqYNlAIwHGPJt5m52lLdMLBB0
+    short-id: ''
+- name: 🇵🇱 Польша | Arfench | 0.65 Mbps 📺360p
   type: vless
   server: faunabali.cc
   port: 4443
@@ -849,50 +817,6 @@ proxies:
   xhttp-opts:
     path: /api/v2/sync
     mode: stream-one
-- name: 🇷🇺 Россия | Arfench | 0.69 Mbps 📺360p
-  type: vless
-  server: 31.76.230.209
-  port: 8445
-  uuid: 8bbd1025-182e-4aa5-a745-6b8911ed4394
-  udp: true
-  tls: true
-  network: xhttp
-  client-fingerprint: chrome
-  servername: ru1.olympicvpn.online
-  reality-opts:
-    public-key: CbxlLYUkWJaCDVLdt4m3JnAxdT2FBB_H6KsYBt9dFFU
-    short-id: 'daccd5e0a5043f3e'
-  xhttp-opts:
-    path: /xhttp
-    mode: auto
-- name: 🇩🇪 Германия | api_alive_plain_full.txt | 0.62 Mbps 📺360p
-  type: vless
-  server: 31.59.152.10
-  port: 443
-  uuid: 07c8370f-1070-4142-825a-8ebeb90e2af7
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  servername: sports.tvoevremya.sbs
-  reality-opts:
-    public-key: JNoGe6SIrG2tXDZ-Tpck4QRTT-di_sEfHpWuYbjU6Dk
-    short-id: ''
-- name: 🇺🇸 США | api_alive_plain_full.txt | 0.60 Mbps 📺360p
-  type: vless
-  server: 182.255.94.9
-  port: 443
-  uuid: c9b3f02b-3d7f-4b69-b00f-7872c9608d5b
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  servername: gateway.icloud.com
-  reality-opts:
-    public-key: 3cVOaCX8vwQzAlIy1L8-lwc01WCx2oaWvi06zI6gIiU
-    short-id: '19d8c94b5d362b3c'
 proxy-providers:
   top_source:
     type: http
@@ -915,64 +839,59 @@ proxy-groups:
 - name: 🌍 Без РФ
   type: url-test
   proxies:
-  - 🇵🇱 Польша | api_alive_plain_full.txt | 11.36 Mbps 📺360p
-  - '🇵🇱 Польша | api_alive_plain_full.txt | 11.36 Mbps 📺360p #2'
-  - 🇩🇪 Германия | Diversan313_alive_bl.txt_2 | 7.06 Mbps 📺360p
-  - 🇪🇪 Эстония | api_alive_plain_full.txt | 6.94 Mbps 📺360p
-  - 🇳🇱 Нидерланды - Амстердам | api_alive_plain_full.txt | 5.23 Mbps 📺360p
-  - 🇳🇱 Нидерланды - Амстердам | api_alive_plain_full.txt | 5.04 Mbps 📺360p
-  - 🇳🇱 Нидерланды - Амстердам | api_alive_plain_full.txt | 4.79 Mbps 📺360p
-  - 🇳🇱 Нидерланды | Arfench | 4.73 Mbps 📺360p
-  - 🇵🇱 Польша | api_alive_plain_full.txt | 4.13 Mbps 📺360p
-  - 🇵🇱 Польша | api_alive_plain_full.txt | 4.01 Mbps 📺360p
-  - 🇺🇸 США | api_alive_plain_full.txt | 3.95 Mbps 📺360p
-  - 🇹🇷 Турция | api_alive_plain_full.txt | 3.81 Mbps 📺360p
-  - 🇪🇸 Испания | api_alive_plain_full.txt | 3.79 Mbps 📺360p
-  - 🇩🇪 Германия | api_alive_plain_full.txt | 3.75 Mbps 📺360p
-  - 🇳🇱 Нидерланды | 3inker_all_not_ru.txt | 3.73 Mbps 📺360p
-  - 🇳🇱 Нидерланды | api_alive_plain_full.txt | 3.49 Mbps 📺360p
-  - 🇰🇿 Казахстан | Arfench | 3.36 Mbps 📺360p
-  - 🇫🇮 Финляндия | Arfench | 3.35 Mbps 📺360p
-  - 🇰🇿 Казахстан | api_alive_plain_full.txt | 3.34 Mbps 📺360p
-  - 🇳🇱 Нидерланды | api_alive_plain_full.txt | 3.32 Mbps 📺360p
-  - 🇺🇸 США | 0xRadikal_configs.txt_58 | 3.28 Mbps 📺360p
-  - 🇨🇭 Швейцария | Arfench | 3.26 Mbps 📺360p
-  - 🇬🇧 Великобритания | api_alive_plain_full.txt | 3.19 Mbps 📺360p
-  - 🇳🇱 Нидерланды | api_alive_plain_full.txt | 3.17 Mbps 📺360p
-  - 🇵🇱 Польша | 10Dream_flaafix-AetrisVPN-black-list-configs.yaml | 3.16 Mbps 📺360p
-  - 🇨🇿 Чехия | 10Dream_flaafix-AetrisVPN-black-list-configs.yaml | 3.16 Mbps 📺360p
-  - 🇳🇱 Нидерланды | Arfench | 3.11 Mbps 📺360p
-  - 🇭🇰 Гонконг | Arfench | 3.06 Mbps 📺360p
-  - 🇺🇸 США | api_alive_plain_full.txt | 3.01 Mbps 📺360p
-  - 🇪🇪 Эстония - Таллин | api_alive_plain_full.txt | 2.99 Mbps 📺360p
-  - 🇲🇩 Молдова - Centru | alireza786786_luxxuria-harvester-ping_tested.txt_2 | 0.78
+  - 🇳🇱 Нидерланды | BIN-Network_all.txt | 7.46 Mbps 📺360p
+  - 🇫🇷 Франция | api_alive_plain_full.txt | 6.81 Mbps 📺360p
+  - 🇪🇪 Эстония - Таллин | BIN-Network_all.txt | 2.83 Mbps 📺360p
+  - 🇺🇸 США | BIN-Network_all.txt | 5.81 Mbps 📺360p
+  - '🇺🇸 США | BIN-Network_all.txt | 5.81 Mbps 📺360p #2'
+  - 🇱🇹 Литва | BIN-Network_all.txt | 5.67 Mbps 📺360p
+  - '🇱🇹 Литва | BIN-Network_all.txt | 5.67 Mbps 📺360p #2'
+  - 🇷🇴 Румыния | Arfench | 5.50 Mbps 📺720p
+  - 🇳🇱 Нидерланды | BIN-Network_all.txt | 4.72 Mbps 📺360p
+  - 🇩🇪 Германия | BIN-Network_all.txt | 4.75 Mbps 📺360p
+  - '🇳🇱 Нидерланды | BIN-Network_all.txt | 4.72 Mbps 📺360p #2'
+  - 🇩🇪 Германия | BIN-Network_all.txt | 4.52 Mbps 📺360p
+  - 🇳🇱 Нидерланды - Амстердам | api_alive_plain_full.txt | 4.50 Mbps 📺360p
+  - 🇩🇪 Германия | api_alive_plain_full.txt | 4.44 Mbps 📺360p
+  - 🇳🇱 Нидерланды - Амстердам | BIN-Network_all.txt | 4.25 Mbps 📺360p
+  - 🇵🇱 Польша | api_alive_plain_full.txt | 3.90 Mbps 📺360p
+  - 🇹🇷 Турция | api_alive_plain_full.txt | 3.62 Mbps 📺360p
+  - 🇵🇱 Польша | 10Dream_flaafix-AetrisVPN-black-list-configs.yaml | 3.54 Mbps 📺360p
+  - 🇨🇿 Чехия | 10Dream_flaafix-AetrisVPN-black-list-configs.yaml | 3.54 Mbps 📺360p
+  - 🇩🇪 Германия | Diversan313_alive_bl.txt_2 | 3.44 Mbps 📺360p
+  - 🇳🇱 Нидерланды | Diversan313_alive_bl.yaml | 3.33 Mbps 📺360p
+  - '🇳🇱 Нидерланды | Diversan313_alive_bl.yaml | 3.33 Mbps 📺360p #2'
+  - 🇪🇸 Испания | api_alive_plain_full.txt | 3.21 Mbps 📺360p
+  - 🇺🇸 США | api_alive_plain_full.txt | 3.19 Mbps 📺360p
+  - 🇳🇱 Нидерланды - Амстердам | api_alive_plain_full.txt | 2.89 Mbps 📺360p
+  - 🇺🇸 США | 10Dream_flaafix-AetrisVPN-black-list-configs.txt | 2.87 Mbps 📺360p
+  - '🇪🇪 Эстония - Таллин | BIN-Network_all.txt | 2.83 Mbps 📺360p #2'
+  - 🇫🇮 Финляндия | Arfench | 2.78 Mbps 📺360p
+  - 🇰🇿 Казахстан | Arfench | 2.38 Mbps 📺360p
+  - 🇪🇪 Эстония | api_alive_plain_full.txt | 2.36 Mbps 📺360p
+  - 🇲🇩 Молдова - Centru | alireza786786_luxxuria-harvester-ping_tested.txt_2 | 2.01
     Mbps 📺360p
-  - 🇺🇸 США | 10Dream_flaafix-AetrisVPN-black-list-configs.txt | 2.34 Mbps 📺360p
-  - '🇺🇸 США | 10Dream_flaafix-AetrisVPN-black-list-configs.txt | 2.34 Mbps 📺360p #2'
-  - 🇸🇬 Сингапур - Сингапур | aviamastersgh_all_configs.txt_2 | 2.32 Mbps 📺360p
-  - 🇬🇧 Великобритания | api_alive_plain_full.txt | 2.29 Mbps 📺360p
-  - 🇩🇪 Германия | api_alive_plain_full.txt | 2.02 Mbps 📺360p
-  - 🇪🇪 Эстония - Таллин | Arfench | 1.63 Mbps 📺360p
-  - 🇳🇱 Нидерланды | api_alive_plain_full.txt | 1.63 Mbps 📺360p
-  - '🇪🇪 Эстония - Таллин | Arfench | 1.63 Mbps 📺360p #2'
-  - 🇰🇿 Казахстан | api_alive_plain_full.txt | 1.59 Mbps 📺360p
-  - 🇬🇧 Великобритания | api_alive_plain_full.txt | 1.57 Mbps 📺360p
-  - 🇪🇪 Эстония | api_alive_plain_full.txt | 1.56 Mbps 📺360p
-  - 🇪🇸 Испания | api_alive_plain_full.txt | 1.49 Mbps 📺360p
-  - 🇺🇸 США | Arfench | 1.20 Mbps 📺360p
-  - 🇺🇸 США | api_alive_plain_full.txt | 1.20 Mbps 📺360p
-  - 🇺🇸 США | api_alive_plain_full.txt | 1.09 Mbps 📺360p
-  - 🇩🇪 Германия | api_alive_plain_full.txt | 1.08 Mbps 📺360p
-  - 🇳🇱 Нидерланды | Diversan313_alive_bl.yaml | 1.07 Mbps 📺360p
-  - 🇵🇱 Польша - Варшава | api_alive_plain_full.txt | 1.05 Mbps 📺360p
-  - 🇵🇱 Польша - Wyszków | api_alive_plain_full.txt | 1.02 Mbps 📺360p
-  - 🇩🇪 Германия - Франкфурт | api_alive_plain_full.txt | 0.80 Mbps 📺360p
-  - '🇲🇩 Молдова - Centru | alireza786786_luxxuria-harvester-ping_tested.txt_2 | 0.78
+  - 🇬🇧 Великобритания | api_alive_plain_full.txt | 2.07 Mbps 📺360p
+  - 🇺🇸 США | 0xRadikal_clash.yaml_6_2 | 2.06 Mbps 📺360p
+  - 🇺🇸 США | 0xRadikal_configs.txt_58 | 2.04 Mbps 📺360p
+  - 🇩🇪 Германия | 10Dream_flaafix-AetrisVPN-black-list-configs.yaml | 2.03 Mbps 📺360p
+  - 🇪🇪 Эстония - Таллин | api_alive_plain_full.txt | 2.01 Mbps 📺360p
+  - '🇲🇩 Молдова - Centru | alireza786786_luxxuria-harvester-ping_tested.txt_2 | 2.01
     Mbps 📺360p #2'
-  - 🇵🇱 Польша | api_alive_plain_full.txt | 0.78 Mbps 📺360p
-  - 🇵🇱 Польша | Arfench | 0.76 Mbps 📺360p
-  - 🇩🇪 Германия | api_alive_plain_full.txt | 0.62 Mbps 📺360p
-  - 🇺🇸 США | api_alive_plain_full.txt | 0.60 Mbps 📺360p
+  - 🇫🇷 Франция | 3inker_all_not_ru.txt | 1.90 Mbps 📺360p
+  - 🇺🇸 США | 10Dream_flaafix-AetrisVPN-black-list-configs.txt | 1.87 Mbps 📺360p
+  - 🇳🇱 Нидерланды | api_alive_plain_full.txt | 1.84 Mbps 📺360p
+  - 🇪🇸 Испания | api_alive_plain_full.txt | 1.45 Mbps 📺360p
+  - 🇺🇸 США | api_alive_plain_full.txt | 1.26 Mbps 📺360p
+  - 🇰🇿 Казахстан | api_alive_plain_full.txt | 1.25 Mbps 📺360p
+  - 🇳🇱 Нидерланды | api_alive_plain_full.txt | 1.21 Mbps 📺360p
+  - 🇵🇱 Польша | api_alive_plain_full.txt | 1.10 Mbps 📺360p
+  - 🇺🇸 США | Arfench | 0.96 Mbps 📺360p
+  - 🇰🇿 Казахстан | api_alive_plain_full.txt | 0.79 Mbps 📺360p
+  - 🇵🇱 Польша | api_alive_plain_full.txt | 0.77 Mbps 📺360p
+  - 🇺🇸 США | api_alive_plain_full.txt | 0.69 Mbps 📺360p
+  - 🇵🇱 Польша | Arfench | 0.65 Mbps 📺360p
+  - 🇳🇱 Нидерланды | api_alive_plain_full.txt | 0.58 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -986,33 +905,30 @@ proxy-groups:
   lazy: true
   expected-status: '200'
   proxies:
-  - 🇺🇸 США | api_alive_plain_full.txt | 3.01 Mbps 📺360p
-  - 🇨🇭 Швейцария | Arfench | 3.26 Mbps 📺360p
-  - 🇺🇸 США | api_alive_plain_full.txt | 0.60 Mbps 📺360p
+  - '🇪🇪 Эстония - Таллин | BIN-Network_all.txt | 2.83 Mbps 📺360p #2'
 - name: 🌍 Страны
   type: select
   proxies:
   - 🗺 🇬🇧 Великобритания
   - 🗺 🇩🇪 Германия
-  - 🗺 🇭🇰 Гонконг
   - 🗺 🇪🇸 Испания
   - 🗺 🇰🇿 Казахстан
+  - 🗺 🇱🇹 Литва
   - 🗺 🇲🇩 Молдова
   - 🗺 🇳🇱 Нидерланды
   - 🗺 🇵🇱 Польша
-  - 🗺 🇸🇬 Сингапур
+  - 🗺 🇷🇴 Румыния
   - 🗺 🇺🇸 США
   - 🗺 🇹🇷 Турция
   - 🗺 🇫🇮 Финляндия
+  - 🗺 🇫🇷 Франция
   - 🗺 🇨🇿 Чехия
-  - 🗺 🇨🇭 Швейцария
   - 🗺 🇪🇪 Эстония
 - name: 🇷🇺 Только РФ
   type: url-test
   proxies:
-  - 🇷🇺 Россия | 10Dream_flaafix-AetrisVPN-white-list-lite-AetrisVPN.txt | 12.20 Mbps
+  - 🇷🇺 Россия | 10Dream_flaafix-AetrisVPN-white-list-lite-AetrisVPN.txt | 16.59 Mbps
     📺720p
-  - 🇷🇺 Россия | Arfench | 0.69 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -1020,67 +936,61 @@ proxy-groups:
 - name: 🌐 Все серверы
   type: url-test
   proxies:
-  - 🇪🇪 Эстония | api_alive_plain_full.txt | 6.94 Mbps 📺360p
-  - 🇺🇸 США | api_alive_plain_full.txt | 3.95 Mbps 📺360p
-  - 🇳🇱 Нидерланды | api_alive_plain_full.txt | 3.32 Mbps 📺360p
-  - 🇨🇭 Швейцария | Arfench | 3.26 Mbps 📺360p
-  - 🇬🇧 Великобритания | api_alive_plain_full.txt | 3.19 Mbps 📺360p
-  - 🇳🇱 Нидерланды | api_alive_plain_full.txt | 3.17 Mbps 📺360p
-  - 🇭🇰 Гонконг | Arfench | 3.06 Mbps 📺360p
-  - 🇺🇸 США | api_alive_plain_full.txt | 3.01 Mbps 📺360p
-  - 🇲🇩 Молдова - Centru | alireza786786_luxxuria-harvester-ping_tested.txt_2 | 0.78
+  - 🇷🇴 Румыния | Arfench | 5.50 Mbps 📺720p
+  - 🇫🇷 Франция | api_alive_plain_full.txt | 6.81 Mbps 📺360p
+  - 🇪🇪 Эстония - Таллин | BIN-Network_all.txt | 2.83 Mbps 📺360p
+  - 🇺🇸 США | BIN-Network_all.txt | 5.81 Mbps 📺360p
+  - 🇱🇹 Литва | BIN-Network_all.txt | 5.67 Mbps 📺360p
+  - 🇩🇪 Германия | BIN-Network_all.txt | 4.75 Mbps 📺360p
+  - 🇺🇸 США | api_alive_plain_full.txt | 3.19 Mbps 📺360p
+  - 🇺🇸 США | 10Dream_flaafix-AetrisVPN-black-list-configs.txt | 2.87 Mbps 📺360p
+  - '🇪🇪 Эстония - Таллин | BIN-Network_all.txt | 2.83 Mbps 📺360p #2'
+  - 🇲🇩 Молдова - Centru | alireza786786_luxxuria-harvester-ping_tested.txt_2 | 2.01
     Mbps 📺360p
-  - 🇺🇸 США | 10Dream_flaafix-AetrisVPN-black-list-configs.txt | 2.34 Mbps 📺360p
-  - '🇺🇸 США | 10Dream_flaafix-AetrisVPN-black-list-configs.txt | 2.34 Mbps 📺360p #2'
-  - 🇪🇪 Эстония - Таллин | Arfench | 1.63 Mbps 📺360p
-  - 🇩🇪 Германия | api_alive_plain_full.txt | 1.08 Mbps 📺360p
-  - 🇵🇱 Польша - Варшава | api_alive_plain_full.txt | 1.05 Mbps 📺360p
-  - 🇷🇺 Россия | 10Dream_flaafix-AetrisVPN-white-list-lite-AetrisVPN.txt | 12.20 Mbps
+  - 🇺🇸 США | 10Dream_flaafix-AetrisVPN-black-list-configs.txt | 1.87 Mbps 📺360p
+  - 🇳🇱 Нидерланды | api_alive_plain_full.txt | 0.58 Mbps 📺360p
+  - 🇷🇺 Россия | 10Dream_flaafix-AetrisVPN-white-list-lite-AetrisVPN.txt | 16.59 Mbps
     📺720p
-  - 🇵🇱 Польша | api_alive_plain_full.txt | 11.36 Mbps 📺360p
-  - '🇵🇱 Польша | api_alive_plain_full.txt | 11.36 Mbps 📺360p #2'
-  - 🇫🇮 Финляндия | Arfench | 3.35 Mbps 📺360p
-  - 🇺🇸 США | 0xRadikal_configs.txt_58 | 3.28 Mbps 📺360p
-  - 🇸🇬 Сингапур - Сингапур | aviamastersgh_all_configs.txt_2 | 2.32 Mbps 📺360p
-  - 🇩🇪 Германия | Diversan313_alive_bl.txt_2 | 7.06 Mbps 📺360p
-  - 🇳🇱 Нидерланды - Амстердам | api_alive_plain_full.txt | 5.23 Mbps 📺360p
-  - 🇳🇱 Нидерланды - Амстердам | api_alive_plain_full.txt | 5.04 Mbps 📺360p
-  - 🇳🇱 Нидерланды - Амстердам | api_alive_plain_full.txt | 4.79 Mbps 📺360p
-  - 🇳🇱 Нидерланды | Arfench | 4.73 Mbps 📺360p
-  - 🇵🇱 Польша | api_alive_plain_full.txt | 4.13 Mbps 📺360p
-  - 🇵🇱 Польша | api_alive_plain_full.txt | 4.01 Mbps 📺360p
-  - 🇹🇷 Турция | api_alive_plain_full.txt | 3.81 Mbps 📺360p
-  - 🇪🇸 Испания | api_alive_plain_full.txt | 3.79 Mbps 📺360p
-  - 🇩🇪 Германия | api_alive_plain_full.txt | 3.75 Mbps 📺360p
-  - 🇳🇱 Нидерланды | 3inker_all_not_ru.txt | 3.73 Mbps 📺360p
-  - 🇳🇱 Нидерланды | api_alive_plain_full.txt | 3.49 Mbps 📺360p
-  - 🇰🇿 Казахстан | Arfench | 3.36 Mbps 📺360p
-  - 🇰🇿 Казахстан | api_alive_plain_full.txt | 3.34 Mbps 📺360p
-  - 🇵🇱 Польша | 10Dream_flaafix-AetrisVPN-black-list-configs.yaml | 3.16 Mbps 📺360p
-  - 🇨🇿 Чехия | 10Dream_flaafix-AetrisVPN-black-list-configs.yaml | 3.16 Mbps 📺360p
-  - 🇳🇱 Нидерланды | Arfench | 3.11 Mbps 📺360p
-  - 🇪🇪 Эстония - Таллин | api_alive_plain_full.txt | 2.99 Mbps 📺360p
-  - 🇬🇧 Великобритания | api_alive_plain_full.txt | 2.29 Mbps 📺360p
-  - 🇩🇪 Германия | api_alive_plain_full.txt | 2.02 Mbps 📺360p
-  - 🇳🇱 Нидерланды | api_alive_plain_full.txt | 1.63 Mbps 📺360p
-  - '🇪🇪 Эстония - Таллин | Arfench | 1.63 Mbps 📺360p #2'
-  - 🇰🇿 Казахстан | api_alive_plain_full.txt | 1.59 Mbps 📺360p
-  - 🇬🇧 Великобритания | api_alive_plain_full.txt | 1.57 Mbps 📺360p
-  - 🇪🇪 Эстония | api_alive_plain_full.txt | 1.56 Mbps 📺360p
-  - 🇪🇸 Испания | api_alive_plain_full.txt | 1.49 Mbps 📺360p
-  - 🇺🇸 США | Arfench | 1.20 Mbps 📺360p
-  - 🇺🇸 США | api_alive_plain_full.txt | 1.20 Mbps 📺360p
-  - 🇺🇸 США | api_alive_plain_full.txt | 1.09 Mbps 📺360p
-  - 🇳🇱 Нидерланды | Diversan313_alive_bl.yaml | 1.07 Mbps 📺360p
-  - 🇵🇱 Польша - Wyszków | api_alive_plain_full.txt | 1.02 Mbps 📺360p
-  - 🇩🇪 Германия - Франкфурт | api_alive_plain_full.txt | 0.80 Mbps 📺360p
-  - '🇲🇩 Молдова - Centru | alireza786786_luxxuria-harvester-ping_tested.txt_2 | 0.78
+  - 🇳🇱 Нидерланды | BIN-Network_all.txt | 4.72 Mbps 📺360p
+  - '🇳🇱 Нидерланды | BIN-Network_all.txt | 4.72 Mbps 📺360p #2'
+  - 🇳🇱 Нидерланды | BIN-Network_all.txt | 7.46 Mbps 📺360p
+  - 🇫🇮 Финляндия | Arfench | 2.78 Mbps 📺360p
+  - 🇺🇸 США | 0xRadikal_clash.yaml_6_2 | 2.06 Mbps 📺360p
+  - 🇺🇸 США | 0xRadikal_configs.txt_58 | 2.04 Mbps 📺360p
+  - '🇺🇸 США | BIN-Network_all.txt | 5.81 Mbps 📺360p #2'
+  - '🇱🇹 Литва | BIN-Network_all.txt | 5.67 Mbps 📺360p #2'
+  - 🇩🇪 Германия | BIN-Network_all.txt | 4.52 Mbps 📺360p
+  - 🇳🇱 Нидерланды - Амстердам | api_alive_plain_full.txt | 4.50 Mbps 📺360p
+  - 🇩🇪 Германия | api_alive_plain_full.txt | 4.44 Mbps 📺360p
+  - 🇳🇱 Нидерланды - Амстердам | BIN-Network_all.txt | 4.25 Mbps 📺360p
+  - 🇵🇱 Польша | api_alive_plain_full.txt | 3.90 Mbps 📺360p
+  - 🇹🇷 Турция | api_alive_plain_full.txt | 3.62 Mbps 📺360p
+  - 🇵🇱 Польша | 10Dream_flaafix-AetrisVPN-black-list-configs.yaml | 3.54 Mbps 📺360p
+  - 🇨🇿 Чехия | 10Dream_flaafix-AetrisVPN-black-list-configs.yaml | 3.54 Mbps 📺360p
+  - 🇩🇪 Германия | Diversan313_alive_bl.txt_2 | 3.44 Mbps 📺360p
+  - 🇳🇱 Нидерланды | Diversan313_alive_bl.yaml | 3.33 Mbps 📺360p
+  - '🇳🇱 Нидерланды | Diversan313_alive_bl.yaml | 3.33 Mbps 📺360p #2'
+  - 🇪🇸 Испания | api_alive_plain_full.txt | 3.21 Mbps 📺360p
+  - 🇳🇱 Нидерланды - Амстердам | api_alive_plain_full.txt | 2.89 Mbps 📺360p
+  - 🇰🇿 Казахстан | Arfench | 2.38 Mbps 📺360p
+  - 🇪🇪 Эстония | api_alive_plain_full.txt | 2.36 Mbps 📺360p
+  - 🇬🇧 Великобритания | api_alive_plain_full.txt | 2.07 Mbps 📺360p
+  - 🇩🇪 Германия | 10Dream_flaafix-AetrisVPN-black-list-configs.yaml | 2.03 Mbps 📺360p
+  - 🇪🇪 Эстония - Таллин | api_alive_plain_full.txt | 2.01 Mbps 📺360p
+  - '🇲🇩 Молдова - Centru | alireza786786_luxxuria-harvester-ping_tested.txt_2 | 2.01
     Mbps 📺360p #2'
-  - 🇵🇱 Польша | api_alive_plain_full.txt | 0.78 Mbps 📺360p
-  - 🇵🇱 Польша | Arfench | 0.76 Mbps 📺360p
-  - 🇷🇺 Россия | Arfench | 0.69 Mbps 📺360p
-  - 🇩🇪 Германия | api_alive_plain_full.txt | 0.62 Mbps 📺360p
-  - 🇺🇸 США | api_alive_plain_full.txt | 0.60 Mbps 📺360p
+  - 🇫🇷 Франция | 3inker_all_not_ru.txt | 1.90 Mbps 📺360p
+  - 🇳🇱 Нидерланды | api_alive_plain_full.txt | 1.84 Mbps 📺360p
+  - 🇪🇸 Испания | api_alive_plain_full.txt | 1.45 Mbps 📺360p
+  - 🇺🇸 США | api_alive_plain_full.txt | 1.26 Mbps 📺360p
+  - 🇰🇿 Казахстан | api_alive_plain_full.txt | 1.25 Mbps 📺360p
+  - 🇳🇱 Нидерланды | api_alive_plain_full.txt | 1.21 Mbps 📺360p
+  - 🇵🇱 Польша | api_alive_plain_full.txt | 1.10 Mbps 📺360p
+  - 🇺🇸 США | Arfench | 0.96 Mbps 📺360p
+  - 🇰🇿 Казахстан | api_alive_plain_full.txt | 0.79 Mbps 📺360p
+  - 🇵🇱 Польша | api_alive_plain_full.txt | 0.77 Mbps 📺360p
+  - 🇺🇸 США | api_alive_plain_full.txt | 0.69 Mbps 📺360p
+  - 🇵🇱 Польша | Arfench | 0.65 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -1088,9 +998,7 @@ proxy-groups:
 - name: 🗺 🇬🇧 Великобритания
   type: url-test
   proxies:
-  - 🇬🇧 Великобритания | api_alive_plain_full.txt | 3.19 Mbps 📺360p
-  - 🇬🇧 Великобритания | api_alive_plain_full.txt | 2.29 Mbps 📺360p
-  - 🇬🇧 Великобритания | api_alive_plain_full.txt | 1.57 Mbps 📺360p
+  - 🇬🇧 Великобритания | api_alive_plain_full.txt | 2.07 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -1098,20 +1006,11 @@ proxy-groups:
 - name: 🗺 🇩🇪 Германия
   type: url-test
   proxies:
-  - 🇩🇪 Германия | Diversan313_alive_bl.txt_2 | 7.06 Mbps 📺360p
-  - 🇩🇪 Германия | api_alive_plain_full.txt | 3.75 Mbps 📺360p
-  - 🇩🇪 Германия | api_alive_plain_full.txt | 2.02 Mbps 📺360p
-  - 🇩🇪 Германия | api_alive_plain_full.txt | 1.08 Mbps 📺360p
-  - 🇩🇪 Германия - Франкфурт | api_alive_plain_full.txt | 0.80 Mbps 📺360p
-  - 🇩🇪 Германия | api_alive_plain_full.txt | 0.62 Mbps 📺360p
-  url: https://www.gstatic.com/generate_204
-  interval: 20
-  tolerance: 10
-  lazy: true
-- name: 🗺 🇭🇰 Гонконг
-  type: url-test
-  proxies:
-  - 🇭🇰 Гонконг | Arfench | 3.06 Mbps 📺360p
+  - 🇩🇪 Германия | BIN-Network_all.txt | 4.75 Mbps 📺360p
+  - 🇩🇪 Германия | BIN-Network_all.txt | 4.52 Mbps 📺360p
+  - 🇩🇪 Германия | api_alive_plain_full.txt | 4.44 Mbps 📺360p
+  - 🇩🇪 Германия | Diversan313_alive_bl.txt_2 | 3.44 Mbps 📺360p
+  - 🇩🇪 Германия | 10Dream_flaafix-AetrisVPN-black-list-configs.yaml | 2.03 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -1119,8 +1018,8 @@ proxy-groups:
 - name: 🗺 🇪🇸 Испания
   type: url-test
   proxies:
-  - 🇪🇸 Испания | api_alive_plain_full.txt | 3.79 Mbps 📺360p
-  - 🇪🇸 Испания | api_alive_plain_full.txt | 1.49 Mbps 📺360p
+  - 🇪🇸 Испания | api_alive_plain_full.txt | 3.21 Mbps 📺360p
+  - 🇪🇸 Испания | api_alive_plain_full.txt | 1.45 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -1128,9 +1027,18 @@ proxy-groups:
 - name: 🗺 🇰🇿 Казахстан
   type: url-test
   proxies:
-  - 🇰🇿 Казахстан | Arfench | 3.36 Mbps 📺360p
-  - 🇰🇿 Казахстан | api_alive_plain_full.txt | 3.34 Mbps 📺360p
-  - 🇰🇿 Казахстан | api_alive_plain_full.txt | 1.59 Mbps 📺360p
+  - 🇰🇿 Казахстан | Arfench | 2.38 Mbps 📺360p
+  - 🇰🇿 Казахстан | api_alive_plain_full.txt | 1.25 Mbps 📺360p
+  - 🇰🇿 Казахстан | api_alive_plain_full.txt | 0.79 Mbps 📺360p
+  url: https://www.gstatic.com/generate_204
+  interval: 20
+  tolerance: 10
+  lazy: true
+- name: 🗺 🇱🇹 Литва
+  type: url-test
+  proxies:
+  - 🇱🇹 Литва | BIN-Network_all.txt | 5.67 Mbps 📺360p
+  - '🇱🇹 Литва | BIN-Network_all.txt | 5.67 Mbps 📺360p #2'
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -1138,9 +1046,9 @@ proxy-groups:
 - name: 🗺 🇲🇩 Молдова
   type: url-test
   proxies:
-  - 🇲🇩 Молдова - Centru | alireza786786_luxxuria-harvester-ping_tested.txt_2 | 0.78
+  - 🇲🇩 Молдова - Centru | alireza786786_luxxuria-harvester-ping_tested.txt_2 | 2.01
     Mbps 📺360p
-  - '🇲🇩 Молдова - Centru | alireza786786_luxxuria-harvester-ping_tested.txt_2 | 0.78
+  - '🇲🇩 Молдова - Centru | alireza786786_luxxuria-harvester-ping_tested.txt_2 | 2.01
     Mbps 📺360p #2'
   url: https://www.gstatic.com/generate_204
   interval: 20
@@ -1149,17 +1057,17 @@ proxy-groups:
 - name: 🗺 🇳🇱 Нидерланды
   type: url-test
   proxies:
-  - 🇳🇱 Нидерланды - Амстердам | api_alive_plain_full.txt | 5.23 Mbps 📺360p
-  - 🇳🇱 Нидерланды - Амстердам | api_alive_plain_full.txt | 5.04 Mbps 📺360p
-  - 🇳🇱 Нидерланды - Амстердам | api_alive_plain_full.txt | 4.79 Mbps 📺360p
-  - 🇳🇱 Нидерланды | Arfench | 4.73 Mbps 📺360p
-  - 🇳🇱 Нидерланды | 3inker_all_not_ru.txt | 3.73 Mbps 📺360p
-  - 🇳🇱 Нидерланды | api_alive_plain_full.txt | 3.49 Mbps 📺360p
-  - 🇳🇱 Нидерланды | api_alive_plain_full.txt | 3.32 Mbps 📺360p
-  - 🇳🇱 Нидерланды | api_alive_plain_full.txt | 3.17 Mbps 📺360p
-  - 🇳🇱 Нидерланды | Arfench | 3.11 Mbps 📺360p
-  - 🇳🇱 Нидерланды | api_alive_plain_full.txt | 1.63 Mbps 📺360p
-  - 🇳🇱 Нидерланды | Diversan313_alive_bl.yaml | 1.07 Mbps 📺360p
+  - 🇳🇱 Нидерланды | BIN-Network_all.txt | 7.46 Mbps 📺360p
+  - 🇳🇱 Нидерланды | BIN-Network_all.txt | 4.72 Mbps 📺360p
+  - '🇳🇱 Нидерланды | BIN-Network_all.txt | 4.72 Mbps 📺360p #2'
+  - 🇳🇱 Нидерланды - Амстердам | api_alive_plain_full.txt | 4.50 Mbps 📺360p
+  - 🇳🇱 Нидерланды - Амстердам | BIN-Network_all.txt | 4.25 Mbps 📺360p
+  - 🇳🇱 Нидерланды | Diversan313_alive_bl.yaml | 3.33 Mbps 📺360p
+  - '🇳🇱 Нидерланды | Diversan313_alive_bl.yaml | 3.33 Mbps 📺360p #2'
+  - 🇳🇱 Нидерланды - Амстердам | api_alive_plain_full.txt | 2.89 Mbps 📺360p
+  - 🇳🇱 Нидерланды | api_alive_plain_full.txt | 1.84 Mbps 📺360p
+  - 🇳🇱 Нидерланды | api_alive_plain_full.txt | 1.21 Mbps 📺360p
+  - 🇳🇱 Нидерланды | api_alive_plain_full.txt | 0.58 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -1167,23 +1075,19 @@ proxy-groups:
 - name: 🗺 🇵🇱 Польша
   type: url-test
   proxies:
-  - 🇵🇱 Польша | api_alive_plain_full.txt | 11.36 Mbps 📺360p
-  - '🇵🇱 Польша | api_alive_plain_full.txt | 11.36 Mbps 📺360p #2'
-  - 🇵🇱 Польша | api_alive_plain_full.txt | 4.13 Mbps 📺360p
-  - 🇵🇱 Польша | api_alive_plain_full.txt | 4.01 Mbps 📺360p
-  - 🇵🇱 Польша | 10Dream_flaafix-AetrisVPN-black-list-configs.yaml | 3.16 Mbps 📺360p
-  - 🇵🇱 Польша - Варшава | api_alive_plain_full.txt | 1.05 Mbps 📺360p
-  - 🇵🇱 Польша - Wyszków | api_alive_plain_full.txt | 1.02 Mbps 📺360p
-  - 🇵🇱 Польша | api_alive_plain_full.txt | 0.78 Mbps 📺360p
-  - 🇵🇱 Польша | Arfench | 0.76 Mbps 📺360p
+  - 🇵🇱 Польша | api_alive_plain_full.txt | 3.90 Mbps 📺360p
+  - 🇵🇱 Польша | 10Dream_flaafix-AetrisVPN-black-list-configs.yaml | 3.54 Mbps 📺360p
+  - 🇵🇱 Польша | api_alive_plain_full.txt | 1.10 Mbps 📺360p
+  - 🇵🇱 Польша | api_alive_plain_full.txt | 0.77 Mbps 📺360p
+  - 🇵🇱 Польша | Arfench | 0.65 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
   lazy: true
-- name: 🗺 🇸🇬 Сингапур
+- name: 🗺 🇷🇴 Румыния
   type: url-test
   proxies:
-  - 🇸🇬 Сингапур - Сингапур | aviamastersgh_all_configs.txt_2 | 2.32 Mbps 📺360p
+  - 🇷🇴 Румыния | Arfench | 5.50 Mbps 📺720p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -1191,15 +1095,16 @@ proxy-groups:
 - name: 🗺 🇺🇸 США
   type: url-test
   proxies:
-  - 🇺🇸 США | api_alive_plain_full.txt | 3.95 Mbps 📺360p
-  - 🇺🇸 США | 0xRadikal_configs.txt_58 | 3.28 Mbps 📺360p
-  - 🇺🇸 США | api_alive_plain_full.txt | 3.01 Mbps 📺360p
-  - 🇺🇸 США | 10Dream_flaafix-AetrisVPN-black-list-configs.txt | 2.34 Mbps 📺360p
-  - '🇺🇸 США | 10Dream_flaafix-AetrisVPN-black-list-configs.txt | 2.34 Mbps 📺360p #2'
-  - 🇺🇸 США | Arfench | 1.20 Mbps 📺360p
-  - 🇺🇸 США | api_alive_plain_full.txt | 1.20 Mbps 📺360p
-  - 🇺🇸 США | api_alive_plain_full.txt | 1.09 Mbps 📺360p
-  - 🇺🇸 США | api_alive_plain_full.txt | 0.60 Mbps 📺360p
+  - 🇺🇸 США | BIN-Network_all.txt | 5.81 Mbps 📺360p
+  - '🇺🇸 США | BIN-Network_all.txt | 5.81 Mbps 📺360p #2'
+  - 🇺🇸 США | api_alive_plain_full.txt | 3.19 Mbps 📺360p
+  - 🇺🇸 США | 10Dream_flaafix-AetrisVPN-black-list-configs.txt | 2.87 Mbps 📺360p
+  - 🇺🇸 США | 0xRadikal_clash.yaml_6_2 | 2.06 Mbps 📺360p
+  - 🇺🇸 США | 0xRadikal_configs.txt_58 | 2.04 Mbps 📺360p
+  - 🇺🇸 США | 10Dream_flaafix-AetrisVPN-black-list-configs.txt | 1.87 Mbps 📺360p
+  - 🇺🇸 США | api_alive_plain_full.txt | 1.26 Mbps 📺360p
+  - 🇺🇸 США | Arfench | 0.96 Mbps 📺360p
+  - 🇺🇸 США | api_alive_plain_full.txt | 0.69 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -1207,7 +1112,7 @@ proxy-groups:
 - name: 🗺 🇹🇷 Турция
   type: url-test
   proxies:
-  - 🇹🇷 Турция | api_alive_plain_full.txt | 3.81 Mbps 📺360p
+  - 🇹🇷 Турция | api_alive_plain_full.txt | 3.62 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -1215,7 +1120,16 @@ proxy-groups:
 - name: 🗺 🇫🇮 Финляндия
   type: url-test
   proxies:
-  - 🇫🇮 Финляндия | Arfench | 3.35 Mbps 📺360p
+  - 🇫🇮 Финляндия | Arfench | 2.78 Mbps 📺360p
+  url: https://www.gstatic.com/generate_204
+  interval: 20
+  tolerance: 10
+  lazy: true
+- name: 🗺 🇫🇷 Франция
+  type: url-test
+  proxies:
+  - 🇫🇷 Франция | api_alive_plain_full.txt | 6.81 Mbps 📺360p
+  - 🇫🇷 Франция | 3inker_all_not_ru.txt | 1.90 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -1223,15 +1137,7 @@ proxy-groups:
 - name: 🗺 🇨🇿 Чехия
   type: url-test
   proxies:
-  - 🇨🇿 Чехия | 10Dream_flaafix-AetrisVPN-black-list-configs.yaml | 3.16 Mbps 📺360p
-  url: https://www.gstatic.com/generate_204
-  interval: 20
-  tolerance: 10
-  lazy: true
-- name: 🗺 🇨🇭 Швейцария
-  type: url-test
-  proxies:
-  - 🇨🇭 Швейцария | Arfench | 3.26 Mbps 📺360p
+  - 🇨🇿 Чехия | 10Dream_flaafix-AetrisVPN-black-list-configs.yaml | 3.54 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -1239,11 +1145,10 @@ proxy-groups:
 - name: 🗺 🇪🇪 Эстония
   type: url-test
   proxies:
-  - 🇪🇪 Эстония | api_alive_plain_full.txt | 6.94 Mbps 📺360p
-  - 🇪🇪 Эстония - Таллин | api_alive_plain_full.txt | 2.99 Mbps 📺360p
-  - 🇪🇪 Эстония - Таллин | Arfench | 1.63 Mbps 📺360p
-  - '🇪🇪 Эстония - Таллин | Arfench | 1.63 Mbps 📺360p #2'
-  - 🇪🇪 Эстония | api_alive_plain_full.txt | 1.56 Mbps 📺360p
+  - 🇪🇪 Эстония - Таллин | BIN-Network_all.txt | 2.83 Mbps 📺360p
+  - '🇪🇪 Эстония - Таллин | BIN-Network_all.txt | 2.83 Mbps 📺360p #2'
+  - 🇪🇪 Эстония | api_alive_plain_full.txt | 2.36 Mbps 📺360p
+  - 🇪🇪 Эстония - Таллин | api_alive_plain_full.txt | 2.01 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10

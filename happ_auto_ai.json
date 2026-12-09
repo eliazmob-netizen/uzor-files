@@ -8,8 +8,7 @@
       "timeout": "3s"
     },
     "subjectSelector": [
-      "proxy",
-      "reserve"
+      "proxy"
     ]
   },
   "dns": {
@@ -72,120 +71,29 @@
       "settings": {
         "vnext": [
           {
-            "address": "45.141.76.7",
-            "port": 2087,
+            "address": "91.107.122.74",
+            "port": 13919,
             "users": [
               {
-                "id": "4e72fa59-c7ba-4616-bd4a-8699f113d52b",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
+                "id": "9be16b8a-41c9-4c85-b317-74410633a06a",
+                "encryption": "none"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "raw",
+        "network": "xhttp",
+        "xhttpSettings": {
+          "path": "/",
+          "mode": "auto"
+        },
         "security": "reality",
         "realitySettings": {
-          "serverName": "tse1.hat.onl",
-          "publicKey": "8Wm7HmrEFFmPb1YBujIdnoV2ebynl1wBMJp_v2oiwiM",
-          "shortId": "ce680883ad484149",
-          "fingerprint": "qq"
-        }
-      }
-    },
-    {
-      "tag": "proxy-2",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "155.212.145.89",
-            "port": 4443,
-            "users": [
-              {
-                "id": "4e72fa59-c7ba-4616-bd4a-8699f113d52b",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "raw",
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "tse1.hat.onl",
-          "publicKey": "8Wm7HmrEFFmPb1YBujIdnoV2ebynl1wBMJp_v2oiwiM",
-          "shortId": "ce680883ad484149",
-          "fingerprint": "qq"
-        }
-      }
-    },
-    {
-      "protocol": "loopback",
-      "settings": {
-        "inboundTag": "from-failover"
-      },
-      "tag": "to-reserve"
-    },
-    {
-      "tag": "reserve",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "45.141.76.7",
-            "port": 9443,
-            "users": [
-              {
-                "id": "4e72fa59-c7ba-4616-bd4a-8699f113d52b",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "raw",
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "tde1.hat.onl",
-          "publicKey": "8Wm7HmrEFFmPb1YBujIdnoV2ebynl1wBMJp_v2oiwiM",
-          "shortId": "ce680883ad484149",
-          "fingerprint": "qq"
-        }
-      }
-    },
-    {
-      "tag": "reserve-2",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "155.212.145.89",
-            "port": 2052,
-            "users": [
-              {
-                "id": "4e72fa59-c7ba-4616-bd4a-8699f113d52b",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "raw",
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "tee1.hat.onl",
-          "publicKey": "8Wm7HmrEFFmPb1YBujIdnoV2ebynl1wBMJp_v2oiwiM",
-          "shortId": "ce680883ad484149",
-          "fingerprint": "qq"
+          "serverName": "live.vkvideo.ru",
+          "publicKey": "FPTo02FgWc1qSzWTqPFEdOS9A9NN9ps6KttGvu5YcgI",
+          "shortId": "acbbf43494088ac2",
+          "fingerprint": "firefox"
         }
       }
     },
@@ -202,7 +110,7 @@
   "routing": {
     "balancers": [
       {
-        "fallbackTag": "to-reserve",
+        "fallbackTag": "proxy",
         "selector": [
           "proxy"
         ],
@@ -210,16 +118,6 @@
           "type": "leastPing"
         },
         "tag": "auto_balancer"
-      },
-      {
-        "fallbackTag": "reserve",
-        "selector": [
-          "reserve"
-        ],
-        "strategy": {
-          "type": "leastPing"
-        },
-        "tag": "reserve_balancer"
       }
     ],
     "domainMatcher": "hybrid",
@@ -268,13 +166,6 @@
           "bittorrent"
         ],
         "outboundTag": "direct"
-      },
-      {
-        "type": "field",
-        "inboundTag": [
-          "from-failover"
-        ],
-        "balancerTag": "reserve_balancer"
       },
       {
         "type": "field",

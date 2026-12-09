@@ -72,38 +72,6 @@
       "settings": {
         "vnext": [
           {
-            "address": "91.107.122.74",
-            "port": 13919,
-            "users": [
-              {
-                "id": "9be16b8a-41c9-4c85-b317-74410633a06a",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "xhttp",
-        "xhttpSettings": {
-          "path": "/",
-          "mode": "auto"
-        },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "live.vkvideo.ru",
-          "publicKey": "FPTo02FgWc1qSzWTqPFEdOS9A9NN9ps6KttGvu5YcgI",
-          "shortId": "acbbf43494088ac2",
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "tag": "proxy-2",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
             "address": "83.141.79.213",
             "port": 443,
             "users": [
@@ -132,7 +100,7 @@
       }
     },
     {
-      "tag": "proxy-3",
+      "tag": "proxy-2",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -164,14 +132,7 @@
       }
     },
     {
-      "protocol": "loopback",
-      "settings": {
-        "inboundTag": "from-failover"
-      },
-      "tag": "to-reserve"
-    },
-    {
-      "tag": "reserve",
+      "tag": "proxy-3",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -200,7 +161,14 @@
       }
     },
     {
-      "tag": "reserve-2",
+      "protocol": "loopback",
+      "settings": {
+        "inboundTag": "from-failover"
+      },
+      "tag": "to-reserve"
+    },
+    {
+      "tag": "reserve",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -224,6 +192,37 @@
           "serverName": "fl01.oasisv.su",
           "publicKey": "mv_C6anmb0xLo3au9iO2ScAXg6VUM2e-44mRk76yhhs",
           "shortId": "e632bdae512b4ccc",
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "tag": "reserve-2",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "212.193.162.88",
+            "port": 4053,
+            "users": [
+              {
+                "id": "96544c2f-2199-4cf2-bffc-df7e0105051e",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "grpc",
+        "grpcSettings": {
+          "serviceName": "sx2053"
+        },
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "dzen.ru",
+          "publicKey": "n6_DOqb7eFbKW-fCiy4slU072LLdyF710Xgm2c0ioT8",
+          "shortId": "c9feee60",
           "fingerprint": "firefox"
         }
       }

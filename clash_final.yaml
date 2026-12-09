@@ -69,7 +69,7 @@ dns:
     ipcidr:
     - 240.0.0.0/4
 proxies:
-- name: 🇳🇱 Нидерланды | 10Dream_flaafix-AetrisVPN-AetrisVPN.txt_2 | 11.56 Mbps 📺720p
+- name: 🇳🇱 Нидерланды | 10Dream_flaafix-AetrisVPN-AetrisVPN.txt_2 | 12.00 Mbps 📺360p
   type: vless
   server: 94.156.117.24
   port: 443
@@ -86,21 +86,38 @@ proxies:
     path: /
     host: www.apple.com
     mode: auto
-- name: 🇳🇱 Нидерланды | 10Dream_flaafix-AetrisVPN-AetrisVPN.txt_2 | 12.10 Mbps 📺360p
+- name: 🇳🇱 Нидерланды | 10Dream_10ium-VpnClashFaCollector-mixed.txt | 8.11 Mbps 📺360p
   type: vless
   server: 94.156.117.24
-  port: 8443
-  uuid: a23ac1b5-6644-4140-901f-bb5b2d509578
+  port: 443
+  uuid: 9e5c3057-1ee5-420b-9bdf-4d85d4b81790
+  udp: true
+  tls: true
+  network: xhttp
+  client-fingerprint: chrome
+  servername: www.google.com
+  reality-opts:
+    public-key: H_r0aNSJpwtE5qVyYymI0bQt2p3FA6OWfwEss7Qo734
+    short-id: 'e4099734fd'
+  xhttp-opts:
+    path: /
+    host: www.apple.com
+    mode: auto
+- name: 🇺🇸 США | 10Dream_flaafix-AetrisVPN-black-list-configs.txt | 2.17 Mbps 📺360p
+  type: vless
+  server: 147.45.48.4
+  port: 8457
+  uuid: db8494dd-389e-4bda-985a-14f79ccabe79
   udp: true
   tls: true
   network: tcp
   client-fingerprint: chrome
   flow: xtls-rprx-vision
-  servername: www.google.com
+  servername: browser.yandex.com
   reality-opts:
-    public-key: UgBNdBS7YfeljIxXEoYkvEysQ-_s0yxDWwmiCIQAeVY
-    short-id: '8e9933a75e506f'
-- name: 🇲🇩 Молдова | api_alive_vless.txt | 6.21 Mbps 📺360p
+    public-key: U_YTB9NDjCJgw3-JCxDh69zVDs0yHwogQ7Fj746NxFw
+    short-id: ''
+- name: 🇲🇩 Молдова | 3inker_all_not_ru.txt | 2.75 Mbps 📺360p
   type: vless
   server: 83.141.79.213
   port: 443
@@ -117,7 +134,7 @@ proxies:
     path: /xmpp-websocket/
     host: jitsi.cfdatasync.ru
     mode: packet-up
-- name: 🇺🇸 США | 10Dream_flaafix-AetrisVPN-black-list-configs.txt | 3.40 Mbps 📺360p
+- name: 🇺🇸 США | 10Dream_flaafix-AetrisVPN-black-list-configs.txt | 2.17 Mbps 📺360p
   type: vless
   server: 147.45.48.4
   port: 8457
@@ -131,21 +148,20 @@ proxies:
   reality-opts:
     public-key: U_YTB9NDjCJgw3-JCxDh69zVDs0yHwogQ7Fj746NxFw
     short-id: ''
-- name: 🇺🇸 США | 10Dream_flaafix-AetrisVPN-black-list-configs.txt | 1.14 Mbps 📺360p
+- name: 🇪🇪 Эстония | 10Dream_sinavm-SVM-vless_unlimited.yaml | 2.10 Mbps 📺360p
   type: vless
-  server: 147.45.48.4
-  port: 8457
-  uuid: db8494dd-389e-4bda-985a-14f79ccabe79
+  server: ee-tcp.h1.vpnprime.ru
+  port: 443
+  uuid: 63752397-93b6-4508-960e-d02af372e220
   udp: true
   tls: true
   network: tcp
   client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  servername: browser.yandex.com
+  servername: 4d4f0et.ee5.safetunn.shop
   reality-opts:
-    public-key: U_YTB9NDjCJgw3-JCxDh69zVDs0yHwogQ7Fj746NxFw
-    short-id: ''
-- name: 🇷🇺 Россия | 10Dream_flaafix-AetrisVPN-white-list-lite-AetrisVPN.txt | 23.19
+    public-key: ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI
+    short-id: 'e8295d03424ff37a'
+- name: 🇷🇺 Россия | 10Dream_flaafix-AetrisVPN-white-list-lite-AetrisVPN.txt | 22.80
     Mbps 📺720p
   type: vless
   server: 78.159.240.148
@@ -161,75 +177,24 @@ proxies:
     path: /api/v1/upload
     host: warmgull.com
     mode: auto
-- name: 🇳🇱 Нидерланды | 10Dream_flaafix-AetrisVPN-black-list-configs.txt | 10.36 Mbps
-    📺360p
+- name: 🇳🇱 Нидерланды | 3inker_all_not_ru.txt | 2.92 Mbps 📺360p
   type: vless
-  server: atelier.marmeliones.ru
-  port: 30123
-  uuid: b214c5ce-6da1-492d-a166-da051607878b
+  server: 95.129.236.149
+  port: 443
+  uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
   udp: true
   tls: true
-  network: grpc
+  network: ws
   client-fingerprint: firefox
-  servername: atelier.marmeliones.ru
+  servername: d.nehtar.ru
   alpn:
-  - h2
+  - http/1.1
   skip-cert-verify: true
-  grpc-opts:
-    grpc-service-name: studio.asset.v2.SyncService
-- name: 🇳🇱 Нидерланды | 10Dream_flaafix-AetrisVPN-black-list-configs.yaml | 7.91 Mbps
-    📺360p
-  type: vless
-  server: atelier.marmeliones.ru
-  port: 30123
-  uuid: b214c5ce-6da1-492d-a166-da051607878b
-  udp: true
-  tls: true
-  network: grpc
-  client-fingerprint: firefox
-  servername: atelier.marmeliones.ru
-  skip-cert-verify: true
-  grpc-opts:
-    grpc-service-name: studio.asset.v2.SyncService
-- name: 🇺🇸 США | 0xRadikal_clash.yaml_6_2 | 2.91 Mbps 📺360p
-  type: vless
-  server: support.zoom.us
-  port: 80
-  uuid: 018a0a24-2004-4a65-9a84-45b90773ba2a
-  udp: true
-  tls: false
-  network: ws
-  servername: support.zoom.us
   ws-opts:
-    path: /
+    path: /gateway/v1/ws/ed538a1fa54bd54fb14352a847675357
     headers:
-      Host: sg2.encryzon.com
-  skip-cert-verify: true
-- name: 🇺🇸 США | 0xRadikal_configs.txt_7 | 2.78 Mbps 📺360p
-  type: vless
-  server: support.zoom.us
-  port: 80
-  uuid: 018a0a24-2004-4a65-9a84-45b90773ba2a
-  udp: true
-  tls: false
-  network: ws
-  servername: support.zoom.us
-  ws-opts:
-    path: /
-    headers:
-      Host: sg2.encryzon.com
-  skip-cert-verify: true
-- name: 🇯🇵 Япония - Токио | 10Dream_Delta-Kronecker_trojan_2 | 0.70 Mbps 📺360p
-  type: trojan
-  server: 193.123.160.109
-  port: 8443
-  password: F3NzMNuYnG7akU2mSlBY
-  udp: true
-  network: tcp
-  client-fingerprint: chrome
-  sni: www.microsoft.com
-  skip-cert-verify: true
-- name: 🇩🇪 Германия | Diversan313_alive_bl.txt_2 | 7.68 Mbps 📺360p
+      Host: d.nehtar.ru
+- name: 🇩🇪 Германия | Diversan313_alive_bl.txt_2 | 8.47 Mbps 📺360p
   type: vless
   server: 31.76.3.205
   port: 443
@@ -243,21 +208,64 @@ proxies:
   reality-opts:
     public-key: nilJ07r1KZ0-KhmRNYeICXGhM9HeG9uxnRaqjYz3fWg
     short-id: 'bbe7cea59ba5fc76'
-- name: 🇳🇱 Нидерланды | 10Dream_mix.txt_2 | 7.49 Mbps 📺360p
+- name: 🇫🇮 Финляндия | gh_all.yaml_2 | 4.76 Mbps 📺360p
   type: vless
-  server: 185.229.9.42
-  port: 49072
-  uuid: e5045860-3aad-45ef-9d66-1532ee0bfdc1
+  server: 87.121.89.165
+  port: 443
+  uuid: 7af8ad56-33ce-4f3d-ad15-ef32a71d67f7
+  udp: true
+  tls: true
+  network: tcp
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  servername: hosting.sywl5.club
+  reality-opts:
+    public-key: eHdHpA-hKq3aXoVTW_ysflcYKmNbuCSExN167jKtnAY
+    short-id: 'fa6ca0ce38e58033'
+- name: 🇵🇱 Польша | 3inker_all_not_ru.txt | 4.50 Mbps 📺360p
+  type: vless
+  server: 145.79.141.31
+  port: 3224
+  uuid: b8a81f29-0a64-49b5-b2de-64499196bf0a
   udp: true
   tls: true
   network: tcp
   client-fingerprint: firefox
   flow: xtls-rprx-vision
-  servername: adm.lowriderclub.fans
+  servername: pl2-vlv85.vpvr4ib84nuv6hdkt.ru
   reality-opts:
-    public-key: FIMwlRIFyIJsG9kBRLGdZCke2mVkhJHrss-0454HzAs
-    short-id: '295b1ba4263d8884'
-- name: 🇲🇩 Молдова | api_alive_vless.txt | 6.21 Mbps 📺360p
+    public-key: nzLMl1f-eXxM4fedUNTof0Lk9Sg-SryCS3NXOsuyEE0
+    short-id: '301b31dd4385fd92'
+- name: 🇫🇮 Финляндия | Diversan313_alive_AI.yaml | 4.02 Mbps 📺360p
+  type: vless
+  server: 153.80.241.241
+  port: 443
+  uuid: f7b5d933-d966-46f2-bf16-7824eeb41dfc
+  udp: true
+  tls: true
+  network: tcp
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  servername: fl01.oasisv.su
+  reality-opts:
+    public-key: mv_C6anmb0xLo3au9iO2ScAXg6VUM2e-44mRk76yhhs
+    short-id: 'e632bdae512b4ccc'
+- name: 🇫🇷 Франция | 3inker_all_not_ru.txt | 3.91 Mbps 📺360p
+  type: vless
+  server: 82.24.142.5
+  port: 443
+  uuid: 9345b461-15bb-4df7-b838-39131b97c06c
+  udp: true
+  tls: true
+  network: tcp
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  servername: safrangeti.xinkali.site
+  reality-opts:
+    public-key: 07ozINpdv0a13dUYNIO-rOcy0K-1ZWIJtE7pG0UQdHs
+    short-id: ''
+- name: 🇲🇩 Молдова | 10Dream_Farid-Karimi-Config-Collector-mixed_iran.txt_2 | 3.71
+    Mbps 📺360p
   type: vless
   server: 83.141.79.213
   port: 443
@@ -274,64 +282,7 @@ proxies:
     path: /xmpp-websocket/
     host: jitsi.cfdatasync.ru
     mode: packet-up
-- name: 🇸🇪 Швеция | 10Dream_flaafix-AetrisVPN-black-list-configs.txt | 5.08 Mbps 📺360p
-  type: vless
-  server: 155.212.145.89
-  port: 4443
-  uuid: 4e72fa59-c7ba-4616-bd4a-8699f113d52b
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  servername: tse1.hat.onl
-  reality-opts:
-    public-key: 8Wm7HmrEFFmPb1YBujIdnoV2ebynl1wBMJp_v2oiwiM
-    short-id: 'ce680883ad484149'
-- name: 🇳🇱 Нидерланды | 10Dream_liketolivefree-kobabi-sub.txt | 4.77 Mbps 📺360p
-  type: vless
-  server: vps-ins.maga-vps.shop
-  port: 15231
-  uuid: e95d91df-44c1-5a4f-a48c-6c9dfd50bb55
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  servername: vps-ins.maga-vps.shop
-  reality-opts:
-    public-key: Dfk-4PMG0v8Dusqlk-A75OBM7Nb65J-2Qvdwy0hyDUU
-    short-id: '7339504c71c1c2b3'
-- name: 🇫🇮 Финляндия | gh_all.yaml_2 | 3.83 Mbps 📺360p
-  type: vless
-  server: 87.121.89.165
-  port: 443
-  uuid: 7af8ad56-33ce-4f3d-ad15-ef32a71d67f7
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  servername: hosting.sywl5.club
-  reality-opts:
-    public-key: eHdHpA-hKq3aXoVTW_ysflcYKmNbuCSExN167jKtnAY
-    short-id: 'fa6ca0ce38e58033'
-- name: 🇨🇿 Чехия - Прага | 10Dream_flaafix-AetrisVPN-black-list-configs.yaml | 3.70
-    Mbps 📺360p
-  type: vless
-  server: cz1.baterium.space
-  port: 443
-  uuid: 7d63243c-983e-44db-a1b8-13dc3fd6f7a2
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  servername: cdnjs.com
-  reality-opts:
-    public-key: Q42RRmSmyw9-VktqWUZnXCPZIPwKTsc1pa3--AhxVA8
-    short-id: ''
-- name: 🇹🇷 Турция | 10Dream_flaafix-AetrisVPN-black-list-configs.yaml | 2.90 Mbps
+- name: 🇹🇷 Турция | 10Dream_flaafix-AetrisVPN-black-list-configs.yaml | 2.74 Mbps
     📺360p
   type: vless
   server: 45.141.76.7
@@ -346,7 +297,37 @@ proxies:
   reality-opts:
     public-key: 8Wm7HmrEFFmPb1YBujIdnoV2ebynl1wBMJp_v2oiwiM
     short-id: 'ce680883ad484149'
-- name: 🇩🇪 Германия | 10Dream_flaafix-AetrisVPN-black-list-configs.txt | 2.56 Mbps
+- name: 🇱🇻 Латвия | 3inker_all_not_ru.txt | 2.00 Mbps 📺360p
+  type: vless
+  server: 212.193.162.88
+  port: 9447
+  uuid: e619af60-043e-4636-878e-0add35e36791
+  udp: true
+  tls: true
+  network: tcp
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  servername: dzen.ru
+  reality-opts:
+    public-key: FQHucknbcDZArmJcsWHS8FEeVxooGL2jCRgf1yYK-ik
+    short-id: '7062de7476118c96'
+- name: 🇱🇻 Латвия | 3inker_all_not_ru.txt | 1.32 Mbps 📺360p
+  type: vless
+  server: 212.193.162.88
+  port: 9449
+  uuid: e619af60-043e-4636-878e-0add35e36791
+  udp: true
+  tls: true
+  network: xhttp
+  client-fingerprint: firefox
+  servername: dzen.ru
+  reality-opts:
+    public-key: FQHucknbcDZArmJcsWHS8FEeVxooGL2jCRgf1yYK-ik
+    short-id: '7062de7476118c96'
+  xhttp-opts:
+    path: /api/v3/lv
+    mode: auto
+- name: 🇩🇪 Германия | 10Dream_flaafix-AetrisVPN-black-list-configs.txt | 1.09 Mbps
     📺360p
   type: vless
   server: 45.141.76.7
@@ -361,55 +342,10 @@ proxies:
   reality-opts:
     public-key: 8Wm7HmrEFFmPb1YBujIdnoV2ebynl1wBMJp_v2oiwiM
     short-id: 'ce680883ad484149'
-- name: 🇳🇱 Нидерланды - Gemeente Haarlemmermeer | 10Dream_flaafix-AetrisVPN-AetrisVPN.yaml
-    | 2.18 Mbps 📺360p
-  type: vless
-  server: 130.49.175.104
-  port: 8500
-  uuid: 5a65c79c-13b4-41ea-ad5b-6c8b784b3e62
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  servername: www.microsoft.com
-  reality-opts:
-    public-key: XZa7f7bABj7lY4HuLopVCBBBYTu-RB7QyIZ96njvYwo
-    short-id: '7bcfc0bc'
-- name: 🇩🇪 Германия | 10Dream_flaafix-AetrisVPN-black-list-configs.yaml | 1.78 Mbps
-    📺360p
-  type: vless
-  server: ger3.nihaoschool.space
-  port: 443
-  uuid: 0456b119-77f5-4262-9220-a4ce928de66a
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  servername: cavestory.one
-  reality-opts:
-    public-key: 7rJYzNjhk38XMG6Oainze07J6QBVYMqnA6un-2u7cVw
-    short-id: '68e4afce'
-- name: 🇪🇪 Эстония | 10Dream_flaafix-AetrisVPN-black-list-configs.txt | 1.01 Mbps
-    📺360p
-  type: vless
-  server: 155.212.145.89
-  port: 2052
-  uuid: 4e72fa59-c7ba-4616-bd4a-8699f113d52b
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  servername: tee1.hat.onl
-  reality-opts:
-    public-key: 8Wm7HmrEFFmPb1YBujIdnoV2ebynl1wBMJp_v2oiwiM
-    short-id: 'ce680883ad484149'
 proxy-providers:
   top_source:
     type: http
-    url: https://raw.githubusercontent.com/10Dream/sub-mod/main/sub/normal/flaafix-AetrisVPN-black-list-configs.txt
+    url: https://raw.githubusercontent.com/3inker/v2ray-subscription/main/subs/all_not_ru.txt
     interval: 3600
     path: ./providers/top_source.yaml
     health-check:
@@ -421,70 +357,51 @@ proxy-groups:
   type: select
   proxies:
   - 🌍 Без РФ
-  - 🤖 ИИ
   - 🌍 Страны
   - 🇷🇺 Только РФ
   - 🌐 Все серверы
 - name: 🌍 Без РФ
   type: url-test
   proxies:
-  - 🇳🇱 Нидерланды | 10Dream_flaafix-AetrisVPN-AetrisVPN.txt_2 | 12.10 Mbps 📺360p
-  - 🇳🇱 Нидерланды | 10Dream_flaafix-AetrisVPN-AetrisVPN.txt_2 | 11.56 Mbps 📺720p
-  - 🇳🇱 Нидерланды | 10Dream_flaafix-AetrisVPN-black-list-configs.txt | 10.36 Mbps
+  - 🇳🇱 Нидерланды | 10Dream_flaafix-AetrisVPN-AetrisVPN.txt_2 | 12.00 Mbps 📺360p
+  - 🇩🇪 Германия | Diversan313_alive_bl.txt_2 | 8.47 Mbps 📺360p
+  - 🇳🇱 Нидерланды | 10Dream_10ium-VpnClashFaCollector-mixed.txt | 8.11 Mbps 📺360p
+  - 🇫🇮 Финляндия | gh_all.yaml_2 | 4.76 Mbps 📺360p
+  - 🇵🇱 Польша | 3inker_all_not_ru.txt | 4.50 Mbps 📺360p
+  - 🇫🇮 Финляндия | Diversan313_alive_AI.yaml | 4.02 Mbps 📺360p
+  - 🇫🇷 Франция | 3inker_all_not_ru.txt | 3.91 Mbps 📺360p
+  - 🇲🇩 Молдова | 10Dream_Farid-Karimi-Config-Collector-mixed_iran.txt_2 | 3.71 Mbps
     📺360p
-  - 🇳🇱 Нидерланды | 10Dream_flaafix-AetrisVPN-black-list-configs.yaml | 7.91 Mbps
-    📺360p
-  - 🇩🇪 Германия | Diversan313_alive_bl.txt_2 | 7.68 Mbps 📺360p
-  - 🇳🇱 Нидерланды | 10Dream_mix.txt_2 | 7.49 Mbps 📺360p
-  - 🇲🇩 Молдова | api_alive_vless.txt | 6.21 Mbps 📺360p
-  - 🇸🇪 Швеция | 10Dream_flaafix-AetrisVPN-black-list-configs.txt | 5.08 Mbps 📺360p
-  - 🇳🇱 Нидерланды | 10Dream_liketolivefree-kobabi-sub.txt | 4.77 Mbps 📺360p
-  - 🇲🇩 Молдова | api_alive_vless.txt | 6.21 Mbps 📺360p
-  - 🇫🇮 Финляндия | gh_all.yaml_2 | 3.83 Mbps 📺360p
-  - 🇨🇿 Чехия - Прага | 10Dream_flaafix-AetrisVPN-black-list-configs.yaml | 3.70 Mbps
-    📺360p
-  - 🇺🇸 США | 10Dream_flaafix-AetrisVPN-black-list-configs.txt | 3.40 Mbps 📺360p
-  - 🇺🇸 США | 0xRadikal_clash.yaml_6_2 | 2.91 Mbps 📺360p
-  - 🇹🇷 Турция | 10Dream_flaafix-AetrisVPN-black-list-configs.yaml | 2.90 Mbps 📺360p
-  - 🇺🇸 США | 0xRadikal_configs.txt_7 | 2.78 Mbps 📺360p
-  - 🇩🇪 Германия | 10Dream_flaafix-AetrisVPN-black-list-configs.txt | 2.56 Mbps 📺360p
-  - 🇳🇱 Нидерланды - Gemeente Haarlemmermeer | 10Dream_flaafix-AetrisVPN-AetrisVPN.yaml
-    | 2.18 Mbps 📺360p
-  - 🇩🇪 Германия | 10Dream_flaafix-AetrisVPN-black-list-configs.yaml | 1.78 Mbps 📺360p
-  - 🇺🇸 США | 10Dream_flaafix-AetrisVPN-black-list-configs.txt | 1.14 Mbps 📺360p
-  - 🇪🇪 Эстония | 10Dream_flaafix-AetrisVPN-black-list-configs.txt | 1.01 Mbps 📺360p
-  - 🇯🇵 Япония - Токио | 10Dream_Delta-Kronecker_trojan_2 | 0.70 Mbps 📺360p
+  - 🇳🇱 Нидерланды | 3inker_all_not_ru.txt | 2.92 Mbps 📺360p
+  - 🇺🇸 США | 10Dream_flaafix-AetrisVPN-black-list-configs.txt | 2.17 Mbps 📺360p
+  - 🇲🇩 Молдова | 3inker_all_not_ru.txt | 2.75 Mbps 📺360p
+  - 🇹🇷 Турция | 10Dream_flaafix-AetrisVPN-black-list-configs.yaml | 2.74 Mbps 📺360p
+  - 🇺🇸 США | 10Dream_flaafix-AetrisVPN-black-list-configs.txt | 2.17 Mbps 📺360p
+  - 🇪🇪 Эстония | 10Dream_sinavm-SVM-vless_unlimited.yaml | 2.10 Mbps 📺360p
+  - 🇱🇻 Латвия | 3inker_all_not_ru.txt | 2.00 Mbps 📺360p
+  - 🇱🇻 Латвия | 3inker_all_not_ru.txt | 1.32 Mbps 📺360p
+  - 🇩🇪 Германия | 10Dream_flaafix-AetrisVPN-black-list-configs.txt | 1.09 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
   lazy: true
-- name: 🤖 ИИ
-  type: fallback
-  url: https://flow.google.com/
-  interval: 300
-  timeout: 5000
-  max-failed-times: 2
-  lazy: true
-  expected-status: '200'
-  proxies:
-  - 🇯🇵 Япония - Токио | 10Dream_Delta-Kronecker_trojan_2 | 0.70 Mbps 📺360p
 - name: 🌍 Страны
   type: select
   proxies:
   - 🗺 🇩🇪 Германия
+  - 🗺 🇱🇻 Латвия
   - 🗺 🇲🇩 Молдова
   - 🗺 🇳🇱 Нидерланды
+  - 🗺 🇵🇱 Польша
   - 🗺 🇺🇸 США
   - 🗺 🇹🇷 Турция
   - 🗺 🇫🇮 Финляндия
-  - 🗺 🇨🇿 Чехия
-  - 🗺 🇸🇪 Швеция
+  - 🗺 🇫🇷 Франция
   - 🗺 🇪🇪 Эстония
-  - 🗺 🇯🇵 Япония
 - name: 🇷🇺 Только РФ
   type: url-test
   proxies:
-  - 🇷🇺 Россия | 10Dream_flaafix-AetrisVPN-white-list-lite-AetrisVPN.txt | 23.19 Mbps
+  - 🇷🇺 Россия | 10Dream_flaafix-AetrisVPN-white-list-lite-AetrisVPN.txt | 22.80 Mbps
     📺720p
   url: https://www.gstatic.com/generate_204
   interval: 20
@@ -493,34 +410,26 @@ proxy-groups:
 - name: 🌐 Все серверы
   type: url-test
   proxies:
-  - 🇳🇱 Нидерланды | 10Dream_flaafix-AetrisVPN-AetrisVPN.txt_2 | 11.56 Mbps 📺720p
-  - 🇳🇱 Нидерланды | 10Dream_flaafix-AetrisVPN-AetrisVPN.txt_2 | 12.10 Mbps 📺360p
-  - 🇲🇩 Молдова | api_alive_vless.txt | 6.21 Mbps 📺360p
-  - 🇺🇸 США | 10Dream_flaafix-AetrisVPN-black-list-configs.txt | 3.40 Mbps 📺360p
-  - 🇺🇸 США | 10Dream_flaafix-AetrisVPN-black-list-configs.txt | 1.14 Mbps 📺360p
-  - 🇷🇺 Россия | 10Dream_flaafix-AetrisVPN-white-list-lite-AetrisVPN.txt | 23.19 Mbps
+  - 🇳🇱 Нидерланды | 10Dream_flaafix-AetrisVPN-AetrisVPN.txt_2 | 12.00 Mbps 📺360p
+  - 🇳🇱 Нидерланды | 10Dream_10ium-VpnClashFaCollector-mixed.txt | 8.11 Mbps 📺360p
+  - 🇺🇸 США | 10Dream_flaafix-AetrisVPN-black-list-configs.txt | 2.17 Mbps 📺360p
+  - 🇲🇩 Молдова | 3inker_all_not_ru.txt | 2.75 Mbps 📺360p
+  - 🇺🇸 США | 10Dream_flaafix-AetrisVPN-black-list-configs.txt | 2.17 Mbps 📺360p
+  - 🇪🇪 Эстония | 10Dream_sinavm-SVM-vless_unlimited.yaml | 2.10 Mbps 📺360p
+  - 🇷🇺 Россия | 10Dream_flaafix-AetrisVPN-white-list-lite-AetrisVPN.txt | 22.80 Mbps
     📺720p
-  - 🇳🇱 Нидерланды | 10Dream_flaafix-AetrisVPN-black-list-configs.txt | 10.36 Mbps
+  - 🇳🇱 Нидерланды | 3inker_all_not_ru.txt | 2.92 Mbps 📺360p
+  - 🇩🇪 Германия | Diversan313_alive_bl.txt_2 | 8.47 Mbps 📺360p
+  - 🇫🇮 Финляндия | gh_all.yaml_2 | 4.76 Mbps 📺360p
+  - 🇵🇱 Польша | 3inker_all_not_ru.txt | 4.50 Mbps 📺360p
+  - 🇫🇮 Финляндия | Diversan313_alive_AI.yaml | 4.02 Mbps 📺360p
+  - 🇫🇷 Франция | 3inker_all_not_ru.txt | 3.91 Mbps 📺360p
+  - 🇲🇩 Молдова | 10Dream_Farid-Karimi-Config-Collector-mixed_iran.txt_2 | 3.71 Mbps
     📺360p
-  - 🇳🇱 Нидерланды | 10Dream_flaafix-AetrisVPN-black-list-configs.yaml | 7.91 Mbps
-    📺360p
-  - 🇺🇸 США | 0xRadikal_clash.yaml_6_2 | 2.91 Mbps 📺360p
-  - 🇺🇸 США | 0xRadikal_configs.txt_7 | 2.78 Mbps 📺360p
-  - 🇯🇵 Япония - Токио | 10Dream_Delta-Kronecker_trojan_2 | 0.70 Mbps 📺360p
-  - 🇩🇪 Германия | Diversan313_alive_bl.txt_2 | 7.68 Mbps 📺360p
-  - 🇳🇱 Нидерланды | 10Dream_mix.txt_2 | 7.49 Mbps 📺360p
-  - 🇲🇩 Молдова | api_alive_vless.txt | 6.21 Mbps 📺360p
-  - 🇸🇪 Швеция | 10Dream_flaafix-AetrisVPN-black-list-configs.txt | 5.08 Mbps 📺360p
-  - 🇳🇱 Нидерланды | 10Dream_liketolivefree-kobabi-sub.txt | 4.77 Mbps 📺360p
-  - 🇫🇮 Финляндия | gh_all.yaml_2 | 3.83 Mbps 📺360p
-  - 🇨🇿 Чехия - Прага | 10Dream_flaafix-AetrisVPN-black-list-configs.yaml | 3.70 Mbps
-    📺360p
-  - 🇹🇷 Турция | 10Dream_flaafix-AetrisVPN-black-list-configs.yaml | 2.90 Mbps 📺360p
-  - 🇩🇪 Германия | 10Dream_flaafix-AetrisVPN-black-list-configs.txt | 2.56 Mbps 📺360p
-  - 🇳🇱 Нидерланды - Gemeente Haarlemmermeer | 10Dream_flaafix-AetrisVPN-AetrisVPN.yaml
-    | 2.18 Mbps 📺360p
-  - 🇩🇪 Германия | 10Dream_flaafix-AetrisVPN-black-list-configs.yaml | 1.78 Mbps 📺360p
-  - 🇪🇪 Эстония | 10Dream_flaafix-AetrisVPN-black-list-configs.txt | 1.01 Mbps 📺360p
+  - 🇹🇷 Турция | 10Dream_flaafix-AetrisVPN-black-list-configs.yaml | 2.74 Mbps 📺360p
+  - 🇱🇻 Латвия | 3inker_all_not_ru.txt | 2.00 Mbps 📺360p
+  - 🇱🇻 Латвия | 3inker_all_not_ru.txt | 1.32 Mbps 📺360p
+  - 🇩🇪 Германия | 10Dream_flaafix-AetrisVPN-black-list-configs.txt | 1.09 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -528,9 +437,17 @@ proxy-groups:
 - name: 🗺 🇩🇪 Германия
   type: url-test
   proxies:
-  - 🇩🇪 Германия | Diversan313_alive_bl.txt_2 | 7.68 Mbps 📺360p
-  - 🇩🇪 Германия | 10Dream_flaafix-AetrisVPN-black-list-configs.txt | 2.56 Mbps 📺360p
-  - 🇩🇪 Германия | 10Dream_flaafix-AetrisVPN-black-list-configs.yaml | 1.78 Mbps 📺360p
+  - 🇩🇪 Германия | Diversan313_alive_bl.txt_2 | 8.47 Mbps 📺360p
+  - 🇩🇪 Германия | 10Dream_flaafix-AetrisVPN-black-list-configs.txt | 1.09 Mbps 📺360p
+  url: https://www.gstatic.com/generate_204
+  interval: 20
+  tolerance: 10
+  lazy: true
+- name: 🗺 🇱🇻 Латвия
+  type: url-test
+  proxies:
+  - 🇱🇻 Латвия | 3inker_all_not_ru.txt | 2.00 Mbps 📺360p
+  - 🇱🇻 Латвия | 3inker_all_not_ru.txt | 1.32 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -538,8 +455,9 @@ proxy-groups:
 - name: 🗺 🇲🇩 Молдова
   type: url-test
   proxies:
-  - 🇲🇩 Молдова | api_alive_vless.txt | 6.21 Mbps 📺360p
-  - 🇲🇩 Молдова | api_alive_vless.txt | 6.21 Mbps 📺360p
+  - 🇲🇩 Молдова | 10Dream_Farid-Karimi-Config-Collector-mixed_iran.txt_2 | 3.71 Mbps
+    📺360p
+  - 🇲🇩 Молдова | 3inker_all_not_ru.txt | 2.75 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -547,16 +465,17 @@ proxy-groups:
 - name: 🗺 🇳🇱 Нидерланды
   type: url-test
   proxies:
-  - 🇳🇱 Нидерланды | 10Dream_flaafix-AetrisVPN-AetrisVPN.txt_2 | 12.10 Mbps 📺360p
-  - 🇳🇱 Нидерланды | 10Dream_flaafix-AetrisVPN-AetrisVPN.txt_2 | 11.56 Mbps 📺720p
-  - 🇳🇱 Нидерланды | 10Dream_flaafix-AetrisVPN-black-list-configs.txt | 10.36 Mbps
-    📺360p
-  - 🇳🇱 Нидерланды | 10Dream_flaafix-AetrisVPN-black-list-configs.yaml | 7.91 Mbps
-    📺360p
-  - 🇳🇱 Нидерланды | 10Dream_mix.txt_2 | 7.49 Mbps 📺360p
-  - 🇳🇱 Нидерланды | 10Dream_liketolivefree-kobabi-sub.txt | 4.77 Mbps 📺360p
-  - 🇳🇱 Нидерланды - Gemeente Haarlemmermeer | 10Dream_flaafix-AetrisVPN-AetrisVPN.yaml
-    | 2.18 Mbps 📺360p
+  - 🇳🇱 Нидерланды | 10Dream_flaafix-AetrisVPN-AetrisVPN.txt_2 | 12.00 Mbps 📺360p
+  - 🇳🇱 Нидерланды | 10Dream_10ium-VpnClashFaCollector-mixed.txt | 8.11 Mbps 📺360p
+  - 🇳🇱 Нидерланды | 3inker_all_not_ru.txt | 2.92 Mbps 📺360p
+  url: https://www.gstatic.com/generate_204
+  interval: 20
+  tolerance: 10
+  lazy: true
+- name: 🗺 🇵🇱 Польша
+  type: url-test
+  proxies:
+  - 🇵🇱 Польша | 3inker_all_not_ru.txt | 4.50 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -564,10 +483,8 @@ proxy-groups:
 - name: 🗺 🇺🇸 США
   type: url-test
   proxies:
-  - 🇺🇸 США | 10Dream_flaafix-AetrisVPN-black-list-configs.txt | 3.40 Mbps 📺360p
-  - 🇺🇸 США | 0xRadikal_clash.yaml_6_2 | 2.91 Mbps 📺360p
-  - 🇺🇸 США | 0xRadikal_configs.txt_7 | 2.78 Mbps 📺360p
-  - 🇺🇸 США | 10Dream_flaafix-AetrisVPN-black-list-configs.txt | 1.14 Mbps 📺360p
+  - 🇺🇸 США | 10Dream_flaafix-AetrisVPN-black-list-configs.txt | 2.17 Mbps 📺360p
+  - 🇺🇸 США | 10Dream_flaafix-AetrisVPN-black-list-configs.txt | 2.17 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -575,7 +492,7 @@ proxy-groups:
 - name: 🗺 🇹🇷 Турция
   type: url-test
   proxies:
-  - 🇹🇷 Турция | 10Dream_flaafix-AetrisVPN-black-list-configs.yaml | 2.90 Mbps 📺360p
+  - 🇹🇷 Турция | 10Dream_flaafix-AetrisVPN-black-list-configs.yaml | 2.74 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -583,24 +500,16 @@ proxy-groups:
 - name: 🗺 🇫🇮 Финляндия
   type: url-test
   proxies:
-  - 🇫🇮 Финляндия | gh_all.yaml_2 | 3.83 Mbps 📺360p
+  - 🇫🇮 Финляндия | gh_all.yaml_2 | 4.76 Mbps 📺360p
+  - 🇫🇮 Финляндия | Diversan313_alive_AI.yaml | 4.02 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
   lazy: true
-- name: 🗺 🇨🇿 Чехия
+- name: 🗺 🇫🇷 Франция
   type: url-test
   proxies:
-  - 🇨🇿 Чехия - Прага | 10Dream_flaafix-AetrisVPN-black-list-configs.yaml | 3.70 Mbps
-    📺360p
-  url: https://www.gstatic.com/generate_204
-  interval: 20
-  tolerance: 10
-  lazy: true
-- name: 🗺 🇸🇪 Швеция
-  type: url-test
-  proxies:
-  - 🇸🇪 Швеция | 10Dream_flaafix-AetrisVPN-black-list-configs.txt | 5.08 Mbps 📺360p
+  - 🇫🇷 Франция | 3inker_all_not_ru.txt | 3.91 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -608,15 +517,7 @@ proxy-groups:
 - name: 🗺 🇪🇪 Эстония
   type: url-test
   proxies:
-  - 🇪🇪 Эстония | 10Dream_flaafix-AetrisVPN-black-list-configs.txt | 1.01 Mbps 📺360p
-  url: https://www.gstatic.com/generate_204
-  interval: 20
-  tolerance: 10
-  lazy: true
-- name: 🗺 🇯🇵 Япония
-  type: url-test
-  proxies:
-  - 🇯🇵 Япония - Токио | 10Dream_Delta-Kronecker_trojan_2 | 0.70 Mbps 📺360p
+  - 🇪🇪 Эстония | 10Dream_sinavm-SVM-vless_unlimited.yaml | 2.10 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -739,31 +640,4 @@ rules:
 - DOMAIN-SUFFIX,trafficjunky.net,🛡 Реклама
 - DOMAIN-SUFFIX,juicyads.com,🛡 Реклама
 - RULE-SET,oisd-nsfw-small,🔞 18+
-- DOMAIN-SUFFIX,gemini.google.com,🤖 ИИ
-- DOMAIN-SUFFIX,generativelanguage.googleapis.com,🤖 ИИ
-- DOMAIN-SUFFIX,aistudio.google.com,🤖 ИИ
-- DOMAIN-SUFFIX,makersuite.google.com,🤖 ИИ
-- DOMAIN-SUFFIX,bard.google.com,🤖 ИИ
-- DOMAIN-SUFFIX,geminiweb-pa.clients6.google.com,🤖 ИИ
-- DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com,🤖 ИИ
-- DOMAIN-SUFFIX,proactivebackend-pa.clients6.google.com,🤖 ИИ
-- DOMAIN-SUFFIX,alkalimakersuite-pa.clients6.google.com,🤖 ИИ
-- DOMAIN-SUFFIX,alkalimining-pa.googleapis.com,🤖 ИИ
-- DOMAIN-SUFFIX,geller-pa.googleapis.com,🤖 ИИ
-- DOMAIN-SUFFIX,waa-pa.clients6.google.com,🤖 ИИ
-- DOMAIN-SUFFIX,ai.google.dev,🤖 ИИ
-- DOMAIN-SUFFIX,gemini.gstatic.com,🤖 ИИ
-- DOMAIN-SUFFIX,accounts.google.com,🤖 ИИ
-- DOMAIN-SUFFIX,oauth2.googleapis.com,🤖 ИИ
-- DOMAIN-SUFFIX,apis.google.com,🤖 ИИ
-- DOMAIN-SUFFIX,signaler-pa.clients6.google.com,🤖 ИИ
-- DOMAIN-SUFFIX,claude.ai,🤖 ИИ
-- DOMAIN-SUFFIX,anthropic.com,🤖 ИИ
-- DOMAIN-SUFFIX,claude.com,🤖 ИИ
-- DOMAIN-SUFFIX,api.anthropic.com,🤖 ИИ
-- DOMAIN-SUFFIX,flow.google.com,🤖 ИИ
-- DOMAIN-SUFFIX,labs.google,🤖 ИИ
-- DOMAIN-SUFFIX,labs.google.com,🤖 ИИ
-- DOMAIN-SUFFIX,aisandbox-pa.googleapis.com,🤖 ИИ
-- DOMAIN-SUFFIX,aisandbox-pa-webchannel.clients6.google.com,🤖 ИИ
 - MATCH,🚀 Выбор

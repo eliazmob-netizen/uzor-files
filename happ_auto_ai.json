@@ -8,7 +8,8 @@
       "timeout": "3s"
     },
     "subjectSelector": [
-      "proxy"
+      "proxy",
+      "reserve"
     ]
   },
   "dns": {
@@ -68,7 +69,113 @@
       "settings": {
         "vnext": [
           {
-            "address": "135.136.190.157",
+            "address": "homestead-walloping.sports-streams.org",
+            "port": 443,
+            "users": [
+              {
+                "id": "a08fd772-52e0-408d-8f6a-dd2cfe73ba42",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "xhttp",
+        "xhttpSettings": {
+          "path": "/",
+          "host": "game.worldoftanks.com",
+          "mode": "auto"
+        },
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "game.worldoftanks.com",
+          "publicKey": "iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM",
+          "shortId": "",
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "proxy-2",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "homestead-walloping.sports-streams.org",
+            "port": 443,
+            "users": [
+              {
+                "id": "c0f7f860-56ed-41c1-b40c-97eb2aad7856",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "xhttp",
+        "xhttpSettings": {
+          "path": "/",
+          "host": "worldoftanks.com",
+          "mode": "auto"
+        },
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "worldoftanks.com",
+          "publicKey": "iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM",
+          "shortId": "",
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "protocol": "loopback",
+      "settings": {
+        "inboundTag": "from-failover"
+      },
+      "tag": "to-reserve"
+    },
+    {
+      "tag": "reserve",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "87.120.106.147",
+            "port": 443,
+            "users": [
+              {
+                "id": "a08fd772-52e0-408d-8f6a-dd2cfe73ba42",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "xhttp",
+        "xhttpSettings": {
+          "path": "/",
+          "host": "game.worldoftanks.com",
+          "mode": "auto"
+        },
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "game.worldoftanks.com",
+          "publicKey": "iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM",
+          "shortId": "",
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "reserve-2",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "135.136.190.158",
             "port": 443,
             "users": [
               {
@@ -81,12 +188,12 @@
         ]
       },
       "streamSettings": {
-        "network": "tcp",
+        "network": "raw",
         "security": "reality",
         "realitySettings": {
-          "serverName": "img-2jf90qw-f8h3q90.datahubfiles.com",
-          "publicKey": "oON4L2vCXi2ja7Lrki0B3mI25x536hgRkIvVd4t4XSA",
-          "shortId": "550959ce233ca5e3",
+          "serverName": "img-f9q8w7h-0qw9ef8.datahubfiles.com",
+          "publicKey": "DRl1xoiklTtkIqb--rx3PUJSmQTOUkS7idY7uF02XVc",
+          "shortId": "538a4190e54e8b5f",
           "fingerprint": "firefox"
         }
       }
@@ -104,7 +211,7 @@
   "routing": {
     "balancers": [
       {
-        "fallbackTag": "proxy",
+        "fallbackTag": "to-reserve",
         "selector": [
           "proxy"
         ],
@@ -112,6 +219,16 @@
           "type": "leastPing"
         },
         "tag": "auto_balancer"
+      },
+      {
+        "fallbackTag": "reserve",
+        "selector": [
+          "reserve"
+        ],
+        "strategy": {
+          "type": "leastPing"
+        },
+        "tag": "reserve_balancer"
       }
     ],
     "domainMatcher": "hybrid",
@@ -160,6 +277,13 @@
           "bittorrent"
         ],
         "outboundTag": "direct"
+      },
+      {
+        "type": "field",
+        "inboundTag": [
+          "from-failover"
+        ],
+        "balancerTag": "reserve_balancer"
       },
       {
         "type": "field",

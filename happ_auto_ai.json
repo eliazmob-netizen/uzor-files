@@ -8,8 +8,7 @@
       "timeout": "3s"
     },
     "subjectSelector": [
-      "proxy",
-      "reserve"
+      "proxy"
     ]
   },
   "dns": {
@@ -69,43 +68,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "91.107.122.74",
-            "port": 13919,
-            "users": [
-              {
-                "id": "9be16b8a-41c9-4c85-b317-74410633a06a",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "xhttp",
-        "xhttpSettings": {
-          "path": "/",
-          "mode": "auto"
-        },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "live.vkvideo.ru",
-          "publicKey": "FPTo02FgWc1qSzWTqPFEdOS9A9NN9ps6KttGvu5YcgI",
-          "shortId": "acbbf43494088ac2",
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "tag": "proxy-2",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "31.128.40.80",
+            "address": "135.136.190.157",
             "port": 443,
             "users": [
               {
-                "id": "0d937ecd-e91e-441e-b7f1-fd42dbfb8009",
+                "id": "c0e61190-d8be-49e5-ac13-d8b321110774",
                 "encryption": "none",
                 "flow": "xtls-rprx-vision"
               }
@@ -117,76 +84,9 @@
         "network": "tcp",
         "security": "reality",
         "realitySettings": {
-          "serverName": "po2.hys.braidx.tech",
-          "publicKey": "V-cWjK_GZ0PTJ3wnUHgwey_dNWI6_QNXsC9CdmA0mVI",
-          "shortId": "408c85938839e89f",
-          "fingerprint": "edge"
-        }
-      }
-    },
-    {
-      "protocol": "loopback",
-      "settings": {
-        "inboundTag": "from-failover"
-      },
-      "tag": "to-reserve"
-    },
-    {
-      "tag": "reserve",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "104.192.82.19",
-            "port": 443,
-            "users": [
-              {
-                "id": "c3c288a1-ab2f-4dd5-bd62-a94b21280752",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "www.17173.com",
-          "publicKey": "k-AA9X2MUfS1okFJce-5Cxv8FR3Jg0WwCpM8rs8Ul1M",
-          "shortId": "664f6c2dcbea3b3d",
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "tag": "reserve-2",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "187.55.170.96",
-            "port": 8443,
-            "users": [
-              {
-                "id": "cc2ab5b7-aca2-42a8-a537-f74ee7cb85e0",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "grpc",
-        "grpcSettings": {
-          "serviceName": "vless-grpc-reality"
-        },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "pl.lolvpn.online",
-          "publicKey": "9fefP1tMcKXxq7vetZ5mg0_4uxinfEKrLzg34exesWw",
-          "shortId": "af2b5df231c04eef",
+          "serverName": "img-2jf90qw-f8h3q90.datahubfiles.com",
+          "publicKey": "oON4L2vCXi2ja7Lrki0B3mI25x536hgRkIvVd4t4XSA",
+          "shortId": "550959ce233ca5e3",
           "fingerprint": "firefox"
         }
       }
@@ -204,7 +104,7 @@
   "routing": {
     "balancers": [
       {
-        "fallbackTag": "to-reserve",
+        "fallbackTag": "proxy",
         "selector": [
           "proxy"
         ],
@@ -212,16 +112,6 @@
           "type": "leastPing"
         },
         "tag": "auto_balancer"
-      },
-      {
-        "fallbackTag": "reserve",
-        "selector": [
-          "reserve"
-        ],
-        "strategy": {
-          "type": "leastPing"
-        },
-        "tag": "reserve_balancer"
       }
     ],
     "domainMatcher": "hybrid",
@@ -273,13 +163,6 @@
       },
       {
         "type": "field",
-        "inboundTag": [
-          "from-failover"
-        ],
-        "balancerTag": "reserve_balancer"
-      },
-      {
-        "type": "field",
         "domain": [
           "domain:gemini.google.com",
           "domain:generativelanguage.googleapis.com",
@@ -299,9 +182,6 @@
           "domain:oauth2.googleapis.com",
           "domain:apis.google.com",
           "domain:signaler-pa.clients6.google.com",
-          "domain:googleapis.com",
-          "domain:clients6.google.com",
-          "domain:gstatic.com",
           "domain:googleusercontent.com",
           "domain:usercontent.goog",
           "domain:ggpht.com",
@@ -314,6 +194,9 @@
           "domain:notebooklm.google.com",
           "domain:notebook.google.com",
           "domain:notebook.google",
+          "domain:googleapis.com",
+          "domain:clients6.google.com",
+          "domain:gstatic.com",
           "domain:claude.ai",
           "domain:anthropic.com",
           "domain:claude.com",

@@ -218,7 +218,7 @@ proxies:
   reality-opts:
     public-key: fpAoJ_4IHyRsIOo7KDxBNA6of11EJlOQ-pmjIWRTJBg
     short-id: 'abcd'
-- name: 🇷🇺 Россия | 10Dream_flaafix-AetrisVPN-white-list-lite-AetrisVPN.txt | 23.72
+- name: 🇷🇺 Россия | 10Dream_flaafix-AetrisVPN-white-list-lite-AetrisVPN.txt | 26.32
     Mbps 📺720p
   type: vless
   server: 78.159.240.148
@@ -234,7 +234,7 @@ proxies:
     path: /api/v1/upload
     host: warmgull.com
     mode: auto
-- name: 🇳🇱 Нидерланды | mheidari98_vless | 12.13 Mbps 📺360p
+- name: 🇳🇱 Нидерланды | mheidari98_vless | 11.90 Mbps 📺360p
   type: vless
   server: 135.126.12.79
   port: 443
@@ -863,6 +863,7 @@ proxy-groups:
   type: select
   proxies:
   - 🌍 Без РФ
+  - 🤖 ИИ
   - 🌍 Страны
   - 🇷🇺 Только РФ
   - 🌐 Все серверы
@@ -870,7 +871,7 @@ proxy-groups:
 - name: 🌍 Без РФ
   type: url-test
   proxies:
-  - 🇳🇱 Нидерланды | mheidari98_vless | 12.13 Mbps 📺360p
+  - 🇳🇱 Нидерланды | mheidari98_vless | 11.90 Mbps 📺360p
   - 🇸🇪 Швеция | gh_all.yaml_2 | 7.66 Mbps 📺360p
   - 🇸🇪 Швеция | mani-moh_all.txt | 5.01 Mbps 📺360p
   - 🇪🇸 Испания | gh_derafsh_sub.txt | 4.24 Mbps 📺360p
@@ -907,6 +908,16 @@ proxy-groups:
   interval: 20
   tolerance: 10
   lazy: true
+- name: 🤖 ИИ
+  type: fallback
+  url: https://flow.google.com/
+  interval: 300
+  timeout: 5000
+  max-failed-times: 2
+  lazy: true
+  expected-status: '200'
+  proxies:
+  - 🇸🇪 Швеция | gh_all.yaml_2 | 7.66 Mbps 📺360p
 - name: 🌍 Страны
   type: select
   proxies:
@@ -925,7 +936,7 @@ proxy-groups:
 - name: 🇷🇺 Только РФ
   type: url-test
   proxies:
-  - 🇷🇺 Россия | 10Dream_flaafix-AetrisVPN-white-list-lite-AetrisVPN.txt | 23.72 Mbps
+  - 🇷🇺 Россия | 10Dream_flaafix-AetrisVPN-white-list-lite-AetrisVPN.txt | 26.32 Mbps
     📺720p
   - 🇷🇺 Россия | kilib1k_subscription.txt | 2.14 Mbps 📺360p
   - 🇷🇺 Россия | looomix_light.yaml | 1.62 Mbps 📺360p
@@ -950,9 +961,9 @@ proxy-groups:
   - 🇧🇷 Бразилия | looomix_light.yaml | 1.07 Mbps 📺360p
   - 🇩🇪 Германия | morpheusadam_iran.txt | 0.90 Mbps 📺360p
   - 🇷🇺 Россия | looomix_light.yaml | 0.61 Mbps 📺360p
-  - 🇷🇺 Россия | 10Dream_flaafix-AetrisVPN-white-list-lite-AetrisVPN.txt | 23.72 Mbps
+  - 🇷🇺 Россия | 10Dream_flaafix-AetrisVPN-white-list-lite-AetrisVPN.txt | 26.32 Mbps
     📺720p
-  - 🇳🇱 Нидерланды | mheidari98_vless | 12.13 Mbps 📺360p
+  - 🇳🇱 Нидерланды | mheidari98_vless | 11.90 Mbps 📺360p
   - 🇸🇬 Сингапур | gh_all.txt_3 | 1.19 Mbps 📺360p
   - 🇸🇪 Швеция | gh_all.yaml_2 | 7.66 Mbps 📺360p
   - 🇸🇪 Швеция | mani-moh_all.txt | 5.01 Mbps 📺360p
@@ -1049,7 +1060,7 @@ proxy-groups:
 - name: 🗺 🇳🇱 Нидерланды
   type: url-test
   proxies:
-  - 🇳🇱 Нидерланды | mheidari98_vless | 12.13 Mbps 📺360p
+  - 🇳🇱 Нидерланды | mheidari98_vless | 11.90 Mbps 📺360p
   - 🇳🇱 Нидерланды | kilib1k_subscription.txt | 1.60 Mbps 📺360p
   - 🇳🇱 Нидерланды | kilib1k_subscription.txt | 1.57 Mbps 📺360p
   - 🇳🇱 Нидерланды | Diversan313_alive_bl.txt | 1.36 Mbps 📺360p
@@ -1253,4 +1264,48 @@ rules:
 - DOMAIN-SUFFIX,trafficjunky.net,🛡 Реклама
 - DOMAIN-SUFFIX,juicyads.com,🛡 Реклама
 - RULE-SET,oisd-nsfw-small,🔞 18+
+- DOMAIN-SUFFIX,gemini.google.com,🤖 ИИ
+- DOMAIN-SUFFIX,generativelanguage.googleapis.com,🤖 ИИ
+- DOMAIN-SUFFIX,aistudio.google.com,🤖 ИИ
+- DOMAIN-SUFFIX,makersuite.google.com,🤖 ИИ
+- DOMAIN-SUFFIX,bard.google.com,🤖 ИИ
+- DOMAIN-SUFFIX,geminiweb-pa.clients6.google.com,🤖 ИИ
+- DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com,🤖 ИИ
+- DOMAIN-SUFFIX,proactivebackend-pa.clients6.google.com,🤖 ИИ
+- DOMAIN-SUFFIX,alkalimakersuite-pa.clients6.google.com,🤖 ИИ
+- DOMAIN-SUFFIX,alkalimining-pa.googleapis.com,🤖 ИИ
+- DOMAIN-SUFFIX,geller-pa.googleapis.com,🤖 ИИ
+- DOMAIN-SUFFIX,waa-pa.clients6.google.com,🤖 ИИ
+- DOMAIN-SUFFIX,ai.google.dev,🤖 ИИ
+- DOMAIN-SUFFIX,gemini.gstatic.com,🤖 ИИ
+- DOMAIN-SUFFIX,accounts.google.com,🤖 ИИ
+- DOMAIN-SUFFIX,oauth2.googleapis.com,🤖 ИИ
+- DOMAIN-SUFFIX,apis.google.com,🤖 ИИ
+- DOMAIN-SUFFIX,signaler-pa.clients6.google.com,🤖 ИИ
+- DOMAIN-SUFFIX,googleusercontent.com,🤖 ИИ
+- DOMAIN-SUFFIX,usercontent.goog,🤖 ИИ
+- DOMAIN-SUFFIX,ggpht.com,🤖 ИИ
+- DOMAIN-SUFFIX,gvt1.com,🤖 ИИ
+- DOMAIN-SUFFIX,myaccount.google.com,🤖 ИИ
+- DOMAIN-SUFFIX,ogs.google.com,🤖 ИИ
+- DOMAIN-SUFFIX,consent.google.com,🤖 ИИ
+- DOMAIN-SUFFIX,recaptcha.net,🤖 ИИ
+- DOMAIN-SUFFIX,withgoogle.com,🤖 ИИ
+- DOMAIN-SUFFIX,notebooklm.google.com,🤖 ИИ
+- DOMAIN-SUFFIX,notebook.google.com,🤖 ИИ
+- DOMAIN-SUFFIX,notebook.google,🤖 ИИ
+- DOMAIN-SUFFIX,googleapis.com,🤖 ИИ
+- DOMAIN-SUFFIX,clients6.google.com,🤖 ИИ
+- DOMAIN-SUFFIX,gstatic.com,🤖 ИИ
+- DOMAIN-SUFFIX,claude.ai,🤖 ИИ
+- DOMAIN-SUFFIX,anthropic.com,🤖 ИИ
+- DOMAIN-SUFFIX,claude.com,🤖 ИИ
+- DOMAIN-SUFFIX,api.anthropic.com,🤖 ИИ
+- DOMAIN-SUFFIX,flow.google.com,🤖 ИИ
+- DOMAIN-SUFFIX,labs.google,🤖 ИИ
+- DOMAIN-SUFFIX,labs.google.com,🤖 ИИ
+- DOMAIN-SUFFIX,aisandbox-pa.googleapis.com,🤖 ИИ
+- DOMAIN-SUFFIX,aisandbox-pa-webchannel.clients6.google.com,🤖 ИИ
+- DOMAIN-SUFFIX,content-aisandbox-pa.googleapis.com,🤖 ИИ
+- DOMAIN-SUFFIX,storage.googleapis.com,🤖 ИИ
 - MATCH,🚀 Выбор

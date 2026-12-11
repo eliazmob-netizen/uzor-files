@@ -9,7 +9,8 @@
         "timeout": "3s"
       },
       "subjectSelector": [
-        "proxy"
+        "proxy",
+        "reserve"
       ]
     },
     "dns": {
@@ -77,6 +78,216 @@
     "outbounds": [
       {
         "tag": "proxy",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "in7.corgicached.com",
+              "port": 2099,
+              "users": [
+                {
+                  "id": "f01cdb4d-8ceb-4bee-943c-e6d1ce34371f",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "fl3.corgi-community.com",
+            "publicKey": "dpY3GJLZk5Eh7AoXkacDPm4iL2ihlee6xowJLTVrqFg",
+            "shortId": "a00fd0dd7816eefa",
+            "fingerprint": "firefox"
+          }
+        }
+      },
+      {
+        "tag": "proxy-2",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "155.212.142.109",
+              "port": 2099,
+              "users": [
+                {
+                  "id": "f01cdb4d-8ceb-4bee-943c-e6d1ce34371f",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "fl3.corgi-community.com",
+            "publicKey": "dpY3GJLZk5Eh7AoXkacDPm4iL2ihlee6xowJLTVrqFg",
+            "shortId": "a00fd0dd7816eefa",
+            "fingerprint": "firefox"
+          }
+        }
+      },
+      {
+        "tag": "proxy-3",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "194.55.245.93",
+              "port": 443,
+              "users": [
+                {
+                  "id": "fe46a700-2331-4940-9b05-21c9d5ae87b1",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "raw",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "lv-forward-test.chick-chirik.com",
+            "publicKey": "OO9Wo9lS8krZGRCqE7LfulT1ge4yUvWL18npqlswynI",
+            "shortId": "14cb261561314187",
+            "fingerprint": "firefox"
+          }
+        }
+      },
+      {
+        "tag": "proxy-4",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "155.212.142.109",
+              "port": 2082,
+              "users": [
+                {
+                  "id": "2ef5cb1f-1de0-4ac6-b210-c38e1259991c",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "kz2.corgi-community.com",
+            "publicKey": "3471N4I9pr6ytD_1MZRUDQ9M7j-41t38pQtdJRRinVg",
+            "shortId": "0a31895d4eca73e4",
+            "fingerprint": "firefox"
+          }
+        }
+      },
+      {
+        "protocol": "loopback",
+        "settings": {
+          "inboundTag": "from-failover"
+        },
+        "tag": "to-reserve"
+      },
+      {
+        "tag": "reserve",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "199.19.77.29",
+              "port": 443,
+              "users": [
+                {
+                  "id": "0c68b325-5c39-4b0d-b528-cdab82fc767e",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "6afe6ft.ee1.hopnode.icu",
+            "publicKey": "8qiB_dtt6ydzp1NL6gz5lv5fhqD3ETXara54NDCUsTU",
+            "shortId": "83ccdf1a74af46f1",
+            "fingerprint": "firefox"
+          }
+        }
+      },
+      {
+        "tag": "reserve-2",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "in9.corgicached.com",
+              "port": 2095,
+              "users": [
+                {
+                  "id": "32c20262-bc51-4f5b-8a71-432065e640d8",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "raw",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "ro1.corgi-community.com",
+            "publicKey": "5BNeFgWttb0E-m_GyTLlzhs_m9dG4mcHO4AkIH-siAY",
+            "shortId": "ee0a56b36e7012c1",
+            "fingerprint": "firefox"
+          }
+        }
+      },
+      {
+        "tag": "reserve-3",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "144.31.129.48",
+              "port": 443,
+              "users": [
+                {
+                  "id": "991a2857-4944-42d7-b5da-cd62e102efee",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "fi1.s812331.shop",
+            "publicKey": "Eu9Z6KZECXrwDMXBiNritZRaAR-O62AyOEh5_w-8xHE",
+            "shortId": "e5853a24e1dcb789",
+            "fingerprint": "firefox"
+          }
+        }
+      },
+      {
+        "tag": "reserve-4",
         "protocol": "shadowsocks",
         "settings": {
           "servers": [
@@ -102,7 +313,7 @@
     "routing": {
       "balancers": [
         {
-          "fallbackTag": "proxy",
+          "fallbackTag": "to-reserve",
           "selector": [
             "proxy"
           ],
@@ -110,6 +321,16 @@
             "type": "leastPing"
           },
           "tag": "auto_balancer"
+        },
+        {
+          "fallbackTag": "reserve",
+          "selector": [
+            "reserve"
+          ],
+          "strategy": {
+            "type": "leastPing"
+          },
+          "tag": "reserve_balancer"
         }
       ],
       "domainMatcher": "hybrid",
@@ -175,6 +396,317 @@
             "bittorrent"
           ],
           "outboundTag": "direct"
+        },
+        {
+          "type": "field",
+          "inboundTag": [
+            "from-failover"
+          ],
+          "balancerTag": "reserve_balancer"
+        },
+        {
+          "type": "field",
+          "network": "tcp,udp",
+          "balancerTag": "auto_balancer"
+        }
+      ]
+    }
+  },
+  {
+    "burstObservatory": {
+      "pingConfig": {
+        "connectivity": "https://www.gstatic.com/generate_204",
+        "destination": "https://speed.cloudflare.com/__down?bytes=25600",
+        "interval": "3m",
+        "sampling": 3,
+        "timeout": "3s"
+      },
+      "subjectSelector": [
+        "proxy",
+        "reserve"
+      ]
+    },
+    "dns": {
+      "queryStrategy": "UseIPv4",
+      "servers": [
+        "https://1.1.1.1/dns-query",
+        "https://9.9.9.9/dns-query"
+      ]
+    },
+    "inbounds": [
+      {
+        "listen": "127.0.0.1",
+        "port": 10808,
+        "protocol": "socks",
+        "settings": {
+          "auth": "noauth",
+          "udp": true
+        },
+        "sniffing": {
+          "destOverride": [
+            "http",
+            "tls",
+            "quic"
+          ],
+          "enabled": true,
+          "routeOnly": false
+        },
+        "tag": "socks"
+      },
+      {
+        "listen": "127.0.0.1",
+        "port": 10809,
+        "protocol": "http",
+        "settings": {
+          "allowTransparent": false
+        },
+        "sniffing": {
+          "destOverride": [
+            "http",
+            "tls",
+            "quic"
+          ],
+          "enabled": true,
+          "routeOnly": false
+        },
+        "tag": "http"
+      }
+    ],
+    "log": {
+      "loglevel": "warning"
+    },
+    "meta": null,
+    "outbounds": [
+      {
+        "tag": "proxy",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "144.31.129.48",
+              "port": 443,
+              "users": [
+                {
+                  "id": "991a2857-4944-42d7-b5da-cd62e102efee",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "fi1.s812331.shop",
+            "publicKey": "Eu9Z6KZECXrwDMXBiNritZRaAR-O62AyOEh5_w-8xHE",
+            "shortId": "e5853a24e1dcb789",
+            "fingerprint": "firefox"
+          }
+        }
+      },
+      {
+        "tag": "proxy-2",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "199.19.77.29",
+              "port": 443,
+              "users": [
+                {
+                  "id": "0c68b325-5c39-4b0d-b528-cdab82fc767e",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "6afe6ft.ee1.hopnode.icu",
+            "publicKey": "8qiB_dtt6ydzp1NL6gz5lv5fhqD3ETXara54NDCUsTU",
+            "shortId": "83ccdf1a74af46f1",
+            "fingerprint": "firefox"
+          }
+        }
+      },
+      {
+        "protocol": "loopback",
+        "settings": {
+          "inboundTag": "from-failover"
+        },
+        "tag": "to-reserve"
+      },
+      {
+        "tag": "reserve",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "155.212.142.109",
+              "port": 2082,
+              "users": [
+                {
+                  "id": "2ef5cb1f-1de0-4ac6-b210-c38e1259991c",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "kz2.corgi-community.com",
+            "publicKey": "3471N4I9pr6ytD_1MZRUDQ9M7j-41t38pQtdJRRinVg",
+            "shortId": "0a31895d4eca73e4",
+            "fingerprint": "firefox"
+          }
+        }
+      },
+      {
+        "protocol": "freedom",
+        "tag": "direct"
+      },
+      {
+        "protocol": "blackhole",
+        "tag": "block"
+      }
+    ],
+    "remarks": "🤖⚡ Автозапуск ИИ",
+    "routing": {
+      "balancers": [
+        {
+          "fallbackTag": "to-reserve",
+          "selector": [
+            "proxy"
+          ],
+          "strategy": {
+            "type": "leastPing"
+          },
+          "tag": "auto_balancer"
+        },
+        {
+          "fallbackTag": "reserve",
+          "selector": [
+            "reserve"
+          ],
+          "strategy": {
+            "type": "leastPing"
+          },
+          "tag": "reserve_balancer"
+        }
+      ],
+      "domainMatcher": "hybrid",
+      "domainStrategy": "AsIs",
+      "rules": [
+        {
+          "type": "field",
+          "network": "udp",
+          "port": "443",
+          "outboundTag": "block"
+        },
+        {
+          "type": "field",
+          "domain": [
+            "geosite:category-ads-all"
+          ],
+          "outboundTag": "block"
+        },
+        {
+          "type": "field",
+          "domain": [
+            "geosite:category-porn"
+          ],
+          "outboundTag": "block"
+        },
+        {
+          "type": "field",
+          "domain": [
+            "geosite:private"
+          ],
+          "outboundTag": "direct"
+        },
+        {
+          "type": "field",
+          "ip": [
+            "geoip:private",
+            "10.0.0.0/8",
+            "172.16.0.0/12",
+            "192.168.0.0/16"
+          ],
+          "outboundTag": "direct"
+        },
+        {
+          "type": "field",
+          "protocol": [
+            "bittorrent"
+          ],
+          "outboundTag": "direct"
+        },
+        {
+          "type": "field",
+          "inboundTag": [
+            "from-failover"
+          ],
+          "balancerTag": "reserve_balancer"
+        },
+        {
+          "type": "field",
+          "domain": [
+            "domain:gemini.google.com",
+            "domain:generativelanguage.googleapis.com",
+            "domain:aistudio.google.com",
+            "domain:makersuite.google.com",
+            "domain:bard.google.com",
+            "domain:geminiweb-pa.clients6.google.com",
+            "domain:proactivebackend-pa.googleapis.com",
+            "domain:proactivebackend-pa.clients6.google.com",
+            "domain:alkalimakersuite-pa.clients6.google.com",
+            "domain:alkalimining-pa.googleapis.com",
+            "domain:geller-pa.googleapis.com",
+            "domain:waa-pa.clients6.google.com",
+            "domain:ai.google.dev",
+            "domain:gemini.gstatic.com",
+            "domain:accounts.google.com",
+            "domain:oauth2.googleapis.com",
+            "domain:apis.google.com",
+            "domain:signaler-pa.clients6.google.com",
+            "domain:googleusercontent.com",
+            "domain:usercontent.goog",
+            "domain:ggpht.com",
+            "domain:gvt1.com",
+            "domain:myaccount.google.com",
+            "domain:ogs.google.com",
+            "domain:consent.google.com",
+            "domain:recaptcha.net",
+            "domain:withgoogle.com",
+            "domain:notebooklm.google.com",
+            "domain:notebook.google.com",
+            "domain:notebook.google",
+            "domain:googleapis.com",
+            "domain:clients6.google.com",
+            "domain:gstatic.com",
+            "domain:claude.ai",
+            "domain:anthropic.com",
+            "domain:claude.com",
+            "domain:api.anthropic.com",
+            "domain:flow.google.com",
+            "domain:labs.google",
+            "domain:labs.google.com",
+            "domain:aisandbox-pa.googleapis.com",
+            "domain:aisandbox-pa-webchannel.clients6.google.com",
+            "domain:content-aisandbox-pa.googleapis.com",
+            "domain:storage.googleapis.com"
+          ],
+          "balancerTag": "auto_balancer"
         },
         {
           "type": "field",

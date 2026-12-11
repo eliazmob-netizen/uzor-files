@@ -71,21 +71,7 @@ dns:
     ipcidr:
     - 240.0.0.0/4
 proxies:
-- name: 🇩🇪 Германия - Берлин | ChatGPT-053 | 4.66 Mbps 📺360p
-  type: vless
-  server: 31.58.213.138
-  port: 443
-  uuid: 0d937ecd-e91e-441e-b7f1-fd42dbfb8009
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: edge
-  flow: xtls-rprx-vision
-  servername: de2.hys.braidx.tech
-  reality-opts:
-    public-key: gMkxxxFo7F0gLBe93tRyfDKFSH0YlfTFPd7X-fHfJ1s
-    short-id: 'abcded1950c35dcc'
-- name: 🇳🇱 Нидерланды | pie-with-jam_26.txt | 1.37 Mbps 📺360p
+- name: 🇳🇱 Нидерланды | pie-with-jam_26.txt | 2.37 Mbps 📺360p
   type: vless
   server: 212.192.14.70
   port: 7443
@@ -100,38 +86,7 @@ proxies:
     short-id: '9c0cb03c'
   grpc-opts:
     grpc-service-name: grpc
-- name: 🇵🇱 Польша | ChatGPT-053 | 0.93 Mbps 📺360p
-  type: vless
-  server: 31.128.40.80
-  port: 443
-  uuid: 0d937ecd-e91e-441e-b7f1-fd42dbfb8009
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: edge
-  flow: xtls-rprx-vision
-  servername: po2.hys.braidx.tech
-  reality-opts:
-    public-key: V-cWjK_GZ0PTJ3wnUHgwey_dNWI6_QNXsC9CdmA0mVI
-    short-id: '408c85938839e89f'
-- name: 🇲🇩 Молдова | onlyactions_all.txt | 0.85 Mbps 📺360p
-  type: vless
-  server: 83.141.79.213
-  port: 443
-  uuid: 02760a90-7bd9-428f-8232-e2f470a776e5
-  udp: true
-  tls: true
-  network: xhttp
-  client-fingerprint: chrome
-  servername: jitsi.cfdatasync.ru
-  reality-opts:
-    public-key: mTQ8wOdfbwu2HaCzdKs2gKjFo1OE8o8vaturCrOpI1c
-    short-id: '84049cca0dcba66b'
-  xhttp-opts:
-    path: /xmpp-websocket/
-    host: jitsi.cfdatasync.ru
-    mode: packet-up
-- name: 🇳🇱 Нидерланды | mheidari98_vless | 11.48 Mbps 📺360p
+- name: 🇳🇱 Нидерланды | mheidari98_vless | 11.40 Mbps 📺360p
   type: vless
   server: 135.126.12.79
   port: 443
@@ -148,7 +103,7 @@ proxies:
     path: /ws
     headers:
       Host: netherlands.please-ne-bante.site
-- name: 🇳🇱 Нидерланды | penhandev_1 | 10.71 Mbps 📺360p
+- name: 🇳🇱 Нидерланды | penhandev_1 | 11.28 Mbps 📺360p
   type: vless
   server: 94.241.172.107
   port: 443
@@ -165,64 +120,35 @@ proxies:
   xhttp-opts:
     path: /assets/nl02/
     mode: packet-up
-- name: 🇸🇪 Швеция | gh_all.yaml_2 | 8.21 Mbps 📺360p
+- name: 🇳🇱 Нидерланды | pie-with-jam_23.txt | 2.17 Mbps 📺360p
   type: vless
-  server: 88.216.130.52
-  port: 443
-  uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
+  server: 170.114.45.239
+  port: 2095
+  uuid: ed809ef1-338d-4355-b9e8-2de0e522202f
   udp: true
-  tls: true
-  network: grpc
-  client-fingerprint: chrome
-  servername: cloud.on3ok.com
-  reality-opts:
-    public-key: shReJB9qcFJwR2jR0CElV3nrLVsxbi6DCQhA2nBLN3Q
-    short-id: 'd1a124bd123d6fd6'
-  grpc-opts:
-    grpc-service-name: api.v1.StreamService
-- name: '🇩🇪 Германия - Берлин | ChatGPT-053 | 4.66 Mbps 📺360p #2'
+  tls: false
+  network: ws
+  servername: render.com
+  ws-opts:
+    path: /
+    headers:
+      Host: xn--alspeedtest.net.onlinewebsite24.ir
+    v2ray-http-upgrade: true
+- name: 🇳🇱 Нидерланды | looomix_AllProtocols.txt | 10.45 Mbps 📺360p
   type: vless
-  server: 31.58.213.138
+  server: 91.224.86.230
   port: 443
-  uuid: 0d937ecd-e91e-441e-b7f1-fd42dbfb8009
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: edge
-  flow: xtls-rprx-vision
-  servername: de2.hys.braidx.tech
-  reality-opts:
-    public-key: gMkxxxFo7F0gLBe93tRyfDKFSH0YlfTFPd7X-fHfJ1s
-    short-id: 'abcded1950c35dcc'
-- name: 🇳🇱 Нидерланды - Амстердам | Diversan313_alive_AI.yaml | 4.35 Mbps 📺360p
-  type: vless
-  server: 31.128.40.80
-  port: 443
-  uuid: 0d937ecd-e91e-441e-b7f1-fd42dbfb8009
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: edge
-  flow: xtls-rprx-vision
-  servername: nl2.hys.braidx.tech
-  reality-opts:
-    public-key: dGvuz-qWbuDIWpKLQWN_Q7fpY7yKmV-6pWGsEJDlsko
-    short-id: 'e24a307fc0080d93'
-- name: 🇫🇮 Финляндия | pie-with-jam_26.txt | 3.90 Mbps 📺360p
-  type: vless
-  server: 109.69.17.23
-  port: 2083
-  uuid: 20a422ce-3732-4354-b75f-edbe5f7955ca
+  uuid: 38926de9-e175-46ef-adc9-d6aa88ff0013
   udp: true
   tls: true
   network: tcp
   client-fingerprint: firefox
   flow: xtls-rprx-vision
-  servername: fl1.corgi-community.com
+  servername: brru.catneuro.su
   reality-opts:
-    public-key: 09BoVwKp8X2yJpyXEymcnsdmAPnpgFdbycIMPqQgbG0
-    short-id: '4c5b057fd3b4c334'
-- name: 🇫🇮 Финляндия | pie-with-jam_5.txt | 3.87 Mbps 📺360p
+    public-key: gHgaNAyoNAFQZwJak021k3JtZBduzHOH8MdMUNzlLxI
+    short-id: '23fe9e1e312e4a1e'
+- name: 🇫🇮 Финляндия | pie-with-jam_5.txt | 4.39 Mbps 📺360p
   type: vless
   server: 144.31.129.48
   port: 443
@@ -236,53 +162,7 @@ proxies:
   reality-opts:
     public-key: Eu9Z6KZECXrwDMXBiNritZRaAR-O62AyOEh5_w-8xHE
     short-id: 'e5853a24e1dcb789'
-- name: 🇲🇩 Молдова | alireza786786_luxxuria-harvester-ping_tested.txt_2 | 3.85 Mbps
-    📺360p
-  type: vless
-  server: 83.141.79.213
-  port: 443
-  uuid: 02760a90-7bd9-428f-8232-e2f470a776e5
-  udp: true
-  tls: true
-  network: xhttp
-  client-fingerprint: firefox
-  servername: jitsi.cfdatasync.ru
-  reality-opts:
-    public-key: mTQ8wOdfbwu2HaCzdKs2gKjFo1OE8o8vaturCrOpI1c
-    short-id: '84049cca0dcba66b'
-  xhttp-opts:
-    path: /xmpp-websocket/
-    host: jitsi.cfdatasync.ru
-    mode: packet-up
-- name: 🇰🇿 Казахстан | pie-with-jam_26.txt | 3.33 Mbps 📺360p
-  type: vless
-  server: 155.212.142.109
-  port: 2082
-  uuid: 2ef5cb1f-1de0-4ac6-b210-c38e1259991c
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  servername: kz2.corgi-community.com
-  reality-opts:
-    public-key: 3471N4I9pr6ytD_1MZRUDQ9M7j-41t38pQtdJRRinVg
-    short-id: '0a31895d4eca73e4'
-- name: 🇩🇪 Германия - Limburg an der Lahn | looomix_light.yaml | 2.08 Mbps 📺360p
-  type: vless
-  server: 31.59.190.31
-  port: 18443
-  uuid: 09f3c6b6-bf1f-4e00-9d66-f51f5f89b56d
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: edge
-  flow: xtls-rprx-vision
-  servername: de.vernavpn.ru
-  reality-opts:
-    public-key: CO1cX5I7eLh6PuGuQ--wx-SRgc5pEiBgBbZLiZXKyXk
-    short-id: ''
-- name: 🇳🇱 Нидерланды | pie-with-jam_26.txt | 1.89 Mbps 📺360p
+- name: 🇳🇱 Нидерланды | pie-with-jam_26.txt | 3.66 Mbps 📺360p
   type: vless
   server: 144.31.172.58
   port: 11443
@@ -296,21 +176,35 @@ proxies:
   reality-opts:
     public-key: GPz7dacpjZ5iHT5pbZfYap1vpyt85mNKV7BVW3R92hE
     short-id: '26ca0f0ba115925d'
-- name: 🇳🇱 Нидерланды | pie-with-jam_26.txt | 1.87 Mbps 📺360p
+- name: 🇪🇪 Эстония | pie-with-jam_26.txt | 2.50 Mbps 📺360p
   type: vless
-  server: 5.253.59.103
-  port: 8445
-  uuid: dc91f927-57de-49ea-9d8a-b53a764270b2
+  server: 95.85.245.229
+  port: 20443
+  uuid: e8a2d53f-82e9-4f80-ba5b-9157e2e57184
   udp: true
   tls: true
   network: tcp
   client-fingerprint: firefox
   flow: xtls-rprx-vision
-  servername: nl03.oasisv.su
+  servername: ee.rawivpn.com
   reality-opts:
-    public-key: mv_C6anmb0xLo3au9iO2ScAXg6VUM2e-44mRk76yhhs
-    short-id: 'e632bdae512b4ccc'
-- name: '🇳🇱 Нидерланды | pie-with-jam_26.txt | 1.37 Mbps 📺360p #2'
+    public-key: SsNQIMWI5AXVCtuvf82MZasG3GjGRCC2urtoPxw4NAc
+    short-id: '683045b97427396a'
+- name: 🇩🇪 Германия - Limburg an der Lahn | looomix_light.yaml | 2.48 Mbps 📺360p
+  type: vless
+  server: 31.59.190.31
+  port: 18443
+  uuid: 09f3c6b6-bf1f-4e00-9d66-f51f5f89b56d
+  udp: true
+  tls: true
+  network: tcp
+  client-fingerprint: edge
+  flow: xtls-rprx-vision
+  servername: de.vernavpn.ru
+  reality-opts:
+    public-key: CO1cX5I7eLh6PuGuQ--wx-SRgc5pEiBgBbZLiZXKyXk
+    short-id: ''
+- name: '🇳🇱 Нидерланды | pie-with-jam_26.txt | 2.37 Mbps 📺360p #2'
   type: vless
   server: 212.192.14.70
   port: 7443
@@ -325,9 +219,23 @@ proxies:
     short-id: '9c0cb03c'
   grpc-opts:
     grpc-service-name: grpc
-- name: 🇪🇪 Эстония | pie-with-jam_26.txt | 1.36 Mbps 📺360p
+- name: 🇳🇱 Нидерланды | pie-with-jam_26.txt | 1.95 Mbps 📺360p
   type: vless
-  server: 95.85.245.229
+  server: 5.253.59.103
+  port: 8445
+  uuid: dc91f927-57de-49ea-9d8a-b53a764270b2
+  udp: true
+  tls: true
+  network: tcp
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  servername: nl03.oasisv.su
+  reality-opts:
+    public-key: mv_C6anmb0xLo3au9iO2ScAXg6VUM2e-44mRk76yhhs
+    short-id: 'e632bdae512b4ccc'
+- name: 🇬🇧 Великобритания | pie-with-jam_26.txt | 1.26 Mbps 📺360p
+  type: vless
+  server: 48.102.240.249
   port: 20443
   uuid: e8a2d53f-82e9-4f80-ba5b-9157e2e57184
   udp: true
@@ -335,24 +243,23 @@ proxies:
   network: tcp
   client-fingerprint: firefox
   flow: xtls-rprx-vision
-  servername: ee.rawivpn.com
+  servername: uk.rawivpn.com
   reality-opts:
-    public-key: SsNQIMWI5AXVCtuvf82MZasG3GjGRCC2urtoPxw4NAc
-    short-id: '683045b97427396a'
-- name: 🇩🇪 Германия | kilib1k_subscription.txt | 1.18 Mbps 📺360p
+    public-key: fJIuraYizktl0cy4eL5Ecw6BV3bOq0lwsn3JD903WVM
+    short-id: '0e95806fab22ba5e'
+- name: 🇸🇬 Сингапур | gh_all.txt_3 | 0.84 Mbps 📺360p
   type: vless
-  server: 13.143.64.3
-  port: 443
-  uuid: 0456b119-77f5-4262-9220-a4ce928de66a
+  server: support.zoom.us
+  port: 80
+  uuid: 018a0a24-2004-4a65-9a84-45b90773ba2a
   udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  servername: cavestory.one
-  reality-opts:
-    public-key: 7rJYzNjhk38XMG6Oainze07J6QBVYMqnA6un-2u7cVw
-    short-id: '68e4afce'
+  tls: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: sg2.encryzon.com
+  skip-cert-verify: true
 proxy-providers:
   top_source:
     type: http
@@ -368,78 +275,61 @@ proxy-groups:
   type: select
   proxies:
   - 🌍 Без РФ
-  - 🤖 ИИ
   - 🌍 Страны
   - 🌐 Все серверы
 - name: 🌍 Без РФ
   type: url-test
   proxies:
-  - 🇳🇱 Нидерланды | mheidari98_vless | 11.48 Mbps 📺360p
-  - 🇳🇱 Нидерланды | penhandev_1 | 10.71 Mbps 📺360p
-  - 🇸🇪 Швеция | gh_all.yaml_2 | 8.21 Mbps 📺360p
-  - 🇩🇪 Германия - Берлин | ChatGPT-053 | 4.66 Mbps 📺360p
-  - 🇳🇱 Нидерланды | pie-with-jam_26.txt | 1.37 Mbps 📺360p
-  - '🇩🇪 Германия - Берлин | ChatGPT-053 | 4.66 Mbps 📺360p #2'
-  - 🇳🇱 Нидерланды - Амстердам | Diversan313_alive_AI.yaml | 4.35 Mbps 📺360p
-  - 🇫🇮 Финляндия | pie-with-jam_26.txt | 3.90 Mbps 📺360p
-  - 🇫🇮 Финляндия | pie-with-jam_5.txt | 3.87 Mbps 📺360p
-  - 🇲🇩 Молдова | alireza786786_luxxuria-harvester-ping_tested.txt_2 | 3.85 Mbps 📺360p
-  - 🇰🇿 Казахстан | pie-with-jam_26.txt | 3.33 Mbps 📺360p
-  - 🇩🇪 Германия - Limburg an der Lahn | looomix_light.yaml | 2.08 Mbps 📺360p
-  - 🇳🇱 Нидерланды | pie-with-jam_26.txt | 1.89 Mbps 📺360p
-  - 🇳🇱 Нидерланды | pie-with-jam_26.txt | 1.87 Mbps 📺360p
-  - '🇳🇱 Нидерланды | pie-with-jam_26.txt | 1.37 Mbps 📺360p #2'
-  - 🇪🇪 Эстония | pie-with-jam_26.txt | 1.36 Mbps 📺360p
-  - 🇩🇪 Германия | kilib1k_subscription.txt | 1.18 Mbps 📺360p
-  - 🇵🇱 Польша | ChatGPT-053 | 0.93 Mbps 📺360p
-  - 🇲🇩 Молдова | onlyactions_all.txt | 0.85 Mbps 📺360p
+  - 🇳🇱 Нидерланды | mheidari98_vless | 11.40 Mbps 📺360p
+  - 🇳🇱 Нидерланды | penhandev_1 | 11.28 Mbps 📺360p
+  - 🇳🇱 Нидерланды | looomix_AllProtocols.txt | 10.45 Mbps 📺360p
+  - 🇳🇱 Нидерланды | pie-with-jam_26.txt | 2.37 Mbps 📺360p
+  - 🇫🇮 Финляндия | pie-with-jam_5.txt | 4.39 Mbps 📺360p
+  - 🇳🇱 Нидерланды | pie-with-jam_26.txt | 3.66 Mbps 📺360p
+  - 🇪🇪 Эстония | pie-with-jam_26.txt | 2.50 Mbps 📺360p
+  - 🇩🇪 Германия - Limburg an der Lahn | looomix_light.yaml | 2.48 Mbps 📺360p
+  - '🇳🇱 Нидерланды | pie-with-jam_26.txt | 2.37 Mbps 📺360p #2'
+  - 🇳🇱 Нидерланды | pie-with-jam_23.txt | 2.17 Mbps 📺360p
+  - 🇳🇱 Нидерланды | pie-with-jam_26.txt | 1.95 Mbps 📺360p
+  - 🇬🇧 Великобритания | pie-with-jam_26.txt | 1.26 Mbps 📺360p
+  - 🇸🇬 Сингапур | gh_all.txt_3 | 0.84 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
   lazy: true
-- name: 🤖 ИИ
-  type: fallback
-  url: https://flow.google.com/
-  interval: 300
-  timeout: 5000
-  max-failed-times: 2
-  lazy: true
-  expected-status: '200'
-  proxies:
-  - 🇸🇪 Швеция | gh_all.yaml_2 | 8.21 Mbps 📺360p
 - name: 🌍 Страны
   type: select
   proxies:
+  - 🗺 🇬🇧 Великобритания
   - 🗺 🇩🇪 Германия
-  - 🗺 🇰🇿 Казахстан
-  - 🗺 🇲🇩 Молдова
   - 🗺 🇳🇱 Нидерланды
-  - 🗺 🇵🇱 Польша
+  - 🗺 🇸🇬 Сингапур
   - 🗺 🇫🇮 Финляндия
-  - 🗺 🇸🇪 Швеция
   - 🗺 🇪🇪 Эстония
 - name: 🌐 Все серверы
   type: url-test
   proxies:
-  - 🇩🇪 Германия - Берлин | ChatGPT-053 | 4.66 Mbps 📺360p
-  - 🇳🇱 Нидерланды | pie-with-jam_26.txt | 1.37 Mbps 📺360p
-  - 🇵🇱 Польша | ChatGPT-053 | 0.93 Mbps 📺360p
-  - 🇲🇩 Молдова | onlyactions_all.txt | 0.85 Mbps 📺360p
-  - 🇳🇱 Нидерланды | mheidari98_vless | 11.48 Mbps 📺360p
-  - 🇳🇱 Нидерланды | penhandev_1 | 10.71 Mbps 📺360p
-  - 🇸🇪 Швеция | gh_all.yaml_2 | 8.21 Mbps 📺360p
-  - '🇩🇪 Германия - Берлин | ChatGPT-053 | 4.66 Mbps 📺360p #2'
-  - 🇳🇱 Нидерланды - Амстердам | Diversan313_alive_AI.yaml | 4.35 Mbps 📺360p
-  - 🇫🇮 Финляндия | pie-with-jam_26.txt | 3.90 Mbps 📺360p
-  - 🇫🇮 Финляндия | pie-with-jam_5.txt | 3.87 Mbps 📺360p
-  - 🇲🇩 Молдова | alireza786786_luxxuria-harvester-ping_tested.txt_2 | 3.85 Mbps 📺360p
-  - 🇰🇿 Казахстан | pie-with-jam_26.txt | 3.33 Mbps 📺360p
-  - 🇩🇪 Германия - Limburg an der Lahn | looomix_light.yaml | 2.08 Mbps 📺360p
-  - 🇳🇱 Нидерланды | pie-with-jam_26.txt | 1.89 Mbps 📺360p
-  - 🇳🇱 Нидерланды | pie-with-jam_26.txt | 1.87 Mbps 📺360p
-  - '🇳🇱 Нидерланды | pie-with-jam_26.txt | 1.37 Mbps 📺360p #2'
-  - 🇪🇪 Эстония | pie-with-jam_26.txt | 1.36 Mbps 📺360p
-  - 🇩🇪 Германия | kilib1k_subscription.txt | 1.18 Mbps 📺360p
+  - 🇳🇱 Нидерланды | pie-with-jam_26.txt | 2.37 Mbps 📺360p
+  - 🇳🇱 Нидерланды | mheidari98_vless | 11.40 Mbps 📺360p
+  - 🇳🇱 Нидерланды | penhandev_1 | 11.28 Mbps 📺360p
+  - 🇳🇱 Нидерланды | pie-with-jam_23.txt | 2.17 Mbps 📺360p
+  - 🇳🇱 Нидерланды | looomix_AllProtocols.txt | 10.45 Mbps 📺360p
+  - 🇫🇮 Финляндия | pie-with-jam_5.txt | 4.39 Mbps 📺360p
+  - 🇳🇱 Нидерланды | pie-with-jam_26.txt | 3.66 Mbps 📺360p
+  - 🇪🇪 Эстония | pie-with-jam_26.txt | 2.50 Mbps 📺360p
+  - 🇩🇪 Германия - Limburg an der Lahn | looomix_light.yaml | 2.48 Mbps 📺360p
+  - '🇳🇱 Нидерланды | pie-with-jam_26.txt | 2.37 Mbps 📺360p #2'
+  - 🇳🇱 Нидерланды | pie-with-jam_26.txt | 1.95 Mbps 📺360p
+  - 🇬🇧 Великобритания | pie-with-jam_26.txt | 1.26 Mbps 📺360p
+  - 🇸🇬 Сингапур | gh_all.txt_3 | 0.84 Mbps 📺360p
+  url: https://www.gstatic.com/generate_204
+  interval: 20
+  tolerance: 10
+  lazy: true
+- name: 🗺 🇬🇧 Великобритания
+  type: url-test
+  proxies:
+  - 🇬🇧 Великобритания | pie-with-jam_26.txt | 1.26 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -447,27 +337,7 @@ proxy-groups:
 - name: 🗺 🇩🇪 Германия
   type: url-test
   proxies:
-  - 🇩🇪 Германия - Берлин | ChatGPT-053 | 4.66 Mbps 📺360p
-  - '🇩🇪 Германия - Берлин | ChatGPT-053 | 4.66 Mbps 📺360p #2'
-  - 🇩🇪 Германия - Limburg an der Lahn | looomix_light.yaml | 2.08 Mbps 📺360p
-  - 🇩🇪 Германия | kilib1k_subscription.txt | 1.18 Mbps 📺360p
-  url: https://www.gstatic.com/generate_204
-  interval: 20
-  tolerance: 10
-  lazy: true
-- name: 🗺 🇰🇿 Казахстан
-  type: url-test
-  proxies:
-  - 🇰🇿 Казахстан | pie-with-jam_26.txt | 3.33 Mbps 📺360p
-  url: https://www.gstatic.com/generate_204
-  interval: 20
-  tolerance: 10
-  lazy: true
-- name: 🗺 🇲🇩 Молдова
-  type: url-test
-  proxies:
-  - 🇲🇩 Молдова | alireza786786_luxxuria-harvester-ping_tested.txt_2 | 3.85 Mbps 📺360p
-  - 🇲🇩 Молдова | onlyactions_all.txt | 0.85 Mbps 📺360p
+  - 🇩🇪 Германия - Limburg an der Lahn | looomix_light.yaml | 2.48 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -475,21 +345,22 @@ proxy-groups:
 - name: 🗺 🇳🇱 Нидерланды
   type: url-test
   proxies:
-  - 🇳🇱 Нидерланды | mheidari98_vless | 11.48 Mbps 📺360p
-  - 🇳🇱 Нидерланды | penhandev_1 | 10.71 Mbps 📺360p
-  - 🇳🇱 Нидерланды | pie-with-jam_26.txt | 1.37 Mbps 📺360p
-  - 🇳🇱 Нидерланды - Амстердам | Diversan313_alive_AI.yaml | 4.35 Mbps 📺360p
-  - 🇳🇱 Нидерланды | pie-with-jam_26.txt | 1.89 Mbps 📺360p
-  - 🇳🇱 Нидерланды | pie-with-jam_26.txt | 1.87 Mbps 📺360p
-  - '🇳🇱 Нидерланды | pie-with-jam_26.txt | 1.37 Mbps 📺360p #2'
+  - 🇳🇱 Нидерланды | mheidari98_vless | 11.40 Mbps 📺360p
+  - 🇳🇱 Нидерланды | penhandev_1 | 11.28 Mbps 📺360p
+  - 🇳🇱 Нидерланды | looomix_AllProtocols.txt | 10.45 Mbps 📺360p
+  - 🇳🇱 Нидерланды | pie-with-jam_26.txt | 2.37 Mbps 📺360p
+  - 🇳🇱 Нидерланды | pie-with-jam_26.txt | 3.66 Mbps 📺360p
+  - '🇳🇱 Нидерланды | pie-with-jam_26.txt | 2.37 Mbps 📺360p #2'
+  - 🇳🇱 Нидерланды | pie-with-jam_23.txt | 2.17 Mbps 📺360p
+  - 🇳🇱 Нидерланды | pie-with-jam_26.txt | 1.95 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
   lazy: true
-- name: 🗺 🇵🇱 Польша
+- name: 🗺 🇸🇬 Сингапур
   type: url-test
   proxies:
-  - 🇵🇱 Польша | ChatGPT-053 | 0.93 Mbps 📺360p
+  - 🇸🇬 Сингапур | gh_all.txt_3 | 0.84 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -497,16 +368,7 @@ proxy-groups:
 - name: 🗺 🇫🇮 Финляндия
   type: url-test
   proxies:
-  - 🇫🇮 Финляндия | pie-with-jam_26.txt | 3.90 Mbps 📺360p
-  - 🇫🇮 Финляндия | pie-with-jam_5.txt | 3.87 Mbps 📺360p
-  url: https://www.gstatic.com/generate_204
-  interval: 20
-  tolerance: 10
-  lazy: true
-- name: 🗺 🇸🇪 Швеция
-  type: url-test
-  proxies:
-  - 🇸🇪 Швеция | gh_all.yaml_2 | 8.21 Mbps 📺360p
+  - 🇫🇮 Финляндия | pie-with-jam_5.txt | 4.39 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -514,7 +376,7 @@ proxy-groups:
 - name: 🗺 🇪🇪 Эстония
   type: url-test
   proxies:
-  - 🇪🇪 Эстония | pie-with-jam_26.txt | 1.36 Mbps 📺360p
+  - 🇪🇪 Эстония | pie-with-jam_26.txt | 2.50 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -637,48 +499,4 @@ rules:
 - DOMAIN-SUFFIX,trafficjunky.net,🛡 Реклама
 - DOMAIN-SUFFIX,juicyads.com,🛡 Реклама
 - RULE-SET,oisd-nsfw-small,🔞 18+
-- DOMAIN-SUFFIX,gemini.google.com,🤖 ИИ
-- DOMAIN-SUFFIX,generativelanguage.googleapis.com,🤖 ИИ
-- DOMAIN-SUFFIX,aistudio.google.com,🤖 ИИ
-- DOMAIN-SUFFIX,makersuite.google.com,🤖 ИИ
-- DOMAIN-SUFFIX,bard.google.com,🤖 ИИ
-- DOMAIN-SUFFIX,geminiweb-pa.clients6.google.com,🤖 ИИ
-- DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com,🤖 ИИ
-- DOMAIN-SUFFIX,proactivebackend-pa.clients6.google.com,🤖 ИИ
-- DOMAIN-SUFFIX,alkalimakersuite-pa.clients6.google.com,🤖 ИИ
-- DOMAIN-SUFFIX,alkalimining-pa.googleapis.com,🤖 ИИ
-- DOMAIN-SUFFIX,geller-pa.googleapis.com,🤖 ИИ
-- DOMAIN-SUFFIX,waa-pa.clients6.google.com,🤖 ИИ
-- DOMAIN-SUFFIX,ai.google.dev,🤖 ИИ
-- DOMAIN-SUFFIX,gemini.gstatic.com,🤖 ИИ
-- DOMAIN-SUFFIX,accounts.google.com,🤖 ИИ
-- DOMAIN-SUFFIX,oauth2.googleapis.com,🤖 ИИ
-- DOMAIN-SUFFIX,apis.google.com,🤖 ИИ
-- DOMAIN-SUFFIX,signaler-pa.clients6.google.com,🤖 ИИ
-- DOMAIN-SUFFIX,googleusercontent.com,🤖 ИИ
-- DOMAIN-SUFFIX,usercontent.goog,🤖 ИИ
-- DOMAIN-SUFFIX,ggpht.com,🤖 ИИ
-- DOMAIN-SUFFIX,gvt1.com,🤖 ИИ
-- DOMAIN-SUFFIX,myaccount.google.com,🤖 ИИ
-- DOMAIN-SUFFIX,ogs.google.com,🤖 ИИ
-- DOMAIN-SUFFIX,consent.google.com,🤖 ИИ
-- DOMAIN-SUFFIX,recaptcha.net,🤖 ИИ
-- DOMAIN-SUFFIX,withgoogle.com,🤖 ИИ
-- DOMAIN-SUFFIX,notebooklm.google.com,🤖 ИИ
-- DOMAIN-SUFFIX,notebook.google.com,🤖 ИИ
-- DOMAIN-SUFFIX,notebook.google,🤖 ИИ
-- DOMAIN-SUFFIX,googleapis.com,🤖 ИИ
-- DOMAIN-SUFFIX,clients6.google.com,🤖 ИИ
-- DOMAIN-SUFFIX,gstatic.com,🤖 ИИ
-- DOMAIN-SUFFIX,claude.ai,🤖 ИИ
-- DOMAIN-SUFFIX,anthropic.com,🤖 ИИ
-- DOMAIN-SUFFIX,claude.com,🤖 ИИ
-- DOMAIN-SUFFIX,api.anthropic.com,🤖 ИИ
-- DOMAIN-SUFFIX,flow.google.com,🤖 ИИ
-- DOMAIN-SUFFIX,labs.google,🤖 ИИ
-- DOMAIN-SUFFIX,labs.google.com,🤖 ИИ
-- DOMAIN-SUFFIX,aisandbox-pa.googleapis.com,🤖 ИИ
-- DOMAIN-SUFFIX,aisandbox-pa-webchannel.clients6.google.com,🤖 ИИ
-- DOMAIN-SUFFIX,content-aisandbox-pa.googleapis.com,🤖 ИИ
-- DOMAIN-SUFFIX,storage.googleapis.com,🤖 ИИ
 - MATCH,🚀 Выбор

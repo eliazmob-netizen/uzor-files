@@ -158,7 +158,7 @@ proxies:
     path: /xmpp-websocket/
     host: jitsi.cfdatasync.ru
     mode: packet-up
-- name: 🇷🇺 Россия | 10Dream_flaafix-AetrisVPN-white-list-lite-AetrisVPN.txt | 23.03
+- name: 🇷🇺 Россия | 10Dream_flaafix-AetrisVPN-white-list-lite-AetrisVPN.txt | 24.32
     Mbps 📺720p
   type: vless
   server: 78.159.240.148
@@ -174,7 +174,7 @@ proxies:
     path: /api/v1/upload
     host: warmgull.com
     mode: auto
-- name: 🇳🇱 Нидерланды | mheidari98_vless | 12.32 Mbps 📺360p
+- name: 🇳🇱 Нидерланды | mheidari98_vless | 12.13 Mbps 📺360p
   type: vless
   server: 135.126.12.79
   port: 443
@@ -307,7 +307,7 @@ proxies:
     short-id: 'c9feee60'
   grpc-opts:
     grpc-service-name: sx2053
-- name: ❓ Страна не определена | Arfench | 2.54 Mbps 📺360p
+- name: 🇨🇭 Швейцария | Arfench | 2.54 Mbps 📺360p
   type: vless
   server: cloud.somoni-network.work
   port: 443
@@ -393,6 +393,7 @@ proxy-groups:
   type: select
   proxies:
   - 🌍 Без РФ
+  - 🤖 ИИ
   - 🌍 Страны
   - 🇷🇺 Только РФ
   - 🌐 Все серверы
@@ -400,7 +401,7 @@ proxy-groups:
 - name: 🌍 Без РФ
   type: url-test
   proxies:
-  - 🇳🇱 Нидерланды | mheidari98_vless | 12.32 Mbps 📺360p
+  - 🇳🇱 Нидерланды | mheidari98_vless | 12.13 Mbps 📺360p
   - 🇳🇱 Нидерланды | looomix_AllProtocols.txt | 10.82 Mbps 📺360p
   - 🇳🇱 Нидерланды | Diversan313_alive_bs.txt_2 | 9.78 Mbps 📺360p
   - '🇩🇪 Германия - Берлин | ChatGPT-053 | 4.89 Mbps 📺360p #2'
@@ -410,6 +411,7 @@ proxy-groups:
   - 🇵🇱 Польша | api_alive_plain_full.txt | 3.86 Mbps 📺360p
   - '🇲🇩 Молдова | ChatGPT-053 | 3.76 Mbps 📺360p #2'
   - 🇫🇷 Франция - Париж | ChatGPT-053 | 2.55 Mbps 📺360p
+  - 🇨🇭 Швейцария | Arfench | 2.54 Mbps 📺360p
   - '🇩🇪 Германия - Limburg an der Lahn | looomix_light.yaml | 2.27 Mbps 📺360p #2'
   - 🇪🇸 Испания | ChatGPT-053 | 2.17 Mbps 📺360p
   - '🇪🇸 Испания | ChatGPT-053 | 2.17 Mbps 📺360p #2'
@@ -422,6 +424,16 @@ proxy-groups:
   interval: 20
   tolerance: 10
   lazy: true
+- name: 🤖 ИИ
+  type: fallback
+  url: https://flow.google.com/
+  interval: 300
+  timeout: 5000
+  max-failed-times: 2
+  lazy: true
+  expected-status: '200'
+  proxies:
+  - 🇨🇭 Швейцария | Arfench | 2.54 Mbps 📺360p
 - name: 🌍 Страны
   type: select
   proxies:
@@ -433,10 +445,11 @@ proxy-groups:
   - 🗺 🇵🇱 Польша
   - 🗺 🇺🇸 США
   - 🗺 🇫🇷 Франция
+  - 🗺 🇨🇭 Швейцария
 - name: 🇷🇺 Только РФ
   type: url-test
   proxies:
-  - 🇷🇺 Россия | 10Dream_flaafix-AetrisVPN-white-list-lite-AetrisVPN.txt | 23.03 Mbps
+  - 🇷🇺 Россия | 10Dream_flaafix-AetrisVPN-white-list-lite-AetrisVPN.txt | 24.32 Mbps
     📺720p
   url: https://www.gstatic.com/generate_204
   interval: 20
@@ -451,9 +464,9 @@ proxy-groups:
   - 🇺🇸 США | kilib1k_subscription.txt | 1.99 Mbps 📺360p
   - 🇩🇪 Германия - Limburg an der Lahn | looomix_light.yaml | 2.27 Mbps 📺360p
   - 🇲🇩 Молдова | ChatGPT-053 | 3.76 Mbps 📺360p
-  - 🇷🇺 Россия | 10Dream_flaafix-AetrisVPN-white-list-lite-AetrisVPN.txt | 23.03 Mbps
+  - 🇷🇺 Россия | 10Dream_flaafix-AetrisVPN-white-list-lite-AetrisVPN.txt | 24.32 Mbps
     📺720p
-  - 🇳🇱 Нидерланды | mheidari98_vless | 12.32 Mbps 📺360p
+  - 🇳🇱 Нидерланды | mheidari98_vless | 12.13 Mbps 📺360p
   - 🇳🇱 Нидерланды | looomix_AllProtocols.txt | 10.82 Mbps 📺360p
   - 🇳🇱 Нидерланды | Diversan313_alive_bs.txt_2 | 9.78 Mbps 📺360p
   - '🇩🇪 Германия - Берлин | ChatGPT-053 | 4.89 Mbps 📺360p #2'
@@ -462,7 +475,7 @@ proxy-groups:
   - '🇲🇩 Молдова | ChatGPT-053 | 3.76 Mbps 📺360p #2'
   - 🇫🇷 Франция - Париж | ChatGPT-053 | 2.55 Mbps 📺360p
   - ❓ Страна не определена | ChatGPT-053 | 2.55 Mbps 📺360p
-  - ❓ Страна не определена | Arfench | 2.54 Mbps 📺360p
+  - 🇨🇭 Швейцария | Arfench | 2.54 Mbps 📺360p
   - '🇩🇪 Германия - Limburg an der Lahn | looomix_light.yaml | 2.27 Mbps 📺360p #2'
   - '🇪🇸 Испания | ChatGPT-053 | 2.17 Mbps 📺360p #2'
   - 🇺🇸 США | gh_alive_vless.yaml | 2.15 Mbps 📺360p
@@ -511,7 +524,7 @@ proxy-groups:
 - name: 🗺 🇳🇱 Нидерланды
   type: url-test
   proxies:
-  - 🇳🇱 Нидерланды | mheidari98_vless | 12.32 Mbps 📺360p
+  - 🇳🇱 Нидерланды | mheidari98_vless | 12.13 Mbps 📺360p
   - 🇳🇱 Нидерланды | looomix_AllProtocols.txt | 10.82 Mbps 📺360p
   - 🇳🇱 Нидерланды | Diversan313_alive_bs.txt_2 | 9.78 Mbps 📺360p
   - 🇳🇱 Нидерланды | Diversan313_alive_AI.yaml | 3.90 Mbps 📺360p
@@ -545,11 +558,18 @@ proxy-groups:
   interval: 20
   tolerance: 10
   lazy: true
+- name: 🗺 🇨🇭 Швейцария
+  type: url-test
+  proxies:
+  - 🇨🇭 Швейцария | Arfench | 2.54 Mbps 📺360p
+  url: https://www.gstatic.com/generate_204
+  interval: 20
+  tolerance: 10
+  lazy: true
 - name: ❓ Страна не определена
   type: url-test
   proxies:
   - ❓ Страна не определена | ChatGPT-053 | 2.55 Mbps 📺360p
-  - ❓ Страна не определена | Arfench | 2.54 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -672,4 +692,48 @@ rules:
 - DOMAIN-SUFFIX,trafficjunky.net,🛡 Реклама
 - DOMAIN-SUFFIX,juicyads.com,🛡 Реклама
 - RULE-SET,oisd-nsfw-small,🔞 18+
+- DOMAIN-SUFFIX,gemini.google.com,🤖 ИИ
+- DOMAIN-SUFFIX,generativelanguage.googleapis.com,🤖 ИИ
+- DOMAIN-SUFFIX,aistudio.google.com,🤖 ИИ
+- DOMAIN-SUFFIX,makersuite.google.com,🤖 ИИ
+- DOMAIN-SUFFIX,bard.google.com,🤖 ИИ
+- DOMAIN-SUFFIX,geminiweb-pa.clients6.google.com,🤖 ИИ
+- DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com,🤖 ИИ
+- DOMAIN-SUFFIX,proactivebackend-pa.clients6.google.com,🤖 ИИ
+- DOMAIN-SUFFIX,alkalimakersuite-pa.clients6.google.com,🤖 ИИ
+- DOMAIN-SUFFIX,alkalimining-pa.googleapis.com,🤖 ИИ
+- DOMAIN-SUFFIX,geller-pa.googleapis.com,🤖 ИИ
+- DOMAIN-SUFFIX,waa-pa.clients6.google.com,🤖 ИИ
+- DOMAIN-SUFFIX,ai.google.dev,🤖 ИИ
+- DOMAIN-SUFFIX,gemini.gstatic.com,🤖 ИИ
+- DOMAIN-SUFFIX,accounts.google.com,🤖 ИИ
+- DOMAIN-SUFFIX,oauth2.googleapis.com,🤖 ИИ
+- DOMAIN-SUFFIX,apis.google.com,🤖 ИИ
+- DOMAIN-SUFFIX,signaler-pa.clients6.google.com,🤖 ИИ
+- DOMAIN-SUFFIX,googleusercontent.com,🤖 ИИ
+- DOMAIN-SUFFIX,usercontent.goog,🤖 ИИ
+- DOMAIN-SUFFIX,ggpht.com,🤖 ИИ
+- DOMAIN-SUFFIX,gvt1.com,🤖 ИИ
+- DOMAIN-SUFFIX,myaccount.google.com,🤖 ИИ
+- DOMAIN-SUFFIX,ogs.google.com,🤖 ИИ
+- DOMAIN-SUFFIX,consent.google.com,🤖 ИИ
+- DOMAIN-SUFFIX,recaptcha.net,🤖 ИИ
+- DOMAIN-SUFFIX,withgoogle.com,🤖 ИИ
+- DOMAIN-SUFFIX,notebooklm.google.com,🤖 ИИ
+- DOMAIN-SUFFIX,notebook.google.com,🤖 ИИ
+- DOMAIN-SUFFIX,notebook.google,🤖 ИИ
+- DOMAIN-SUFFIX,googleapis.com,🤖 ИИ
+- DOMAIN-SUFFIX,clients6.google.com,🤖 ИИ
+- DOMAIN-SUFFIX,gstatic.com,🤖 ИИ
+- DOMAIN-SUFFIX,claude.ai,🤖 ИИ
+- DOMAIN-SUFFIX,anthropic.com,🤖 ИИ
+- DOMAIN-SUFFIX,claude.com,🤖 ИИ
+- DOMAIN-SUFFIX,api.anthropic.com,🤖 ИИ
+- DOMAIN-SUFFIX,flow.google.com,🤖 ИИ
+- DOMAIN-SUFFIX,labs.google,🤖 ИИ
+- DOMAIN-SUFFIX,labs.google.com,🤖 ИИ
+- DOMAIN-SUFFIX,aisandbox-pa.googleapis.com,🤖 ИИ
+- DOMAIN-SUFFIX,aisandbox-pa-webchannel.clients6.google.com,🤖 ИИ
+- DOMAIN-SUFFIX,content-aisandbox-pa.googleapis.com,🤖 ИИ
+- DOMAIN-SUFFIX,storage.googleapis.com,🤖 ИИ
 - MATCH,🚀 Выбор

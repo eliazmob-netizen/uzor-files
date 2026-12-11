@@ -81,29 +81,25 @@
       "settings": {
         "vnext": [
           {
-            "address": "83.141.79.213",
+            "address": "91.224.86.230",
             "port": 443,
             "users": [
               {
-                "id": "02760a90-7bd9-428f-8232-e2f470a776e5",
-                "encryption": "none"
+                "id": "38926de9-e175-46ef-adc9-d6aa88ff0013",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "xhttp",
-        "xhttpSettings": {
-          "path": "/xmpp-websocket/",
-          "host": "jitsi.cfdatasync.ru",
-          "mode": "packet-up"
-        },
+        "network": "tcp",
         "security": "reality",
         "realitySettings": {
-          "serverName": "jitsi.cfdatasync.ru",
-          "publicKey": "mTQ8wOdfbwu2HaCzdKs2gKjFo1OE8o8vaturCrOpI1c",
-          "shortId": "84049cca0dcba66b",
+          "serverName": "brru.catneuro.su",
+          "publicKey": "gHgaNAyoNAFQZwJak021k3JtZBduzHOH8MdMUNzlLxI",
+          "shortId": "23fe9e1e312e4a1e",
           "fingerprint": "firefox"
         }
       }
@@ -143,6 +139,42 @@
       "settings": {
         "vnext": [
           {
+            "address": "31.59.190.31",
+            "port": 18443,
+            "users": [
+              {
+                "id": "09f3c6b6-bf1f-4e00-9d66-f51f5f89b56d",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "de.vernavpn.ru",
+          "publicKey": "CO1cX5I7eLh6PuGuQ--wx-SRgc5pEiBgBbZLiZXKyXk",
+          "shortId": "",
+          "fingerprint": "edge"
+        }
+      }
+    },
+    {
+      "protocol": "loopback",
+      "settings": {
+        "inboundTag": "from-failover"
+      },
+      "tag": "to-reserve"
+    },
+    {
+      "tag": "reserve",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
             "address": "95.85.245.229",
             "port": 20443,
             "users": [
@@ -167,72 +199,7 @@
       }
     },
     {
-      "protocol": "loopback",
-      "settings": {
-        "inboundTag": "from-failover"
-      },
-      "tag": "to-reserve"
-    },
-    {
-      "tag": "reserve",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "91.224.86.230",
-            "port": 443,
-            "users": [
-              {
-                "id": "38926de9-e175-46ef-adc9-d6aa88ff0013",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "brru.catneuro.su",
-          "publicKey": "gHgaNAyoNAFQZwJak021k3JtZBduzHOH8MdMUNzlLxI",
-          "shortId": "23fe9e1e312e4a1e",
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
       "tag": "reserve-2",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "31.128.40.80",
-            "port": 443,
-            "users": [
-              {
-                "id": "0d937ecd-e91e-441e-b7f1-fd42dbfb8009",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "po2.hys.braidx.tech",
-          "publicKey": "V-cWjK_GZ0PTJ3wnUHgwey_dNWI6_QNXsC9CdmA0mVI",
-          "shortId": "408c85938839e89f",
-          "fingerprint": "edge"
-        }
-      }
-    },
-    {
-      "tag": "reserve-3",
       "protocol": "vless",
       "settings": {
         "vnext": [

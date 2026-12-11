@@ -114,68 +114,6 @@
       "settings": {
         "vnext": [
           {
-            "address": "212.193.162.88",
-            "port": 8445,
-            "users": [
-              {
-                "id": "96544c2f-2199-4cf2-bffc-df7e0105051e",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "xhttp",
-        "xhttpSettings": {
-          "path": "/api/v3/feed",
-          "host": "212.193.162.88",
-          "mode": "auto"
-        },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "dzen.ru",
-          "publicKey": "n6_DOqb7eFbKW-fCiy4slU072LLdyF710Xgm2c0ioT8",
-          "shortId": "c9feee60",
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "tag": "proxy-3",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "91.224.86.230",
-            "port": 443,
-            "users": [
-              {
-                "id": "17823914-74e8-4f73-ad2e-44ef77dcb128",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "brru.catneuro.su",
-          "publicKey": "gHgaNAyoNAFQZwJak021k3JtZBduzHOH8MdMUNzlLxI",
-          "shortId": "23fe9e1e312e4a1e",
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "tag": "proxy-4",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
             "address": "91.224.86.230",
             "port": 443,
             "users": [
@@ -200,14 +138,7 @@
       }
     },
     {
-      "protocol": "loopback",
-      "settings": {
-        "inboundTag": "from-failover"
-      },
-      "tag": "to-reserve"
-    },
-    {
-      "tag": "reserve",
+      "tag": "proxy-3",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -236,7 +167,7 @@
       }
     },
     {
-      "tag": "reserve-2",
+      "tag": "proxy-4",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -265,7 +196,14 @@
       }
     },
     {
-      "tag": "reserve-3",
+      "protocol": "loopback",
+      "settings": {
+        "inboundTag": "from-failover"
+      },
+      "tag": "to-reserve"
+    },
+    {
+      "tag": "reserve",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -294,16 +232,16 @@
       }
     },
     {
-      "tag": "reserve-4",
+      "tag": "reserve-2",
       "protocol": "vless",
       "settings": {
         "vnext": [
           {
-            "address": "de2.hys.braidx.tech",
-            "port": 443,
+            "address": "212.193.162.88",
+            "port": 4443,
             "users": [
               {
-                "id": "0d937ecd-e91e-441e-b7f1-fd42dbfb8009",
+                "id": "96544c2f-2199-4cf2-bffc-df7e0105051e",
                 "encryption": "none",
                 "flow": "xtls-rprx-vision"
               }
@@ -315,10 +253,39 @@
         "network": "tcp",
         "security": "reality",
         "realitySettings": {
-          "serverName": "de2.hys.braidx.tech",
-          "publicKey": "gMkxxxFo7F0gLBe93tRyfDKFSH0YlfTFPd7X-fHfJ1s",
-          "shortId": "abcded1950c35dcc",
-          "fingerprint": "edge"
+          "serverName": "dzen.ru",
+          "publicKey": "n6_DOqb7eFbKW-fCiy4slU072LLdyF710Xgm2c0ioT8",
+          "shortId": "c9feee60",
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "tag": "reserve-3",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "cloud.somoni-network.work",
+            "port": 443,
+            "users": [
+              {
+                "id": "851608cf-695a-000a-856c-9459172a3798",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "cloud.somoni-network.work",
+          "publicKey": "F50kBpSzEPB_qLPOTgh2DJqy0fsG1ELdC2Sz13eH5x4",
+          "shortId": "",
+          "fingerprint": "firefox"
         }
       }
     },

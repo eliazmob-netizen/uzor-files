@@ -71,6 +71,20 @@ dns:
     ipcidr:
     - 240.0.0.0/4
 proxies:
+- name: 🇩🇪 Германия - Берлин | ChatGPT-053 | 4.66 Mbps 📺360p
+  type: vless
+  server: 31.58.213.138
+  port: 443
+  uuid: 0d937ecd-e91e-441e-b7f1-fd42dbfb8009
+  udp: true
+  tls: true
+  network: tcp
+  client-fingerprint: edge
+  flow: xtls-rprx-vision
+  servername: de2.hys.braidx.tech
+  reality-opts:
+    public-key: gMkxxxFo7F0gLBe93tRyfDKFSH0YlfTFPd7X-fHfJ1s
+    short-id: 'abcded1950c35dcc'
 - name: 🇳🇱 Нидерланды | pie-with-jam_26.txt | 1.37 Mbps 📺360p
   type: vless
   server: 212.192.14.70
@@ -86,20 +100,6 @@ proxies:
     short-id: '9c0cb03c'
   grpc-opts:
     grpc-service-name: grpc
-- name: 🇩🇪 Германия - Берлин | ChatGPT-053 | 4.66 Mbps 📺360p
-  type: vless
-  server: 31.58.213.138
-  port: 443
-  uuid: 0d937ecd-e91e-441e-b7f1-fd42dbfb8009
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: edge
-  flow: xtls-rprx-vision
-  servername: de2.hys.braidx.tech
-  reality-opts:
-    public-key: gMkxxxFo7F0gLBe93tRyfDKFSH0YlfTFPd7X-fHfJ1s
-    short-id: 'abcded1950c35dcc'
 - name: 🇵🇱 Польша | ChatGPT-053 | 0.93 Mbps 📺360p
   type: vless
   server: 31.128.40.80
@@ -131,7 +131,7 @@ proxies:
     path: /xmpp-websocket/
     host: jitsi.cfdatasync.ru
     mode: packet-up
-- name: 🇳🇱 Нидерланды | mheidari98_vless | 12.07 Mbps 📺360p
+- name: 🇳🇱 Нидерланды | mheidari98_vless | 11.48 Mbps 📺360p
   type: vless
   server: 135.126.12.79
   port: 443
@@ -148,7 +148,7 @@ proxies:
     path: /ws
     headers:
       Host: netherlands.please-ne-bante.site
-- name: 🇳🇱 Нидерланды | penhandev_1 | 1.41 Mbps 📺360p
+- name: 🇳🇱 Нидерланды | penhandev_1 | 10.71 Mbps 📺360p
   type: vless
   server: 94.241.172.107
   port: 443
@@ -374,10 +374,11 @@ proxy-groups:
 - name: 🌍 Без РФ
   type: url-test
   proxies:
-  - 🇳🇱 Нидерланды | mheidari98_vless | 12.07 Mbps 📺360p
+  - 🇳🇱 Нидерланды | mheidari98_vless | 11.48 Mbps 📺360p
+  - 🇳🇱 Нидерланды | penhandev_1 | 10.71 Mbps 📺360p
   - 🇸🇪 Швеция | gh_all.yaml_2 | 8.21 Mbps 📺360p
-  - 🇳🇱 Нидерланды | pie-with-jam_26.txt | 1.37 Mbps 📺360p
   - 🇩🇪 Германия - Берлин | ChatGPT-053 | 4.66 Mbps 📺360p
+  - 🇳🇱 Нидерланды | pie-with-jam_26.txt | 1.37 Mbps 📺360p
   - '🇩🇪 Германия - Берлин | ChatGPT-053 | 4.66 Mbps 📺360p #2'
   - 🇳🇱 Нидерланды - Амстердам | Diversan313_alive_AI.yaml | 4.35 Mbps 📺360p
   - 🇫🇮 Финляндия | pie-with-jam_26.txt | 3.90 Mbps 📺360p
@@ -387,7 +388,6 @@ proxy-groups:
   - 🇩🇪 Германия - Limburg an der Lahn | looomix_light.yaml | 2.08 Mbps 📺360p
   - 🇳🇱 Нидерланды | pie-with-jam_26.txt | 1.89 Mbps 📺360p
   - 🇳🇱 Нидерланды | pie-with-jam_26.txt | 1.87 Mbps 📺360p
-  - 🇳🇱 Нидерланды | penhandev_1 | 1.41 Mbps 📺360p
   - '🇳🇱 Нидерланды | pie-with-jam_26.txt | 1.37 Mbps 📺360p #2'
   - 🇪🇪 Эстония | pie-with-jam_26.txt | 1.36 Mbps 📺360p
   - 🇩🇪 Германия | kilib1k_subscription.txt | 1.18 Mbps 📺360p
@@ -421,12 +421,12 @@ proxy-groups:
 - name: 🌐 Все серверы
   type: url-test
   proxies:
-  - 🇳🇱 Нидерланды | pie-with-jam_26.txt | 1.37 Mbps 📺360p
   - 🇩🇪 Германия - Берлин | ChatGPT-053 | 4.66 Mbps 📺360p
+  - 🇳🇱 Нидерланды | pie-with-jam_26.txt | 1.37 Mbps 📺360p
   - 🇵🇱 Польша | ChatGPT-053 | 0.93 Mbps 📺360p
   - 🇲🇩 Молдова | onlyactions_all.txt | 0.85 Mbps 📺360p
-  - 🇳🇱 Нидерланды | mheidari98_vless | 12.07 Mbps 📺360p
-  - 🇳🇱 Нидерланды | penhandev_1 | 1.41 Mbps 📺360p
+  - 🇳🇱 Нидерланды | mheidari98_vless | 11.48 Mbps 📺360p
+  - 🇳🇱 Нидерланды | penhandev_1 | 10.71 Mbps 📺360p
   - 🇸🇪 Швеция | gh_all.yaml_2 | 8.21 Mbps 📺360p
   - '🇩🇪 Германия - Берлин | ChatGPT-053 | 4.66 Mbps 📺360p #2'
   - 🇳🇱 Нидерланды - Амстердам | Diversan313_alive_AI.yaml | 4.35 Mbps 📺360p
@@ -475,12 +475,12 @@ proxy-groups:
 - name: 🗺 🇳🇱 Нидерланды
   type: url-test
   proxies:
-  - 🇳🇱 Нидерланды | mheidari98_vless | 12.07 Mbps 📺360p
+  - 🇳🇱 Нидерланды | mheidari98_vless | 11.48 Mbps 📺360p
+  - 🇳🇱 Нидерланды | penhandev_1 | 10.71 Mbps 📺360p
   - 🇳🇱 Нидерланды | pie-with-jam_26.txt | 1.37 Mbps 📺360p
   - 🇳🇱 Нидерланды - Амстердам | Diversan313_alive_AI.yaml | 4.35 Mbps 📺360p
   - 🇳🇱 Нидерланды | pie-with-jam_26.txt | 1.89 Mbps 📺360p
   - 🇳🇱 Нидерланды | pie-with-jam_26.txt | 1.87 Mbps 📺360p
-  - 🇳🇱 Нидерланды | penhandev_1 | 1.41 Mbps 📺360p
   - '🇳🇱 Нидерланды | pie-with-jam_26.txt | 1.37 Mbps 📺360p #2'
   url: https://www.gstatic.com/generate_204
   interval: 20

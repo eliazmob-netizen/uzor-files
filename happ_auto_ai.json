@@ -8,8 +8,7 @@
       "timeout": "3s"
     },
     "subjectSelector": [
-      "proxy",
-      "reserve"
+      "proxy"
     ]
   },
   "dns": {
@@ -69,11 +68,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "ultranl13.scalenot.com",
-            "port": 443,
+            "address": "193.202.10.105",
+            "port": 18443,
             "users": [
               {
-                "id": "a9326747-fcd9-466d-b451-9495457edfae",
+                "id": "d3eae435-38f7-4f2b-98d3-8a7ea360515c",
                 "encryption": "none",
                 "flow": "xtls-rprx-vision"
               }
@@ -85,45 +84,9 @@
         "network": "tcp",
         "security": "reality",
         "realitySettings": {
-          "serverName": "ultranl13.scalenot.com",
-          "publicKey": "KG_bLNMYG1O7yES8_6mAhZjjv8f5u759ZP86i5hIETo",
-          "shortId": "48900d5e744ad448",
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "protocol": "loopback",
-      "settings": {
-        "inboundTag": "from-failover"
-      },
-      "tag": "to-reserve"
-    },
-    {
-      "tag": "reserve",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "170.168.5.136",
-            "port": 443,
-            "users": [
-              {
-                "id": "60343188-66d1-4007-b846-3c7c2597c97d",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "raw",
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "edge-7e4c2b.cdn-edge-cache.art",
-          "publicKey": "GrED8Vo5CSIlLl6-QaFmLVBaBj6Jbi0wdgpD-CEA8Fg",
-          "shortId": "0d4d9c9f56c86573",
+          "serverName": "germ57.snowdnvpno4.com",
+          "publicKey": "ulfjdJGzy7zVIaUZZFi5Rg3Pd2qV-OZsD--s29dS7Tk",
+          "shortId": "3379a30a9aebb4b2",
           "fingerprint": "firefox"
         }
       }
@@ -141,7 +104,7 @@
   "routing": {
     "balancers": [
       {
-        "fallbackTag": "to-reserve",
+        "fallbackTag": "proxy",
         "selector": [
           "proxy"
         ],
@@ -149,16 +112,6 @@
           "type": "leastPing"
         },
         "tag": "auto_balancer"
-      },
-      {
-        "fallbackTag": "reserve",
-        "selector": [
-          "reserve"
-        ],
-        "strategy": {
-          "type": "leastPing"
-        },
-        "tag": "reserve_balancer"
       }
     ],
     "domainMatcher": "hybrid",
@@ -207,13 +160,6 @@
           "bittorrent"
         ],
         "outboundTag": "direct"
-      },
-      {
-        "type": "field",
-        "inboundTag": [
-          "from-failover"
-        ],
-        "balancerTag": "reserve_balancer"
       },
       {
         "type": "field",

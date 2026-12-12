@@ -82,35 +82,6 @@
         "settings": {
           "vnext": [
             {
-              "address": "193.202.10.105",
-              "port": 18443,
-              "users": [
-                {
-                  "id": "d3eae435-38f7-4f2b-98d3-8a7ea360515c",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "germ57.snowdnvpno4.com",
-            "publicKey": "ulfjdJGzy7zVIaUZZFi5Rg3Pd2qV-OZsD--s29dS7Tk",
-            "shortId": "3379a30a9aebb4b2",
-            "fingerprint": "firefox"
-          }
-        }
-      },
-      {
-        "tag": "proxy-2",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
               "address": "139.28.168.188",
               "port": 443,
               "users": [
@@ -135,14 +106,7 @@
         }
       },
       {
-        "protocol": "loopback",
-        "settings": {
-          "inboundTag": "from-failover"
-        },
-        "tag": "to-reserve"
-      },
-      {
-        "tag": "reserve",
+        "tag": "proxy-2",
         "protocol": "vless",
         "settings": {
           "vnext": [
@@ -166,6 +130,101 @@
             "serverName": "ultrahk.scalenot.com",
             "publicKey": "KG_bLNMYG1O7yES8_6mAhZjjv8f5u759ZP86i5hIETo",
             "shortId": "48900d5e744ad448",
+            "fingerprint": "firefox"
+          }
+        }
+      },
+      {
+        "tag": "proxy-3",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "202.144.192.76",
+              "port": 13779,
+              "users": [
+                {
+                  "id": "928e6cce-8ced-4243-9a48-a6642edd09b0",
+                  "encryption": "none"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "raw",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "tesla.com",
+            "publicKey": "llTyp52oRXnJmQ3I9UUrmlwbMA79B-wLCRHCu-8dLGg",
+            "shortId": "af1bdd293097b664",
+            "fingerprint": "random"
+          }
+        }
+      },
+      {
+        "protocol": "loopback",
+        "settings": {
+          "inboundTag": "from-failover"
+        },
+        "tag": "to-reserve"
+      },
+      {
+        "tag": "reserve",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "177.202.74.227",
+              "port": 443,
+              "users": [
+                {
+                  "id": "4bb44798-b7a3-4f82-92ad-8ac811dc7f7e",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "qwert.pashalloh.org",
+            "publicKey": "sQf2ZDIfDlHdWgcmnw6Xbc5jolvhfM1eTsrgpWXaG10",
+            "shortId": "da4d87fa",
+            "fingerprint": "firefox"
+          }
+        }
+      },
+      {
+        "tag": "reserve-2",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "89.223.122.109",
+              "port": 8444,
+              "users": [
+                {
+                  "id": "6f1a14f5-fa88-491c-bcf0-82929545f281",
+                  "encryption": "none"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "grpc",
+          "grpcSettings": {
+            "serviceName": "grpc"
+          },
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "nl.sosun4ik.top",
+            "publicKey": "q4tx1Z-993Fgn36lXDzX_JN-0-oqmn1weQUyOEMENiw",
+            "shortId": "9c70cbbfe78c605b",
             "fingerprint": "firefox"
           }
         }

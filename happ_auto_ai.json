@@ -8,8 +8,7 @@
       "timeout": "3s"
     },
     "subjectSelector": [
-      "proxy",
-      "reserve"
+      "proxy"
     ]
   },
   "dns": {
@@ -69,11 +68,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "109.122.196.156",
-            "port": 443,
+            "address": "193.202.10.105",
+            "port": 18443,
             "users": [
               {
-                "id": "9bb0caf5-d88b-4cd0-9708-341c1492e31f",
+                "id": "d3eae435-38f7-4f2b-98d3-8a7ea360515c",
                 "encryption": "none",
                 "flow": "xtls-rprx-vision"
               }
@@ -85,76 +84,9 @@
         "network": "tcp",
         "security": "reality",
         "realitySettings": {
-          "serverName": "gg.hurricanew.com",
-          "publicKey": "oEZR7FpSd4ZrBKHrBLJqfGq_23-xf7DQy0bkqkiq0mw",
-          "shortId": "825d392c67e4",
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "tag": "proxy-2",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "gg.hurricanew.com",
-            "port": 443,
-            "users": [
-              {
-                "id": "9bb0caf5-d88b-4cd0-9708-341c1492e31f",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "raw",
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "gg.hurricanew.com",
-          "publicKey": "oEZR7FpSd4ZrBKHrBLJqfGq_23-xf7DQy0bkqkiq0mw",
-          "shortId": "825d392c67e4",
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "protocol": "loopback",
-      "settings": {
-        "inboundTag": "from-failover"
-      },
-      "tag": "to-reserve"
-    },
-    {
-      "tag": "reserve",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "212.193.162.124",
-            "port": 443,
-            "users": [
-              {
-                "id": "36c0220c-f2db-46b8-8306-da08c536734a",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "grpc",
-        "grpcSettings": {
-          "serviceName": "grpc-tunnel"
-        },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "plnore.cloud-accel.uk",
-          "publicKey": "KLk3TgTFr0HdSV7mklsr1A4YyYjbytvOuiXeshwc30s",
-          "shortId": "",
+          "serverName": "germ57.snowdnvpno4.com",
+          "publicKey": "ulfjdJGzy7zVIaUZZFi5Rg3Pd2qV-OZsD--s29dS7Tk",
+          "shortId": "3379a30a9aebb4b2",
           "fingerprint": "firefox"
         }
       }
@@ -172,7 +104,7 @@
   "routing": {
     "balancers": [
       {
-        "fallbackTag": "to-reserve",
+        "fallbackTag": "proxy",
         "selector": [
           "proxy"
         ],
@@ -180,16 +112,6 @@
           "type": "leastPing"
         },
         "tag": "auto_balancer"
-      },
-      {
-        "fallbackTag": "reserve",
-        "selector": [
-          "reserve"
-        ],
-        "strategy": {
-          "type": "leastPing"
-        },
-        "tag": "reserve_balancer"
       }
     ],
     "domainMatcher": "hybrid",
@@ -238,13 +160,6 @@
           "bittorrent"
         ],
         "outboundTag": "direct"
-      },
-      {
-        "type": "field",
-        "inboundTag": [
-          "from-failover"
-        ],
-        "balancerTag": "reserve_balancer"
       },
       {
         "type": "field",

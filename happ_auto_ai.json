@@ -8,7 +8,8 @@
       "timeout": "3s"
     },
     "subjectSelector": [
-      "proxy"
+      "proxy",
+      "reserve"
     ]
   },
   "dns": {
@@ -68,12 +69,80 @@
       "settings": {
         "vnext": [
           {
-            "address": "202.144.192.76",
-            "port": 13779,
+            "address": "135.126.63.44",
+            "port": 443,
             "users": [
               {
-                "id": "928e6cce-8ced-4243-9a48-a6642edd09b0",
+                "id": "36c0220c-f2db-46b8-8306-da08c536734a",
                 "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "grpc",
+        "grpcSettings": {
+          "serviceName": "grpc-tunnel"
+        },
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "pasomy.paso-pay.com",
+          "publicKey": "szHk_6266kA9LMkOLYuLgnvlpsvOvayXF3zwnkIgvmk",
+          "shortId": "",
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "tag": "proxy-2",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "193.202.10.105",
+            "port": 18443,
+            "users": [
+              {
+                "id": "d3eae435-38f7-4f2b-98d3-8a7ea360515c",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "germ57.snowdnvpno4.com",
+          "publicKey": "ulfjdJGzy7zVIaUZZFi5Rg3Pd2qV-OZsD--s29dS7Tk",
+          "shortId": "3379a30a9aebb4b2",
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "protocol": "loopback",
+      "settings": {
+        "inboundTag": "from-failover"
+      },
+      "tag": "to-reserve"
+    },
+    {
+      "tag": "reserve",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "81.163.21.33",
+            "port": 9443,
+            "users": [
+              {
+                "id": "34c54270-9f99-4b87-9a84-6967430ea396",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
               }
             ]
           }
@@ -83,10 +152,10 @@
         "network": "raw",
         "security": "reality",
         "realitySettings": {
-          "serverName": "tesla.com",
-          "publicKey": "llTyp52oRXnJmQ3I9UUrmlwbMA79B-wLCRHCu-8dLGg",
-          "shortId": "af1bdd293097b664",
-          "fingerprint": "random"
+          "serverName": "wf9.sondore.com",
+          "publicKey": "6wEcjCOgl-LIN9otQ_UJgRQYLFlnKTEjdYnnqjj5cRY",
+          "shortId": "911debda80e7b51b",
+          "fingerprint": "edge"
         }
       }
     },
@@ -103,7 +172,7 @@
   "routing": {
     "balancers": [
       {
-        "fallbackTag": "proxy",
+        "fallbackTag": "to-reserve",
         "selector": [
           "proxy"
         ],
@@ -111,6 +180,16 @@
           "type": "leastPing"
         },
         "tag": "auto_balancer"
+      },
+      {
+        "fallbackTag": "reserve",
+        "selector": [
+          "reserve"
+        ],
+        "strategy": {
+          "type": "leastPing"
+        },
+        "tag": "reserve_balancer"
       }
     ],
     "domainMatcher": "hybrid",
@@ -159,6 +238,13 @@
           "bittorrent"
         ],
         "outboundTag": "direct"
+      },
+      {
+        "type": "field",
+        "inboundTag": [
+          "from-failover"
+        ],
+        "balancerTag": "reserve_balancer"
       },
       {
         "type": "field",

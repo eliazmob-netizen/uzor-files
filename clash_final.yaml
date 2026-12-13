@@ -71,7 +71,21 @@ dns:
     ipcidr:
     - 240.0.0.0/4
 proxies:
-- name: 🇫🇮 Финляндия | miladtahanian_mixed_iran.txt | 14.00 Mbps 📺720p
+- name: 🇵🇱 Польша | morpheusadam_iran.txt | 24.01 Mbps 📺360p
+  type: vless
+  server: 144.31.131.14
+  port: 443
+  uuid: 2c503dae-01ce-48f3-9cca-2bfd360d0e5a
+  udp: true
+  tls: true
+  network: tcp
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  servername: by2.nfnpx.online
+  reality-opts:
+    public-key: jDJepHUL5sNTG9eiCtsWLZPrkTPDsMZUj_Yguscl0S8
+    short-id: '9169314a19131b2f'
+- name: 🇫🇮 Финляндия | mani-moh_iran-optimized.txt | 13.29 Mbps 📺720p
   type: vless
   server: 130.49.10.4
   port: 8443
@@ -86,7 +100,7 @@ proxies:
     short-id: ''
   grpc-opts:
     grpc-service-name: TunService
-- name: '🇫🇮 Финляндия | miladtahanian_mixed_iran.txt | 14.00 Mbps 📺720p #2'
+- name: '🇫🇮 Финляндия | mani-moh_iran-optimized.txt | 13.29 Mbps 📺720p #2'
   type: vless
   server: 130.49.10.4
   port: 8443
@@ -101,21 +115,7 @@ proxies:
     short-id: ''
   grpc-opts:
     grpc-service-name: TunService
-- name: 🇵🇱 Польша | mani-moh_all.txt | 23.89 Mbps 📺360p
-  type: vless
-  server: 144.31.131.14
-  port: 443
-  uuid: 2c503dae-01ce-138b-9cca-2bfd360d0e5a
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  servername: by2.nfnpx.online
-  reality-opts:
-    public-key: jDJepHUL5sNTG9eiCtsWLZPrkTPDsMZUj_Yguscl0S8
-    short-id: '9169314a19131b2f'
-- name: 🇵🇱 Польша | morpheusadam_iran.txt | 23.17 Mbps 📺360p
+- name: '🇵🇱 Польша | morpheusadam_iran.txt | 24.01 Mbps 📺360p #2'
   type: vless
   server: 144.31.131.14
   port: 443
@@ -129,36 +129,63 @@ proxies:
   reality-opts:
     public-key: jDJepHUL5sNTG9eiCtsWLZPrkTPDsMZUj_Yguscl0S8
     short-id: '9169314a19131b2f'
-- name: 🇺🇸 США | miladtahanian_mixed_iran.txt | 16.86 Mbps 📺360p
+- name: 🇩🇪 Германия | Au1rxx_clash-DE.yaml | 14.00 Mbps 📺360p
   type: vless
-  server: 130.49.10.5
-  port: 8443
-  uuid: 00754787-07b0-f4b2-912e-a73ac0adcfb0
-  udp: true
-  tls: true
-  network: grpc
-  client-fingerprint: chrome
-  servername: download.nvidia.com
-  reality-opts:
-    public-key: skXBkyphBIt0TWVM0R5U3U-8UG0cuW00ONkaQpJ-OxU
-    short-id: ''
-  grpc-opts:
-    grpc-service-name: TunService
-- name: 🇫🇮 Финляндия | morpheusadam_iran.txt | 16.26 Mbps 📺360p
-  type: vless
-  server: 144.31.7.230
-  port: 443
-  uuid: 2c503dae-01ce-48f3-9cca-2bfd360d0e5a
+  server: 193.202.10.105
+  port: 18443
+  uuid: d3eae435-38f7-4f2b-98d3-8a7ea360515c
   udp: true
   tls: true
   network: tcp
-  client-fingerprint: edge
+  client-fingerprint: firefox
   flow: xtls-rprx-vision
-  servername: fin6.starmy.store
+  servername: germ57.snowdnvpno4.com
   reality-opts:
-    public-key: 2ps91pazzkPu0OEsaBfxc6HRrYGQyBc3xiSyIWWkDVw
-    short-id: 'a1de153fb7a7709c'
-- name: 🇬🇧 Великобритания | miladtahanian_mixed_iran.txt | 14.67 Mbps 📺360p
+    public-key: ulfjdJGzy7zVIaUZZFi5Rg3Pd2qV-OZsD--s29dS7Tk
+    short-id: '3379a30a9aebb4b2'
+- name: '🇩🇪 Германия | Au1rxx_clash-DE.yaml | 14.00 Mbps 📺360p #2'
+  type: vless
+  server: 193.202.10.105
+  port: 18443
+  uuid: d3eae435-38f7-4f2b-98d3-8a7ea360515c
+  udp: true
+  tls: true
+  network: tcp
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  servername: germ57.snowdnvpno4.com
+  reality-opts:
+    public-key: ulfjdJGzy7zVIaUZZFi5Rg3Pd2qV-OZsD--s29dS7Tk
+    short-id: '3379a30a9aebb4b2'
+- name: 🇳🇱 Нидерланды | mani-moh_all.txt | 13.44 Mbps 📺360p
+  type: vless
+  server: 84.75.64.157
+  port: 443
+  uuid: 639beca6-8b7c-4f26-b0ea-b06148eec3ce
+  udp: true
+  tls: true
+  network: tcp
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  servername: 3f5607t.nl20.safetunn.shop
+  reality-opts:
+    public-key: OjLew3k2i-OMQApqO51ESZywLjXGpYr2CVEy7TE0mWk
+    short-id: '9efb5271d6c5a1c1'
+- name: 🇳🇱 Нидерланды | mani-moh_all.txt | 13.18 Mbps 📺360p
+  type: vless
+  server: 84.75.64.157
+  port: 443
+  uuid: 639beca6-8b7c-4f26-b0ea-b06148eec3ce
+  udp: true
+  tls: true
+  network: tcp
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  servername: 3f5607t.nl20.safetunn.shop
+  reality-opts:
+    public-key: OjLew3k2i-OMQApqO51ESZywLjXGpYr2CVEy7TE0mWk
+    short-id: '9efb5271d6c5a1c1'
+- name: 🇬🇧 Великобритания | miladtahanian_mixed_iran.txt | 11.87 Mbps 📺360p
   type: vless
   server: 130.49.10.5
   port: 8443
@@ -173,76 +200,6 @@ proxies:
     short-id: ''
   grpc-opts:
     grpc-service-name: TunService
-- name: 🇩🇪 Германия | gh_all.txt_3 | 13.69 Mbps 📺360p
-  type: vless
-  server: 193.202.10.105
-  port: 18443
-  uuid: d3eae435-38f7-4f2b-98d3-8a7ea360515c
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  servername: germ57.snowdnvpno4.com
-  reality-opts:
-    public-key: ulfjdJGzy7zVIaUZZFi5Rg3Pd2qV-OZsD--s29dS7Tk
-    short-id: '3379a30a9aebb4b2'
-- name: '🇩🇪 Германия | gh_all.txt_3 | 13.69 Mbps 📺360p #2'
-  type: vless
-  server: 193.202.10.105
-  port: 18443
-  uuid: d3eae435-38f7-4f2b-98d3-8a7ea360515c
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  servername: germ57.snowdnvpno4.com
-  reality-opts:
-    public-key: ulfjdJGzy7zVIaUZZFi5Rg3Pd2qV-OZsD--s29dS7Tk
-    short-id: '3379a30a9aebb4b2'
-- name: 🇳🇱 Нидерланды | mani-moh_all.txt | 13.50 Mbps 📺360p
-  type: vless
-  server: 84.75.64.157
-  port: 443
-  uuid: 639beca6-8b7c-4f26-b0ea-b06148eec3ce
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  servername: 3f5607t.nl20.safetunn.shop
-  reality-opts:
-    public-key: OjLew3k2i-OMQApqO51ESZywLjXGpYr2CVEy7TE0mWk
-    short-id: '9efb5271d6c5a1c1'
-- name: 🇳🇱 Нидерланды | mani-moh_all.txt | 13.48 Mbps 📺360p
-  type: vless
-  server: 84.75.64.157
-  port: 443
-  uuid: 639beca6-8b7c-4f26-b0ea-b06148eec3ce
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  servername: 3f5607t.nl20.safetunn.shop
-  reality-opts:
-    public-key: OjLew3k2i-OMQApqO51ESZywLjXGpYr2CVEy7TE0mWk
-    short-id: '9efb5271d6c5a1c1'
-- name: 🇳🇱 Нидерланды | mani-moh_all.txt | 12.08 Mbps 📺360p
-  type: vless
-  server: 3f5607t.nl20.safetunn.shop
-  port: 443
-  uuid: 639beca6-8b7c-4f26-b0ea-b06148eec3ce
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  servername: 3f5607t.nl20.safetunn.shop
-  reality-opts:
-    public-key: OjLew3k2i-OMQApqO51ESZywLjXGpYr2CVEy7TE0mWk
-    short-id: '9efb5271d6c5a1c1'
 - name: 🇫🇮 Финляндия | mani-moh_all.txt | 4.73 Mbps 📺360p
   type: vless
   server: 177.202.79.39
@@ -257,19 +214,35 @@ proxies:
   reality-opts:
     public-key: TuehOJjWdODQ0h3rFi7h1MHENl2SeiswlauIQIkNIgg
     short-id: 'da4d87fa'
-- name: 🇺🇸 США | mani-moh_all.txt | 5.68 Mbps 📺360p
+- name: 🇺🇸 США | miladtahanian_mixed_iran.txt | 10.97 Mbps 📺360p
   type: vless
-  server: usa-tcp.h1.vpnprime.ru
+  server: 130.49.10.5
+  port: 8443
+  uuid: 00754787-07b0-f4b2-912e-a73ac0adcfb0
+  udp: true
+  tls: true
+  network: grpc
+  client-fingerprint: chrome
+  servername: download.nvidia.com
+  reality-opts:
+    public-key: skXBkyphBIt0TWVM0R5U3U-8UG0cuW00ONkaQpJ-OxU
+    short-id: ''
+  grpc-opts:
+    grpc-service-name: TunService
+- name: 🇳🇱 Нидерланды | mani-moh_all.txt | 9.13 Mbps 📺360p
+  type: vless
+  server: 3f5607t.nl20.safetunn.shop
   port: 443
-  uuid: cd600c44-1030-4a83-aab0-39ce3504c22d
+  uuid: 639beca6-8b7c-4f26-b0ea-b06148eec3ce
   udp: true
   tls: true
   network: tcp
   client-fingerprint: firefox
-  servername: 794b2ft.us9.hopnode.icu
+  flow: xtls-rprx-vision
+  servername: 3f5607t.nl20.safetunn.shop
   reality-opts:
-    public-key: TdAhn-R7afHIL9xeIgjd6yJ62UNTA3NAaJuN9DM5oBE
-    short-id: '8885adebb7620569'
+    public-key: OjLew3k2i-OMQApqO51ESZywLjXGpYr2CVEy7TE0mWk
+    short-id: '9efb5271d6c5a1c1'
 - name: 🇩🇪 Германия | gh_all.yaml_2 | 6.09 Mbps 📺360p
   type: vless
   server: 31.128.40.80
@@ -298,6 +271,19 @@ proxies:
   reality-opts:
     public-key: 6wEcjCOgl-LIN9otQ_UJgRQYLFlnKTEjdYnnqjj5cRY
     short-id: '911debda80e7b51b'
+- name: 🇺🇸 США | mani-moh_all.txt | 5.58 Mbps 📺360p
+  type: vless
+  server: usa-tcp.h1.vpnprime.ru
+  port: 443
+  uuid: cd600c44-1030-4a83-aab0-39ce3504c22d
+  udp: true
+  tls: true
+  network: tcp
+  client-fingerprint: firefox
+  servername: 794b2ft.us9.hopnode.icu
+  reality-opts:
+    public-key: TdAhn-R7afHIL9xeIgjd6yJ62UNTA3NAaJuN9DM5oBE
+    short-id: '8885adebb7620569'
 - name: 🇫🇮 Финляндия | 0xRadikal_clash.yaml_7 | 5.22 Mbps 📺360p
   type: vless
   server: 144.31.129.48
@@ -325,7 +311,7 @@ proxies:
   reality-opts:
     public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
     short-id: 'db04ce8bdb8900f1'
-- name: 🇰🇿 Казахстан | mani-moh_cdn-ws-grpc.txt | 14.41 Mbps 📺360p
+- name: 🇰🇿 Казахстан | mani-moh_cdn-ws-grpc.txt | 15.95 Mbps 📺360p
   type: vless
   server: 48.102.216.65
   port: 8443
@@ -339,7 +325,7 @@ proxies:
   xhttp-opts:
     path: /stream
     mode: stream-one
-- name: 🇳🇱 Нидерланды | 0xRadikal_configs.txt_7 | 12.13 Mbps 📺360p
+- name: 🇳🇱 Нидерланды | penhandev_1 | 11.81 Mbps 📺360p
   type: vless
   server: 94.241.172.107
   port: 443
@@ -356,7 +342,24 @@ proxies:
   xhttp-opts:
     path: /assets/nl02/
     mode: packet-up
-- name: 🇩🇪 Германия | mheidari98_vless | 11.70 Mbps 📺360p
+- name: '🇳🇱 Нидерланды | penhandev_1 | 11.81 Mbps 📺360p #2'
+  type: vless
+  server: 94.241.172.107
+  port: 443
+  uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
+  udp: true
+  tls: true
+  network: xhttp
+  client-fingerprint: chrome
+  servername: 94.241.172.107
+  alpn:
+  - h2
+  - http/1.1
+  skip-cert-verify: true
+  xhttp-opts:
+    path: /assets/nl02/
+    mode: packet-up
+- name: 🇩🇪 Германия | mheidari98_vless | 10.46 Mbps 📺360p
   type: vless
   server: 141.193.213.21
   port: 2053
@@ -373,55 +376,21 @@ proxies:
     path: /
     headers:
       Host: F9BSvu236EAzej6BZd.O54BrF3D6U.wOrkerS.dev
-- name: 🇳🇱 Нидерланды | Barabama_6 | 11.59 Mbps 📺360p
-  type: vless
-  server: 94.241.172.107
-  port: 443
-  uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
-  udp: true
-  tls: true
-  network: xhttp
-  client-fingerprint: chrome
-  servername: 94.241.172.107
-  alpn:
-  - h2
-  - http/1.1
-  skip-cert-verify: true
-  xhttp-opts:
-    path: /assets/nl02/
-    mode: packet-up
-- name: 🇳🇱 Нидерланды | mani-moh_cdn-ws-grpc.txt | 0.55 Mbps 📺360p
-  type: vless
-  server: 45.155.4.10
-  port: 443
-  uuid: cf414604-01d5-4c47-baa2-ef4887619e1d
-  udp: true
-  tls: true
-  network: xhttp
-  client-fingerprint: firefox
-  servername: d4958.cdn-clients.arviol.com
-  alpn:
-  - h2
-  skip-cert-verify: true
-  xhttp-opts:
-    path: /api
-    host: d4958.cdn-clients.arviol.com
-    mode: packet-up
-- name: 🇺🇸 США | 0xRadikal_configs.txt_40 | 6.52 Mbps 📺360p
+- name: 🇺🇸 США | 0xRadikal_clash.yaml_23 | 6.66 Mbps 📺360p
   type: ss
   server: 200.102.179.179
   port: 8388
   cipher: aes-256-gcm
   password: itzvpn@321
   udp: true
-- name: 🇺🇸 США | mani-moh_iran-optimized.txt | 6.31 Mbps 📺360p
+- name: 🇺🇸 США | mani-moh_iran-optimized.txt | 6.39 Mbps 📺360p
   type: ss
   server: 200.102.179.179
   port: 8388
   cipher: aes-256-gcm
   password: itzvpn@321
   udp: true
-- name: 🇯🇵 Япония | 0xRadikal_clash.yaml_14 | 1.27 Mbps 📺360p
+- name: 🇯🇵 Япония | 0xRadikal_clash.yaml_14 | 1.63 Mbps 📺360p
   type: ss
   server: 8.216.9.190
   port: 5555
@@ -716,32 +685,31 @@ proxy-groups:
 - name: 🌍 Без РФ
   type: url-test
   proxies:
-  - 🇵🇱 Польша | mani-moh_all.txt | 23.89 Mbps 📺360p
-  - 🇵🇱 Польша | morpheusadam_iran.txt | 23.17 Mbps 📺360p
-  - 🇺🇸 США | miladtahanian_mixed_iran.txt | 16.86 Mbps 📺360p
-  - 🇫🇮 Финляндия | morpheusadam_iran.txt | 16.26 Mbps 📺360p
-  - 🇬🇧 Великобритания | miladtahanian_mixed_iran.txt | 14.67 Mbps 📺360p
-  - 🇫🇮 Финляндия | miladtahanian_mixed_iran.txt | 14.00 Mbps 📺720p
-  - 🇰🇿 Казахстан | mani-moh_cdn-ws-grpc.txt | 14.41 Mbps 📺360p
-  - 🇩🇪 Германия | gh_all.txt_3 | 13.69 Mbps 📺360p
-  - '🇫🇮 Финляндия | miladtahanian_mixed_iran.txt | 14.00 Mbps 📺720p #2'
-  - '🇩🇪 Германия | gh_all.txt_3 | 13.69 Mbps 📺360p #2'
-  - 🇳🇱 Нидерланды | mani-moh_all.txt | 13.50 Mbps 📺360p
-  - 🇳🇱 Нидерланды | mani-moh_all.txt | 13.48 Mbps 📺360p
-  - 🇳🇱 Нидерланды | 0xRadikal_configs.txt_7 | 12.13 Mbps 📺360p
-  - 🇳🇱 Нидерланды | mani-moh_all.txt | 12.08 Mbps 📺360p
-  - 🇩🇪 Германия | mheidari98_vless | 11.70 Mbps 📺360p
-  - 🇳🇱 Нидерланды | Barabama_6 | 11.59 Mbps 📺360p
+  - 🇵🇱 Польша | morpheusadam_iran.txt | 24.01 Mbps 📺360p
+  - '🇵🇱 Польша | morpheusadam_iran.txt | 24.01 Mbps 📺360p #2'
+  - 🇰🇿 Казахстан | mani-moh_cdn-ws-grpc.txt | 15.95 Mbps 📺360p
+  - 🇩🇪 Германия | Au1rxx_clash-DE.yaml | 14.00 Mbps 📺360p
+  - '🇩🇪 Германия | Au1rxx_clash-DE.yaml | 14.00 Mbps 📺360p #2'
+  - 🇫🇮 Финляндия | mani-moh_iran-optimized.txt | 13.29 Mbps 📺720p
+  - 🇳🇱 Нидерланды | mani-moh_all.txt | 13.44 Mbps 📺360p
+  - '🇫🇮 Финляндия | mani-moh_iran-optimized.txt | 13.29 Mbps 📺720p #2'
+  - 🇳🇱 Нидерланды | mani-moh_all.txt | 13.18 Mbps 📺360p
+  - 🇳🇱 Нидерланды | penhandev_1 | 11.81 Mbps 📺360p
+  - 🇬🇧 Великобритания | miladtahanian_mixed_iran.txt | 11.87 Mbps 📺360p
+  - '🇳🇱 Нидерланды | penhandev_1 | 11.81 Mbps 📺360p #2'
   - 🇫🇮 Финляндия | mani-moh_all.txt | 4.73 Mbps 📺360p
-  - 🇺🇸 США | 0xRadikal_configs.txt_40 | 6.52 Mbps 📺360p
-  - 🇺🇸 США | mani-moh_iran-optimized.txt | 6.31 Mbps 📺360p
+  - 🇺🇸 США | miladtahanian_mixed_iran.txt | 10.97 Mbps 📺360p
+  - 🇩🇪 Германия | mheidari98_vless | 10.46 Mbps 📺360p
+  - 🇳🇱 Нидерланды | mani-moh_all.txt | 9.13 Mbps 📺360p
+  - 🇺🇸 США | 0xRadikal_clash.yaml_23 | 6.66 Mbps 📺360p
+  - 🇺🇸 США | mani-moh_iran-optimized.txt | 6.39 Mbps 📺360p
   - '🇩🇪 Германия | gh_all.yaml_2 | 6.09 Mbps 📺360p #2'
   - 🇫🇷 Франция | morpheusadam_all.txt_7 | 6.08 Mbps 📺360p
   - '🇩🇪 Германия | kilib1k_subscription.txt | 5.70 Mbps 📺360p #2'
-  - 🇺🇸 США | mani-moh_all.txt | 5.68 Mbps 📺360p
   - 🇩🇪 Германия | gh_all.yaml_2 | 6.09 Mbps 📺360p
   - 🇩🇪 Германия | kilib1k_subscription.txt | 5.70 Mbps 📺360p
   - 🇳🇱 Нидерланды | api_alive_bs.txt | 5.60 Mbps 📺360p
+  - 🇺🇸 США | mani-moh_all.txt | 5.58 Mbps 📺360p
   - 🇩🇪 Германия | mheidari98_ss | 5.46 Mbps 📺360p
   - 🇫🇮 Финляндия | api_alive_plain_bl.txt | 5.28 Mbps 📺360p
   - 🇫🇮 Финляндия | 0xRadikal_clash.yaml_7 | 5.22 Mbps 📺360p
@@ -758,11 +726,10 @@ proxy-groups:
   - 🇩🇪 Германия | mheidari98_ss | 4.14 Mbps 📺360p
   - 🇺🇸 США | mani-moh_all.txt | 2.34 Mbps 📺360p
   - 🇵🇱 Польша | Diversan313_alive_bs.yaml | 0.89 Mbps 📺360p
-  - 🇯🇵 Япония | 0xRadikal_clash.yaml_14 | 1.27 Mbps 📺360p
+  - 🇯🇵 Япония | 0xRadikal_clash.yaml_14 | 1.63 Mbps 📺360p
   - 🇯🇵 Япония | Arfench | 1.27 Mbps 📺360p
   - '🇵🇱 Польша | Diversan313_alive_bs.yaml | 0.89 Mbps 📺360p #2'
   - 🇵🇱 Польша | mheidari98_vless | 0.64 Mbps 📺360p
-  - 🇳🇱 Нидерланды | mani-moh_cdn-ws-grpc.txt | 0.55 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -776,9 +743,11 @@ proxy-groups:
   lazy: true
   expected-status: '204'
   proxies:
-  - 🇯🇵 Япония | Arfench | 1.27 Mbps 📺360p
-  - 🇯🇵 Япония | 0xRadikal_clash.yaml_14 | 1.27 Mbps 📺360p
-  - 🇳🇱 Нидерланды | mani-moh_cdn-ws-grpc.txt | 0.55 Mbps 📺360p
+  - 🇳🇱 Нидерланды | mani-moh_all.txt | 13.44 Mbps 📺360p
+  - 🇳🇱 Нидерланды | mani-moh_all.txt | 13.18 Mbps 📺360p
+  - 🇳🇱 Нидерланды | mani-moh_all.txt | 9.13 Mbps 📺360p
+  - 🇳🇱 Нидерланды | mani-moh_all.txt | 4.38 Mbps 📺360p
+  - 🇯🇵 Япония | 0xRadikal_clash.yaml_14 | 1.63 Mbps 📺360p
 - name: 🌍 Страны
   type: select
   proxies:
@@ -802,32 +771,30 @@ proxy-groups:
 - name: 🌐 Все серверы
   type: url-test
   proxies:
-  - 🇫🇮 Финляндия | miladtahanian_mixed_iran.txt | 14.00 Mbps 📺720p
-  - '🇫🇮 Финляндия | miladtahanian_mixed_iran.txt | 14.00 Mbps 📺720p #2'
-  - 🇵🇱 Польша | mani-moh_all.txt | 23.89 Mbps 📺360p
-  - 🇵🇱 Польша | morpheusadam_iran.txt | 23.17 Mbps 📺360p
-  - 🇺🇸 США | miladtahanian_mixed_iran.txt | 16.86 Mbps 📺360p
-  - 🇫🇮 Финляндия | morpheusadam_iran.txt | 16.26 Mbps 📺360p
-  - 🇬🇧 Великобритания | miladtahanian_mixed_iran.txt | 14.67 Mbps 📺360p
-  - 🇩🇪 Германия | gh_all.txt_3 | 13.69 Mbps 📺360p
-  - '🇩🇪 Германия | gh_all.txt_3 | 13.69 Mbps 📺360p #2'
-  - 🇳🇱 Нидерланды | mani-moh_all.txt | 13.50 Mbps 📺360p
-  - 🇳🇱 Нидерланды | mani-moh_all.txt | 13.48 Mbps 📺360p
-  - 🇳🇱 Нидерланды | mani-moh_all.txt | 12.08 Mbps 📺360p
+  - 🇵🇱 Польша | morpheusadam_iran.txt | 24.01 Mbps 📺360p
+  - 🇫🇮 Финляндия | mani-moh_iran-optimized.txt | 13.29 Mbps 📺720p
+  - '🇫🇮 Финляндия | mani-moh_iran-optimized.txt | 13.29 Mbps 📺720p #2'
+  - '🇵🇱 Польша | morpheusadam_iran.txt | 24.01 Mbps 📺360p #2'
+  - 🇩🇪 Германия | Au1rxx_clash-DE.yaml | 14.00 Mbps 📺360p
+  - '🇩🇪 Германия | Au1rxx_clash-DE.yaml | 14.00 Mbps 📺360p #2'
+  - 🇳🇱 Нидерланды | mani-moh_all.txt | 13.44 Mbps 📺360p
+  - 🇳🇱 Нидерланды | mani-moh_all.txt | 13.18 Mbps 📺360p
+  - 🇬🇧 Великобритания | miladtahanian_mixed_iran.txt | 11.87 Mbps 📺360p
   - 🇫🇮 Финляндия | mani-moh_all.txt | 4.73 Mbps 📺360p
-  - 🇺🇸 США | mani-moh_all.txt | 5.68 Mbps 📺360p
+  - 🇺🇸 США | miladtahanian_mixed_iran.txt | 10.97 Mbps 📺360p
+  - 🇳🇱 Нидерланды | mani-moh_all.txt | 9.13 Mbps 📺360p
   - 🇩🇪 Германия | gh_all.yaml_2 | 6.09 Mbps 📺360p
   - 🇩🇪 Германия | kilib1k_subscription.txt | 5.70 Mbps 📺360p
+  - 🇺🇸 США | mani-moh_all.txt | 5.58 Mbps 📺360p
   - 🇫🇮 Финляндия | 0xRadikal_clash.yaml_7 | 5.22 Mbps 📺360p
   - 🇵🇱 Польша | Diversan313_alive_bs.yaml | 0.89 Mbps 📺360p
-  - 🇰🇿 Казахстан | mani-moh_cdn-ws-grpc.txt | 14.41 Mbps 📺360p
-  - 🇳🇱 Нидерланды | 0xRadikal_configs.txt_7 | 12.13 Mbps 📺360p
-  - 🇩🇪 Германия | mheidari98_vless | 11.70 Mbps 📺360p
-  - 🇳🇱 Нидерланды | Barabama_6 | 11.59 Mbps 📺360p
-  - 🇳🇱 Нидерланды | mani-moh_cdn-ws-grpc.txt | 0.55 Mbps 📺360p
-  - 🇺🇸 США | 0xRadikal_configs.txt_40 | 6.52 Mbps 📺360p
-  - 🇺🇸 США | mani-moh_iran-optimized.txt | 6.31 Mbps 📺360p
-  - 🇯🇵 Япония | 0xRadikal_clash.yaml_14 | 1.27 Mbps 📺360p
+  - 🇰🇿 Казахстан | mani-moh_cdn-ws-grpc.txt | 15.95 Mbps 📺360p
+  - 🇳🇱 Нидерланды | penhandev_1 | 11.81 Mbps 📺360p
+  - '🇳🇱 Нидерланды | penhandev_1 | 11.81 Mbps 📺360p #2'
+  - 🇩🇪 Германия | mheidari98_vless | 10.46 Mbps 📺360p
+  - 🇺🇸 США | 0xRadikal_clash.yaml_23 | 6.66 Mbps 📺360p
+  - 🇺🇸 США | mani-moh_iran-optimized.txt | 6.39 Mbps 📺360p
+  - 🇯🇵 Япония | 0xRadikal_clash.yaml_14 | 1.63 Mbps 📺360p
   - 🇯🇵 Япония | Arfench | 1.27 Mbps 📺360p
   - '🇩🇪 Германия | gh_all.yaml_2 | 6.09 Mbps 📺360p #2'
   - '🇩🇪 Германия | kilib1k_subscription.txt | 5.70 Mbps 📺360p #2'
@@ -857,7 +824,7 @@ proxy-groups:
 - name: 🗺 🇬🇧 Великобритания
   type: url-test
   proxies:
-  - 🇬🇧 Великобритания | miladtahanian_mixed_iran.txt | 14.67 Mbps 📺360p
+  - 🇬🇧 Великобритания | miladtahanian_mixed_iran.txt | 11.87 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -865,9 +832,9 @@ proxy-groups:
 - name: 🗺 🇩🇪 Германия
   type: url-test
   proxies:
-  - 🇩🇪 Германия | gh_all.txt_3 | 13.69 Mbps 📺360p
-  - '🇩🇪 Германия | gh_all.txt_3 | 13.69 Mbps 📺360p #2'
-  - 🇩🇪 Германия | mheidari98_vless | 11.70 Mbps 📺360p
+  - 🇩🇪 Германия | Au1rxx_clash-DE.yaml | 14.00 Mbps 📺360p
+  - '🇩🇪 Германия | Au1rxx_clash-DE.yaml | 14.00 Mbps 📺360p #2'
+  - 🇩🇪 Германия | mheidari98_vless | 10.46 Mbps 📺360p
   - '🇩🇪 Германия | gh_all.yaml_2 | 6.09 Mbps 📺360p #2'
   - '🇩🇪 Германия | kilib1k_subscription.txt | 5.70 Mbps 📺360p #2'
   - 🇩🇪 Германия | gh_all.yaml_2 | 6.09 Mbps 📺360p
@@ -884,7 +851,7 @@ proxy-groups:
 - name: 🗺 🇰🇿 Казахстан
   type: url-test
   proxies:
-  - 🇰🇿 Казахстан | mani-moh_cdn-ws-grpc.txt | 14.41 Mbps 📺360p
+  - 🇰🇿 Казахстан | mani-moh_cdn-ws-grpc.txt | 15.95 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -892,16 +859,15 @@ proxy-groups:
 - name: 🗺 🇳🇱 Нидерланды
   type: url-test
   proxies:
-  - 🇳🇱 Нидерланды | mani-moh_all.txt | 13.50 Mbps 📺360p
-  - 🇳🇱 Нидерланды | mani-moh_all.txt | 13.48 Mbps 📺360p
-  - 🇳🇱 Нидерланды | 0xRadikal_configs.txt_7 | 12.13 Mbps 📺360p
-  - 🇳🇱 Нидерланды | mani-moh_all.txt | 12.08 Mbps 📺360p
-  - 🇳🇱 Нидерланды | Barabama_6 | 11.59 Mbps 📺360p
+  - 🇳🇱 Нидерланды | mani-moh_all.txt | 13.44 Mbps 📺360p
+  - 🇳🇱 Нидерланды | mani-moh_all.txt | 13.18 Mbps 📺360p
+  - 🇳🇱 Нидерланды | penhandev_1 | 11.81 Mbps 📺360p
+  - '🇳🇱 Нидерланды | penhandev_1 | 11.81 Mbps 📺360p #2'
+  - 🇳🇱 Нидерланды | mani-moh_all.txt | 9.13 Mbps 📺360p
   - 🇳🇱 Нидерланды | api_alive_bs.txt | 5.60 Mbps 📺360p
   - 🇳🇱 Нидерланды | mani-moh_all.txt | 5.12 Mbps 📺360p
   - 🇳🇱 Нидерланды | mani-moh_confighub.txt | 4.93 Mbps 📺360p
   - 🇳🇱 Нидерланды | mani-moh_all.txt | 4.38 Mbps 📺360p
-  - 🇳🇱 Нидерланды | mani-moh_cdn-ws-grpc.txt | 0.55 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -909,8 +875,8 @@ proxy-groups:
 - name: 🗺 🇵🇱 Польша
   type: url-test
   proxies:
-  - 🇵🇱 Польша | mani-moh_all.txt | 23.89 Mbps 📺360p
-  - 🇵🇱 Польша | morpheusadam_iran.txt | 23.17 Mbps 📺360p
+  - 🇵🇱 Польша | morpheusadam_iran.txt | 24.01 Mbps 📺360p
+  - '🇵🇱 Польша | morpheusadam_iran.txt | 24.01 Mbps 📺360p #2'
   - 🇵🇱 Польша | mani-moh_all.txt | 4.17 Mbps 📺360p
   - 🇵🇱 Польша | Diversan313_alive_bs.yaml | 0.89 Mbps 📺360p
   - '🇵🇱 Польша | Diversan313_alive_bs.yaml | 0.89 Mbps 📺360p #2'
@@ -922,10 +888,10 @@ proxy-groups:
 - name: 🗺 🇺🇸 США
   type: url-test
   proxies:
-  - 🇺🇸 США | miladtahanian_mixed_iran.txt | 16.86 Mbps 📺360p
-  - 🇺🇸 США | 0xRadikal_configs.txt_40 | 6.52 Mbps 📺360p
-  - 🇺🇸 США | mani-moh_iran-optimized.txt | 6.31 Mbps 📺360p
-  - 🇺🇸 США | mani-moh_all.txt | 5.68 Mbps 📺360p
+  - 🇺🇸 США | miladtahanian_mixed_iran.txt | 10.97 Mbps 📺360p
+  - 🇺🇸 США | 0xRadikal_clash.yaml_23 | 6.66 Mbps 📺360p
+  - 🇺🇸 США | mani-moh_iran-optimized.txt | 6.39 Mbps 📺360p
+  - 🇺🇸 США | mani-moh_all.txt | 5.58 Mbps 📺360p
   - 🇺🇸 США | mani-moh_all.txt | 2.34 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
@@ -934,9 +900,8 @@ proxy-groups:
 - name: 🗺 🇫🇮 Финляндия
   type: url-test
   proxies:
-  - 🇫🇮 Финляндия | morpheusadam_iran.txt | 16.26 Mbps 📺360p
-  - 🇫🇮 Финляндия | miladtahanian_mixed_iran.txt | 14.00 Mbps 📺720p
-  - '🇫🇮 Финляндия | miladtahanian_mixed_iran.txt | 14.00 Mbps 📺720p #2'
+  - 🇫🇮 Финляндия | mani-moh_iran-optimized.txt | 13.29 Mbps 📺720p
+  - '🇫🇮 Финляндия | mani-moh_iran-optimized.txt | 13.29 Mbps 📺720p #2'
   - 🇫🇮 Финляндия | mani-moh_all.txt | 4.73 Mbps 📺360p
   - 🇫🇮 Финляндия | api_alive_plain_bl.txt | 5.28 Mbps 📺360p
   - 🇫🇮 Финляндия | 0xRadikal_clash.yaml_7 | 5.22 Mbps 📺360p
@@ -958,7 +923,7 @@ proxy-groups:
 - name: 🗺 🇯🇵 Япония
   type: url-test
   proxies:
-  - 🇯🇵 Япония | 0xRadikal_clash.yaml_14 | 1.27 Mbps 📺360p
+  - 🇯🇵 Япония | 0xRadikal_clash.yaml_14 | 1.63 Mbps 📺360p
   - 🇯🇵 Япония | Arfench | 1.27 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20

@@ -71,21 +71,7 @@ dns:
     ipcidr:
     - 240.0.0.0/4
 proxies:
-- name: 🇩🇪 Германия | gh_all.yaml_2 | 5.13 Mbps 📺360p
-  type: vless
-  server: 193.202.10.105
-  port: 18443
-  uuid: d3eae435-38f7-4f2b-98d3-8a7ea360515c
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  servername: germ57.snowdnvpno4.com
-  reality-opts:
-    public-key: ulfjdJGzy7zVIaUZZFi5Rg3Pd2qV-OZsD--s29dS7Tk
-    short-id: '3379a30a9aebb4b2'
-- name: '🇩🇪 Германия | gh_all.yaml_2 | 5.13 Mbps 📺360p #2'
+- name: 🇩🇪 Германия | looomix_AllProtocols.txt | 10.27 Mbps 📺360p
   type: vless
   server: 193.202.10.105
   port: 18443
@@ -94,6 +80,20 @@ proxies:
   tls: true
   network: tcp
   client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  servername: germ57.snowdnvpno4.com
+  reality-opts:
+    public-key: ulfjdJGzy7zVIaUZZFi5Rg3Pd2qV-OZsD--s29dS7Tk
+    short-id: '3379a30a9aebb4b2'
+- name: '🇩🇪 Германия | looomix_AllProtocols.txt | 10.27 Mbps 📺360p #2'
+  type: vless
+  server: 193.202.10.105
+  port: 18443
+  uuid: d3eae435-38f7-4f2b-98d3-8a7ea360515c
+  udp: true
+  tls: true
+  network: tcp
+  client-fingerprint: firefox
   flow: xtls-rprx-vision
   servername: germ57.snowdnvpno4.com
   reality-opts:
@@ -113,7 +113,7 @@ proxies:
   reality-opts:
     public-key: Eu9Z6KZECXrwDMXBiNritZRaAR-O62AyOEh5_w-8xHE
     short-id: 'e5853a24e1dcb789'
-- name: 🇯🇵 Япония | nikita29a_1.txt | 1.38 Mbps 📺360p
+- name: 🇯🇵 Япония | nikita29a_1.txt | 1.46 Mbps 📺360p
   type: vless
   server: vl.026.node-for-bigairport.com
   port: 443
@@ -127,7 +127,7 @@ proxies:
   reality-opts:
     public-key: EBUEGanSWZvGrqoeqOaX4M-2K1mf-UU6iPizhSfYnBc
     short-id: '518e5beb'
-- name: 🇳🇱 Нидерланды | penhandev_1 | 2.01 Mbps 📺360p
+- name: 🇳🇱 Нидерланды | penhandev_1 | 11.32 Mbps 📺360p
   type: vless
   server: 94.241.172.107
   port: 443
@@ -144,7 +144,7 @@ proxies:
   xhttp-opts:
     path: /assets/nl02/
     mode: packet-up
-- name: '🇳🇱 Нидерланды | penhandev_1 | 2.01 Mbps 📺360p #2'
+- name: '🇳🇱 Нидерланды | penhandev_1 | 11.32 Mbps 📺360p #2'
   type: vless
   server: 94.241.172.107
   port: 443
@@ -161,14 +161,14 @@ proxies:
   xhttp-opts:
     path: /assets/nl02/
     mode: packet-up
-- name: 🇺🇸 США | mani-moh_iran-optimized.txt | 6.50 Mbps 📺360p
+- name: 🇺🇸 США | 0xRadikal_configs.txt_40 | 6.03 Mbps 📺360p
   type: ss
   server: 200.102.179.179
   port: 8388
   cipher: aes-256-gcm
   password: itzvpn@321
   udp: true
-- name: 🇺🇸 США | 0xRadikal_clash.yaml_23 | 6.09 Mbps 📺360p
+- name: 🇺🇸 США | mani-moh_iran-optimized.txt | 4.26 Mbps 📺360p
   type: ss
   server: 200.102.179.179
   port: 8388
@@ -261,7 +261,7 @@ proxies:
 proxy-providers:
   top_source:
     type: http
-    url: https://github.com/nikita29a/FreeProxyList/raw/refs/heads/main/mirror/1.txt
+    url: https://cdn.jsdelivr.net/gh/LeilaoMi/AutoMergePublicNodes-Optimized@data/output/all.txt
     interval: 3600
     path: ./providers/top_source.yaml
     health-check:
@@ -273,23 +273,22 @@ proxy-groups:
   type: select
   proxies:
   - 🌍 Без РФ
-  - 🤖 ИИ
   - 🌍 Страны
   - 🌐 Все серверы
 - name: 🌍 Без РФ
   type: url-test
   proxies:
-  - 🇩🇪 Германия | gh_all.yaml_2 | 5.13 Mbps 📺360p
-  - 🇺🇸 США | mani-moh_iran-optimized.txt | 6.50 Mbps 📺360p
-  - 🇺🇸 США | 0xRadikal_clash.yaml_23 | 6.09 Mbps 📺360p
-  - '🇩🇪 Германия | gh_all.yaml_2 | 5.13 Mbps 📺360p #2'
+  - 🇳🇱 Нидерланды | penhandev_1 | 11.32 Mbps 📺360p
+  - '🇳🇱 Нидерланды | penhandev_1 | 11.32 Mbps 📺360p #2'
+  - '🇩🇪 Германия | looomix_AllProtocols.txt | 10.27 Mbps 📺360p #2'
+  - 🇩🇪 Германия | looomix_AllProtocols.txt | 10.27 Mbps 📺360p
+  - 🇺🇸 США | 0xRadikal_configs.txt_40 | 6.03 Mbps 📺360p
   - 🇫🇮 Финляндия | looomix_AllProtocols.txt | 4.21 Mbps 📺360p
+  - 🇺🇸 США | mani-moh_iran-optimized.txt | 4.26 Mbps 📺360p
   - '🇫🇮 Финляндия | looomix_AllProtocols.txt | 4.21 Mbps 📺360p #2'
   - 🇵🇱 Польша | nikita29a_1.txt | 3.82 Mbps 📺360p
   - 🇩🇪 Германия | gh_all.txt_3 | 3.30 Mbps 📺360p
-  - 🇳🇱 Нидерланды | penhandev_1 | 2.01 Mbps 📺360p
-  - '🇳🇱 Нидерланды | penhandev_1 | 2.01 Mbps 📺360p #2'
-  - 🇯🇵 Япония | nikita29a_1.txt | 1.38 Mbps 📺360p
+  - 🇯🇵 Япония | nikita29a_1.txt | 1.46 Mbps 📺360p
   - 🇵🇱 Польша | kilib1k_subscription.txt | 1.08 Mbps 📺360p
   - 🇵🇱 Польша - Варшава | mheidari98_vless | 0.99 Mbps 📺360p
   - 🇫🇮 Финляндия | mani-moh_all.txt | 0.79 Mbps 📺360p
@@ -297,16 +296,6 @@ proxy-groups:
   interval: 20
   tolerance: 10
   lazy: true
-- name: 🤖 ИИ
-  type: fallback
-  url: https://www.gstatic.com/generate_204
-  interval: 180
-  timeout: 8000
-  max-failed-times: 3
-  lazy: true
-  expected-status: '204'
-  proxies:
-  - 🇩🇪 Германия | gh_all.yaml_2 | 5.13 Mbps 📺360p
 - name: 🌍 Страны
   type: select
   proxies:
@@ -319,14 +308,14 @@ proxy-groups:
 - name: 🌐 Все серверы
   type: url-test
   proxies:
-  - 🇩🇪 Германия | gh_all.yaml_2 | 5.13 Mbps 📺360p
-  - '🇩🇪 Германия | gh_all.yaml_2 | 5.13 Mbps 📺360p #2'
+  - 🇩🇪 Германия | looomix_AllProtocols.txt | 10.27 Mbps 📺360p
+  - '🇩🇪 Германия | looomix_AllProtocols.txt | 10.27 Mbps 📺360p #2'
   - 🇫🇮 Финляндия | looomix_AllProtocols.txt | 4.21 Mbps 📺360p
-  - 🇯🇵 Япония | nikita29a_1.txt | 1.38 Mbps 📺360p
-  - 🇳🇱 Нидерланды | penhandev_1 | 2.01 Mbps 📺360p
-  - '🇳🇱 Нидерланды | penhandev_1 | 2.01 Mbps 📺360p #2'
-  - 🇺🇸 США | mani-moh_iran-optimized.txt | 6.50 Mbps 📺360p
-  - 🇺🇸 США | 0xRadikal_clash.yaml_23 | 6.09 Mbps 📺360p
+  - 🇯🇵 Япония | nikita29a_1.txt | 1.46 Mbps 📺360p
+  - 🇳🇱 Нидерланды | penhandev_1 | 11.32 Mbps 📺360p
+  - '🇳🇱 Нидерланды | penhandev_1 | 11.32 Mbps 📺360p #2'
+  - 🇺🇸 США | 0xRadikal_configs.txt_40 | 6.03 Mbps 📺360p
+  - 🇺🇸 США | mani-moh_iran-optimized.txt | 4.26 Mbps 📺360p
   - '🇫🇮 Финляндия | looomix_AllProtocols.txt | 4.21 Mbps 📺360p #2'
   - 🇵🇱 Польша | nikita29a_1.txt | 3.82 Mbps 📺360p
   - 🇩🇪 Германия | gh_all.txt_3 | 3.30 Mbps 📺360p
@@ -340,8 +329,8 @@ proxy-groups:
 - name: 🗺 🇩🇪 Германия
   type: url-test
   proxies:
-  - 🇩🇪 Германия | gh_all.yaml_2 | 5.13 Mbps 📺360p
-  - '🇩🇪 Германия | gh_all.yaml_2 | 5.13 Mbps 📺360p #2'
+  - '🇩🇪 Германия | looomix_AllProtocols.txt | 10.27 Mbps 📺360p #2'
+  - 🇩🇪 Германия | looomix_AllProtocols.txt | 10.27 Mbps 📺360p
   - 🇩🇪 Германия | gh_all.txt_3 | 3.30 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
@@ -350,8 +339,8 @@ proxy-groups:
 - name: 🗺 🇳🇱 Нидерланды
   type: url-test
   proxies:
-  - 🇳🇱 Нидерланды | penhandev_1 | 2.01 Mbps 📺360p
-  - '🇳🇱 Нидерланды | penhandev_1 | 2.01 Mbps 📺360p #2'
+  - 🇳🇱 Нидерланды | penhandev_1 | 11.32 Mbps 📺360p
+  - '🇳🇱 Нидерланды | penhandev_1 | 11.32 Mbps 📺360p #2'
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -369,8 +358,8 @@ proxy-groups:
 - name: 🗺 🇺🇸 США
   type: url-test
   proxies:
-  - 🇺🇸 США | mani-moh_iran-optimized.txt | 6.50 Mbps 📺360p
-  - 🇺🇸 США | 0xRadikal_clash.yaml_23 | 6.09 Mbps 📺360p
+  - 🇺🇸 США | 0xRadikal_configs.txt_40 | 6.03 Mbps 📺360p
+  - 🇺🇸 США | mani-moh_iran-optimized.txt | 4.26 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -388,7 +377,7 @@ proxy-groups:
 - name: 🗺 🇯🇵 Япония
   type: url-test
   proxies:
-  - 🇯🇵 Япония | nikita29a_1.txt | 1.38 Mbps 📺360p
+  - 🇯🇵 Япония | nikita29a_1.txt | 1.46 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -511,48 +500,4 @@ rules:
 - DOMAIN-SUFFIX,trafficjunky.net,🛡 Реклама
 - DOMAIN-SUFFIX,juicyads.com,🛡 Реклама
 - RULE-SET,oisd-nsfw-small,🔞 18+
-- DOMAIN-SUFFIX,gemini.google.com,🤖 ИИ
-- DOMAIN-SUFFIX,generativelanguage.googleapis.com,🤖 ИИ
-- DOMAIN-SUFFIX,aistudio.google.com,🤖 ИИ
-- DOMAIN-SUFFIX,makersuite.google.com,🤖 ИИ
-- DOMAIN-SUFFIX,bard.google.com,🤖 ИИ
-- DOMAIN-SUFFIX,geminiweb-pa.clients6.google.com,🤖 ИИ
-- DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com,🤖 ИИ
-- DOMAIN-SUFFIX,proactivebackend-pa.clients6.google.com,🤖 ИИ
-- DOMAIN-SUFFIX,alkalimakersuite-pa.clients6.google.com,🤖 ИИ
-- DOMAIN-SUFFIX,alkalimining-pa.googleapis.com,🤖 ИИ
-- DOMAIN-SUFFIX,geller-pa.googleapis.com,🤖 ИИ
-- DOMAIN-SUFFIX,waa-pa.clients6.google.com,🤖 ИИ
-- DOMAIN-SUFFIX,ai.google.dev,🤖 ИИ
-- DOMAIN-SUFFIX,gemini.gstatic.com,🤖 ИИ
-- DOMAIN-SUFFIX,accounts.google.com,🤖 ИИ
-- DOMAIN-SUFFIX,oauth2.googleapis.com,🤖 ИИ
-- DOMAIN-SUFFIX,apis.google.com,🤖 ИИ
-- DOMAIN-SUFFIX,signaler-pa.clients6.google.com,🤖 ИИ
-- DOMAIN-SUFFIX,googleusercontent.com,🤖 ИИ
-- DOMAIN-SUFFIX,usercontent.goog,🤖 ИИ
-- DOMAIN-SUFFIX,ggpht.com,🤖 ИИ
-- DOMAIN-SUFFIX,gvt1.com,🤖 ИИ
-- DOMAIN-SUFFIX,myaccount.google.com,🤖 ИИ
-- DOMAIN-SUFFIX,ogs.google.com,🤖 ИИ
-- DOMAIN-SUFFIX,consent.google.com,🤖 ИИ
-- DOMAIN-SUFFIX,recaptcha.net,🤖 ИИ
-- DOMAIN-SUFFIX,withgoogle.com,🤖 ИИ
-- DOMAIN-SUFFIX,notebooklm.google.com,🤖 ИИ
-- DOMAIN-SUFFIX,notebook.google.com,🤖 ИИ
-- DOMAIN-SUFFIX,notebook.google,🤖 ИИ
-- DOMAIN-SUFFIX,googleapis.com,🤖 ИИ
-- DOMAIN-SUFFIX,clients6.google.com,🤖 ИИ
-- DOMAIN-SUFFIX,gstatic.com,🤖 ИИ
-- DOMAIN-SUFFIX,claude.ai,🤖 ИИ
-- DOMAIN-SUFFIX,anthropic.com,🤖 ИИ
-- DOMAIN-SUFFIX,claude.com,🤖 ИИ
-- DOMAIN-SUFFIX,api.anthropic.com,🤖 ИИ
-- DOMAIN-SUFFIX,flow.google.com,🤖 ИИ
-- DOMAIN-SUFFIX,labs.google,🤖 ИИ
-- DOMAIN-SUFFIX,labs.google.com,🤖 ИИ
-- DOMAIN-SUFFIX,aisandbox-pa.googleapis.com,🤖 ИИ
-- DOMAIN-SUFFIX,aisandbox-pa-webchannel.clients6.google.com,🤖 ИИ
-- DOMAIN-SUFFIX,content-aisandbox-pa.googleapis.com,🤖 ИИ
-- DOMAIN-SUFFIX,storage.googleapis.com,🤖 ИИ
 - MATCH,🚀 Выбор

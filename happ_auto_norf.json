@@ -8,8 +8,7 @@
       "timeout": "3s"
     },
     "subjectSelector": [
-      "proxy",
-      "reserve"
+      "proxy"
     ]
   },
   "dns": {
@@ -81,35 +80,6 @@
       "settings": {
         "vnext": [
           {
-            "address": "31.128.40.80",
-            "port": 443,
-            "users": [
-              {
-                "id": "28491261-b8df-4cb1-91eb-9844a66a9811",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "de5.hys.braidx.tech",
-          "publicKey": "gMkxxxFo7F0gLBe93tRyfDKFSH0YlfTFPd7X-fHfJ1s",
-          "shortId": "abcded1950c35dcc",
-          "fingerprint": "edge"
-        }
-      }
-    },
-    {
-      "tag": "proxy-2",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
             "address": "193.202.10.105",
             "port": 18443,
             "users": [
@@ -134,71 +104,6 @@
       }
     },
     {
-      "protocol": "loopback",
-      "settings": {
-        "inboundTag": "from-failover"
-      },
-      "tag": "to-reserve"
-    },
-    {
-      "tag": "reserve",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "177.202.79.39",
-            "port": 443,
-            "users": [
-              {
-                "id": "4bb44798-b7a3-4f82-92ad-8ac811dc7f7e",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "hshdb.pashalloh.org",
-          "publicKey": "TuehOJjWdODQ0h3rFi7h1MHENl2SeiswlauIQIkNIgg",
-          "shortId": "da4d87fa",
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "tag": "reserve-2",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "pl1-gkvut.vpvr4ib84nuv6hdkt.ru",
-            "port": 3299,
-            "users": [
-              {
-                "id": "f61c23b0-084a-4a5a-be20-45e719b871df",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "pl1-gkvut.vpvr4ib84nuv6hdkt.ru",
-          "publicKey": "pEpkw28cuSWPSJdoOO51OhwYoTpX7pSE_DeURMAUNS8",
-          "shortId": "749278bdbdd70ed6",
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
       "protocol": "freedom",
       "tag": "direct"
     },
@@ -211,7 +116,7 @@
   "routing": {
     "balancers": [
       {
-        "fallbackTag": "to-reserve",
+        "fallbackTag": "proxy",
         "selector": [
           "proxy"
         ],
@@ -219,16 +124,6 @@
           "type": "leastPing"
         },
         "tag": "auto_balancer"
-      },
-      {
-        "fallbackTag": "reserve",
-        "selector": [
-          "reserve"
-        ],
-        "strategy": {
-          "type": "leastPing"
-        },
-        "tag": "reserve_balancer"
       }
     ],
     "domainMatcher": "hybrid",
@@ -294,13 +189,6 @@
           "bittorrent"
         ],
         "outboundTag": "direct"
-      },
-      {
-        "type": "field",
-        "inboundTag": [
-          "from-failover"
-        ],
-        "balancerTag": "reserve_balancer"
       },
       {
         "type": "field",

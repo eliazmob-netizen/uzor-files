@@ -71,7 +71,21 @@ dns:
     ipcidr:
     - 240.0.0.0/4
 proxies:
-- name: 🇩🇪 Германия | gh_all.yaml_2 | 2.28 Mbps 📺360p
+- name: 🇩🇪 Германия | Au1rxx_v2ray-base64-DE.txt | 11.86 Mbps 📺360p
+  type: vless
+  server: 193.202.10.105
+  port: 18443
+  uuid: d3eae435-38f7-4f2b-98d3-8a7ea360515c
+  udp: true
+  tls: true
+  network: tcp
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  servername: germ57.snowdnvpno4.com
+  reality-opts:
+    public-key: ulfjdJGzy7zVIaUZZFi5Rg3Pd2qV-OZsD--s29dS7Tk
+    short-id: '3379a30a9aebb4b2'
+- name: '🇩🇪 Германия | Au1rxx_v2ray-base64-DE.txt | 11.86 Mbps 📺360p #2'
   type: vless
   server: 193.202.10.105
   port: 18443
@@ -99,21 +113,21 @@ proxies:
   reality-opts:
     public-key: TuehOJjWdODQ0h3rFi7h1MHENl2SeiswlauIQIkNIgg
     short-id: 'da4d87fa'
-- name: '🇩🇪 Германия | gh_all.yaml_2 | 2.28 Mbps 📺360p #2'
+- name: ❓ Страна не определена | nikita29a_1.txt | 1.17 Mbps 📺360p
   type: vless
-  server: 193.202.10.105
-  port: 18443
-  uuid: d3eae435-38f7-4f2b-98d3-8a7ea360515c
+  server: vl.026.node-for-bigairport.com
+  port: 443
+  uuid: b4f9985b-2809-4e20-89d0-9255107ee4a1
   udp: true
   tls: true
   network: tcp
-  client-fingerprint: chrome
+  client-fingerprint: firefox
   flow: xtls-rprx-vision
-  servername: germ57.snowdnvpno4.com
+  servername: ap-northeast-1.console.aws.amazon.com
   reality-opts:
-    public-key: ulfjdJGzy7zVIaUZZFi5Rg3Pd2qV-OZsD--s29dS7Tk
-    short-id: '3379a30a9aebb4b2'
-- name: 🇳🇱 Нидерланды | 0xRadikal_configs.txt_7 | 11.74 Mbps 📺360p
+    public-key: EBUEGanSWZvGrqoeqOaX4M-2K1mf-UU6iPizhSfYnBc
+    short-id: '518e5beb'
+- name: 🇳🇱 Нидерланды | Barabama_6 | 12.01 Mbps 📺360p
   type: vless
   server: 94.241.172.107
   port: 443
@@ -130,7 +144,22 @@ proxies:
   xhttp-opts:
     path: /assets/nl02/
     mode: packet-up
-- name: '🇳🇱 Нидерланды | 0xRadikal_configs.txt_7 | 11.74 Mbps 📺360p #2'
+- name: 🇵🇱 Польша | nikita29a_1.txt | 5.75 Mbps 📺720p
+  type: vless
+  server: fenjournal.novacelestia.live
+  port: 443
+  uuid: 37f72dc8-0cac-4cab-a820-9c911d0011f7
+  udp: true
+  tls: true
+  network: grpc
+  client-fingerprint: firefox
+  servername: fenjournal.novacelestia.live
+  alpn:
+  - h2
+  skip-cert-verify: true
+  grpc-opts:
+    grpc-service-name: glush.pl.wifi.v1
+- name: '🇳🇱 Нидерланды | Barabama_6 | 12.01 Mbps 📺360p #2'
   type: vless
   server: 94.241.172.107
   port: 443
@@ -147,14 +176,42 @@ proxies:
   xhttp-opts:
     path: /assets/nl02/
     mode: packet-up
-- name: 🇺🇸 США | 0xRadikal_clash.yaml_23 | 6.57 Mbps 📺360p
+- name: 🇵🇱 Польша | nikita29a_1.txt | 3.46 Mbps 📺360p
+  type: vless
+  server: 152.234.239.150
+  port: 443
+  uuid: 37f72dc8-0cac-4cab-a820-9c911d0011f7
+  udp: true
+  tls: true
+  network: grpc
+  client-fingerprint: firefox
+  servername: fenjournal.novacelestia.live
+  alpn:
+  - h2
+  skip-cert-verify: true
+  grpc-opts:
+    grpc-service-name: glush.pl.wifi.v1
+- name: '🇵🇱 Польша | nikita29a_1.txt | 3.46 Mbps 📺360p #2'
+  type: vless
+  server: 152.234.239.150
+  port: 443
+  uuid: 37f72dc8-0cac-4cab-a820-9c911d0011f7
+  udp: true
+  tls: true
+  network: grpc
+  client-fingerprint: firefox
+  servername: fenjournal.novacelestia.live
+  skip-cert-verify: true
+  grpc-opts:
+    grpc-service-name: glush.pl.wifi.v1
+- name: 🇺🇸 США | mani-moh_iran-optimized.txt | 6.43 Mbps 📺360p
   type: ss
   server: 200.102.179.179
   port: 8388
   cipher: aes-256-gcm
   password: itzvpn@321
   udp: true
-- name: 🇺🇸 США | 0xRadikal_configs.txt_40 | 6.21 Mbps 📺360p
+- name: 🇺🇸 США | 0xRadikal_clash.yaml_23 | 6.38 Mbps 📺360p
   type: ss
   server: 200.102.179.179
   port: 8388
@@ -202,6 +259,20 @@ proxies:
   reality-opts:
     public-key: TdAhn-R7afHIL9xeIgjd6yJ62UNTA3NAaJuN9DM5oBE
     short-id: '8885adebb7620569'
+- name: 🇩🇪 Германия | mani-moh_de.txt | 2.07 Mbps 📺360p
+  type: vless
+  server: 81.163.21.33
+  port: 9443
+  uuid: 34c54270-9f99-4b87-9a84-6967430ea396
+  udp: true
+  tls: true
+  network: tcp
+  client-fingerprint: edge
+  flow: xtls-rprx-vision
+  servername: wf9.sondore.com
+  reality-opts:
+    public-key: 6wEcjCOgl-LIN9otQ_UJgRQYLFlnKTEjdYnnqjj5cRY
+    short-id: '911debda80e7b51b'
 - name: 🇵🇱 Польша | mani-moh_all.txt | 1.98 Mbps 📺360p
   type: vless
   server: pl1-gkvut.vpvr4ib84nuv6hdkt.ru
@@ -272,10 +343,24 @@ proxies:
   reality-opts:
     public-key: TuehOJjWdODQ0h3rFi7h1MHENl2SeiswlauIQIkNIgg
     short-id: 'da4d87fa'
+- name: 🇺🇸 США | mheidari98_vless | 0.61 Mbps 📺360p
+  type: vless
+  server: 186.244.245.117
+  port: 443
+  uuid: 753c69a3-c2c5-42fc-b212-d65be44eff11
+  udp: true
+  tls: true
+  network: tcp
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  servername: gateway.icloud.com
+  reality-opts:
+    public-key: MTckR4GDlgw8BzqJQh5l5f9N_kUyc1RdkY4otPcmEV0
+    short-id: 'c5265be9bcd5c30c'
 proxy-providers:
   top_source:
     type: http
-    url: https://raw.githubusercontent.com/mani-moh/pattn/master/subs/all.txt
+    url: https://github.com/nikita29a/FreeProxyList/raw/refs/heads/main/mirror/1.txt
     interval: 3600
     path: ./providers/top_source.yaml
     health-check:
@@ -294,20 +379,25 @@ proxy-groups:
 - name: 🌍 Без РФ
   type: url-test
   proxies:
-  - '🇳🇱 Нидерланды | 0xRadikal_configs.txt_7 | 11.74 Mbps 📺360p #2'
-  - 🇳🇱 Нидерланды | 0xRadikal_configs.txt_7 | 11.74 Mbps 📺360p
-  - 🇺🇸 США | 0xRadikal_clash.yaml_23 | 6.57 Mbps 📺360p
-  - 🇺🇸 США | 0xRadikal_configs.txt_40 | 6.21 Mbps 📺360p
-  - 🇩🇪 Германия | gh_all.yaml_2 | 2.28 Mbps 📺360p
+  - 🇩🇪 Германия | Au1rxx_v2ray-base64-DE.txt | 11.86 Mbps 📺360p
+  - '🇳🇱 Нидерланды | Barabama_6 | 12.01 Mbps 📺360p #2'
+  - '🇩🇪 Германия | Au1rxx_v2ray-base64-DE.txt | 11.86 Mbps 📺360p #2'
+  - 🇳🇱 Нидерланды | Barabama_6 | 12.01 Mbps 📺360p
+  - 🇺🇸 США | mani-moh_iran-optimized.txt | 6.43 Mbps 📺360p
+  - 🇺🇸 США | 0xRadikal_clash.yaml_23 | 6.38 Mbps 📺360p
+  - 🇵🇱 Польша | nikita29a_1.txt | 5.75 Mbps 📺720p
+  - 🇵🇱 Польша | nikita29a_1.txt | 3.46 Mbps 📺360p
   - 🇵🇱 Польша | nikita29a_1.txt | 4.18 Mbps 📺360p
   - 🇫🇮 Финляндия | mani-moh_all.txt | 4.10 Mbps 📺360p
-  - 🇫🇮 Финляндия | mani-moh_all.txt | 0.76 Mbps 📺360p
-  - '🇩🇪 Германия | gh_all.yaml_2 | 2.28 Mbps 📺360p #2'
+  - '🇵🇱 Польша | nikita29a_1.txt | 3.46 Mbps 📺360p #2'
   - 🇺🇸 США | mani-moh_all.txt | 2.18 Mbps 📺360p
+  - 🇫🇮 Финляндия | mani-moh_all.txt | 0.76 Mbps 📺360p
+  - 🇩🇪 Германия | mani-moh_de.txt | 2.07 Mbps 📺360p
   - 🇵🇱 Польша | mani-moh_all.txt | 1.98 Mbps 📺360p
   - 🇩🇪 Германия | gh_all.txt_3 | 1.28 Mbps 📺360p
   - 🇵🇱 Польша | kilib1k_subscription.txt | 1.18 Mbps 📺360p
   - '🇫🇮 Финляндия | mani-moh_all.txt | 0.76 Mbps 📺360p #2'
+  - 🇺🇸 США | mheidari98_vless | 0.61 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -321,8 +411,7 @@ proxy-groups:
   lazy: true
   expected-status: '204'
   proxies:
-  - '🇩🇪 Германия | gh_all.yaml_2 | 2.28 Mbps 📺360p #2'
-  - 🇩🇪 Германия | gh_all.yaml_2 | 2.28 Mbps 📺360p
+  - 🇺🇸 США | mheidari98_vless | 0.61 Mbps 📺360p
 - name: 🌍 Страны
   type: select
   proxies:
@@ -334,22 +423,28 @@ proxy-groups:
 - name: 🌐 Все серверы
   type: url-test
   proxies:
-  - 🇩🇪 Германия | gh_all.yaml_2 | 2.28 Mbps 📺360p
+  - 🇩🇪 Германия | Au1rxx_v2ray-base64-DE.txt | 11.86 Mbps 📺360p
+  - '🇩🇪 Германия | Au1rxx_v2ray-base64-DE.txt | 11.86 Mbps 📺360p #2'
   - 🇫🇮 Финляндия | mani-moh_all.txt | 0.76 Mbps 📺360p
-  - '🇩🇪 Германия | gh_all.yaml_2 | 2.28 Mbps 📺360p #2'
-  - 🇳🇱 Нидерланды | 0xRadikal_configs.txt_7 | 11.74 Mbps 📺360p
-  - '🇳🇱 Нидерланды | 0xRadikal_configs.txt_7 | 11.74 Mbps 📺360p #2'
-  - 🇺🇸 США | 0xRadikal_clash.yaml_23 | 6.57 Mbps 📺360p
-  - 🇺🇸 США | 0xRadikal_configs.txt_40 | 6.21 Mbps 📺360p
+  - ❓ Страна не определена | nikita29a_1.txt | 1.17 Mbps 📺360p
+  - 🇳🇱 Нидерланды | Barabama_6 | 12.01 Mbps 📺360p
+  - 🇵🇱 Польша | nikita29a_1.txt | 5.75 Mbps 📺720p
+  - '🇳🇱 Нидерланды | Barabama_6 | 12.01 Mbps 📺360p #2'
+  - 🇵🇱 Польша | nikita29a_1.txt | 3.46 Mbps 📺360p
+  - '🇵🇱 Польша | nikita29a_1.txt | 3.46 Mbps 📺360p #2'
+  - 🇺🇸 США | mani-moh_iran-optimized.txt | 6.43 Mbps 📺360p
+  - 🇺🇸 США | 0xRadikal_clash.yaml_23 | 6.38 Mbps 📺360p
   - 🇵🇱 Польша | nikita29a_1.txt | 4.18 Mbps 📺360p
   - 🇫🇮 Финляндия | mani-moh_all.txt | 4.10 Mbps 📺360p
   - 🇺🇸 США | mani-moh_all.txt | 2.18 Mbps 📺360p
+  - 🇩🇪 Германия | mani-moh_de.txt | 2.07 Mbps 📺360p
   - 🇵🇱 Польша | mani-moh_all.txt | 1.98 Mbps 📺360p
   - 🇩🇪 Германия | gh_all.txt_3 | 1.28 Mbps 📺360p
   - 🇵🇱 Польша | kilib1k_subscription.txt | 1.18 Mbps 📺360p
   - ❓ Страна не определена | alireza786786_luxxuria-harvester-ping_tested.yaml | 1.15
     Mbps 📺360p
   - '🇫🇮 Финляндия | mani-moh_all.txt | 0.76 Mbps 📺360p #2'
+  - 🇺🇸 США | mheidari98_vless | 0.61 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -357,8 +452,9 @@ proxy-groups:
 - name: 🗺 🇩🇪 Германия
   type: url-test
   proxies:
-  - 🇩🇪 Германия | gh_all.yaml_2 | 2.28 Mbps 📺360p
-  - '🇩🇪 Германия | gh_all.yaml_2 | 2.28 Mbps 📺360p #2'
+  - 🇩🇪 Германия | Au1rxx_v2ray-base64-DE.txt | 11.86 Mbps 📺360p
+  - '🇩🇪 Германия | Au1rxx_v2ray-base64-DE.txt | 11.86 Mbps 📺360p #2'
+  - 🇩🇪 Германия | mani-moh_de.txt | 2.07 Mbps 📺360p
   - 🇩🇪 Германия | gh_all.txt_3 | 1.28 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
@@ -367,8 +463,8 @@ proxy-groups:
 - name: 🗺 🇳🇱 Нидерланды
   type: url-test
   proxies:
-  - '🇳🇱 Нидерланды | 0xRadikal_configs.txt_7 | 11.74 Mbps 📺360p #2'
-  - 🇳🇱 Нидерланды | 0xRadikal_configs.txt_7 | 11.74 Mbps 📺360p
+  - '🇳🇱 Нидерланды | Barabama_6 | 12.01 Mbps 📺360p #2'
+  - 🇳🇱 Нидерланды | Barabama_6 | 12.01 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -376,7 +472,10 @@ proxy-groups:
 - name: 🗺 🇵🇱 Польша
   type: url-test
   proxies:
+  - 🇵🇱 Польша | nikita29a_1.txt | 5.75 Mbps 📺720p
+  - 🇵🇱 Польша | nikita29a_1.txt | 3.46 Mbps 📺360p
   - 🇵🇱 Польша | nikita29a_1.txt | 4.18 Mbps 📺360p
+  - '🇵🇱 Польша | nikita29a_1.txt | 3.46 Mbps 📺360p #2'
   - 🇵🇱 Польша | mani-moh_all.txt | 1.98 Mbps 📺360p
   - 🇵🇱 Польша | kilib1k_subscription.txt | 1.18 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
@@ -386,9 +485,10 @@ proxy-groups:
 - name: 🗺 🇺🇸 США
   type: url-test
   proxies:
-  - 🇺🇸 США | 0xRadikal_clash.yaml_23 | 6.57 Mbps 📺360p
-  - 🇺🇸 США | 0xRadikal_configs.txt_40 | 6.21 Mbps 📺360p
+  - 🇺🇸 США | mani-moh_iran-optimized.txt | 6.43 Mbps 📺360p
+  - 🇺🇸 США | 0xRadikal_clash.yaml_23 | 6.38 Mbps 📺360p
   - 🇺🇸 США | mani-moh_all.txt | 2.18 Mbps 📺360p
+  - 🇺🇸 США | mheidari98_vless | 0.61 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -406,6 +506,7 @@ proxy-groups:
 - name: ❓ Страна не определена
   type: url-test
   proxies:
+  - ❓ Страна не определена | nikita29a_1.txt | 1.17 Mbps 📺360p
   - ❓ Страна не определена | alireza786786_luxxuria-harvester-ping_tested.yaml | 1.15
     Mbps 📺360p
   url: https://www.gstatic.com/generate_204

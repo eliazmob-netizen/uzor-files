@@ -71,7 +71,21 @@ dns:
     ipcidr:
     - 240.0.0.0/4
 proxies:
-- name: 🇩🇪 Германия | Au1rxx_v2ray-base64-DE.txt | 3.07 Mbps 📺360p
+- name: 🇩🇪 Германия | Au1rxx_v2ray-base64-DE.txt | 12.24 Mbps 📺360p
+  type: vless
+  server: 193.202.10.105
+  port: 18443
+  uuid: d3eae435-38f7-4f2b-98d3-8a7ea360515c
+  udp: true
+  tls: true
+  network: tcp
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  servername: germ57.snowdnvpno4.com
+  reality-opts:
+    public-key: ulfjdJGzy7zVIaUZZFi5Rg3Pd2qV-OZsD--s29dS7Tk
+    short-id: '3379a30a9aebb4b2'
+- name: '🇩🇪 Германия | Au1rxx_v2ray-base64-DE.txt | 12.24 Mbps 📺360p #2'
   type: vless
   server: 193.202.10.105
   port: 18443
@@ -141,20 +155,6 @@ proxies:
   reality-opts:
     public-key: OjLew3k2i-OMQApqO51ESZywLjXGpYr2CVEy7TE0mWk
     short-id: '9efb5271d6c5a1c1'
-- name: '🇩🇪 Германия | Au1rxx_v2ray-base64-DE.txt | 3.07 Mbps 📺360p #2'
-  type: vless
-  server: 193.202.10.105
-  port: 18443
-  uuid: d3eae435-38f7-4f2b-98d3-8a7ea360515c
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  servername: germ57.snowdnvpno4.com
-  reality-opts:
-    public-key: ulfjdJGzy7zVIaUZZFi5Rg3Pd2qV-OZsD--s29dS7Tk
-    short-id: '3379a30a9aebb4b2'
 - name: 🇫🇮 Финляндия | mani-moh_all.txt | 4.73 Mbps 📺360p
   type: vless
   server: 177.202.79.39
@@ -182,7 +182,7 @@ proxies:
   reality-opts:
     public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
     short-id: 'db04ce8bdb8900f1'
-- name: 🇳🇱 Нидерланды | penhandev_1 | 12.10 Mbps 📺360p
+- name: 🇳🇱 Нидерланды | 0xRadikal_configs.txt_7 | 8.41 Mbps 📺360p
   type: vless
   server: 94.241.172.107
   port: 443
@@ -199,7 +199,7 @@ proxies:
   xhttp-opts:
     path: /assets/nl02/
     mode: packet-up
-- name: '🇳🇱 Нидерланды | penhandev_1 | 12.10 Mbps 📺360p #2'
+- name: '🇳🇱 Нидерланды | 0xRadikal_configs.txt_7 | 8.41 Mbps 📺360p #2'
   type: vless
   server: 94.241.172.107
   port: 443
@@ -216,33 +216,19 @@ proxies:
   xhttp-opts:
     path: /assets/nl02/
     mode: packet-up
-- name: 🇺🇸 США | mani-moh_iran-optimized.txt | 6.71 Mbps 📺360p
+- name: 🇺🇸 США | 0xRadikal_configs.txt_40 | 6.48 Mbps 📺360p
   type: ss
   server: 200.102.179.179
   port: 8388
   cipher: aes-256-gcm
   password: itzvpn@321
   udp: true
-- name: 🇺🇸 США | 0xRadikal_clash.yaml_23 | 6.68 Mbps 📺360p
+- name: 🇺🇸 США | mani-moh_iran-optimized.txt | 6.43 Mbps 📺360p
   type: ss
   server: 200.102.179.179
   port: 8388
   cipher: aes-256-gcm
   password: itzvpn@321
-  udp: true
-- name: 🇯🇵 Япония | 0xRadikal_clash.yaml_14 | 1.04 Mbps 📺360p
-  type: ss
-  server: 8.216.9.190
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 Япония | Arfench | 0.90 Mbps 📺360p
-  type: ss
-  server: 8.216.9.190
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
   udp: true
 - name: ❓ Страна не определена | miladtahanian_mixed_iran.txt | 10.33 Mbps 📺360p
   type: vless
@@ -625,15 +611,16 @@ proxy-groups:
 - name: 🌍 Без РФ
   type: url-test
   proxies:
-  - 🇩🇪 Германия | Au1rxx_v2ray-base64-DE.txt | 3.07 Mbps 📺360p
-  - '🇳🇱 Нидерланды | penhandev_1 | 12.10 Mbps 📺360p #2'
-  - 🇳🇱 Нидерланды | penhandev_1 | 12.10 Mbps 📺360p
+  - 🇩🇪 Германия | Au1rxx_v2ray-base64-DE.txt | 12.24 Mbps 📺360p
+  - '🇩🇪 Германия | Au1rxx_v2ray-base64-DE.txt | 12.24 Mbps 📺360p #2'
   - 🇫🇮 Финляндия | Diversan313_alive_full.txt | 9.95 Mbps 📺360p
   - 🇦🇪 ОАЭ | morpheusadam_iran.txt | 9.46 Mbps 📺360p
   - 🇵🇱 Польша | morpheusadam_iran.txt | 9.46 Mbps 📺360p
   - 🇵🇱 Польша | mani-moh_all.txt | 8.97 Mbps 📺360p
-  - 🇺🇸 США | mani-moh_iran-optimized.txt | 6.71 Mbps 📺360p
-  - 🇺🇸 США | 0xRadikal_clash.yaml_23 | 6.68 Mbps 📺360p
+  - 🇳🇱 Нидерланды | 0xRadikal_configs.txt_7 | 8.41 Mbps 📺360p
+  - '🇳🇱 Нидерланды | 0xRadikal_configs.txt_7 | 8.41 Mbps 📺360p #2'
+  - 🇺🇸 США | 0xRadikal_configs.txt_40 | 6.48 Mbps 📺360p
+  - 🇺🇸 США | mani-moh_iran-optimized.txt | 6.43 Mbps 📺360p
   - 🇫🇷 Франция | morpheusadam_all.txt_7 | 6.08 Mbps 📺360p
   - '🇩🇪 Германия | kilib1k_subscription.txt | 5.70 Mbps 📺360p #2'
   - 🇩🇪 Германия | gh_all.txt_3 | 5.68 Mbps 📺360p
@@ -652,12 +639,9 @@ proxy-groups:
   - 🇳🇱 Нидерланды | mani-moh_all.txt | 4.38 Mbps 📺360p
   - 🇵🇱 Польша | mani-moh_all.txt | 4.17 Mbps 📺360p
   - 🇩🇪 Германия | mheidari98_ss | 4.14 Mbps 📺360p
-  - '🇩🇪 Германия | Au1rxx_v2ray-base64-DE.txt | 3.07 Mbps 📺360p #2'
   - 🇺🇸 США | mani-moh_all.txt | 2.34 Mbps 📺360p
   - 🇫🇮 Финляндия | mani-moh_all.txt | 4.73 Mbps 📺360p
   - 🇵🇱 Польша | Diversan313_alive_bs.yaml | 0.89 Mbps 📺360p
-  - 🇯🇵 Япония | 0xRadikal_clash.yaml_14 | 1.04 Mbps 📺360p
-  - 🇯🇵 Япония | Arfench | 0.90 Mbps 📺360p
   - '🇵🇱 Польша | Diversan313_alive_bs.yaml | 0.89 Mbps 📺360p #2'
   - 🇵🇱 Польша - Варшава | mheidari98_vless | 0.64 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
@@ -674,6 +658,7 @@ proxy-groups:
   expected-status: '204'
   proxies:
   - '🇫🇮 Финляндия | mani-moh_all.txt | 4.73 Mbps 📺360p #2'
+  - 🇫🇮 Финляндия | mani-moh_all.txt | 4.73 Mbps 📺360p
 - name: 🌍 Страны
   type: select
   proxies:
@@ -685,24 +670,21 @@ proxy-groups:
   - 🗺 🇫🇮 Финляндия
   - 🗺 🇫🇷 Франция
   - 🗺 🇨🇭 Швейцария
-  - 🗺 🇯🇵 Япония
 - name: 🌐 Все серверы
   type: url-test
   proxies:
-  - 🇩🇪 Германия | Au1rxx_v2ray-base64-DE.txt | 3.07 Mbps 📺360p
+  - 🇩🇪 Германия | Au1rxx_v2ray-base64-DE.txt | 12.24 Mbps 📺360p
+  - '🇩🇪 Германия | Au1rxx_v2ray-base64-DE.txt | 12.24 Mbps 📺360p #2'
   - 🇩🇪 Германия | kilib1k_subscription.txt | 5.70 Mbps 📺360p
   - 🇫🇮 Финляндия | 0xRadikal_clash.yaml_7 | 5.22 Mbps 📺360p
   - 🇫🇮 Финляндия - Хельсинки | api_alive_plain_bl.txt | 5.28 Mbps 📺360p
   - 🇳🇱 Нидерланды | mani-moh_all.txt | 4.61 Mbps 📺360p
-  - '🇩🇪 Германия | Au1rxx_v2ray-base64-DE.txt | 3.07 Mbps 📺360p #2'
   - 🇫🇮 Финляндия | mani-moh_all.txt | 4.73 Mbps 📺360p
   - 🇵🇱 Польша | Diversan313_alive_bs.yaml | 0.89 Mbps 📺360p
-  - 🇳🇱 Нидерланды | penhandev_1 | 12.10 Mbps 📺360p
-  - '🇳🇱 Нидерланды | penhandev_1 | 12.10 Mbps 📺360p #2'
-  - 🇺🇸 США | mani-moh_iran-optimized.txt | 6.71 Mbps 📺360p
-  - 🇺🇸 США | 0xRadikal_clash.yaml_23 | 6.68 Mbps 📺360p
-  - 🇯🇵 Япония | 0xRadikal_clash.yaml_14 | 1.04 Mbps 📺360p
-  - 🇯🇵 Япония | Arfench | 0.90 Mbps 📺360p
+  - 🇳🇱 Нидерланды | 0xRadikal_configs.txt_7 | 8.41 Mbps 📺360p
+  - '🇳🇱 Нидерланды | 0xRadikal_configs.txt_7 | 8.41 Mbps 📺360p #2'
+  - 🇺🇸 США | 0xRadikal_configs.txt_40 | 6.48 Mbps 📺360p
+  - 🇺🇸 США | mani-moh_iran-optimized.txt | 6.43 Mbps 📺360p
   - ❓ Страна не определена | miladtahanian_mixed_iran.txt | 10.33 Mbps 📺360p
   - 🇫🇮 Финляндия | Diversan313_alive_full.txt | 9.95 Mbps 📺360p
   - 🇦🇪 ОАЭ | morpheusadam_iran.txt | 9.46 Mbps 📺360p
@@ -739,14 +721,14 @@ proxy-groups:
 - name: 🗺 🇩🇪 Германия
   type: url-test
   proxies:
-  - 🇩🇪 Германия | Au1rxx_v2ray-base64-DE.txt | 3.07 Mbps 📺360p
+  - 🇩🇪 Германия | Au1rxx_v2ray-base64-DE.txt | 12.24 Mbps 📺360p
+  - '🇩🇪 Германия | Au1rxx_v2ray-base64-DE.txt | 12.24 Mbps 📺360p #2'
   - '🇩🇪 Германия | kilib1k_subscription.txt | 5.70 Mbps 📺360p #2'
   - 🇩🇪 Германия | gh_all.txt_3 | 5.68 Mbps 📺360p
   - 🇩🇪 Германия | kilib1k_subscription.txt | 5.70 Mbps 📺360p
   - 🇩🇪 Германия | mheidari98_ss | 4.72 Mbps 📺360p
   - 🇩🇪 Германия | mheidari98_ss | 4.58 Mbps 📺360p
   - 🇩🇪 Германия | mheidari98_ss | 4.14 Mbps 📺360p
-  - '🇩🇪 Германия | Au1rxx_v2ray-base64-DE.txt | 3.07 Mbps 📺360p #2'
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -754,8 +736,8 @@ proxy-groups:
 - name: 🗺 🇳🇱 Нидерланды
   type: url-test
   proxies:
-  - '🇳🇱 Нидерланды | penhandev_1 | 12.10 Mbps 📺360p #2'
-  - 🇳🇱 Нидерланды | penhandev_1 | 12.10 Mbps 📺360p
+  - 🇳🇱 Нидерланды | 0xRadikal_configs.txt_7 | 8.41 Mbps 📺360p
+  - '🇳🇱 Нидерланды | 0xRadikal_configs.txt_7 | 8.41 Mbps 📺360p #2'
   - 🇳🇱 Нидерланды | api_alive_bs.txt | 5.60 Mbps 📺360p
   - 🇳🇱 Нидерланды | mani-moh_all.txt | 5.19 Mbps 📺360p
   - 🇳🇱 Нидерланды | mani-moh_all.txt | 4.61 Mbps 📺360p
@@ -788,8 +770,8 @@ proxy-groups:
 - name: 🗺 🇺🇸 США
   type: url-test
   proxies:
-  - 🇺🇸 США | mani-moh_iran-optimized.txt | 6.71 Mbps 📺360p
-  - 🇺🇸 США | 0xRadikal_clash.yaml_23 | 6.68 Mbps 📺360p
+  - 🇺🇸 США | 0xRadikal_configs.txt_40 | 6.48 Mbps 📺360p
+  - 🇺🇸 США | mani-moh_iran-optimized.txt | 6.43 Mbps 📺360p
   - 🇺🇸 США | mani-moh_all.txt | 2.34 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
@@ -821,15 +803,6 @@ proxy-groups:
   type: url-test
   proxies:
   - 🇨🇭 Швейцария | mani-moh_confighub.txt | 4.93 Mbps 📺360p
-  url: https://www.gstatic.com/generate_204
-  interval: 20
-  tolerance: 10
-  lazy: true
-- name: 🗺 🇯🇵 Япония
-  type: url-test
-  proxies:
-  - 🇯🇵 Япония | 0xRadikal_clash.yaml_14 | 1.04 Mbps 📺360p
-  - 🇯🇵 Япония | Arfench | 0.90 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10

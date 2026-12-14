@@ -8,8 +8,7 @@
       "timeout": "3s"
     },
     "subjectSelector": [
-      "proxy",
-      "reserve"
+      "proxy"
     ]
   },
   "dns": {
@@ -81,12 +80,13 @@
       "settings": {
         "vnext": [
           {
-            "address": "de2.x8lab.org",
+            "address": "144.31.129.48",
             "port": 443,
             "users": [
               {
-                "id": "5370cb8c-4d43-4544-b162-f6975fd406b5",
-                "encryption": "none"
+                "id": "991a2857-4944-42d7-b5da-cd62e102efee",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
               }
             ]
           }
@@ -96,48 +96,10 @@
         "network": "tcp",
         "security": "reality",
         "realitySettings": {
-          "serverName": "static.yandex.net",
-          "publicKey": "k9BuzZPnzofDcPTaa7ROHNIc9ww2jy3tLAJ04GuKvAQ",
-          "shortId": "c44bcdb731f12c41",
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "protocol": "loopback",
-      "settings": {
-        "inboundTag": "from-failover"
-      },
-      "tag": "to-reserve"
-    },
-    {
-      "tag": "reserve",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "45.88.177.7",
-            "port": 443,
-            "users": [
-              {
-                "id": "107f9488-11b1-4b69-b57a-f8c6fbc9a7b2",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "grpc",
-        "grpcSettings": {
-          "serviceName": "grpc-matryoshka-entry-9x4q"
-        },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "assets.sosun4ik.top",
-          "publicKey": "mLdPAy9YYHWYCd0p8tNjc84qZn6QVfIQ1klcZMjHxFY",
-          "shortId": "c8df58dd5062193b",
-          "fingerprint": "firefox"
+          "serverName": "fi1.s812331.shop",
+          "publicKey": "Eu9Z6KZECXrwDMXBiNritZRaAR-O62AyOEh5_w-8xHE",
+          "shortId": "e5853a24e1dcb789",
+          "fingerprint": "chrome"
         }
       }
     },
@@ -154,7 +116,7 @@
   "routing": {
     "balancers": [
       {
-        "fallbackTag": "to-reserve",
+        "fallbackTag": "proxy",
         "selector": [
           "proxy"
         ],
@@ -162,16 +124,6 @@
           "type": "leastPing"
         },
         "tag": "auto_balancer"
-      },
-      {
-        "fallbackTag": "reserve",
-        "selector": [
-          "reserve"
-        ],
-        "strategy": {
-          "type": "leastPing"
-        },
-        "tag": "reserve_balancer"
       }
     ],
     "domainMatcher": "hybrid",
@@ -237,13 +189,6 @@
           "bittorrent"
         ],
         "outboundTag": "direct"
-      },
-      {
-        "type": "field",
-        "inboundTag": [
-          "from-failover"
-        ],
-        "balancerTag": "reserve_balancer"
       },
       {
         "type": "field",

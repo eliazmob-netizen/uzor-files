@@ -71,7 +71,7 @@ dns:
     ipcidr:
     - 240.0.0.0/4
 proxies:
-- name: 🇳🇱 Нидерланды | 0xRadikal_clash.yaml_7 | 11.27 Mbps 📺720p
+- name: 🇳🇱 Нидерланды | 0xRadikal_clash.yaml_7 | 1.40 Mbps 📺360p
   type: vless
   server: 50.7.176.65
   port: 443
@@ -99,7 +99,7 @@ proxies:
   reality-opts:
     public-key: Eu9Z6KZECXrwDMXBiNritZRaAR-O62AyOEh5_w-8xHE
     short-id: 'e5853a24e1dcb789'
-- name: 🇳🇱 Нидерланды - Амстердам | ChatGPT-053 | 11.41 Mbps 📺360p
+- name: 🇳🇱 Нидерланды - Амстердам | 0xRadikal_configs.txt_7 | 11.63 Mbps 📺360p
   type: vless
   server: 94.241.172.107
   port: 443
@@ -116,24 +116,7 @@ proxies:
   xhttp-opts:
     path: /assets/nl02/
     mode: packet-up
-- name: 🇩🇪 Германия | rekt0ro_all-clash.yaml | 9.32 Mbps 📺720p
-  type: vless
-  server: 45.135.194.154
-  port: 443
-  uuid: 9cdf5010-1b94-4f21-8aff-62fb88a50537
-  udp: true
-  tls: true
-  network: ws
-  client-fingerprint: chrome
-  servername: 45.135.194.154
-  alpn:
-  - http/1.1
-  skip-cert-verify: true
-  ws-opts:
-    path: /connect-main
-    headers:
-      Host: 45.135.194.154
-- name: '🇳🇱 Нидерланды - Амстердам | ChatGPT-053 | 11.41 Mbps 📺360p #2'
+- name: '🇳🇱 Нидерланды - Амстердам | 0xRadikal_configs.txt_7 | 11.63 Mbps 📺360p #2'
   type: vless
   server: 94.241.172.107
   port: 443
@@ -150,7 +133,7 @@ proxies:
   xhttp-opts:
     path: /assets/nl02/
     mode: packet-up
-- name: 🇳🇱 Нидерланды | 3inker_all_not_ru.txt | 0.69 Mbps 📺360p
+- name: 🇳🇱 Нидерланды | 3inker_all_not_ru.txt | 1.39 Mbps 📺360p
   type: vless
   server: 185.86.147.204
   port: 14443
@@ -167,31 +150,43 @@ proxies:
     path: /euapws
     headers:
       Host: ras.rtkdvbr.cc
-- name: 🇩🇪 Германия | sakha1370 | 1.29 Mbps 📺360p
-  type: trojan
-  server: 45.129.228.124
-  port: 20003
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  udp: true
-  network: tcp
-  client-fingerprint: chrome
-  skip-cert-verify: true
-- name: '🇩🇪 Германия | sakha1370 | 1.29 Mbps 📺360p #2'
-  type: trojan
-  server: 45.129.228.124
-  port: 20003
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  udp: true
-  network: tcp
-  client-fingerprint: chrome
-  skip-cert-verify: true
-- name: 🇯🇵 Япония | 10Dream_mix.txt_2 | 1.02 Mbps 📺360p
+- name: 🇯🇵 Япония | 0xRadikal_clash.yaml_14 | 2.56 Mbps 📺360p
   type: ss
-  server: 8.216.0.168
+  server: 47.74.9.21
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
   udp: true
+- name: 🇩🇪 Германия | alireza786786_Au1rxx-free-vpn-subscriptions-v2ray-base64-0001_unlimited.yaml
+    | 2.16 Mbps 📺360p
+  type: trojan
+  server: 45.129.228.124
+  port: 20003
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  udp: true
+  network: tcp
+  client-fingerprint: chrome
+  sni: 45.129.228.124
+  skip-cert-verify: true
+- name: 🇩🇪 Германия | sakha1370 | 2.04 Mbps 📺360p
+  type: trojan
+  server: 45.129.228.124
+  port: 20003
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  udp: true
+  network: tcp
+  client-fingerprint: chrome
+  skip-cert-verify: true
+- name: 🇩🇪 Германия | alireza786786_Au1rxx-free-vpn-subscriptions-v2ray-base64-0001_unlimited.yaml
+    | 1.87 Mbps 📺360p
+  type: trojan
+  server: 144.48.80.235
+  port: 20003
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  udp: true
+  network: tcp
+  client-fingerprint: chrome
+  skip-cert-verify: true
 - name: 🇩🇪 Германия | rtwo2_everything.txt | 5.07 Mbps 📺360p
   type: vless
   server: 155.212.132.73
@@ -223,7 +218,7 @@ proxies:
 proxy-providers:
   top_source:
     type: http
-    url: https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/light/clash.yaml
+    url: https://raw.githubusercontent.com/alireza786786/V2RAY-BREACHING-THE-BARRIERS/main/sub/clash/Au1rxx-free-vpn-subscriptions-v2ray-base64-0001_unlimited.yaml
     interval: 3600
     path: ./providers/top_source.yaml
     health-check:
@@ -241,16 +236,18 @@ proxy-groups:
 - name: 🌍 Без РФ
   type: url-test
   proxies:
-  - '🇳🇱 Нидерланды - Амстердам | ChatGPT-053 | 11.41 Mbps 📺360p #2'
-  - 🇳🇱 Нидерланды | 0xRadikal_clash.yaml_7 | 11.27 Mbps 📺720p
-  - 🇳🇱 Нидерланды - Амстердам | ChatGPT-053 | 11.41 Mbps 📺360p
-  - 🇩🇪 Германия | rekt0ro_all-clash.yaml | 9.32 Mbps 📺720p
+  - 🇳🇱 Нидерланды - Амстердам | 0xRadikal_configs.txt_7 | 11.63 Mbps 📺360p
+  - '🇳🇱 Нидерланды - Амстердам | 0xRadikal_configs.txt_7 | 11.63 Mbps 📺360p #2'
   - 🇩🇪 Германия | rtwo2_everything.txt | 5.07 Mbps 📺360p
   - '🇫🇮 Финляндия | mani-moh_all.txt | 4.10 Mbps 📺360p #2'
-  - 🇩🇪 Германия | sakha1370 | 1.29 Mbps 📺360p
-  - '🇩🇪 Германия | sakha1370 | 1.29 Mbps 📺360p #2'
-  - 🇯🇵 Япония | 10Dream_mix.txt_2 | 1.02 Mbps 📺360p
-  - 🇳🇱 Нидерланды | 3inker_all_not_ru.txt | 0.69 Mbps 📺360p
+  - 🇯🇵 Япония | 0xRadikal_clash.yaml_14 | 2.56 Mbps 📺360p
+  - 🇩🇪 Германия | alireza786786_Au1rxx-free-vpn-subscriptions-v2ray-base64-0001_unlimited.yaml
+    | 2.16 Mbps 📺360p
+  - 🇩🇪 Германия | sakha1370 | 2.04 Mbps 📺360p
+  - 🇩🇪 Германия | alireza786786_Au1rxx-free-vpn-subscriptions-v2ray-base64-0001_unlimited.yaml
+    | 1.87 Mbps 📺360p
+  - 🇳🇱 Нидерланды | 0xRadikal_clash.yaml_7 | 1.40 Mbps 📺360p
+  - 🇳🇱 Нидерланды | 3inker_all_not_ru.txt | 1.39 Mbps 📺360p
   - 🇫🇮 Финляндия | mani-moh_all.txt | 4.10 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
@@ -265,7 +262,7 @@ proxy-groups:
   lazy: true
   expected-status: '204'
   proxies:
-  - 🇯🇵 Япония | 10Dream_mix.txt_2 | 1.02 Mbps 📺360p
+  - 🇯🇵 Япония | 0xRadikal_clash.yaml_14 | 2.56 Mbps 📺360p
 - name: 🌍 Страны
   type: select
   proxies:
@@ -276,15 +273,17 @@ proxy-groups:
 - name: 🌐 Все серверы
   type: url-test
   proxies:
-  - 🇳🇱 Нидерланды | 0xRadikal_clash.yaml_7 | 11.27 Mbps 📺720p
+  - 🇳🇱 Нидерланды | 0xRadikal_clash.yaml_7 | 1.40 Mbps 📺360p
   - 🇫🇮 Финляндия | mani-moh_all.txt | 4.10 Mbps 📺360p
-  - 🇳🇱 Нидерланды - Амстердам | ChatGPT-053 | 11.41 Mbps 📺360p
-  - 🇩🇪 Германия | rekt0ro_all-clash.yaml | 9.32 Mbps 📺720p
-  - '🇳🇱 Нидерланды - Амстердам | ChatGPT-053 | 11.41 Mbps 📺360p #2'
-  - 🇳🇱 Нидерланды | 3inker_all_not_ru.txt | 0.69 Mbps 📺360p
-  - 🇩🇪 Германия | sakha1370 | 1.29 Mbps 📺360p
-  - '🇩🇪 Германия | sakha1370 | 1.29 Mbps 📺360p #2'
-  - 🇯🇵 Япония | 10Dream_mix.txt_2 | 1.02 Mbps 📺360p
+  - 🇳🇱 Нидерланды - Амстердам | 0xRadikal_configs.txt_7 | 11.63 Mbps 📺360p
+  - '🇳🇱 Нидерланды - Амстердам | 0xRadikal_configs.txt_7 | 11.63 Mbps 📺360p #2'
+  - 🇳🇱 Нидерланды | 3inker_all_not_ru.txt | 1.39 Mbps 📺360p
+  - 🇯🇵 Япония | 0xRadikal_clash.yaml_14 | 2.56 Mbps 📺360p
+  - 🇩🇪 Германия | alireza786786_Au1rxx-free-vpn-subscriptions-v2ray-base64-0001_unlimited.yaml
+    | 2.16 Mbps 📺360p
+  - 🇩🇪 Германия | sakha1370 | 2.04 Mbps 📺360p
+  - 🇩🇪 Германия | alireza786786_Au1rxx-free-vpn-subscriptions-v2ray-base64-0001_unlimited.yaml
+    | 1.87 Mbps 📺360p
   - 🇩🇪 Германия | rtwo2_everything.txt | 5.07 Mbps 📺360p
   - '🇫🇮 Финляндия | mani-moh_all.txt | 4.10 Mbps 📺360p #2'
   url: https://www.gstatic.com/generate_204
@@ -294,10 +293,12 @@ proxy-groups:
 - name: 🗺 🇩🇪 Германия
   type: url-test
   proxies:
-  - 🇩🇪 Германия | rekt0ro_all-clash.yaml | 9.32 Mbps 📺720p
   - 🇩🇪 Германия | rtwo2_everything.txt | 5.07 Mbps 📺360p
-  - 🇩🇪 Германия | sakha1370 | 1.29 Mbps 📺360p
-  - '🇩🇪 Германия | sakha1370 | 1.29 Mbps 📺360p #2'
+  - 🇩🇪 Германия | alireza786786_Au1rxx-free-vpn-subscriptions-v2ray-base64-0001_unlimited.yaml
+    | 2.16 Mbps 📺360p
+  - 🇩🇪 Германия | sakha1370 | 2.04 Mbps 📺360p
+  - 🇩🇪 Германия | alireza786786_Au1rxx-free-vpn-subscriptions-v2ray-base64-0001_unlimited.yaml
+    | 1.87 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -305,10 +306,10 @@ proxy-groups:
 - name: 🗺 🇳🇱 Нидерланды
   type: url-test
   proxies:
-  - '🇳🇱 Нидерланды - Амстердам | ChatGPT-053 | 11.41 Mbps 📺360p #2'
-  - 🇳🇱 Нидерланды | 0xRadikal_clash.yaml_7 | 11.27 Mbps 📺720p
-  - 🇳🇱 Нидерланды - Амстердам | ChatGPT-053 | 11.41 Mbps 📺360p
-  - 🇳🇱 Нидерланды | 3inker_all_not_ru.txt | 0.69 Mbps 📺360p
+  - 🇳🇱 Нидерланды - Амстердам | 0xRadikal_configs.txt_7 | 11.63 Mbps 📺360p
+  - '🇳🇱 Нидерланды - Амстердам | 0xRadikal_configs.txt_7 | 11.63 Mbps 📺360p #2'
+  - 🇳🇱 Нидерланды | 0xRadikal_clash.yaml_7 | 1.40 Mbps 📺360p
+  - 🇳🇱 Нидерланды | 3inker_all_not_ru.txt | 1.39 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -325,7 +326,7 @@ proxy-groups:
 - name: 🗺 🇯🇵 Япония
   type: url-test
   proxies:
-  - 🇯🇵 Япония | 10Dream_mix.txt_2 | 1.02 Mbps 📺360p
+  - 🇯🇵 Япония | 0xRadikal_clash.yaml_14 | 2.56 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10

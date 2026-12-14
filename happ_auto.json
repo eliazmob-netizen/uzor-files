@@ -82,6 +82,38 @@
         "settings": {
           "vnext": [
             {
+              "address": "45.92.143.192",
+              "port": 8443,
+              "users": [
+                {
+                  "id": "73615e21-4571-447d-99ad-9c1f4d087578",
+                  "encryption": "none"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "xhttp",
+          "xhttpSettings": {
+            "path": "/xhttp",
+            "mode": "stream-one"
+          },
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "cdn-fr.cahmes.space",
+            "publicKey": "x4SMsuhbmd22EHfnfxPZfIQs2BuHT2mKFvL6UwSMWS0",
+            "shortId": "5c3b5015fc2885e4",
+            "fingerprint": "firefox"
+          }
+        }
+      },
+      {
+        "tag": "proxy-2",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
               "address": "45.15.179.204",
               "port": 8443,
               "users": [
@@ -109,39 +141,14 @@
         }
       },
       {
-        "tag": "proxy-2",
-        "protocol": "vless",
+        "protocol": "loopback",
         "settings": {
-          "vnext": [
-            {
-              "address": "45.15.186.234",
-              "port": 8443,
-              "users": [
-                {
-                  "id": "73615e21-4571-447d-99ad-9c1f4d087578",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
+          "inboundTag": "from-failover"
         },
-        "streamSettings": {
-          "network": "xhttp",
-          "xhttpSettings": {
-            "path": "/xhttp",
-            "mode": "stream-one"
-          },
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "cdn-de.cahmes.space",
-            "publicKey": "LP7yXSC50lHfxW-BuRQ3OLDBNncF2KVnMgVJuX9XR2w",
-            "shortId": "35cd2022241da999",
-            "fingerprint": "firefox"
-          }
-        }
+        "tag": "to-reserve"
       },
       {
-        "tag": "proxy-3",
+        "tag": "reserve",
         "protocol": "vless",
         "settings": {
           "vnext": [
@@ -166,71 +173,6 @@
             "publicKey": "CO1cX5I7eLh6PuGuQ--wx-SRgc5pEiBgBbZLiZXKyXk",
             "shortId": "",
             "fingerprint": "firefox"
-          }
-        }
-      },
-      {
-        "protocol": "loopback",
-        "settings": {
-          "inboundTag": "from-failover"
-        },
-        "tag": "to-reserve"
-      },
-      {
-        "tag": "reserve",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "186.244.245.117",
-              "port": 443,
-              "users": [
-                {
-                  "id": "753c69a3-c2c5-42fc-b212-d65be44eff11",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "gateway.icloud.com",
-            "publicKey": "MTckR4GDlgw8BzqJQh5l5f9N_kUyc1RdkY4otPcmEV0",
-            "shortId": "c5265be9bcd5c30c",
-            "fingerprint": "random"
-          }
-        }
-      },
-      {
-        "tag": "reserve-2",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "193.202.10.105",
-              "port": 18443,
-              "users": [
-                {
-                  "id": "d3eae435-38f7-4f2b-98d3-8a7ea360515c",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "germ57.snowdnvpno4.com",
-            "publicKey": "ulfjdJGzy7zVIaUZZFi5Rg3Pd2qV-OZsD--s29dS7Tk",
-            "shortId": "3379a30a9aebb4b2",
-            "fingerprint": "chrome"
           }
         }
       },
@@ -337,6 +279,227 @@
             "from-failover"
           ],
           "balancerTag": "reserve_balancer"
+        },
+        {
+          "type": "field",
+          "network": "tcp,udp",
+          "balancerTag": "auto_balancer"
+        }
+      ]
+    }
+  },
+  {
+    "burstObservatory": {
+      "pingConfig": {
+        "connectivity": "https://www.gstatic.com/generate_204",
+        "destination": "https://speed.cloudflare.com/__down?bytes=25600",
+        "interval": "3m",
+        "sampling": 3,
+        "timeout": "3s"
+      },
+      "subjectSelector": [
+        "proxy"
+      ]
+    },
+    "dns": {
+      "queryStrategy": "UseIPv4",
+      "servers": [
+        "https://1.1.1.1/dns-query",
+        "https://9.9.9.9/dns-query"
+      ]
+    },
+    "inbounds": [
+      {
+        "listen": "127.0.0.1",
+        "port": 10808,
+        "protocol": "socks",
+        "settings": {
+          "auth": "noauth",
+          "udp": true
+        },
+        "sniffing": {
+          "destOverride": [
+            "http",
+            "tls",
+            "quic"
+          ],
+          "enabled": true,
+          "routeOnly": false
+        },
+        "tag": "socks"
+      },
+      {
+        "listen": "127.0.0.1",
+        "port": 10809,
+        "protocol": "http",
+        "settings": {
+          "allowTransparent": false
+        },
+        "sniffing": {
+          "destOverride": [
+            "http",
+            "tls",
+            "quic"
+          ],
+          "enabled": true,
+          "routeOnly": false
+        },
+        "tag": "http"
+      }
+    ],
+    "log": {
+      "loglevel": "warning"
+    },
+    "meta": null,
+    "outbounds": [
+      {
+        "tag": "proxy",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "31.59.190.43",
+              "port": 18443,
+              "users": [
+                {
+                  "id": "94da63e9-27f3-4a0e-8dea-3f9dbf3a92ec",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "pol.vernavpn.ru",
+            "publicKey": "CO1cX5I7eLh6PuGuQ--wx-SRgc5pEiBgBbZLiZXKyXk",
+            "shortId": "",
+            "fingerprint": "firefox"
+          }
+        }
+      },
+      {
+        "protocol": "freedom",
+        "tag": "direct"
+      },
+      {
+        "protocol": "blackhole",
+        "tag": "block"
+      }
+    ],
+    "remarks": "🤖⚡ Автозапуск ИИ",
+    "routing": {
+      "balancers": [
+        {
+          "fallbackTag": "proxy",
+          "selector": [
+            "proxy"
+          ],
+          "strategy": {
+            "type": "leastPing"
+          },
+          "tag": "auto_balancer"
+        }
+      ],
+      "domainMatcher": "hybrid",
+      "domainStrategy": "AsIs",
+      "rules": [
+        {
+          "type": "field",
+          "network": "udp",
+          "port": "443",
+          "outboundTag": "block"
+        },
+        {
+          "type": "field",
+          "domain": [
+            "geosite:category-ads-all"
+          ],
+          "outboundTag": "block"
+        },
+        {
+          "type": "field",
+          "domain": [
+            "geosite:category-porn"
+          ],
+          "outboundTag": "block"
+        },
+        {
+          "type": "field",
+          "domain": [
+            "geosite:private"
+          ],
+          "outboundTag": "direct"
+        },
+        {
+          "type": "field",
+          "ip": [
+            "geoip:private",
+            "10.0.0.0/8",
+            "172.16.0.0/12",
+            "192.168.0.0/16"
+          ],
+          "outboundTag": "direct"
+        },
+        {
+          "type": "field",
+          "protocol": [
+            "bittorrent"
+          ],
+          "outboundTag": "direct"
+        },
+        {
+          "type": "field",
+          "domain": [
+            "domain:gemini.google.com",
+            "domain:generativelanguage.googleapis.com",
+            "domain:aistudio.google.com",
+            "domain:makersuite.google.com",
+            "domain:bard.google.com",
+            "domain:geminiweb-pa.clients6.google.com",
+            "domain:proactivebackend-pa.googleapis.com",
+            "domain:proactivebackend-pa.clients6.google.com",
+            "domain:alkalimakersuite-pa.clients6.google.com",
+            "domain:alkalimining-pa.googleapis.com",
+            "domain:geller-pa.googleapis.com",
+            "domain:waa-pa.clients6.google.com",
+            "domain:ai.google.dev",
+            "domain:gemini.gstatic.com",
+            "domain:accounts.google.com",
+            "domain:oauth2.googleapis.com",
+            "domain:apis.google.com",
+            "domain:signaler-pa.clients6.google.com",
+            "domain:googleusercontent.com",
+            "domain:usercontent.goog",
+            "domain:ggpht.com",
+            "domain:gvt1.com",
+            "domain:myaccount.google.com",
+            "domain:ogs.google.com",
+            "domain:consent.google.com",
+            "domain:recaptcha.net",
+            "domain:withgoogle.com",
+            "domain:notebooklm.google.com",
+            "domain:notebook.google.com",
+            "domain:notebook.google",
+            "domain:googleapis.com",
+            "domain:clients6.google.com",
+            "domain:gstatic.com",
+            "domain:claude.ai",
+            "domain:anthropic.com",
+            "domain:claude.com",
+            "domain:api.anthropic.com",
+            "domain:flow.google.com",
+            "domain:labs.google",
+            "domain:labs.google.com",
+            "domain:aisandbox-pa.googleapis.com",
+            "domain:aisandbox-pa-webchannel.clients6.google.com",
+            "domain:content-aisandbox-pa.googleapis.com",
+            "domain:storage.googleapis.com"
+          ],
+          "balancerTag": "auto_balancer"
         },
         {
           "type": "field",

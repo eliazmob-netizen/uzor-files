@@ -81,6 +81,38 @@
       "settings": {
         "vnext": [
           {
+            "address": "45.92.143.192",
+            "port": 8443,
+            "users": [
+              {
+                "id": "73615e21-4571-447d-99ad-9c1f4d087578",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "xhttp",
+        "xhttpSettings": {
+          "path": "/xhttp",
+          "mode": "stream-one"
+        },
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "cdn-fr.cahmes.space",
+          "publicKey": "x4SMsuhbmd22EHfnfxPZfIQs2BuHT2mKFvL6UwSMWS0",
+          "shortId": "5c3b5015fc2885e4",
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "tag": "proxy-2",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
             "address": "45.15.179.204",
             "port": 8443,
             "users": [
@@ -108,39 +140,14 @@
       }
     },
     {
-      "tag": "proxy-2",
-      "protocol": "vless",
+      "protocol": "loopback",
       "settings": {
-        "vnext": [
-          {
-            "address": "45.15.186.234",
-            "port": 8443,
-            "users": [
-              {
-                "id": "73615e21-4571-447d-99ad-9c1f4d087578",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
+        "inboundTag": "from-failover"
       },
-      "streamSettings": {
-        "network": "xhttp",
-        "xhttpSettings": {
-          "path": "/xhttp",
-          "mode": "stream-one"
-        },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "cdn-de.cahmes.space",
-          "publicKey": "LP7yXSC50lHfxW-BuRQ3OLDBNncF2KVnMgVJuX9XR2w",
-          "shortId": "35cd2022241da999",
-          "fingerprint": "firefox"
-        }
-      }
+      "tag": "to-reserve"
     },
     {
-      "tag": "proxy-3",
+      "tag": "reserve",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -165,71 +172,6 @@
           "publicKey": "CO1cX5I7eLh6PuGuQ--wx-SRgc5pEiBgBbZLiZXKyXk",
           "shortId": "",
           "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "protocol": "loopback",
-      "settings": {
-        "inboundTag": "from-failover"
-      },
-      "tag": "to-reserve"
-    },
-    {
-      "tag": "reserve",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "186.244.245.117",
-            "port": 443,
-            "users": [
-              {
-                "id": "753c69a3-c2c5-42fc-b212-d65be44eff11",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "gateway.icloud.com",
-          "publicKey": "MTckR4GDlgw8BzqJQh5l5f9N_kUyc1RdkY4otPcmEV0",
-          "shortId": "c5265be9bcd5c30c",
-          "fingerprint": "random"
-        }
-      }
-    },
-    {
-      "tag": "reserve-2",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "193.202.10.105",
-            "port": 18443,
-            "users": [
-              {
-                "id": "d3eae435-38f7-4f2b-98d3-8a7ea360515c",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "germ57.snowdnvpno4.com",
-          "publicKey": "ulfjdJGzy7zVIaUZZFi5Rg3Pd2qV-OZsD--s29dS7Tk",
-          "shortId": "3379a30a9aebb4b2",
-          "fingerprint": "chrome"
         }
       }
     },

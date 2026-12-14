@@ -106,6 +106,35 @@
         }
       },
       {
+        "tag": "proxy-2",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "193.202.10.105",
+              "port": 18443,
+              "users": [
+                {
+                  "id": "d3eae435-38f7-4f2b-98d3-8a7ea360515c",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "germ57.snowdnvpno4.com",
+            "publicKey": "ulfjdJGzy7zVIaUZZFi5Rg3Pd2qV-OZsD--s29dS7Tk",
+            "shortId": "3379a30a9aebb4b2",
+            "fingerprint": "firefox"
+          }
+        }
+      },
+      {
         "protocol": "loopback",
         "settings": {
           "inboundTag": "from-failover"
@@ -114,6 +143,35 @@
       },
       {
         "tag": "reserve",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "155.212.132.73",
+              "port": 443,
+              "users": [
+                {
+                  "id": "4022d533-2fc6-44a6-ba05-6c2007da21cb",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "music.q1t.fun",
+            "publicKey": "5cwdF0FjiU3hbo3AgDP4dxC5-hU3INkIUEYoRr-QGD0",
+            "shortId": "",
+            "fingerprint": "firefox"
+          }
+        }
+      },
+      {
+        "tag": "reserve-2",
         "protocol": "vless",
         "settings": {
           "vnext": [

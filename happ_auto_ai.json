@@ -69,11 +69,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "kazakhstan.letsconnectpoint.com",
+            "address": "186.244.245.117",
             "port": 443,
             "users": [
               {
-                "id": "86e548ab-a33a-4cf6-98dd-2fa1158afaaa",
+                "id": "753c69a3-c2c5-42fc-b212-d65be44eff11",
                 "encryption": "none",
                 "flow": "xtls-rprx-vision"
               }
@@ -85,51 +85,15 @@
         "network": "tcp",
         "security": "reality",
         "realitySettings": {
-          "serverName": "kazakhstan.letsconnectpoint.com",
-          "publicKey": "v36yrZJ-5Zikx9eh_SXaoDS2GuobOA4_WLagBVO0vxk",
-          "shortId": "a9c3f7e2",
-          "fingerprint": "firefox"
+          "serverName": "gateway.icloud.com",
+          "publicKey": "MTckR4GDlgw8BzqJQh5l5f9N_kUyc1RdkY4otPcmEV0",
+          "shortId": "c5265be9bcd5c30c",
+          "fingerprint": "random"
         }
       }
     },
     {
       "tag": "proxy-2",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "185.4.115.100",
-            "port": 443,
-            "users": [
-              {
-                "id": "130f6ea6-98d7-4c23-a60f-445f447f68f7",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "raw",
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "nl2.avxedge.com",
-          "publicKey": "TTrqLTCVw6ycTIcLiuIMwcpInJOq670HbgsYrPoM2Ao",
-          "shortId": "5cd00bdee1c7ceb3",
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "protocol": "loopback",
-      "settings": {
-        "inboundTag": "from-failover"
-      },
-      "tag": "to-reserve"
-    },
-    {
-      "tag": "reserve",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -158,16 +122,23 @@
       }
     },
     {
-      "tag": "reserve-2",
+      "protocol": "loopback",
+      "settings": {
+        "inboundTag": "from-failover"
+      },
+      "tag": "to-reserve"
+    },
+    {
+      "tag": "reserve",
       "protocol": "vless",
       "settings": {
         "vnext": [
           {
-            "address": "144.31.172.220",
-            "port": 11443,
+            "address": "83.141.92.108",
+            "port": 443,
             "users": [
               {
-                "id": "dd552aba-f85d-4605-b628-fcc226afe179",
+                "id": "21515aa4-9c17-48d3-8395-3f3ccecc5900",
                 "encryption": "none",
                 "flow": "xtls-rprx-vision"
               }
@@ -179,9 +150,38 @@
         "network": "tcp",
         "security": "reality",
         "realitySettings": {
-          "serverName": "141.0.187.27",
-          "publicKey": "ifZk88fwSuaM-5NYcS2wXeJ3Ieojkj-T0zcuFT7PBkU",
-          "shortId": "cafbe8d6d681140d",
+          "serverName": "hosting.sywl5.club",
+          "publicKey": "eHdHpA-hKq3aXoVTW_ysflcYKmNbuCSExN167jKtnAY",
+          "shortId": "fa6ca0ce38e58033",
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "tag": "reserve-2",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "5.180.21.86",
+            "port": 443,
+            "users": [
+              {
+                "id": "86e548ab-a33a-4cf6-98dd-2fa1158afaaa",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "kazakhstan.letsconnectpoint.com",
+          "publicKey": "v36yrZJ-5Zikx9eh_SXaoDS2GuobOA4_WLagBVO0vxk",
+          "shortId": "a9c3f7e2",
           "fingerprint": "firefox"
         }
       }

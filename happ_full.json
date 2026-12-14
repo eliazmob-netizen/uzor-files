@@ -82,28 +82,25 @@
         "settings": {
           "vnext": [
             {
-              "address": "45.92.143.192",
-              "port": 8443,
+              "address": "sing-vl.w-mebel.pro",
+              "port": 443,
               "users": [
                 {
-                  "id": "73615e21-4571-447d-99ad-9c1f4d087578",
-                  "encryption": "none"
+                  "id": "f5d3b0f1-3b46-4d59-ba42-21de9c4b5171",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
                 }
               ]
             }
           ]
         },
         "streamSettings": {
-          "network": "xhttp",
-          "xhttpSettings": {
-            "path": "/xhttp",
-            "mode": "stream-one"
-          },
+          "network": "tcp",
           "security": "reality",
           "realitySettings": {
-            "serverName": "cdn-fr.cahmes.space",
-            "publicKey": "x4SMsuhbmd22EHfnfxPZfIQs2BuHT2mKFvL6UwSMWS0",
-            "shortId": "5c3b5015fc2885e4",
+            "serverName": "erast-gold.ru",
+            "publicKey": "mau_6oQC2h4dLiZ1MOmtyusV4bZJqCEDGotNsyY7clE",
+            "shortId": "737ab25e7b629964",
             "fingerprint": "firefox"
           }
         }
@@ -114,11 +111,11 @@
         "settings": {
           "vnext": [
             {
-              "address": "45.15.179.204",
-              "port": 8443,
+              "address": "83.141.93.103",
+              "port": 443,
               "users": [
                 {
-                  "id": "73615e21-4571-447d-99ad-9c1f4d087578",
+                  "id": "c763540b-7d25-4490-b01a-47893514ff58",
                   "encryption": "none"
                 }
               ]
@@ -126,16 +123,15 @@
           ]
         },
         "streamSettings": {
-          "network": "xhttp",
-          "xhttpSettings": {
-            "path": "/xhttp",
-            "mode": "stream-one"
+          "network": "grpc",
+          "grpcSettings": {
+            "serviceName": "grpc-matryoshka-rufi2"
           },
           "security": "reality",
           "realitySettings": {
-            "serverName": "cdn-plng.cahmes.space",
-            "publicKey": "CfNBTIsftRSg56DcYqqFTug11Ff4IirfnbUAzyL6ZmE",
-            "shortId": "39a5886e503ec5ab",
+            "serverName": "assets.sosun4ik.top",
+            "publicKey": "Kd-CdSxYQm2p-0p_tF_lkXN07vafGfvg0OpbKEG9QUk",
+            "shortId": "9c644068d147f1ac",
             "fingerprint": "firefox"
           }
         }
@@ -153,25 +149,58 @@
         "settings": {
           "vnext": [
             {
-              "address": "31.59.190.43",
-              "port": 18443,
+              "address": "45.88.177.7",
+              "port": 443,
               "users": [
                 {
-                  "id": "94da63e9-27f3-4a0e-8dea-3f9dbf3a92ec",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
+                  "id": "107f9488-11b1-4b69-b57a-f8c6fbc9a7b2",
+                  "encryption": "none"
                 }
               ]
             }
           ]
         },
         "streamSettings": {
-          "network": "tcp",
+          "network": "grpc",
+          "grpcSettings": {
+            "serviceName": "grpc-matryoshka-entry-9x4q"
+          },
           "security": "reality",
           "realitySettings": {
-            "serverName": "pol.vernavpn.ru",
-            "publicKey": "CO1cX5I7eLh6PuGuQ--wx-SRgc5pEiBgBbZLiZXKyXk",
-            "shortId": "",
+            "serverName": "assets.sosun4ik.top",
+            "publicKey": "mLdPAy9YYHWYCd0p8tNjc84qZn6QVfIQ1klcZMjHxFY",
+            "shortId": "c8df58dd5062193b",
+            "fingerprint": "firefox"
+          }
+        }
+      },
+      {
+        "tag": "reserve-2",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "assets.sosun4ik.top",
+              "port": 443,
+              "users": [
+                {
+                  "id": "107f9488-11b1-4b69-b57a-f8c6fbc9a7b2",
+                  "encryption": "none"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "grpc",
+          "grpcSettings": {
+            "serviceName": "grpc-matryoshka-entry-9x4q"
+          },
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "assets.sosun4ik.top",
+            "publicKey": "mLdPAy9YYHWYCd0p8tNjc84qZn6QVfIQ1klcZMjHxFY",
+            "shortId": "c8df58dd5062193b",
             "fingerprint": "firefox"
           }
         }
@@ -289,374 +318,6 @@
     }
   },
   {
-    "burstObservatory": {
-      "pingConfig": {
-        "connectivity": "https://www.gstatic.com/generate_204",
-        "destination": "https://speed.cloudflare.com/__down?bytes=25600",
-        "interval": "3m",
-        "sampling": 3,
-        "timeout": "3s"
-      },
-      "subjectSelector": [
-        "proxy"
-      ]
-    },
-    "dns": {
-      "queryStrategy": "UseIPv4",
-      "servers": [
-        "https://1.1.1.1/dns-query",
-        "https://9.9.9.9/dns-query"
-      ]
-    },
-    "inbounds": [
-      {
-        "listen": "127.0.0.1",
-        "port": 10808,
-        "protocol": "socks",
-        "settings": {
-          "auth": "noauth",
-          "udp": true
-        },
-        "sniffing": {
-          "destOverride": [
-            "http",
-            "tls",
-            "quic"
-          ],
-          "enabled": true,
-          "routeOnly": false
-        },
-        "tag": "socks"
-      },
-      {
-        "listen": "127.0.0.1",
-        "port": 10809,
-        "protocol": "http",
-        "settings": {
-          "allowTransparent": false
-        },
-        "sniffing": {
-          "destOverride": [
-            "http",
-            "tls",
-            "quic"
-          ],
-          "enabled": true,
-          "routeOnly": false
-        },
-        "tag": "http"
-      }
-    ],
-    "log": {
-      "loglevel": "warning"
-    },
-    "meta": null,
-    "outbounds": [
-      {
-        "tag": "proxy",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "31.59.190.43",
-              "port": 18443,
-              "users": [
-                {
-                  "id": "94da63e9-27f3-4a0e-8dea-3f9dbf3a92ec",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "pol.vernavpn.ru",
-            "publicKey": "CO1cX5I7eLh6PuGuQ--wx-SRgc5pEiBgBbZLiZXKyXk",
-            "shortId": "",
-            "fingerprint": "firefox"
-          }
-        }
-      },
-      {
-        "protocol": "freedom",
-        "tag": "direct"
-      },
-      {
-        "protocol": "blackhole",
-        "tag": "block"
-      }
-    ],
-    "remarks": "🤖⚡ Автозапуск ИИ",
-    "routing": {
-      "balancers": [
-        {
-          "fallbackTag": "proxy",
-          "selector": [
-            "proxy"
-          ],
-          "strategy": {
-            "type": "leastPing"
-          },
-          "tag": "auto_balancer"
-        }
-      ],
-      "domainMatcher": "hybrid",
-      "domainStrategy": "AsIs",
-      "rules": [
-        {
-          "type": "field",
-          "network": "udp",
-          "port": "443",
-          "outboundTag": "block"
-        },
-        {
-          "type": "field",
-          "domain": [
-            "geosite:category-ads-all"
-          ],
-          "outboundTag": "block"
-        },
-        {
-          "type": "field",
-          "domain": [
-            "geosite:category-porn"
-          ],
-          "outboundTag": "block"
-        },
-        {
-          "type": "field",
-          "domain": [
-            "geosite:private"
-          ],
-          "outboundTag": "direct"
-        },
-        {
-          "type": "field",
-          "ip": [
-            "geoip:private",
-            "10.0.0.0/8",
-            "172.16.0.0/12",
-            "192.168.0.0/16"
-          ],
-          "outboundTag": "direct"
-        },
-        {
-          "type": "field",
-          "protocol": [
-            "bittorrent"
-          ],
-          "outboundTag": "direct"
-        },
-        {
-          "type": "field",
-          "domain": [
-            "domain:gemini.google.com",
-            "domain:generativelanguage.googleapis.com",
-            "domain:aistudio.google.com",
-            "domain:makersuite.google.com",
-            "domain:bard.google.com",
-            "domain:geminiweb-pa.clients6.google.com",
-            "domain:proactivebackend-pa.googleapis.com",
-            "domain:proactivebackend-pa.clients6.google.com",
-            "domain:alkalimakersuite-pa.clients6.google.com",
-            "domain:alkalimining-pa.googleapis.com",
-            "domain:geller-pa.googleapis.com",
-            "domain:waa-pa.clients6.google.com",
-            "domain:ai.google.dev",
-            "domain:gemini.gstatic.com",
-            "domain:accounts.google.com",
-            "domain:oauth2.googleapis.com",
-            "domain:apis.google.com",
-            "domain:signaler-pa.clients6.google.com",
-            "domain:googleusercontent.com",
-            "domain:usercontent.goog",
-            "domain:ggpht.com",
-            "domain:gvt1.com",
-            "domain:myaccount.google.com",
-            "domain:ogs.google.com",
-            "domain:consent.google.com",
-            "domain:recaptcha.net",
-            "domain:withgoogle.com",
-            "domain:notebooklm.google.com",
-            "domain:notebook.google.com",
-            "domain:notebook.google",
-            "domain:googleapis.com",
-            "domain:clients6.google.com",
-            "domain:gstatic.com",
-            "domain:claude.ai",
-            "domain:anthropic.com",
-            "domain:claude.com",
-            "domain:api.anthropic.com",
-            "domain:flow.google.com",
-            "domain:labs.google",
-            "domain:labs.google.com",
-            "domain:aisandbox-pa.googleapis.com",
-            "domain:aisandbox-pa-webchannel.clients6.google.com",
-            "domain:content-aisandbox-pa.googleapis.com",
-            "domain:storage.googleapis.com"
-          ],
-          "balancerTag": "auto_balancer"
-        },
-        {
-          "type": "field",
-          "network": "tcp,udp",
-          "balancerTag": "auto_balancer"
-        }
-      ]
-    }
-  },
-  {
-    "dns": {
-      "queryStrategy": "UseIPv4",
-      "servers": [
-        "https://1.1.1.1/dns-query",
-        "https://9.9.9.9/dns-query"
-      ]
-    },
-    "inbounds": [
-      {
-        "listen": "127.0.0.1",
-        "port": 10808,
-        "protocol": "socks",
-        "settings": {
-          "auth": "noauth",
-          "udp": true
-        },
-        "sniffing": {
-          "destOverride": [
-            "http",
-            "tls",
-            "quic"
-          ],
-          "enabled": true,
-          "routeOnly": false
-        },
-        "tag": "socks"
-      },
-      {
-        "listen": "127.0.0.1",
-        "port": 10809,
-        "protocol": "http",
-        "settings": {
-          "allowTransparent": false
-        },
-        "sniffing": {
-          "destOverride": [
-            "http",
-            "tls",
-            "quic"
-          ],
-          "enabled": true,
-          "routeOnly": false
-        },
-        "tag": "http"
-      }
-    ],
-    "log": {
-      "loglevel": "warning"
-    },
-    "meta": null,
-    "outbounds": [
-      {
-        "tag": "proxy",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "31.59.190.43",
-              "port": 18443,
-              "users": [
-                {
-                  "id": "94da63e9-27f3-4a0e-8dea-3f9dbf3a92ec",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "pol.vernavpn.ru",
-            "publicKey": "CO1cX5I7eLh6PuGuQ--wx-SRgc5pEiBgBbZLiZXKyXk",
-            "shortId": "",
-            "fingerprint": "firefox"
-          }
-        }
-      },
-      {
-        "protocol": "freedom",
-        "tag": "direct"
-      },
-      {
-        "protocol": "blackhole",
-        "tag": "block"
-      }
-    ],
-    "remarks": "🤖 ИИ | 🇳🇱 Нидерланды",
-    "routing": {
-      "domainMatcher": "hybrid",
-      "domainStrategy": "AsIs",
-      "rules": [
-        {
-          "type": "field",
-          "network": "udp",
-          "port": "443",
-          "outboundTag": "block"
-        },
-        {
-          "type": "field",
-          "domain": [
-            "geosite:category-ads-all"
-          ],
-          "outboundTag": "block"
-        },
-        {
-          "type": "field",
-          "domain": [
-            "geosite:category-porn"
-          ],
-          "outboundTag": "block"
-        },
-        {
-          "type": "field",
-          "domain": [
-            "geosite:private"
-          ],
-          "outboundTag": "direct"
-        },
-        {
-          "type": "field",
-          "ip": [
-            "geoip:private",
-            "10.0.0.0/8",
-            "172.16.0.0/12",
-            "192.168.0.0/16"
-          ],
-          "outboundTag": "direct"
-        },
-        {
-          "type": "field",
-          "protocol": [
-            "bittorrent"
-          ],
-          "outboundTag": "direct"
-        },
-        {
-          "type": "field",
-          "network": "tcp,udp",
-          "outboundTag": "proxy"
-        }
-      ]
-    }
-  },
-  {
     "dns": {
       "queryStrategy": "UseIPv4",
       "servers": [
@@ -726,11 +387,11 @@
         "settings": {
           "vnext": [
             {
-              "address": "45.92.143.192",
-              "port": 8443,
+              "address": "83.141.93.103",
+              "port": 443,
               "users": [
                 {
-                  "id": "73615e21-4571-447d-99ad-9c1f4d087578",
+                  "id": "c763540b-7d25-4490-b01a-47893514ff58",
                   "encryption": "none"
                 }
               ]
@@ -738,16 +399,15 @@
           ]
         },
         "streamSettings": {
-          "network": "xhttp",
-          "xhttpSettings": {
-            "path": "/xhttp",
-            "mode": "stream-one"
+          "network": "grpc",
+          "grpcSettings": {
+            "serviceName": "grpc-matryoshka-rufi2"
           },
           "security": "reality",
           "realitySettings": {
-            "serverName": "cdn-fr.cahmes.space",
-            "publicKey": "x4SMsuhbmd22EHfnfxPZfIQs2BuHT2mKFvL6UwSMWS0",
-            "shortId": "5c3b5015fc2885e4",
+            "serverName": "assets.sosun4ik.top",
+            "publicKey": "Kd-CdSxYQm2p-0p_tF_lkXN07vafGfvg0OpbKEG9QUk",
+            "shortId": "9c644068d147f1ac",
             "fingerprint": "firefox"
           }
         }
@@ -761,7 +421,7 @@
         "tag": "block"
       }
     ],
-    "remarks": "🇫🇷 Франция - Париж",
+    "remarks": "🇫🇮 Финляндия",
     "routing": {
       "domainMatcher": "hybrid",
       "domainStrategy": "AsIs",
@@ -896,11 +556,11 @@
         "settings": {
           "vnext": [
             {
-              "address": "45.15.179.204",
-              "port": 8443,
+              "address": "45.88.177.7",
+              "port": 443,
               "users": [
                 {
-                  "id": "73615e21-4571-447d-99ad-9c1f4d087578",
+                  "id": "107f9488-11b1-4b69-b57a-f8c6fbc9a7b2",
                   "encryption": "none"
                 }
               ]
@@ -908,16 +568,15 @@
           ]
         },
         "streamSettings": {
-          "network": "xhttp",
-          "xhttpSettings": {
-            "path": "/xhttp",
-            "mode": "stream-one"
+          "network": "grpc",
+          "grpcSettings": {
+            "serviceName": "grpc-matryoshka-entry-9x4q"
           },
           "security": "reality",
           "realitySettings": {
-            "serverName": "cdn-plng.cahmes.space",
-            "publicKey": "CfNBTIsftRSg56DcYqqFTug11Ff4IirfnbUAzyL6ZmE",
-            "shortId": "39a5886e503ec5ab",
+            "serverName": "assets.sosun4ik.top",
+            "publicKey": "mLdPAy9YYHWYCd0p8tNjc84qZn6QVfIQ1klcZMjHxFY",
+            "shortId": "c8df58dd5062193b",
             "fingerprint": "firefox"
           }
         }
@@ -931,7 +590,343 @@
         "tag": "block"
       }
     ],
-    "remarks": "🇵🇱 Польша 2",
+    "remarks": "🇩🇪 Германия",
+    "routing": {
+      "domainMatcher": "hybrid",
+      "domainStrategy": "AsIs",
+      "rules": [
+        {
+          "type": "field",
+          "network": "udp",
+          "port": "443",
+          "outboundTag": "block"
+        },
+        {
+          "type": "field",
+          "domain": [
+            "geosite:category-ads-all"
+          ],
+          "outboundTag": "block"
+        },
+        {
+          "type": "field",
+          "domain": [
+            "geosite:category-porn"
+          ],
+          "outboundTag": "block"
+        },
+        {
+          "type": "field",
+          "domain": [
+            "geosite:private",
+            "geosite:category-gov-ru",
+            "geosite:category-ru",
+            "domain:ru",
+            "domain:su",
+            "domain:sslip.io",
+            "domain:nip.io"
+          ],
+          "outboundTag": "direct"
+        },
+        {
+          "type": "field",
+          "ip": [
+            "geoip:ru",
+            "geoip:private",
+            "10.0.0.0/8",
+            "100.64.0.0/10",
+            "172.16.0.0/12",
+            "192.168.0.0/16"
+          ],
+          "outboundTag": "direct"
+        },
+        {
+          "type": "field",
+          "protocol": [
+            "bittorrent"
+          ],
+          "outboundTag": "direct"
+        },
+        {
+          "type": "field",
+          "network": "tcp,udp",
+          "outboundTag": "proxy"
+        }
+      ]
+    }
+  },
+  {
+    "dns": {
+      "queryStrategy": "UseIPv4",
+      "servers": [
+        "https://1.1.1.1/dns-query",
+        "https://9.9.9.9/dns-query",
+        {
+          "address": "localhost",
+          "domains": [
+            "geosite:private",
+            "geosite:category-gov-ru",
+            "geosite:category-ru",
+            "domain:ru",
+            "domain:su",
+            "domain:xn--p1ai"
+          ],
+          "skipFallback": true
+        }
+      ]
+    },
+    "inbounds": [
+      {
+        "listen": "127.0.0.1",
+        "port": 10808,
+        "protocol": "socks",
+        "settings": {
+          "auth": "noauth",
+          "udp": true
+        },
+        "sniffing": {
+          "destOverride": [
+            "http",
+            "tls",
+            "quic"
+          ],
+          "enabled": true,
+          "routeOnly": false
+        },
+        "tag": "socks"
+      },
+      {
+        "listen": "127.0.0.1",
+        "port": 10809,
+        "protocol": "http",
+        "settings": {
+          "allowTransparent": false
+        },
+        "sniffing": {
+          "destOverride": [
+            "http",
+            "tls",
+            "quic"
+          ],
+          "enabled": true,
+          "routeOnly": false
+        },
+        "tag": "http"
+      }
+    ],
+    "log": {
+      "loglevel": "warning"
+    },
+    "meta": null,
+    "outbounds": [
+      {
+        "tag": "proxy",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "assets.sosun4ik.top",
+              "port": 443,
+              "users": [
+                {
+                  "id": "107f9488-11b1-4b69-b57a-f8c6fbc9a7b2",
+                  "encryption": "none"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "grpc",
+          "grpcSettings": {
+            "serviceName": "grpc-matryoshka-entry-9x4q"
+          },
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "assets.sosun4ik.top",
+            "publicKey": "mLdPAy9YYHWYCd0p8tNjc84qZn6QVfIQ1klcZMjHxFY",
+            "shortId": "c8df58dd5062193b",
+            "fingerprint": "firefox"
+          }
+        }
+      },
+      {
+        "protocol": "freedom",
+        "tag": "direct"
+      },
+      {
+        "protocol": "blackhole",
+        "tag": "block"
+      }
+    ],
+    "remarks": "🇩🇪 Германия 2",
+    "routing": {
+      "domainMatcher": "hybrid",
+      "domainStrategy": "AsIs",
+      "rules": [
+        {
+          "type": "field",
+          "network": "udp",
+          "port": "443",
+          "outboundTag": "block"
+        },
+        {
+          "type": "field",
+          "domain": [
+            "geosite:category-ads-all"
+          ],
+          "outboundTag": "block"
+        },
+        {
+          "type": "field",
+          "domain": [
+            "geosite:category-porn"
+          ],
+          "outboundTag": "block"
+        },
+        {
+          "type": "field",
+          "domain": [
+            "geosite:private",
+            "geosite:category-gov-ru",
+            "geosite:category-ru",
+            "domain:ru",
+            "domain:su",
+            "domain:sslip.io",
+            "domain:nip.io"
+          ],
+          "outboundTag": "direct"
+        },
+        {
+          "type": "field",
+          "ip": [
+            "geoip:ru",
+            "geoip:private",
+            "10.0.0.0/8",
+            "100.64.0.0/10",
+            "172.16.0.0/12",
+            "192.168.0.0/16"
+          ],
+          "outboundTag": "direct"
+        },
+        {
+          "type": "field",
+          "protocol": [
+            "bittorrent"
+          ],
+          "outboundTag": "direct"
+        },
+        {
+          "type": "field",
+          "network": "tcp,udp",
+          "outboundTag": "proxy"
+        }
+      ]
+    }
+  },
+  {
+    "dns": {
+      "queryStrategy": "UseIPv4",
+      "servers": [
+        "https://1.1.1.1/dns-query",
+        "https://9.9.9.9/dns-query",
+        {
+          "address": "localhost",
+          "domains": [
+            "geosite:private",
+            "geosite:category-gov-ru",
+            "geosite:category-ru",
+            "domain:ru",
+            "domain:su",
+            "domain:xn--p1ai"
+          ],
+          "skipFallback": true
+        }
+      ]
+    },
+    "inbounds": [
+      {
+        "listen": "127.0.0.1",
+        "port": 10808,
+        "protocol": "socks",
+        "settings": {
+          "auth": "noauth",
+          "udp": true
+        },
+        "sniffing": {
+          "destOverride": [
+            "http",
+            "tls",
+            "quic"
+          ],
+          "enabled": true,
+          "routeOnly": false
+        },
+        "tag": "socks"
+      },
+      {
+        "listen": "127.0.0.1",
+        "port": 10809,
+        "protocol": "http",
+        "settings": {
+          "allowTransparent": false
+        },
+        "sniffing": {
+          "destOverride": [
+            "http",
+            "tls",
+            "quic"
+          ],
+          "enabled": true,
+          "routeOnly": false
+        },
+        "tag": "http"
+      }
+    ],
+    "log": {
+      "loglevel": "warning"
+    },
+    "meta": null,
+    "outbounds": [
+      {
+        "tag": "proxy",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "sing-vl.w-mebel.pro",
+              "port": 443,
+              "users": [
+                {
+                  "id": "f5d3b0f1-3b46-4d59-ba42-21de9c4b5171",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "erast-gold.ru",
+            "publicKey": "mau_6oQC2h4dLiZ1MOmtyusV4bZJqCEDGotNsyY7clE",
+            "shortId": "737ab25e7b629964",
+            "fingerprint": "firefox"
+          }
+        }
+      },
+      {
+        "protocol": "freedom",
+        "tag": "direct"
+      },
+      {
+        "protocol": "blackhole",
+        "tag": "block"
+      }
+    ],
+    "remarks": "🇸🇬 Сингапур",
     "routing": {
       "domainMatcher": "hybrid",
       "domainStrategy": "AsIs",

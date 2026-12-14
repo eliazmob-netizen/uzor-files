@@ -71,7 +71,7 @@ dns:
     ipcidr:
     - 240.0.0.0/4
 proxies:
-- name: 🇩🇪 Германия | 1000ttank_clash.yaml_5 | 1.97 Mbps 📺360p
+- name: 🇩🇪 Германия | 10Dream_mix.txt_2 | 1.01 Mbps 📺360p
   type: vless
   server: 193.202.10.105
   port: 18443
@@ -85,7 +85,55 @@ proxies:
   reality-opts:
     public-key: ulfjdJGzy7zVIaUZZFi5Rg3Pd2qV-OZsD--s29dS7Tk
     short-id: '3379a30a9aebb4b2'
-- name: 🇳🇱 Нидерланды | penhandev_1 | 11.84 Mbps 📺360p
+- name: 🇳🇱 Нидерланды | 0xRadikal_clash.yaml_7 | 0.39 Mbps 📺360p
+  type: vless
+  server: 50.7.176.65
+  port: 443
+  uuid: 3a308c69-233d-4f01-95cb-e9a3e394ee5f
+  udp: true
+  tls: true
+  network: tcp
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  servername: smart2.khinikadze.com
+  reality-opts:
+    public-key: lIZbI6KG18rkVDyMhLo7e6KvmffxR6fvFNzzC-O9vT8
+    short-id: ''
+- name: 🇩🇪 Германия | rekt0ro_all-clash.yaml | 11.40 Mbps 📺720p
+  type: vless
+  server: 45.135.194.154
+  port: 443
+  uuid: 9cdf5010-1b94-4f21-8aff-62fb88a50537
+  udp: true
+  tls: true
+  network: ws
+  client-fingerprint: chrome
+  servername: 45.135.194.154
+  alpn:
+  - http/1.1
+  skip-cert-verify: true
+  ws-opts:
+    path: /connect-main
+    headers:
+      Host: 45.135.194.154
+- name: 🇳🇱 Нидерланды | Barabama_6 | 4.33 Mbps 📺360p
+  type: vless
+  server: 94.241.172.107
+  port: 443
+  uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
+  udp: true
+  tls: true
+  network: xhttp
+  client-fingerprint: safari
+  servername: 94.241.172.107
+  alpn:
+  - h2
+  - http/1.1
+  skip-cert-verify: true
+  xhttp-opts:
+    path: /assets/nl02/
+    mode: packet-up
+- name: '🇳🇱 Нидерланды | Barabama_6 | 4.33 Mbps 📺360p #2'
   type: vless
   server: 94.241.172.107
   port: 443
@@ -102,52 +150,32 @@ proxies:
   xhttp-opts:
     path: /assets/nl02/
     mode: packet-up
-- name: '🇳🇱 Нидерланды | penhandev_1 | 11.84 Mbps 📺360p #2'
-  type: vless
-  server: 94.241.172.107
-  port: 443
-  uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
+- name: 🇩🇪 Германия | sakha1370 | 1.05 Mbps 📺360p
+  type: trojan
+  server: 45.129.228.124
+  port: 20003
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   udp: true
-  tls: true
-  network: xhttp
+  network: tcp
   client-fingerprint: chrome
-  servername: 94.241.172.107
-  alpn:
-  - h2
-  - http/1.1
   skip-cert-verify: true
-  xhttp-opts:
-    path: /assets/nl02/
-    mode: packet-up
-- name: 🇩🇪 Германия | 0xRadikal_clash.yaml_5_2 | 5.27 Mbps 📺720p
-  type: ss
-  server: 18.185.110.115
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+- name: '🇩🇪 Германия | sakha1370 | 1.05 Mbps 📺360p #2'
+  type: trojan
+  server: 45.129.228.124
+  port: 20003
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   udp: true
-- name: 🇯🇵 Япония | 10Dream_mix.txt_2 | 2.03 Mbps 📺360p
+  network: tcp
+  client-fingerprint: chrome
+  skip-cert-verify: true
+- name: 🇯🇵 Япония | 0xRadikal_clash.yaml_23 | 0.91 Mbps 📺360p
   type: ss
-  server: 8.216.0.168
+  server: 8.211.132.94
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
   udp: true
-- name: 🇯🇵 Япония | 0xRadikal_clash.yaml_14 | 1.85 Mbps 📺360p
-  type: ss
-  server: 47.74.9.21
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 Япония | 0xRadikal_clash.yaml_14 | 1.37 Mbps 📺360p
-  type: ss
-  server: 8.209.221.90
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇫🇮 Финляндия | 0xRadikal_clash.yaml_43 | 4.17 Mbps 📺360p
+- name: 🇫🇮 Финляндия | 0xRadikal_clash.yaml_43 | 2.84 Mbps 📺360p
   type: vless
   server: 144.31.129.48
   port: 443
@@ -161,6 +189,20 @@ proxies:
   reality-opts:
     public-key: Eu9Z6KZECXrwDMXBiNritZRaAR-O62AyOEh5_w-8xHE
     short-id: 'e5853a24e1dcb789'
+- name: '🇩🇪 Германия | 10Dream_mix.txt_2 | 1.01 Mbps 📺360p #2'
+  type: vless
+  server: 193.202.10.105
+  port: 18443
+  uuid: d3eae435-38f7-4f2b-98d3-8a7ea360515c
+  udp: true
+  tls: true
+  network: tcp
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  servername: germ57.snowdnvpno4.com
+  reality-opts:
+    public-key: ulfjdJGzy7zVIaUZZFi5Rg3Pd2qV-OZsD--s29dS7Tk
+    short-id: '3379a30a9aebb4b2'
 proxy-providers:
   top_source:
     type: http
@@ -176,36 +218,25 @@ proxy-groups:
   type: select
   proxies:
   - 🌍 Без РФ
-  - 🤖 ИИ
   - 🌍 Страны
   - 🌐 Все серверы
 - name: 🌍 Без РФ
   type: url-test
   proxies:
-  - '🇳🇱 Нидерланды | penhandev_1 | 11.84 Mbps 📺360p #2'
-  - 🇳🇱 Нидерланды | penhandev_1 | 11.84 Mbps 📺360p
-  - 🇩🇪 Германия | 0xRadikal_clash.yaml_5_2 | 5.27 Mbps 📺720p
-  - 🇫🇮 Финляндия | 0xRadikal_clash.yaml_43 | 4.17 Mbps 📺360p
-  - 🇯🇵 Япония | 10Dream_mix.txt_2 | 2.03 Mbps 📺360p
-  - 🇩🇪 Германия | 1000ttank_clash.yaml_5 | 1.97 Mbps 📺360p
-  - 🇯🇵 Япония | 0xRadikal_clash.yaml_14 | 1.85 Mbps 📺360p
-  - 🇯🇵 Япония | 0xRadikal_clash.yaml_14 | 1.37 Mbps 📺360p
+  - 🇩🇪 Германия | 10Dream_mix.txt_2 | 1.01 Mbps 📺360p
+  - 🇩🇪 Германия | rekt0ro_all-clash.yaml | 11.40 Mbps 📺720p
+  - 🇳🇱 Нидерланды | Barabama_6 | 4.33 Mbps 📺360p
+  - '🇳🇱 Нидерланды | Barabama_6 | 4.33 Mbps 📺360p #2'
+  - 🇫🇮 Финляндия | 0xRadikal_clash.yaml_43 | 2.84 Mbps 📺360p
+  - 🇩🇪 Германия | sakha1370 | 1.05 Mbps 📺360p
+  - '🇩🇪 Германия | sakha1370 | 1.05 Mbps 📺360p #2'
+  - '🇩🇪 Германия | 10Dream_mix.txt_2 | 1.01 Mbps 📺360p #2'
+  - 🇯🇵 Япония | 0xRadikal_clash.yaml_23 | 0.91 Mbps 📺360p
+  - 🇳🇱 Нидерланды | 0xRadikal_clash.yaml_7 | 0.39 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
   lazy: true
-- name: 🤖 ИИ
-  type: fallback
-  url: https://www.gstatic.com/generate_204
-  interval: 180
-  timeout: 8000
-  max-failed-times: 3
-  lazy: true
-  expected-status: '204'
-  proxies:
-  - 🇯🇵 Япония | 10Dream_mix.txt_2 | 2.03 Mbps 📺360p
-  - 🇯🇵 Япония | 0xRadikal_clash.yaml_14 | 1.85 Mbps 📺360p
-  - 🇯🇵 Япония | 0xRadikal_clash.yaml_14 | 1.37 Mbps 📺360p
 - name: 🌍 Страны
   type: select
   proxies:
@@ -216,14 +247,16 @@ proxy-groups:
 - name: 🌐 Все серверы
   type: url-test
   proxies:
-  - 🇩🇪 Германия | 1000ttank_clash.yaml_5 | 1.97 Mbps 📺360p
-  - 🇳🇱 Нидерланды | penhandev_1 | 11.84 Mbps 📺360p
-  - '🇳🇱 Нидерланды | penhandev_1 | 11.84 Mbps 📺360p #2'
-  - 🇩🇪 Германия | 0xRadikal_clash.yaml_5_2 | 5.27 Mbps 📺720p
-  - 🇯🇵 Япония | 10Dream_mix.txt_2 | 2.03 Mbps 📺360p
-  - 🇯🇵 Япония | 0xRadikal_clash.yaml_14 | 1.85 Mbps 📺360p
-  - 🇯🇵 Япония | 0xRadikal_clash.yaml_14 | 1.37 Mbps 📺360p
-  - 🇫🇮 Финляндия | 0xRadikal_clash.yaml_43 | 4.17 Mbps 📺360p
+  - 🇩🇪 Германия | 10Dream_mix.txt_2 | 1.01 Mbps 📺360p
+  - 🇳🇱 Нидерланды | 0xRadikal_clash.yaml_7 | 0.39 Mbps 📺360p
+  - 🇩🇪 Германия | rekt0ro_all-clash.yaml | 11.40 Mbps 📺720p
+  - 🇳🇱 Нидерланды | Barabama_6 | 4.33 Mbps 📺360p
+  - '🇳🇱 Нидерланды | Barabama_6 | 4.33 Mbps 📺360p #2'
+  - 🇩🇪 Германия | sakha1370 | 1.05 Mbps 📺360p
+  - '🇩🇪 Германия | sakha1370 | 1.05 Mbps 📺360p #2'
+  - 🇯🇵 Япония | 0xRadikal_clash.yaml_23 | 0.91 Mbps 📺360p
+  - 🇫🇮 Финляндия | 0xRadikal_clash.yaml_43 | 2.84 Mbps 📺360p
+  - '🇩🇪 Германия | 10Dream_mix.txt_2 | 1.01 Mbps 📺360p #2'
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -231,8 +264,11 @@ proxy-groups:
 - name: 🗺 🇩🇪 Германия
   type: url-test
   proxies:
-  - 🇩🇪 Германия | 0xRadikal_clash.yaml_5_2 | 5.27 Mbps 📺720p
-  - 🇩🇪 Германия | 1000ttank_clash.yaml_5 | 1.97 Mbps 📺360p
+  - 🇩🇪 Германия | 10Dream_mix.txt_2 | 1.01 Mbps 📺360p
+  - 🇩🇪 Германия | rekt0ro_all-clash.yaml | 11.40 Mbps 📺720p
+  - 🇩🇪 Германия | sakha1370 | 1.05 Mbps 📺360p
+  - '🇩🇪 Германия | sakha1370 | 1.05 Mbps 📺360p #2'
+  - '🇩🇪 Германия | 10Dream_mix.txt_2 | 1.01 Mbps 📺360p #2'
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -240,8 +276,9 @@ proxy-groups:
 - name: 🗺 🇳🇱 Нидерланды
   type: url-test
   proxies:
-  - '🇳🇱 Нидерланды | penhandev_1 | 11.84 Mbps 📺360p #2'
-  - 🇳🇱 Нидерланды | penhandev_1 | 11.84 Mbps 📺360p
+  - 🇳🇱 Нидерланды | Barabama_6 | 4.33 Mbps 📺360p
+  - '🇳🇱 Нидерланды | Barabama_6 | 4.33 Mbps 📺360p #2'
+  - 🇳🇱 Нидерланды | 0xRadikal_clash.yaml_7 | 0.39 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -249,7 +286,7 @@ proxy-groups:
 - name: 🗺 🇫🇮 Финляндия
   type: url-test
   proxies:
-  - 🇫🇮 Финляндия | 0xRadikal_clash.yaml_43 | 4.17 Mbps 📺360p
+  - 🇫🇮 Финляндия | 0xRadikal_clash.yaml_43 | 2.84 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -257,9 +294,7 @@ proxy-groups:
 - name: 🗺 🇯🇵 Япония
   type: url-test
   proxies:
-  - 🇯🇵 Япония | 10Dream_mix.txt_2 | 2.03 Mbps 📺360p
-  - 🇯🇵 Япония | 0xRadikal_clash.yaml_14 | 1.85 Mbps 📺360p
-  - 🇯🇵 Япония | 0xRadikal_clash.yaml_14 | 1.37 Mbps 📺360p
+  - 🇯🇵 Япония | 0xRadikal_clash.yaml_23 | 0.91 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -382,48 +417,4 @@ rules:
 - DOMAIN-SUFFIX,trafficjunky.net,🛡 Реклама
 - DOMAIN-SUFFIX,juicyads.com,🛡 Реклама
 - RULE-SET,oisd-nsfw-small,🔞 18+
-- DOMAIN-SUFFIX,gemini.google.com,🤖 ИИ
-- DOMAIN-SUFFIX,generativelanguage.googleapis.com,🤖 ИИ
-- DOMAIN-SUFFIX,aistudio.google.com,🤖 ИИ
-- DOMAIN-SUFFIX,makersuite.google.com,🤖 ИИ
-- DOMAIN-SUFFIX,bard.google.com,🤖 ИИ
-- DOMAIN-SUFFIX,geminiweb-pa.clients6.google.com,🤖 ИИ
-- DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com,🤖 ИИ
-- DOMAIN-SUFFIX,proactivebackend-pa.clients6.google.com,🤖 ИИ
-- DOMAIN-SUFFIX,alkalimakersuite-pa.clients6.google.com,🤖 ИИ
-- DOMAIN-SUFFIX,alkalimining-pa.googleapis.com,🤖 ИИ
-- DOMAIN-SUFFIX,geller-pa.googleapis.com,🤖 ИИ
-- DOMAIN-SUFFIX,waa-pa.clients6.google.com,🤖 ИИ
-- DOMAIN-SUFFIX,ai.google.dev,🤖 ИИ
-- DOMAIN-SUFFIX,gemini.gstatic.com,🤖 ИИ
-- DOMAIN-SUFFIX,accounts.google.com,🤖 ИИ
-- DOMAIN-SUFFIX,oauth2.googleapis.com,🤖 ИИ
-- DOMAIN-SUFFIX,apis.google.com,🤖 ИИ
-- DOMAIN-SUFFIX,signaler-pa.clients6.google.com,🤖 ИИ
-- DOMAIN-SUFFIX,googleusercontent.com,🤖 ИИ
-- DOMAIN-SUFFIX,usercontent.goog,🤖 ИИ
-- DOMAIN-SUFFIX,ggpht.com,🤖 ИИ
-- DOMAIN-SUFFIX,gvt1.com,🤖 ИИ
-- DOMAIN-SUFFIX,myaccount.google.com,🤖 ИИ
-- DOMAIN-SUFFIX,ogs.google.com,🤖 ИИ
-- DOMAIN-SUFFIX,consent.google.com,🤖 ИИ
-- DOMAIN-SUFFIX,recaptcha.net,🤖 ИИ
-- DOMAIN-SUFFIX,withgoogle.com,🤖 ИИ
-- DOMAIN-SUFFIX,notebooklm.google.com,🤖 ИИ
-- DOMAIN-SUFFIX,notebook.google.com,🤖 ИИ
-- DOMAIN-SUFFIX,notebook.google,🤖 ИИ
-- DOMAIN-SUFFIX,googleapis.com,🤖 ИИ
-- DOMAIN-SUFFIX,clients6.google.com,🤖 ИИ
-- DOMAIN-SUFFIX,gstatic.com,🤖 ИИ
-- DOMAIN-SUFFIX,claude.ai,🤖 ИИ
-- DOMAIN-SUFFIX,anthropic.com,🤖 ИИ
-- DOMAIN-SUFFIX,claude.com,🤖 ИИ
-- DOMAIN-SUFFIX,api.anthropic.com,🤖 ИИ
-- DOMAIN-SUFFIX,flow.google.com,🤖 ИИ
-- DOMAIN-SUFFIX,labs.google,🤖 ИИ
-- DOMAIN-SUFFIX,labs.google.com,🤖 ИИ
-- DOMAIN-SUFFIX,aisandbox-pa.googleapis.com,🤖 ИИ
-- DOMAIN-SUFFIX,aisandbox-pa-webchannel.clients6.google.com,🤖 ИИ
-- DOMAIN-SUFFIX,content-aisandbox-pa.googleapis.com,🤖 ИИ
-- DOMAIN-SUFFIX,storage.googleapis.com,🤖 ИИ
 - MATCH,🚀 Выбор

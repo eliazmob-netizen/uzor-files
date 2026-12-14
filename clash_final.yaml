@@ -124,7 +124,7 @@ proxies:
   udp: true
   tls: true
   network: tcp
-  client-fingerprint: firefox
+  client-fingerprint: chrome
   flow: xtls-rprx-vision
   servername: eng.milas.top
   reality-opts:
@@ -144,7 +144,7 @@ proxies:
   reality-opts:
     public-key: ulfjdJGzy7zVIaUZZFi5Rg3Pd2qV-OZsD--s29dS7Tk
     short-id: '3379a30a9aebb4b2'
-- name: 🇩🇪 Германия | vlessforu_working_configs.txt | 1.83 Mbps 📺360p
+- name: 🇩🇪 Германия | rtwo2_everything.txt | 0.77 Mbps 📺360p
   type: vless
   server: 45.15.186.234
   port: 8443
@@ -278,7 +278,7 @@ proxies:
   cipher: aes-256-cfb
   password: amazonskr05
   udp: true
-- name: 🇫🇮 Финляндия | vlessforu_working_configs.txt | 6.27 Mbps 📺360p
+- name: 🇷🇺 Россия | vlessforu_working_configs.txt | 6.27 Mbps 📺360p
   type: vless
   server: 83.141.92.108
   port: 443
@@ -367,20 +367,6 @@ proxies:
   reality-opts:
     public-key: DPgy6aoLr31jW8K0fIOk6coV8PxoqyvTw9mXOLFbgUU
     short-id: '021461cc1e7a419e'
-- name: '🇳🇱 Нидерланды | whoahaow_bypass-2.txt | 4.36 Mbps 📺360p #2'
-  type: vless
-  server: 185.4.115.100
-  port: 443
-  uuid: 130f6ea6-98d7-4c23-a60f-445f447f68f7
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  servername: nl2.avxedge.com
-  reality-opts:
-    public-key: TTrqLTCVw6ycTIcLiuIMwcpInJOq670HbgsYrPoM2Ao
-    short-id: '5cd00bdee1c7ceb3'
 - name: 🇳🇱 Нидерланды | vlessforu_working_configs.txt | 3.17 Mbps 📺360p
   type: vless
   server: 31.59.190.43
@@ -403,42 +389,27 @@ proxies:
   udp: true
   tls: true
   network: tcp
-  client-fingerprint: firefox
+  client-fingerprint: chrome
   flow: xtls-rprx-vision
   servername: eng.milas.top
   reality-opts:
     public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
     short-id: '4fa44664f6a566d3'
-- name: 🇺🇸 США - New York City | rekt0ro_all-clash.yaml | 1.93 Mbps 📺360p
+- name: 🇷🇺 Россия | vlessforu_working_configs.txt | 1.83 Mbps 📺360p
   type: vless
-  server: 147.90.235.217
-  port: 443
-  uuid: 95967c4e-f3ed-441c-b593-1b1e70f6154a
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  servername: us.milas.top
-  reality-opts:
-    public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
-    short-id: '4fa44664f6a566d3'
-- name: '🇩🇪 Германия | vlessforu_working_configs.txt | 1.83 Mbps 📺360p #2'
-  type: vless
-  server: 45.15.186.234
+  server: 45.15.186.235
   port: 8443
   uuid: 73615e21-4571-447d-99ad-9c1f4d087578
   udp: true
   tls: true
   network: xhttp
-  client-fingerprint: firefox
-  servername: cdn-de.cahmes.space
+  client-fingerprint: safari
+  servername: cdn-nl.cahmes.space
   reality-opts:
-    public-key: LP7yXSC50lHfxW-BuRQ3OLDBNncF2KVnMgVJuX9XR2w
-    short-id: '35cd2022241da999'
+    public-key: R3xeImGP5Bsx42LkRruIs3vIKHnPVR9aodbouAiemzM
+    short-id: 'd73a212e98084d3b'
   xhttp-opts:
     path: /xhttp
-    host: 45.15.186.234
     mode: stream-one
 - name: '🇫🇮 Финляндия | rekt0ro_all-clash.yaml | 1.34 Mbps 📺360p #2'
   type: vless
@@ -512,23 +483,25 @@ proxies:
   reality-opts:
     public-key: MTckR4GDlgw8BzqJQh5l5f9N_kUyc1RdkY4otPcmEV0
     short-id: 'c5265be9bcd5c30c'
+- name: '🇩🇪 Германия | rtwo2_everything.txt | 0.77 Mbps 📺360p #2'
+  type: vless
+  server: 45.15.186.234
+  port: 8443
+  uuid: 73615e21-4571-447d-99ad-9c1f4d087578
+  udp: true
+  tls: true
+  network: xhttp
+  client-fingerprint: firefox
+  servername: cdn-de.cahmes.space
+  reality-opts:
+    public-key: LP7yXSC50lHfxW-BuRQ3OLDBNncF2KVnMgVJuX9XR2w
+    short-id: '35cd2022241da999'
+  xhttp-opts:
+    path: /xhttp
+    mode: stream-one
 - name: 🇰🇿 Казахстан | whoahaow_bypass-2.txt | 0.55 Mbps 📺360p
   type: vless
   server: 5.180.21.86
-  port: 443
-  uuid: 86e548ab-a33a-4cf6-98dd-2fa1158afaaa
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  servername: kazakhstan.letsconnectpoint.com
-  reality-opts:
-    public-key: v36yrZJ-5Zikx9eh_SXaoDS2GuobOA4_WLagBVO0vxk
-    short-id: 'a9c3f7e2'
-- name: '🇰🇿 Казахстан | whoahaow_bypass-2.txt | 0.55 Mbps 📺360p #2'
-  type: vless
-  server: kazakhstan.letsconnectpoint.com
   port: 443
   uuid: 86e548ab-a33a-4cf6-98dd-2fa1158afaaa
   udp: true
@@ -567,7 +540,6 @@ proxy-groups:
   - 🇩🇪 Германия | rekt0ro_light-clash.yaml | 10.01 Mbps 📺360p
   - 🇩🇪 Германия - Langen | rekt0ro_all-clash.yaml | 8.45 Mbps 📺720p
   - '🇳🇱 Нидерланды | uploads_1-20261111.txt | 7.55 Mbps 📺720p #2'
-  - 🇫🇮 Финляндия | vlessforu_working_configs.txt | 6.27 Mbps 📺360p
   - '🇩🇪 Германия | Au1rxx_clash-DE.yaml | 5.61 Mbps 📺360p #2'
   - 🇫🇮 Финляндия | alireza786786_10Dream-VpnClashFaCollector-mixed.txt_2 | 4.91 Mbps
     📺360p
@@ -575,25 +547,22 @@ proxy-groups:
     📺360p #2'
   - '🇵🇱 Польша | vlessforu_working_configs.txt | 4.54 Mbps 📺360p #2'
   - 🇳🇱 Нидерланды | whoahaow_bypass-2.txt | 4.36 Mbps 📺360p
-  - '🇳🇱 Нидерланды | whoahaow_bypass-2.txt | 4.36 Mbps 📺360p #2'
   - 🇳🇱 Нидерланды | vlessforu_working_configs.txt | 3.17 Mbps 📺360p
   - 🇫🇮 Финляндия | rekt0ro_all-clash.yaml | 1.34 Mbps 📺360p
   - 🇵🇱 Польша | vlessforu_working_configs.txt | 4.54 Mbps 📺360p
-  - 🇺🇸 США - New York City | rekt0ro_all-clash.yaml | 1.93 Mbps 📺360p
-  - '🇩🇪 Германия | vlessforu_working_configs.txt | 1.83 Mbps 📺360p #2'
   - 🇩🇪 Германия | Au1rxx_clash-DE.yaml | 5.61 Mbps 📺360p
   - 🇩🇪 Германия | sakha1370 | 1.64 Mbps 📺360p
   - 🇲🇾 Малайзия | rekt0ro_all-base64.txt | 1.38 Mbps 📺360p
   - '🇫🇮 Финляндия | rekt0ro_all-clash.yaml | 1.34 Mbps 📺360p #2'
   - 🇫🇷 Франция | rekt0ro_all-base64.txt | 1.33 Mbps 📺360p
-  - 🇩🇪 Германия | vlessforu_working_configs.txt | 1.83 Mbps 📺360p
+  - 🇩🇪 Германия | rtwo2_everything.txt | 0.77 Mbps 📺360p
   - 🇵🇱 Польша | vlessforu_working_configs.txt | 1.04 Mbps 📺360p
   - 🇫🇮 Финляндия - Хельсинки | rekt0ro_all-clash.yaml | 0.88 Mbps 📺360p
   - 🇩🇪 Германия - Франкфурт | rtwo2_everything.txt | 0.99 Mbps 📺360p
   - 🇺🇸 США | rtwo2_everything.txt | 0.90 Mbps 📺360p
   - '🇫🇮 Финляндия - Хельсинки | rekt0ro_all-clash.yaml | 0.88 Mbps 📺360p #2'
+  - '🇩🇪 Германия | rtwo2_everything.txt | 0.77 Mbps 📺360p #2'
   - 🇰🇿 Казахстан | whoahaow_bypass-2.txt | 0.55 Mbps 📺360p
-  - '🇰🇿 Казахстан | whoahaow_bypass-2.txt | 0.55 Mbps 📺360p #2'
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -607,7 +576,8 @@ proxy-groups:
   lazy: true
   expected-status: '204'
   proxies:
-  - 🇲🇾 Малайзия | rekt0ro_all-base64.txt | 1.38 Mbps 📺360p
+  - 🇺🇸 США | rtwo2_everything.txt | 0.90 Mbps 📺360p
+  - '🇫🇮 Финляндия - Хельсинки | rekt0ro_all-clash.yaml | 0.88 Mbps 📺360p #2'
 - name: 🌍 Страны
   type: select
   proxies:
@@ -622,7 +592,9 @@ proxy-groups:
 - name: 🇷🇺 Только РФ
   type: url-test
   proxies:
+  - 🇷🇺 Россия | vlessforu_working_configs.txt | 6.27 Mbps 📺360p
   - 🇷🇺 Россия - Москва | rtwo2_everything.txt | 5.56 Mbps 📺360p
+  - 🇷🇺 Россия | vlessforu_working_configs.txt | 1.83 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -636,7 +608,7 @@ proxy-groups:
   - 🇵🇱 Польша | vlessforu_working_configs.txt | 4.54 Mbps 📺360p
   - ❓ Страна не определена | rekt0ro_all-base64.txt | 2.25 Mbps 📺360p
   - 🇩🇪 Германия | Au1rxx_clash-DE.yaml | 5.61 Mbps 📺360p
-  - 🇩🇪 Германия | vlessforu_working_configs.txt | 1.83 Mbps 📺360p
+  - 🇩🇪 Германия | rtwo2_everything.txt | 0.77 Mbps 📺360p
   - 🇳🇱 Нидерланды | uploads_1-20261111.txt | 7.55 Mbps 📺720p
   - 🇩🇪 Германия - Langen | rekt0ro_all-clash.yaml | 8.45 Mbps 📺720p
   - '🇳🇱 Нидерланды | uploads_1-20261111.txt | 7.55 Mbps 📺720p #2'
@@ -645,25 +617,23 @@ proxy-groups:
   - '🇫🇮 Финляндия - Хельсинки | rekt0ro_all-clash.yaml | 0.88 Mbps 📺360p #2'
   - 🇩🇪 Германия | sakha1370 | 1.64 Mbps 📺360p
   - 🇲🇾 Малайзия | rekt0ro_all-base64.txt | 1.38 Mbps 📺360p
-  - 🇫🇮 Финляндия | vlessforu_working_configs.txt | 6.27 Mbps 📺360p
+  - 🇷🇺 Россия | vlessforu_working_configs.txt | 6.27 Mbps 📺360p
   - '🇩🇪 Германия | Au1rxx_clash-DE.yaml | 5.61 Mbps 📺360p #2'
   - 🇷🇺 Россия - Москва | rtwo2_everything.txt | 5.56 Mbps 📺360p
   - '🇫🇮 Финляндия | alireza786786_10Dream-VpnClashFaCollector-mixed.txt_2 | 4.91 Mbps
     📺360p #2'
   - '🇵🇱 Польша | vlessforu_working_configs.txt | 4.54 Mbps 📺360p #2'
   - 🇳🇱 Нидерланды | whoahaow_bypass-2.txt | 4.36 Mbps 📺360p
-  - '🇳🇱 Нидерланды | whoahaow_bypass-2.txt | 4.36 Mbps 📺360p #2'
   - 🇳🇱 Нидерланды | vlessforu_working_configs.txt | 3.17 Mbps 📺360p
   - '❓ Страна не определена | rekt0ro_all-base64.txt | 2.25 Mbps 📺360p #2'
-  - 🇺🇸 США - New York City | rekt0ro_all-clash.yaml | 1.93 Mbps 📺360p
-  - '🇩🇪 Германия | vlessforu_working_configs.txt | 1.83 Mbps 📺360p #2'
+  - 🇷🇺 Россия | vlessforu_working_configs.txt | 1.83 Mbps 📺360p
   - '🇫🇮 Финляндия | rekt0ro_all-clash.yaml | 1.34 Mbps 📺360p #2'
   - 🇫🇷 Франция | rekt0ro_all-base64.txt | 1.33 Mbps 📺360p
   - 🇵🇱 Польша | vlessforu_working_configs.txt | 1.04 Mbps 📺360p
   - 🇩🇪 Германия - Франкфурт | rtwo2_everything.txt | 0.99 Mbps 📺360p
   - 🇺🇸 США | rtwo2_everything.txt | 0.90 Mbps 📺360p
+  - '🇩🇪 Германия | rtwo2_everything.txt | 0.77 Mbps 📺360p #2'
   - 🇰🇿 Казахстан | whoahaow_bypass-2.txt | 0.55 Mbps 📺360p
-  - '🇰🇿 Казахстан | whoahaow_bypass-2.txt | 0.55 Mbps 📺360p #2'
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -674,11 +644,11 @@ proxy-groups:
   - 🇩🇪 Германия | rekt0ro_light-clash.yaml | 10.01 Mbps 📺360p
   - 🇩🇪 Германия - Langen | rekt0ro_all-clash.yaml | 8.45 Mbps 📺720p
   - '🇩🇪 Германия | Au1rxx_clash-DE.yaml | 5.61 Mbps 📺360p #2'
-  - '🇩🇪 Германия | vlessforu_working_configs.txt | 1.83 Mbps 📺360p #2'
   - 🇩🇪 Германия | Au1rxx_clash-DE.yaml | 5.61 Mbps 📺360p
   - 🇩🇪 Германия | sakha1370 | 1.64 Mbps 📺360p
-  - 🇩🇪 Германия | vlessforu_working_configs.txt | 1.83 Mbps 📺360p
+  - 🇩🇪 Германия | rtwo2_everything.txt | 0.77 Mbps 📺360p
   - 🇩🇪 Германия - Франкфурт | rtwo2_everything.txt | 0.99 Mbps 📺360p
+  - '🇩🇪 Германия | rtwo2_everything.txt | 0.77 Mbps 📺360p #2'
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -687,7 +657,6 @@ proxy-groups:
   type: url-test
   proxies:
   - 🇰🇿 Казахстан | whoahaow_bypass-2.txt | 0.55 Mbps 📺360p
-  - '🇰🇿 Казахстан | whoahaow_bypass-2.txt | 0.55 Mbps 📺360p #2'
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -706,7 +675,6 @@ proxy-groups:
   - 🇳🇱 Нидерланды | uploads_1-20261111.txt | 7.55 Mbps 📺720p
   - '🇳🇱 Нидерланды | uploads_1-20261111.txt | 7.55 Mbps 📺720p #2'
   - 🇳🇱 Нидерланды | whoahaow_bypass-2.txt | 4.36 Mbps 📺360p
-  - '🇳🇱 Нидерланды | whoahaow_bypass-2.txt | 4.36 Mbps 📺360p #2'
   - 🇳🇱 Нидерланды | vlessforu_working_configs.txt | 3.17 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
@@ -725,7 +693,6 @@ proxy-groups:
 - name: 🗺 🇺🇸 США
   type: url-test
   proxies:
-  - 🇺🇸 США - New York City | rekt0ro_all-clash.yaml | 1.93 Mbps 📺360p
   - 🇺🇸 США | rtwo2_everything.txt | 0.90 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
@@ -734,7 +701,6 @@ proxy-groups:
 - name: 🗺 🇫🇮 Финляндия
   type: url-test
   proxies:
-  - 🇫🇮 Финляндия | vlessforu_working_configs.txt | 6.27 Mbps 📺360p
   - 🇫🇮 Финляндия | alireza786786_10Dream-VpnClashFaCollector-mixed.txt_2 | 4.91 Mbps
     📺360p
   - '🇫🇮 Финляндия | alireza786786_10Dream-VpnClashFaCollector-mixed.txt_2 | 4.91 Mbps

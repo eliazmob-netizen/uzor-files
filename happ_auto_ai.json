@@ -122,7 +122,14 @@
       }
     },
     {
-      "tag": "proxy-3",
+      "protocol": "loopback",
+      "settings": {
+        "inboundTag": "from-failover"
+      },
+      "tag": "to-reserve"
+    },
+    {
+      "tag": "reserve",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -146,42 +153,6 @@
           "serverName": "forum-nl3-p1.ovchinkasp.ru",
           "publicKey": "puUw2FjD9eKsQ03-2VUlZFVIfUHMdyC3DJfY-F9GqUk",
           "shortId": "6ae2164ee00388c7",
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "protocol": "loopback",
-      "settings": {
-        "inboundTag": "from-failover"
-      },
-      "tag": "to-reserve"
-    },
-    {
-      "tag": "reserve",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "77.223.103.9",
-            "port": 443,
-            "users": [
-              {
-                "id": "3eb28e94-7137-4597-9cc1-e54481ca1f52",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "nenode729.lkfnvflknsdn.com",
-          "publicKey": "9FDjpGWXCxhVqyEr5Q36f-f8jp0WtOTdIcujQr6Eglo",
-          "shortId": "",
           "fingerprint": "firefox"
         }
       }

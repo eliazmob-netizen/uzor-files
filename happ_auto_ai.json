@@ -8,7 +8,8 @@
       "timeout": "3s"
     },
     "subjectSelector": [
-      "proxy"
+      "proxy",
+      "reserve"
     ]
   },
   "dns": {
@@ -68,27 +69,148 @@
       "settings": {
         "vnext": [
           {
-            "address": "45.88.177.7",
+            "address": "109.66.98.189",
             "port": 443,
             "users": [
               {
-                "id": "107f9488-11b1-4b69-b57a-f8c6fbc9a7b2",
-                "encryption": "none"
+                "id": "737c406f-15f4-452d-9929-76aabe2ff69c",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "grpc",
-        "grpcSettings": {
-          "serviceName": "grpc-matryoshka-entry-9x4q"
-        },
+        "network": "tcp",
         "security": "reality",
         "realitySettings": {
-          "serverName": "assets.sosun4ik.top",
-          "publicKey": "mLdPAy9YYHWYCd0p8tNjc84qZn6QVfIQ1klcZMjHxFY",
-          "shortId": "c8df58dd5062193b",
+          "serverName": "3f5607t.nl20.safetunn.shop",
+          "publicKey": "OjLew3k2i-OMQApqO51ESZywLjXGpYr2CVEy7TE0mWk",
+          "shortId": "9efb5271d6c5a1c1",
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "tag": "proxy-2",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "179.253.95.75",
+            "port": 8443,
+            "users": [
+              {
+                "id": "aa8d7bf2-26e2-46bb-ac3b-33a932d26cb3",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "179-253-95-75.nip.io",
+          "publicKey": "CaiFtjewWx5iv7SQiOx9bayaWuMDet4P2zsc6EecIhQ",
+          "shortId": "ecadb24f270b5e29",
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "tag": "proxy-3",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "lnd.onlysima.com",
+            "port": 443,
+            "users": [
+              {
+                "id": "7fea49de-12e9-4a44-adf9-a3ada7ad0cfb",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "lnd.onlysima.com",
+          "publicKey": "b37GrLGzRXFdfchR788vCQHIe4bFPgH0TWgsRWXDUm4",
+          "shortId": "",
+          "fingerprint": "edge"
+        }
+      }
+    },
+    {
+      "protocol": "loopback",
+      "settings": {
+        "inboundTag": "from-failover"
+      },
+      "tag": "to-reserve"
+    },
+    {
+      "tag": "reserve",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "5.180.21.86",
+            "port": 443,
+            "users": [
+              {
+                "id": "dd32d385-5055-42f2-a5a5-561da5b543a0",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "kazakhstan.letsconnectpoint.com",
+          "publicKey": "v36yrZJ-5Zikx9eh_SXaoDS2GuobOA4_WLagBVO0vxk",
+          "shortId": "a9c3f7e2",
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "tag": "reserve-2",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "45.149.147.133",
+            "port": 443,
+            "users": [
+              {
+                "id": "9377b5bd-5cf3-4c6a-8d68-b2a1937577ea",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "planer.grani-gaming.shop",
+          "publicKey": "S76D6vTB7XBnRZszmjM_KDD4XM42oYA98H4034HNhkY",
+          "shortId": "91b7c3a4e6d2f058",
           "fingerprint": "firefox"
         }
       }
@@ -106,7 +228,7 @@
   "routing": {
     "balancers": [
       {
-        "fallbackTag": "proxy",
+        "fallbackTag": "to-reserve",
         "selector": [
           "proxy"
         ],
@@ -114,6 +236,16 @@
           "type": "leastPing"
         },
         "tag": "auto_balancer"
+      },
+      {
+        "fallbackTag": "reserve",
+        "selector": [
+          "reserve"
+        ],
+        "strategy": {
+          "type": "leastPing"
+        },
+        "tag": "reserve_balancer"
       }
     ],
     "domainMatcher": "hybrid",
@@ -162,6 +294,13 @@
           "bittorrent"
         ],
         "outboundTag": "direct"
+      },
+      {
+        "type": "field",
+        "inboundTag": [
+          "from-failover"
+        ],
+        "balancerTag": "reserve_balancer"
       },
       {
         "type": "field",

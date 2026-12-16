@@ -100,12 +100,41 @@
           "serverName": "fi1.s812331.shop",
           "publicKey": "Eu9Z6KZECXrwDMXBiNritZRaAR-O62AyOEh5_w-8xHE",
           "shortId": "e5853a24e1dcb789",
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         }
       }
     },
     {
       "tag": "proxy-2",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "5.104.74.56",
+            "port": 8443,
+            "users": [
+              {
+                "id": "41ec94ff-d613-43e7-8dbd-ecafa037e74a",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "forum-nl3-p1.ovchinkasp.ru",
+          "publicKey": "puUw2FjD9eKsQ03-2VUlZFVIfUHMdyC3DJfY-F9GqUk",
+          "shortId": "6ae2164ee00388c7",
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "tag": "proxy-3",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -134,7 +163,7 @@
       }
     },
     {
-      "tag": "proxy-3",
+      "tag": "proxy-4",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -158,7 +187,7 @@
           "serverName": "cloudflare.com",
           "publicKey": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
           "shortId": "d4b7e8c1a9f2b3e5",
-          "fingerprint": "random"
+          "fingerprint": "chrome"
         }
       }
     },
@@ -175,11 +204,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "5.104.74.56",
-            "port": 8443,
+            "address": "82.148.245.174",
+            "port": 443,
             "users": [
               {
-                "id": "41ec94ff-d613-43e7-8dbd-ecafa037e74a",
+                "id": "a2f1260c-4b33-4f9f-ba79-b979bb9e4f86",
                 "encryption": "none",
                 "flow": "xtls-rprx-vision"
               }
@@ -191,15 +220,44 @@
         "network": "tcp",
         "security": "reality",
         "realitySettings": {
-          "serverName": "forum-nl3-p1.ovchinkasp.ru",
-          "publicKey": "puUw2FjD9eKsQ03-2VUlZFVIfUHMdyC3DJfY-F9GqUk",
-          "shortId": "6ae2164ee00388c7",
+          "serverName": "kz1.anycast-edge.online",
+          "publicKey": "F5y5QFqFUyzEL67CLyOh8f3R44OhFn8j3gxH3v5X5j0",
+          "shortId": "4801163a9c857ed5",
           "fingerprint": "firefox"
         }
       }
     },
     {
       "tag": "reserve-2",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "144.31.129.48",
+            "port": 443,
+            "users": [
+              {
+                "id": "991a2857-4944-42d7-b5da-cd62e102efee",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "fi1.s812331.shop",
+          "publicKey": "Eu9Z6KZECXrwDMXBiNritZRaAR-O62AyOEh5_w-8xHE",
+          "shortId": "e5853a24e1dcb789",
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "reserve-3",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -224,6 +282,37 @@
           "publicKey": "puUw2FjD9eKsQ03-2VUlZFVIfUHMdyC3DJfY-F9GqUk",
           "shortId": "6ae2164ee00388c7",
           "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "reserve-4",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "130.49.189.27",
+            "port": 443,
+            "users": [
+              {
+                "id": "c45deb3c-18a7-4fbd-849c-525503c0e2a0",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "grpc",
+        "grpcSettings": {
+          "serviceName": "grpc"
+        },
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "dji.com",
+          "publicKey": "Wg8Ur2Q8sjjosmEtEMCU1ZActDRqmFn9VBz15uSoNz0",
+          "shortId": "09487e55",
+          "fingerprint": "firefox"
         }
       }
     },

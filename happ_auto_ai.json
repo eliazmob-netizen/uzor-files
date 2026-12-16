@@ -93,14 +93,7 @@
       }
     },
     {
-      "protocol": "loopback",
-      "settings": {
-        "inboundTag": "from-failover"
-      },
-      "tag": "to-reserve"
-    },
-    {
-      "tag": "reserve",
+      "tag": "proxy-2",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -126,6 +119,55 @@
           "shortId": "c5265be9bcd5c30c",
           "fingerprint": "random"
         }
+      }
+    },
+    {
+      "tag": "proxy-3",
+      "protocol": "shadowsocks",
+      "settings": {
+        "servers": [
+          {
+            "address": "8.216.9.190",
+            "port": 5555,
+            "method": "aes-256-gcm",
+            "password": "123456"
+          }
+        ]
+      }
+    },
+    {
+      "protocol": "loopback",
+      "settings": {
+        "inboundTag": "from-failover"
+      },
+      "tag": "to-reserve"
+    },
+    {
+      "tag": "reserve",
+      "protocol": "shadowsocks",
+      "settings": {
+        "servers": [
+          {
+            "address": "8.216.15.55",
+            "port": 5555,
+            "method": "aes-256-gcm",
+            "password": "123456"
+          }
+        ]
+      }
+    },
+    {
+      "tag": "reserve-2",
+      "protocol": "shadowsocks",
+      "settings": {
+        "servers": [
+          {
+            "address": "8.209.249.205",
+            "port": 5555,
+            "method": "aes-256-gcm",
+            "password": "123456"
+          }
+        ]
       }
     },
     {

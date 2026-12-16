@@ -69,6 +69,35 @@
       "settings": {
         "vnext": [
           {
+            "address": "lnd.onlysima.com",
+            "port": 443,
+            "users": [
+              {
+                "id": "7fea49de-12e9-4a44-adf9-a3ada7ad0cfb",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "lnd.onlysima.com",
+          "publicKey": "b37GrLGzRXFdfchR788vCQHIe4bFPgH0TWgsRWXDUm4",
+          "shortId": "",
+          "fingerprint": "edge"
+        }
+      }
+    },
+    {
+      "tag": "proxy-2",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
             "address": "155.94.135.176",
             "port": 443,
             "users": [
@@ -93,7 +122,7 @@
       }
     },
     {
-      "tag": "proxy-2",
+      "tag": "proxy-3",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -122,7 +151,14 @@
       }
     },
     {
-      "tag": "proxy-3",
+      "protocol": "loopback",
+      "settings": {
+        "inboundTag": "from-failover"
+      },
+      "tag": "to-reserve"
+    },
+    {
+      "tag": "reserve",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -151,14 +187,7 @@
       }
     },
     {
-      "protocol": "loopback",
-      "settings": {
-        "inboundTag": "from-failover"
-      },
-      "tag": "to-reserve"
-    },
-    {
-      "tag": "reserve",
+      "tag": "reserve-2",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -187,7 +216,7 @@
       }
     },
     {
-      "tag": "reserve-2",
+      "tag": "reserve-3",
       "protocol": "vless",
       "settings": {
         "vnext": [

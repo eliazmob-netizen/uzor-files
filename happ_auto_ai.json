@@ -134,25 +134,27 @@
       "settings": {
         "vnext": [
           {
-            "address": "nld.milas.click",
+            "address": "api-05.maxcdn.lc",
             "port": 443,
             "users": [
               {
-                "id": "a341fa62-790d-47d5-919d-33d7c183b9a1",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
+                "id": "ada7e824-5efe-46f9-bbe9-0568f7798800",
+                "encryption": "none"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "tcp",
+        "network": "grpc",
+        "grpcSettings": {
+          "serviceName": "google.storage.v2.Storage"
+        },
         "security": "reality",
         "realitySettings": {
-          "serverName": "nld.milas.click",
-          "publicKey": "P6dNPopeq41kZ2awgoii8yZ6NcmdB_kP5Es1ySWDKRw",
-          "shortId": "4fa44664f6a566d3",
+          "serverName": "api-05.maxcdn.lc",
+          "publicKey": "w_hrubefrDzoh5rEB3jFTx4j-t7o1HMyyo1bAE1a8D0",
+          "shortId": "316d0a3751f3122d",
           "fingerprint": "firefox"
         }
       }

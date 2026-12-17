@@ -69,25 +69,29 @@
       "settings": {
         "vnext": [
           {
-            "address": "144.31.129.48",
+            "address": "130.78.25.122",
             "port": 443,
             "users": [
               {
-                "id": "991a2857-4944-42d7-b5da-cd62e102efee",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
+                "id": "a49614e8-458f-4569-b78f-84b57b1ccfa1",
+                "encryption": "none"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "tcp",
+        "network": "xhttp",
+        "xhttpSettings": {
+          "path": "/api/v1/3cdf722c",
+          "host": "oakvalley.frd21.ru",
+          "mode": "stream-one"
+        },
         "security": "reality",
         "realitySettings": {
-          "serverName": "fi1.s812331.shop",
-          "publicKey": "Eu9Z6KZECXrwDMXBiNritZRaAR-O62AyOEh5_w-8xHE",
-          "shortId": "e5853a24e1dcb789",
+          "serverName": "oakvalley.frd21.ru",
+          "publicKey": "ZJYLjvTwmkcCN3Hof-lp9YwF-OieEXX7UQxZvcHn8jQ",
+          "shortId": "87ff95f248dee4a8",
           "fingerprint": "firefox"
         }
       }
@@ -98,11 +102,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "207.210.125.16",
-            "port": 52014,
+            "address": "186.244.245.117",
+            "port": 443,
             "users": [
               {
-                "id": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+                "id": "753c69a3-c2c5-42fc-b212-d65be44eff11",
                 "encryption": "none",
                 "flow": "xtls-rprx-vision"
               }
@@ -114,22 +118,44 @@
         "network": "tcp",
         "security": "reality",
         "realitySettings": {
-          "serverName": "cloudflare.com",
-          "publicKey": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "shortId": "d4b7e8c1a9f2b3e5",
+          "serverName": "gateway.icloud.com",
+          "publicKey": "MTckR4GDlgw8BzqJQh5l5f9N_kUyc1RdkY4otPcmEV0",
+          "shortId": "c5265be9bcd5c30c",
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "tag": "proxy-3",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "87.242.127.51",
+            "port": 12496,
+            "users": [
+              {
+                "id": "a59b0fe9-0a8f-4582-89a1-acf4a5044dd7",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "pl29.static-s3.org",
+          "publicKey": "M4bIEFeV4wQZCKR19dbmDgDEoYQD0uXHKj9nfP4V7RQ",
+          "shortId": "8e9a2ce5d3aafcbd",
           "fingerprint": "random"
         }
       }
     },
     {
-      "protocol": "loopback",
-      "settings": {
-        "inboundTag": "from-failover"
-      },
-      "tag": "to-reserve"
-    },
-    {
-      "tag": "reserve",
+      "tag": "proxy-4",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -158,32 +184,70 @@
       }
     },
     {
-      "tag": "reserve-2",
+      "protocol": "loopback",
+      "settings": {
+        "inboundTag": "from-failover"
+      },
+      "tag": "to-reserve"
+    },
+    {
+      "tag": "reserve",
       "protocol": "vless",
       "settings": {
         "vnext": [
           {
-            "address": "186.244.245.117",
+            "address": "46.8.97.252",
             "port": 443,
             "users": [
               {
-                "id": "753c69a3-c2c5-42fc-b212-d65be44eff11",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
+                "id": "96184312-b7e8-4bfa-8c46-68d69dea5775",
+                "encryption": "none"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "tcp",
+        "network": "xhttp",
+        "xhttpSettings": {
+          "path": "/media/v11/segments",
+          "mode": "auto"
+        },
         "security": "reality",
         "realitySettings": {
-          "serverName": "gateway.icloud.com",
-          "publicKey": "MTckR4GDlgw8BzqJQh5l5f9N_kUyc1RdkY4otPcmEV0",
-          "shortId": "c5265be9bcd5c30c",
-          "fingerprint": "random"
+          "serverName": "sunset.jirahs.ru",
+          "publicKey": "LxS5WGoE2w3XFcXqMp4QptzvVZz6EPy2N6hN09tsQXw",
+          "shortId": "a178",
+          "fingerprint": "firefox"
         }
+      }
+    },
+    {
+      "tag": "reserve-2",
+      "protocol": "shadowsocks",
+      "settings": {
+        "servers": [
+          {
+            "address": "8.209.253.213",
+            "port": 5555,
+            "method": "aes-256-gcm",
+            "password": "123456"
+          }
+        ]
+      }
+    },
+    {
+      "tag": "reserve-3",
+      "protocol": "shadowsocks",
+      "settings": {
+        "servers": [
+          {
+            "address": "8.216.9.190",
+            "port": 5555,
+            "method": "aes-256-gcm",
+            "password": "123456"
+          }
+        ]
       }
     },
     {

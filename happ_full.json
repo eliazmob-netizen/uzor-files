@@ -83,16 +83,31 @@
     "outbounds": [
       {
         "tag": "proxy",
-        "protocol": "shadowsocks",
+        "protocol": "vless",
         "settings": {
-          "servers": [
+          "vnext": [
             {
-              "address": "157.254.251.9",
-              "port": 19999,
-              "method": "aes-256-gcm",
-              "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+              "address": "87.242.127.51",
+              "port": 12496,
+              "users": [
+                {
+                  "id": "a59b0fe9-0a8f-4582-89a1-acf4a5044dd7",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
+                }
+              ]
             }
           ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "pl29.static-s3.org",
+            "publicKey": "M4bIEFeV4wQZCKR19dbmDgDEoYQD0uXHKj9nfP4V7RQ",
+            "shortId": "8e9a2ce5d3aafcbd",
+            "fingerprint": "chrome"
+          }
         }
       },
       {
@@ -5831,16 +5846,31 @@
     "outbounds": [
       {
         "tag": "proxy",
-        "protocol": "shadowsocks",
+        "protocol": "vless",
         "settings": {
-          "servers": [
+          "vnext": [
             {
-              "address": "157.254.251.9",
-              "port": 19999,
-              "method": "aes-256-gcm",
-              "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+              "address": "87.242.127.51",
+              "port": 12496,
+              "users": [
+                {
+                  "id": "a59b0fe9-0a8f-4582-89a1-acf4a5044dd7",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
+                }
+              ]
             }
           ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "pl29.static-s3.org",
+            "publicKey": "M4bIEFeV4wQZCKR19dbmDgDEoYQD0uXHKj9nfP4V7RQ",
+            "shortId": "8e9a2ce5d3aafcbd",
+            "fingerprint": "chrome"
+          }
         }
       },
       {
@@ -5852,7 +5882,7 @@
         "tag": "block"
       }
     ],
-    "remarks": "🇺🇸 США",
+    "remarks": "🇷🇺 Россия",
     "routing": {
       "domainMatcher": "hybrid",
       "domainStrategy": "AsIs",

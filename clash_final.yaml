@@ -72,7 +72,7 @@ dns:
     ipcidr:
     - 240.0.0.0/4
 proxies:
-- name: 🇩🇪 Германия | kevin-sanas_clash.yaml_5 | 2.39 Mbps 📺360p
+- name: 🇩🇪 Германия | kevin-sanas_clash.yaml_5 | 2.36 Mbps 📺360p
   type: trojan
   server: 45.129.228.124
   port: 20003
@@ -81,7 +81,7 @@ proxies:
   network: tcp
   client-fingerprint: chrome
   skip-cert-verify: true
-- name: 🇩🇪 Германия | Au1rxx_clash-DE.yaml | 2.38 Mbps 📺360p
+- name: 🇩🇪 Германия | Barabama_6 | 2.33 Mbps 📺360p
   type: trojan
   server: 45.129.228.124
   port: 20003
@@ -91,7 +91,7 @@ proxies:
   client-fingerprint: chrome
   sni: 45.129.228.124
   skip-cert-verify: true
-- name: 🇩🇪 Германия | mani-moh_all.txt | 2.05 Mbps 📺360p
+- name: 🇩🇪 Германия | mani-moh_all.txt | 2.10 Mbps 📺360p
   type: trojan
   server: 144.48.80.235
   port: 20003
@@ -101,37 +101,8 @@ proxies:
   client-fingerprint: chrome
   sni: 144.48.80.235
   skip-cert-verify: true
-- name: 🇳🇱 Нидерланды | 0xRadikal_clash.yaml_7 | 1.96 Mbps 📺360p
-  type: vless
-  server: 189.73.45.217
-  port: 2083
-  uuid: 730eb8ee-703a-4796-9794-fab68c82381e
-  udp: true
-  tls: false
-  network: grpc
-  grpc-opts:
-    grpc-service-name: service-a109ab3baa4b
-- name: 🇵🇱 Польша | 0xRadikal_clash.yaml_7 | 1.95 Mbps 📺360p
-  type: vless
-  server: 160.21.150.180
-  port: 2083
-  uuid: e3a869b9-b2cd-4070-a209-0e7ada53de9c
-  udp: true
-  tls: false
-  network: grpc
-  grpc-opts:
-    grpc-service-name: service-26a089e89452
-- name: 🇵🇱 Польша | 0xRadikal_configs.txt_5 | 1.22 Mbps 📺360p
-  type: vless
-  server: 160.21.150.180
-  port: 2083
-  uuid: e3a869b9-b2cd-4070-a209-0e7ada53de9c
-  udp: true
-  tls: false
-  network: grpc
-  grpc-opts:
-    grpc-service-name: service-26a089e89452
-- name: 🇭🇰 Гонконг | 0xRadikal_configs.txt_7 | 0.73 Mbps 📺360p
+- name: 🇳🇱 Нидерланды | 10Dream_0xRadikal-Free-v2ray-verified_unlimited.yaml | 0.72
+    Mbps 📺360p
   type: vless
   server: 187.55.20.211
   port: 2083
@@ -141,6 +112,51 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: service-a109ab3baa4b
+- name: 🇯🇵 Япония | 0xRadikal_configs.txt_43 | 1.77 Mbps 📺360p
+  type: ss
+  server: 8.216.9.190
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇩🇪 Германия | 0xRadikal_configs.txt_5 | 0.73 Mbps 📺360p
+  type: vless
+  server: 160.21.150.180
+  port: 2083
+  uuid: e3a869b9-b2cd-4070-a209-0e7ada53de9c
+  udp: true
+  tls: false
+  network: grpc
+  grpc-opts:
+    grpc-service-name: service-26a089e89452
+- name: '🇩🇪 Германия | 0xRadikal_configs.txt_5 | 0.73 Mbps 📺360p #2'
+  type: vless
+  server: 160.21.150.180
+  port: 2083
+  uuid: e3a869b9-b2cd-4070-a209-0e7ada53de9c
+  udp: true
+  tls: false
+  network: grpc
+  grpc-opts:
+    grpc-service-name: service-26a089e89452
+- name: '🇳🇱 Нидерланды | 10Dream_0xRadikal-Free-v2ray-verified_unlimited.yaml | 0.72
+    Mbps 📺360p #2'
+  type: vless
+  server: 187.55.20.211
+  port: 2083
+  uuid: 730eb8ee-703a-4796-9794-fab68c82381e
+  udp: true
+  tls: false
+  network: grpc
+  grpc-opts:
+    grpc-service-name: service-a109ab3baa4b
+- name: 🇺🇸 США | 10Dream_0xRadikal-Free-v2ray-verified.yaml | 2.10 Mbps 📺360p
+  type: ss
+  server: 157.254.251.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 proxy-providers:
   top_source:
     type: http
@@ -161,13 +177,17 @@ proxy-groups:
 - name: 🌐 Все серверы
   type: url-test
   proxies:
-  - 🇩🇪 Германия | kevin-sanas_clash.yaml_5 | 2.39 Mbps 📺360p
-  - 🇩🇪 Германия | Au1rxx_clash-DE.yaml | 2.38 Mbps 📺360p
-  - 🇩🇪 Германия | mani-moh_all.txt | 2.05 Mbps 📺360p
-  - 🇳🇱 Нидерланды | 0xRadikal_clash.yaml_7 | 1.96 Mbps 📺360p
-  - 🇵🇱 Польша | 0xRadikal_clash.yaml_7 | 1.95 Mbps 📺360p
-  - 🇵🇱 Польша | 0xRadikal_configs.txt_5 | 1.22 Mbps 📺360p
-  - 🇭🇰 Гонконг | 0xRadikal_configs.txt_7 | 0.73 Mbps 📺360p
+  - 🇩🇪 Германия | kevin-sanas_clash.yaml_5 | 2.36 Mbps 📺360p
+  - 🇩🇪 Германия | Barabama_6 | 2.33 Mbps 📺360p
+  - 🇩🇪 Германия | mani-moh_all.txt | 2.10 Mbps 📺360p
+  - 🇳🇱 Нидерланды | 10Dream_0xRadikal-Free-v2ray-verified_unlimited.yaml | 0.72 Mbps
+    📺360p
+  - 🇯🇵 Япония | 0xRadikal_configs.txt_43 | 1.77 Mbps 📺360p
+  - 🇩🇪 Германия | 0xRadikal_configs.txt_5 | 0.73 Mbps 📺360p
+  - '🇩🇪 Германия | 0xRadikal_configs.txt_5 | 0.73 Mbps 📺360p #2'
+  - '🇳🇱 Нидерланды | 10Dream_0xRadikal-Free-v2ray-verified_unlimited.yaml | 0.72 Mbps
+    📺360p #2'
+  - 🇺🇸 США | 10Dream_0xRadikal-Free-v2ray-verified.yaml | 2.10 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -175,13 +195,17 @@ proxy-groups:
 - name: 🌍 Без РФ
   type: url-test
   proxies:
-  - 🇩🇪 Германия | kevin-sanas_clash.yaml_5 | 2.39 Mbps 📺360p
-  - 🇩🇪 Германия | Au1rxx_clash-DE.yaml | 2.38 Mbps 📺360p
-  - 🇩🇪 Германия | mani-moh_all.txt | 2.05 Mbps 📺360p
-  - 🇳🇱 Нидерланды | 0xRadikal_clash.yaml_7 | 1.96 Mbps 📺360p
-  - 🇵🇱 Польша | 0xRadikal_clash.yaml_7 | 1.95 Mbps 📺360p
-  - 🇵🇱 Польша | 0xRadikal_configs.txt_5 | 1.22 Mbps 📺360p
-  - 🇭🇰 Гонконг | 0xRadikal_configs.txt_7 | 0.73 Mbps 📺360p
+  - 🇩🇪 Германия | kevin-sanas_clash.yaml_5 | 2.36 Mbps 📺360p
+  - 🇩🇪 Германия | Barabama_6 | 2.33 Mbps 📺360p
+  - 🇩🇪 Германия | mani-moh_all.txt | 2.10 Mbps 📺360p
+  - 🇺🇸 США | 10Dream_0xRadikal-Free-v2ray-verified.yaml | 2.10 Mbps 📺360p
+  - 🇳🇱 Нидерланды | 10Dream_0xRadikal-Free-v2ray-verified_unlimited.yaml | 0.72 Mbps
+    📺360p
+  - 🇯🇵 Япония | 0xRadikal_configs.txt_43 | 1.77 Mbps 📺360p
+  - 🇩🇪 Германия | 0xRadikal_configs.txt_5 | 0.73 Mbps 📺360p
+  - '🇩🇪 Германия | 0xRadikal_configs.txt_5 | 0.73 Mbps 📺360p #2'
+  - '🇳🇱 Нидерланды | 10Dream_0xRadikal-Free-v2ray-verified_unlimited.yaml | 0.72 Mbps
+    📺360p #2'
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -189,18 +213,11 @@ proxy-groups:
 - name: 🗺 🇩🇪 Германия
   type: url-test
   proxies:
-  - 🇩🇪 Германия | kevin-sanas_clash.yaml_5 | 2.39 Mbps 📺360p
-  - 🇩🇪 Германия | Au1rxx_clash-DE.yaml | 2.38 Mbps 📺360p
-  - 🇩🇪 Германия | mani-moh_all.txt | 2.05 Mbps 📺360p
-  url: https://www.gstatic.com/generate_204
-  interval: 20
-  tolerance: 10
-  lazy: true
-- name: 🗺 🇵🇱 Польша
-  type: url-test
-  proxies:
-  - 🇵🇱 Польша | 0xRadikal_clash.yaml_7 | 1.95 Mbps 📺360p
-  - 🇵🇱 Польша | 0xRadikal_configs.txt_5 | 1.22 Mbps 📺360p
+  - 🇩🇪 Германия | kevin-sanas_clash.yaml_5 | 2.36 Mbps 📺360p
+  - 🇩🇪 Германия | Barabama_6 | 2.33 Mbps 📺360p
+  - 🇩🇪 Германия | mani-moh_all.txt | 2.10 Mbps 📺360p
+  - 🇩🇪 Германия | 0xRadikal_configs.txt_5 | 0.73 Mbps 📺360p
+  - '🇩🇪 Германия | 0xRadikal_configs.txt_5 | 0.73 Mbps 📺360p #2'
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -208,15 +225,26 @@ proxy-groups:
 - name: 🗺 🇳🇱 Нидерланды
   type: url-test
   proxies:
-  - 🇳🇱 Нидерланды | 0xRadikal_clash.yaml_7 | 1.96 Mbps 📺360p
+  - 🇳🇱 Нидерланды | 10Dream_0xRadikal-Free-v2ray-verified_unlimited.yaml | 0.72 Mbps
+    📺360p
+  - '🇳🇱 Нидерланды | 10Dream_0xRadikal-Free-v2ray-verified_unlimited.yaml | 0.72 Mbps
+    📺360p #2'
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
   lazy: true
-- name: 🗺 🇭🇰 Гонконг
+- name: 🗺 🇯🇵 Япония
   type: url-test
   proxies:
-  - 🇭🇰 Гонконг | 0xRadikal_configs.txt_7 | 0.73 Mbps 📺360p
+  - 🇯🇵 Япония | 0xRadikal_configs.txt_43 | 1.77 Mbps 📺360p
+  url: https://www.gstatic.com/generate_204
+  interval: 20
+  tolerance: 10
+  lazy: true
+- name: 🗺 🇺🇸 США
+  type: url-test
+  proxies:
+  - 🇺🇸 США | 10Dream_0xRadikal-Free-v2ray-verified.yaml | 2.10 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -225,9 +253,9 @@ proxy-groups:
   type: select
   proxies:
   - 🗺 🇩🇪 Германия
-  - 🗺 🇵🇱 Польша
   - 🗺 🇳🇱 Нидерланды
-  - 🗺 🇭🇰 Гонконг
+  - 🗺 🇯🇵 Япония
+  - 🗺 🇺🇸 США
 - name: 🎯 Direct
   type: select
   proxies:

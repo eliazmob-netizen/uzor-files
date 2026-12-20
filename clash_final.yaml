@@ -72,7 +72,14 @@ dns:
     ipcidr:
     - 240.0.0.0/4
 proxies:
-- name: 🇩🇪 Германия | 0xRadikal_vless.txt | 4.68 Mbps 📺360p
+- name: 🇺🇸 США | 0xRadikal_configs.txt_5 | 5.30 Mbps 📺720p
+  type: ss
+  server: 76.9.109.72
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇩🇪 Германия | 0xRadikal_configs.txt_5 | 4.70 Mbps 📺360p
   type: vless
   server: 160.21.150.180
   port: 2083
@@ -82,7 +89,7 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: service-26a089e89452
-- name: '🇩🇪 Германия | 0xRadikal_vless.txt | 4.68 Mbps 📺360p #2'
+- name: '🇩🇪 Германия | 0xRadikal_configs.txt_5 | 4.70 Mbps 📺360p #2'
   type: vless
   server: 160.21.150.180
   port: 2083
@@ -92,8 +99,7 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: service-26a089e89452
-- name: 🇩🇪 Германия | alireza786786_Au1rxx-free-vpn-subscriptions-v2ray-base64-0001_unlimited.yaml
-    | 2.35 Mbps 📺360p
+- name: 🇩🇪 Германия | Au1rxx_clash-DE.yaml | 2.35 Mbps 📺360p
   type: trojan
   server: 45.129.228.124
   port: 20003
@@ -103,7 +109,7 @@ proxies:
   client-fingerprint: chrome
   sni: 45.129.228.124
   skip-cert-verify: true
-- name: 🇩🇪 Германия | kevin-sanas_clash.yaml_5 | 2.32 Mbps 📺360p
+- name: 🇩🇪 Германия | sakha1370 | 2.28 Mbps 📺360p
   type: trojan
   server: 45.129.228.124
   port: 20003
@@ -112,7 +118,7 @@ proxies:
   network: tcp
   client-fingerprint: chrome
   skip-cert-verify: true
-- name: 🇩🇪 Германия | mani-moh_all.txt | 2.05 Mbps 📺360p
+- name: 🇩🇪 Германия | mani-moh_all.txt | 2.07 Mbps 📺360p
   type: trojan
   server: 144.48.80.235
   port: 20003
@@ -122,7 +128,7 @@ proxies:
   client-fingerprint: chrome
   sni: 144.48.80.235
   skip-cert-verify: true
-- name: 🇯🇵 Япония | 0xRadikal_clash.yaml_39 | 1.54 Mbps 📺360p
+- name: 🇯🇵 Япония | 0xRadikal_clash.yaml_39 | 1.40 Mbps 📺360p
   type: ss
   server: 47.91.18.202
   port: 5555
@@ -132,7 +138,7 @@ proxies:
 proxy-providers:
   top_source:
     type: http
-    url: https://raw.githubusercontent.com/alireza786786/V2RAY-BREACHING-THE-BARRIERS/main/sub/clash/Au1rxx-free-vpn-subscriptions-v2ray-base64-0001_unlimited.yaml
+    url: https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/fast/configs.txt
     interval: 3600
     path: ./providers/top_source.yaml
     health-check:
@@ -149,13 +155,13 @@ proxy-groups:
 - name: 🌐 Все серверы
   type: url-test
   proxies:
-  - 🇩🇪 Германия | 0xRadikal_vless.txt | 4.68 Mbps 📺360p
-  - '🇩🇪 Германия | 0xRadikal_vless.txt | 4.68 Mbps 📺360p #2'
-  - 🇩🇪 Германия | alireza786786_Au1rxx-free-vpn-subscriptions-v2ray-base64-0001_unlimited.yaml
-    | 2.35 Mbps 📺360p
-  - 🇩🇪 Германия | kevin-sanas_clash.yaml_5 | 2.32 Mbps 📺360p
-  - 🇩🇪 Германия | mani-moh_all.txt | 2.05 Mbps 📺360p
-  - 🇯🇵 Япония | 0xRadikal_clash.yaml_39 | 1.54 Mbps 📺360p
+  - 🇺🇸 США | 0xRadikal_configs.txt_5 | 5.30 Mbps 📺720p
+  - 🇩🇪 Германия | 0xRadikal_configs.txt_5 | 4.70 Mbps 📺360p
+  - '🇩🇪 Германия | 0xRadikal_configs.txt_5 | 4.70 Mbps 📺360p #2'
+  - 🇩🇪 Германия | Au1rxx_clash-DE.yaml | 2.35 Mbps 📺360p
+  - 🇩🇪 Германия | sakha1370 | 2.28 Mbps 📺360p
+  - 🇩🇪 Германия | mani-moh_all.txt | 2.07 Mbps 📺360p
+  - 🇯🇵 Япония | 0xRadikal_clash.yaml_39 | 1.40 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -163,13 +169,13 @@ proxy-groups:
 - name: 🌍 Без РФ
   type: url-test
   proxies:
-  - 🇩🇪 Германия | 0xRadikal_vless.txt | 4.68 Mbps 📺360p
-  - '🇩🇪 Германия | 0xRadikal_vless.txt | 4.68 Mbps 📺360p #2'
-  - 🇩🇪 Германия | alireza786786_Au1rxx-free-vpn-subscriptions-v2ray-base64-0001_unlimited.yaml
-    | 2.35 Mbps 📺360p
-  - 🇩🇪 Германия | kevin-sanas_clash.yaml_5 | 2.32 Mbps 📺360p
-  - 🇩🇪 Германия | mani-moh_all.txt | 2.05 Mbps 📺360p
-  - 🇯🇵 Япония | 0xRadikal_clash.yaml_39 | 1.54 Mbps 📺360p
+  - 🇩🇪 Германия | 0xRadikal_configs.txt_5 | 4.70 Mbps 📺360p
+  - 🇺🇸 США | 0xRadikal_configs.txt_5 | 5.30 Mbps 📺720p
+  - '🇩🇪 Германия | 0xRadikal_configs.txt_5 | 4.70 Mbps 📺360p #2'
+  - 🇩🇪 Германия | Au1rxx_clash-DE.yaml | 2.35 Mbps 📺360p
+  - 🇩🇪 Германия | sakha1370 | 2.28 Mbps 📺360p
+  - 🇩🇪 Германия | mani-moh_all.txt | 2.07 Mbps 📺360p
+  - 🇯🇵 Япония | 0xRadikal_clash.yaml_39 | 1.40 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -177,12 +183,19 @@ proxy-groups:
 - name: 🗺 🇩🇪 Германия
   type: url-test
   proxies:
-  - 🇩🇪 Германия | 0xRadikal_vless.txt | 4.68 Mbps 📺360p
-  - '🇩🇪 Германия | 0xRadikal_vless.txt | 4.68 Mbps 📺360p #2'
-  - 🇩🇪 Германия | alireza786786_Au1rxx-free-vpn-subscriptions-v2ray-base64-0001_unlimited.yaml
-    | 2.35 Mbps 📺360p
-  - 🇩🇪 Германия | kevin-sanas_clash.yaml_5 | 2.32 Mbps 📺360p
-  - 🇩🇪 Германия | mani-moh_all.txt | 2.05 Mbps 📺360p
+  - 🇩🇪 Германия | 0xRadikal_configs.txt_5 | 4.70 Mbps 📺360p
+  - '🇩🇪 Германия | 0xRadikal_configs.txt_5 | 4.70 Mbps 📺360p #2'
+  - 🇩🇪 Германия | Au1rxx_clash-DE.yaml | 2.35 Mbps 📺360p
+  - 🇩🇪 Германия | sakha1370 | 2.28 Mbps 📺360p
+  - 🇩🇪 Германия | mani-moh_all.txt | 2.07 Mbps 📺360p
+  url: https://www.gstatic.com/generate_204
+  interval: 20
+  tolerance: 10
+  lazy: true
+- name: 🗺 🇺🇸 США
+  type: url-test
+  proxies:
+  - 🇺🇸 США | 0xRadikal_configs.txt_5 | 5.30 Mbps 📺720p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -190,7 +203,7 @@ proxy-groups:
 - name: 🗺 🇯🇵 Япония
   type: url-test
   proxies:
-  - 🇯🇵 Япония | 0xRadikal_clash.yaml_39 | 1.54 Mbps 📺360p
+  - 🇯🇵 Япония | 0xRadikal_clash.yaml_39 | 1.40 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -199,6 +212,7 @@ proxy-groups:
   type: select
   proxies:
   - 🗺 🇩🇪 Германия
+  - 🗺 🇺🇸 США
   - 🗺 🇯🇵 Япония
 - name: 🎯 Direct
   type: select

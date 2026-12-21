@@ -99,6 +99,34 @@
       }
     },
     {
+      "tag": "proxy-2",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "3642abt.pl4.fernpath.top",
+            "port": 443,
+            "users": [
+              {
+                "id": "2572194e-39b2-4c45-a0a5-a29d3fb4c722",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "raw",
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "3642abt.pl4.fernpath.top",
+          "publicKey": "oazeMWo_lIaz0vLo2S6it1rBCangfIW6Rw3c3O-LAAo",
+          "shortId": "1fd40b10222db7e5",
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
       "protocol": "loopback",
       "settings": {
         "inboundTag": "from-failover"
@@ -111,11 +139,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "178.214.116.14",
+            "address": "bcfac2g.pl4.fernpath.top",
             "port": 443,
             "users": [
               {
-                "id": "e288faff-7d0e-4f0a-ba4b-ce41a478f657",
+                "id": "2572194e-39b2-4c45-a0a5-a29d3fb4c722",
                 "encryption": "none"
               }
             ]
@@ -123,17 +151,15 @@
         ]
       },
       "streamSettings": {
-        "network": "xhttp",
-        "xhttpSettings": {
-          "path": "/edge/d469620705f5/",
-          "host": "dl-1fd6428f.dropstack.cc",
-          "mode": "auto"
+        "network": "grpc",
+        "grpcSettings": {
+          "serviceName": "a3bc68a87656"
         },
         "security": "reality",
         "realitySettings": {
-          "serverName": "dl-1fd6428f.dropstack.cc",
-          "publicKey": "gQFxPNsUGEj_gdH2KXdiUEeJxNJAeXq0xn1fbHcCiUg",
-          "shortId": "f4f7755227f16676",
+          "serverName": "bcfac2g.pl4.fernpath.top",
+          "publicKey": "dEIda9r6Fo14Rqh8CdPKgB19psrZub6Rs0UB2XmrUjY",
+          "shortId": "ed2826587d6cd9a7",
           "fingerprint": "firefox"
         }
       }

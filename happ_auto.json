@@ -101,7 +101,7 @@
           ]
         },
         "streamSettings": {
-          "network": "tcp",
+          "network": "raw",
           "security": "reality",
           "realitySettings": {
             "serverName": "apple.com",
@@ -112,14 +112,7 @@
         }
       },
       {
-        "protocol": "loopback",
-        "settings": {
-          "inboundTag": "from-failover"
-        },
-        "tag": "to-reserve"
-      },
-      {
-        "tag": "reserve",
+        "tag": "proxy-2",
         "protocol": "vless",
         "settings": {
           "vnext": [
@@ -147,6 +140,27 @@
             "shortId": "6e8f5bdb8a02461f",
             "fingerprint": "firefox"
           }
+        }
+      },
+      {
+        "protocol": "loopback",
+        "settings": {
+          "inboundTag": "from-failover"
+        },
+        "tag": "to-reserve"
+      },
+      {
+        "tag": "reserve",
+        "protocol": "shadowsocks",
+        "settings": {
+          "servers": [
+            {
+              "address": "lists.damnsanket.link",
+              "port": 48048,
+              "method": "chacha20-ietf-poly1305",
+              "password": "wtrTx2LG4p1e237J4TyDWm8ubRE7j6mxPjjtr4CvMNqG23kMfzoiNSdgqfaTTkDe95whzu2wR11egEjwWn5Qg3AAYMrKTCsj"
+            }
+          ]
         }
       },
       {

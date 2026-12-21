@@ -75,6 +75,37 @@
       "settings": {
         "vnext": [
           {
+            "address": "bcfac2g.pl4.fernpath.top",
+            "port": 443,
+            "users": [
+              {
+                "id": "2572194e-39b2-4c45-a0a5-a29d3fb4c722",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "grpc",
+        "grpcSettings": {
+          "serviceName": "a3bc68a87656"
+        },
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "bcfac2g.pl4.fernpath.top",
+          "publicKey": "dEIda9r6Fo14Rqh8CdPKgB19psrZub6Rs0UB2XmrUjY",
+          "shortId": "ed2826587d6cd9a7",
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "tag": "proxy-2",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
             "address": "187.55.163.227",
             "port": 443,
             "users": [
@@ -99,7 +130,14 @@
       }
     },
     {
-      "tag": "proxy-2",
+      "protocol": "loopback",
+      "settings": {
+        "inboundTag": "from-failover"
+      },
+      "tag": "to-reserve"
+    },
+    {
+      "tag": "reserve",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -127,40 +165,31 @@
       }
     },
     {
-      "protocol": "loopback",
-      "settings": {
-        "inboundTag": "from-failover"
-      },
-      "tag": "to-reserve"
-    },
-    {
-      "tag": "reserve",
+      "tag": "reserve-2",
       "protocol": "vless",
       "settings": {
         "vnext": [
           {
-            "address": "bcfac2g.pl4.fernpath.top",
+            "address": "50.7.30.228",
             "port": 443,
             "users": [
               {
-                "id": "2572194e-39b2-4c45-a0a5-a29d3fb4c722",
-                "encryption": "none"
+                "id": "5d0499e9-bf19-4da4-ade2-05065f920421",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "grpc",
-        "grpcSettings": {
-          "serviceName": "a3bc68a87656"
-        },
+        "network": "tcp",
         "security": "reality",
         "realitySettings": {
-          "serverName": "bcfac2g.pl4.fernpath.top",
-          "publicKey": "dEIda9r6Fo14Rqh8CdPKgB19psrZub6Rs0UB2XmrUjY",
-          "shortId": "ed2826587d6cd9a7",
-          "fingerprint": "firefox"
+          "serverName": "wex.syserv.store",
+          "publicKey": "TSGe9X5eq618KHx_R6aUTsqGCDuLVOdESAaTGuLE3HA",
+          "shortId": "0d9629f072398e4e",
+          "fingerprint": "edge"
         }
       }
     },

@@ -124,30 +124,16 @@
       },
       {
         "tag": "reserve",
-        "protocol": "vless",
+        "protocol": "shadowsocks",
         "settings": {
-          "vnext": [
+          "servers": [
             {
-              "address": "519dc3t.us11.lindqvist.icu",
-              "port": 443,
-              "users": [
-                {
-                  "id": "9c4a26fc-cacb-4beb-a13a-9d4df0916277",
-                  "encryption": "none"
-                }
-              ]
+              "address": "68.164.50.198",
+              "port": 44326,
+              "method": "2022-blake3-aes-128-gcm",
+              "password": "1/XJ4FuKp5cmPrP+LDvGUQ==:eTX0Gm4urgfkyrATLduUHg=="
             }
           ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "519dc3t.us11.lindqvist.icu",
-            "publicKey": "QA_2LDWtGKLDo-gVwXiUfzr909RAhlamLgjI6522gBk",
-            "shortId": "6ac48eef2539ac8e",
-            "fingerprint": "firefox"
-          }
         }
       },
       {
@@ -307,8 +293,7 @@
         "timeout": "3s"
       },
       "subjectSelector": [
-        "proxy",
-        "reserve"
+        "proxy"
       ]
     },
     "dns": {
@@ -374,37 +359,6 @@
         "settings": {
           "vnext": [
             {
-              "address": "bcfac2g.pl4.fernpath.top",
-              "port": 443,
-              "users": [
-                {
-                  "id": "2572194e-39b2-4c45-a0a5-a29d3fb4c722",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "grpc",
-          "grpcSettings": {
-            "serviceName": "a3bc68a87656"
-          },
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "bcfac2g.pl4.fernpath.top",
-            "publicKey": "dEIda9r6Fo14Rqh8CdPKgB19psrZub6Rs0UB2XmrUjY",
-            "shortId": "ed2826587d6cd9a7",
-            "fingerprint": "firefox"
-          }
-        }
-      },
-      {
-        "tag": "proxy-2",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
               "address": "187.55.163.227",
               "port": 443,
               "users": [
@@ -429,41 +383,6 @@
         }
       },
       {
-        "protocol": "loopback",
-        "settings": {
-          "inboundTag": "from-failover"
-        },
-        "tag": "to-reserve"
-      },
-      {
-        "tag": "reserve",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "3642abt.pl4.fernpath.top",
-              "port": 443,
-              "users": [
-                {
-                  "id": "2572194e-39b2-4c45-a0a5-a29d3fb4c722",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "raw",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "3642abt.pl4.fernpath.top",
-            "publicKey": "oazeMWo_lIaz0vLo2S6it1rBCangfIW6Rw3c3O-LAAo",
-            "shortId": "1fd40b10222db7e5",
-            "fingerprint": "firefox"
-          }
-        }
-      },
-      {
         "protocol": "freedom",
         "tag": "direct"
       },
@@ -476,7 +395,7 @@
     "routing": {
       "balancers": [
         {
-          "fallbackTag": "to-reserve",
+          "fallbackTag": "proxy",
           "selector": [
             "proxy"
           ],
@@ -484,16 +403,6 @@
             "type": "leastPing"
           },
           "tag": "auto_balancer"
-        },
-        {
-          "fallbackTag": "reserve",
-          "selector": [
-            "reserve"
-          ],
-          "strategy": {
-            "type": "leastPing"
-          },
-          "tag": "reserve_balancer"
         }
       ],
       "domainMatcher": "hybrid",
@@ -580,13 +489,6 @@
         },
         {
           "type": "field",
-          "inboundTag": [
-            "from-failover"
-          ],
-          "balancerTag": "reserve_balancer"
-        },
-        {
-          "type": "field",
           "domain": [
             "domain:gemini.google.com",
             "domain:generativelanguage.googleapis.com",
@@ -651,196 +553,6 @@
           "type": "field",
           "network": "tcp,udp",
           "balancerTag": "auto_balancer"
-        }
-      ]
-    }
-  },
-  {
-    "dns": {
-      "queryStrategy": "UseIPv4",
-      "hosts": {
-        "family.adguard-dns.com": "94.140.14.15",
-        "dns.adguard-dns.com": "94.140.14.14",
-        "dns.quad9.net": "9.9.9.9"
-      },
-      "servers": [
-        "https://family.adguard-dns.com/dns-query",
-        "https://dns.adguard-dns.com/dns-query",
-        "https://9.9.9.9/dns-query"
-      ]
-    },
-    "inbounds": [
-      {
-        "listen": "127.0.0.1",
-        "port": 10808,
-        "protocol": "socks",
-        "settings": {
-          "auth": "noauth",
-          "udp": true
-        },
-        "sniffing": {
-          "destOverride": [
-            "http",
-            "tls",
-            "quic"
-          ],
-          "enabled": true,
-          "routeOnly": false
-        },
-        "tag": "socks"
-      },
-      {
-        "listen": "127.0.0.1",
-        "port": 10809,
-        "protocol": "http",
-        "settings": {
-          "allowTransparent": false
-        },
-        "sniffing": {
-          "destOverride": [
-            "http",
-            "tls",
-            "quic"
-          ],
-          "enabled": true,
-          "routeOnly": false
-        },
-        "tag": "http"
-      }
-    ],
-    "log": {
-      "loglevel": "warning"
-    },
-    "meta": null,
-    "outbounds": [
-      {
-        "tag": "proxy",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "bcfac2g.pl4.fernpath.top",
-              "port": 443,
-              "users": [
-                {
-                  "id": "2572194e-39b2-4c45-a0a5-a29d3fb4c722",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "grpc",
-          "grpcSettings": {
-            "serviceName": "a3bc68a87656"
-          },
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "bcfac2g.pl4.fernpath.top",
-            "publicKey": "dEIda9r6Fo14Rqh8CdPKgB19psrZub6Rs0UB2XmrUjY",
-            "shortId": "ed2826587d6cd9a7",
-            "fingerprint": "firefox"
-          }
-        }
-      },
-      {
-        "protocol": "freedom",
-        "tag": "direct"
-      },
-      {
-        "protocol": "blackhole",
-        "tag": "block"
-      }
-    ],
-    "remarks": "🧬 ИИ | 🇵🇱 Польша 3",
-    "routing": {
-      "domainMatcher": "hybrid",
-      "domainStrategy": "AsIs",
-      "rules": [
-        {
-          "type": "field",
-          "network": "udp",
-          "port": "443",
-          "outboundTag": "block"
-        },
-        {
-          "type": "field",
-          "domain": [
-            "geosite:category-ads-all",
-            "domain:doubleclick.net",
-            "domain:googlesyndication.com",
-            "domain:googleadservices.com",
-            "domain:pagead2.googlesyndication.com",
-            "domain:adservice.google.com",
-            "domain:an.yandex.ru",
-            "domain:adfox.ru",
-            "domain:adfox.net",
-            "domain:adfox.yandex.ru",
-            "domain:ads.adfox.ru",
-            "domain:yabs.yandex.ru",
-            "domain:bs.yandex.ru",
-            "domain:awaps.yandex.ru",
-            "domain:ads.yandex.ru",
-            "domain:yandexadexchange.net",
-            "domain:mc.yandex.ru",
-            "domain:appmetrica.yandex.ru",
-            "domain:ssp.rambler.ru",
-            "domain:top-fwz1.mail.ru",
-            "domain:counter.yadro.ru",
-            "domain:r.mradx.net",
-            "domain:rs.mail.ru",
-            "domain:trg.mail.ru",
-            "domain:ad.mail.ru",
-            "domain:app-measurement.com",
-            "domain:adjust.com",
-            "domain:appsflyer.com",
-            "domain:taboola.com",
-            "domain:outbrain.com",
-            "domain:criteo.com",
-            "domain:pubmatic.com",
-            "domain:rubiconproject.com",
-            "domain:openx.net",
-            "domain:adsrvr.org",
-            "domain:adnxs.com"
-          ],
-          "outboundTag": "block"
-        },
-        {
-          "type": "field",
-          "domain": [
-            "geosite:category-porn"
-          ],
-          "outboundTag": "block"
-        },
-        {
-          "type": "field",
-          "domain": [
-            "geosite:private"
-          ],
-          "outboundTag": "direct"
-        },
-        {
-          "type": "field",
-          "ip": [
-            "geoip:private",
-            "10.0.0.0/8",
-            "172.16.0.0/12",
-            "192.168.0.0/16"
-          ],
-          "outboundTag": "direct"
-        },
-        {
-          "type": "field",
-          "protocol": [
-            "bittorrent"
-          ],
-          "outboundTag": "direct"
-        },
-        {
-          "type": "field",
-          "network": "tcp,udp",
-          "outboundTag": "proxy"
         }
       ]
     }
@@ -1044,193 +756,6 @@
       "servers": [
         "https://family.adguard-dns.com/dns-query",
         "https://dns.adguard-dns.com/dns-query",
-        "https://9.9.9.9/dns-query"
-      ]
-    },
-    "inbounds": [
-      {
-        "listen": "127.0.0.1",
-        "port": 10808,
-        "protocol": "socks",
-        "settings": {
-          "auth": "noauth",
-          "udp": true
-        },
-        "sniffing": {
-          "destOverride": [
-            "http",
-            "tls",
-            "quic"
-          ],
-          "enabled": true,
-          "routeOnly": false
-        },
-        "tag": "socks"
-      },
-      {
-        "listen": "127.0.0.1",
-        "port": 10809,
-        "protocol": "http",
-        "settings": {
-          "allowTransparent": false
-        },
-        "sniffing": {
-          "destOverride": [
-            "http",
-            "tls",
-            "quic"
-          ],
-          "enabled": true,
-          "routeOnly": false
-        },
-        "tag": "http"
-      }
-    ],
-    "log": {
-      "loglevel": "warning"
-    },
-    "meta": null,
-    "outbounds": [
-      {
-        "tag": "proxy",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "3642abt.pl4.fernpath.top",
-              "port": 443,
-              "users": [
-                {
-                  "id": "2572194e-39b2-4c45-a0a5-a29d3fb4c722",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "raw",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "3642abt.pl4.fernpath.top",
-            "publicKey": "oazeMWo_lIaz0vLo2S6it1rBCangfIW6Rw3c3O-LAAo",
-            "shortId": "1fd40b10222db7e5",
-            "fingerprint": "firefox"
-          }
-        }
-      },
-      {
-        "protocol": "freedom",
-        "tag": "direct"
-      },
-      {
-        "protocol": "blackhole",
-        "tag": "block"
-      }
-    ],
-    "remarks": "🧬 ИИ | 🇵🇱 Польша 6",
-    "routing": {
-      "domainMatcher": "hybrid",
-      "domainStrategy": "AsIs",
-      "rules": [
-        {
-          "type": "field",
-          "network": "udp",
-          "port": "443",
-          "outboundTag": "block"
-        },
-        {
-          "type": "field",
-          "domain": [
-            "geosite:category-ads-all",
-            "domain:doubleclick.net",
-            "domain:googlesyndication.com",
-            "domain:googleadservices.com",
-            "domain:pagead2.googlesyndication.com",
-            "domain:adservice.google.com",
-            "domain:an.yandex.ru",
-            "domain:adfox.ru",
-            "domain:adfox.net",
-            "domain:adfox.yandex.ru",
-            "domain:ads.adfox.ru",
-            "domain:yabs.yandex.ru",
-            "domain:bs.yandex.ru",
-            "domain:awaps.yandex.ru",
-            "domain:ads.yandex.ru",
-            "domain:yandexadexchange.net",
-            "domain:mc.yandex.ru",
-            "domain:appmetrica.yandex.ru",
-            "domain:ssp.rambler.ru",
-            "domain:top-fwz1.mail.ru",
-            "domain:counter.yadro.ru",
-            "domain:r.mradx.net",
-            "domain:rs.mail.ru",
-            "domain:trg.mail.ru",
-            "domain:ad.mail.ru",
-            "domain:app-measurement.com",
-            "domain:adjust.com",
-            "domain:appsflyer.com",
-            "domain:taboola.com",
-            "domain:outbrain.com",
-            "domain:criteo.com",
-            "domain:pubmatic.com",
-            "domain:rubiconproject.com",
-            "domain:openx.net",
-            "domain:adsrvr.org",
-            "domain:adnxs.com"
-          ],
-          "outboundTag": "block"
-        },
-        {
-          "type": "field",
-          "domain": [
-            "geosite:category-porn"
-          ],
-          "outboundTag": "block"
-        },
-        {
-          "type": "field",
-          "domain": [
-            "geosite:private"
-          ],
-          "outboundTag": "direct"
-        },
-        {
-          "type": "field",
-          "ip": [
-            "geoip:private",
-            "10.0.0.0/8",
-            "172.16.0.0/12",
-            "192.168.0.0/16"
-          ],
-          "outboundTag": "direct"
-        },
-        {
-          "type": "field",
-          "protocol": [
-            "bittorrent"
-          ],
-          "outboundTag": "direct"
-        },
-        {
-          "type": "field",
-          "network": "tcp,udp",
-          "outboundTag": "proxy"
-        }
-      ]
-    }
-  },
-  {
-    "dns": {
-      "queryStrategy": "UseIPv4",
-      "hosts": {
-        "family.adguard-dns.com": "94.140.14.15",
-        "dns.adguard-dns.com": "94.140.14.14",
-        "dns.quad9.net": "9.9.9.9"
-      },
-      "servers": [
-        "https://family.adguard-dns.com/dns-query",
-        "https://dns.adguard-dns.com/dns-query",
         "https://9.9.9.9/dns-query",
         {
           "address": "localhost",
@@ -1332,7 +857,7 @@
         "tag": "block"
       }
     ],
-    "remarks": "🇳🇱 Нидерланды",
+    "remarks": "🇳🇱 Нидерланды 3",
     "routing": {
       "domainMatcher": "hybrid",
       "domainStrategy": "AsIs",
@@ -1504,30 +1029,16 @@
     "outbounds": [
       {
         "tag": "proxy",
-        "protocol": "vless",
+        "protocol": "shadowsocks",
         "settings": {
-          "vnext": [
+          "servers": [
             {
-              "address": "519dc3t.us11.lindqvist.icu",
-              "port": 443,
-              "users": [
-                {
-                  "id": "9c4a26fc-cacb-4beb-a13a-9d4df0916277",
-                  "encryption": "none"
-                }
-              ]
+              "address": "68.164.50.198",
+              "port": 44326,
+              "method": "2022-blake3-aes-128-gcm",
+              "password": "1/XJ4FuKp5cmPrP+LDvGUQ==:eTX0Gm4urgfkyrATLduUHg=="
             }
           ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "519dc3t.us11.lindqvist.icu",
-            "publicKey": "QA_2LDWtGKLDo-gVwXiUfzr909RAhlamLgjI6522gBk",
-            "shortId": "6ac48eef2539ac8e",
-            "fingerprint": "firefox"
-          }
         }
       },
       {

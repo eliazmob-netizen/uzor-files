@@ -123,30 +123,16 @@
     },
     {
       "tag": "reserve",
-      "protocol": "vless",
+      "protocol": "shadowsocks",
       "settings": {
-        "vnext": [
+        "servers": [
           {
-            "address": "519dc3t.us11.lindqvist.icu",
-            "port": 443,
-            "users": [
-              {
-                "id": "9c4a26fc-cacb-4beb-a13a-9d4df0916277",
-                "encryption": "none"
-              }
-            ]
+            "address": "68.164.50.198",
+            "port": 44326,
+            "method": "2022-blake3-aes-128-gcm",
+            "password": "1/XJ4FuKp5cmPrP+LDvGUQ==:eTX0Gm4urgfkyrATLduUHg=="
           }
         ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "519dc3t.us11.lindqvist.icu",
-          "publicKey": "QA_2LDWtGKLDo-gVwXiUfzr909RAhlamLgjI6522gBk",
-          "shortId": "6ac48eef2539ac8e",
-          "fingerprint": "firefox"
-        }
       }
     },
     {

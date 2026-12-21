@@ -72,70 +72,141 @@ dns:
     ipcidr:
     - 240.0.0.0/4
 proxies:
-- name: 🇨🇿 Чехия | api_alive_bl.txt | 4.69 Mbps 📺360p
-  type: vless
-  server: 140.235.169.4
-  port: 8443
-  uuid: f3e40c6c-3c0f-ef22-2e85-cafe6ecc8242
+- name: 🇺🇸 США | 0xRadikal_clash.yaml_14 | 5.23 Mbps 📺720p
+  type: ss
+  server: 76.9.109.72
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
+- name: 🇳🇱 Нидерланды | 0xRadikal_clash.yaml_14 | 6.13 Mbps 📺360p
+  type: vless
+  server: 68.164.173.83
+  port: 2083
+  uuid: c43dd787-b10a-42cc-9209-8e0e8d3c385f
+  udp: true
+  tls: false
   network: grpc
-  client-fingerprint: firefox
-  servername: cdn.steamstatic.com
-  reality-opts:
-    public-key: hwwiWVqYq5b7S0JaXNSxjWSEv_1OUFMaWJGHzeAGyRM
-    short-id: ''
   grpc-opts:
-    grpc-service-name: TunService
-- name: 🇺🇸 США | api_alive_bl.txt | 3.60 Mbps 📺360p
-  type: vless
-  server: 140.235.169.6
-  port: 443
-  uuid: f3e40c6c-3c0f-ef22-2e85-cafe6ecc8242
-  udp: true
-  tls: true
-  network: xhttp
-  client-fingerprint: firefox
-  servername: download.nvidia.com
-  reality-opts:
-    public-key: fCVnWVMTCS5fzMMTwk7EaBLlg4a2kAVDt2CG2jwobQ0
-    short-id: ''
-  xhttp-opts:
-    path: /
-    mode: auto
-- name: 🇨🇿 Чехия | api_alive_bl.txt | 1.49 Mbps 📺360p
-  type: vless
-  server: 130.49.11.2
-  port: 443
-  uuid: f3e40c6c-3c0f-ef22-2e85-cafe6ecc8242
-  udp: true
-  tls: true
-  network: xhttp
-  client-fingerprint: firefox
-  servername: download.nvidia.com
-  reality-opts:
-    public-key: skXBkyphBIt0TWVM0R5U3U-8UG0cuW00ONkaQpJ-OxU
-    short-id: ''
-  xhttp-opts:
-    path: /
-    mode: auto
-- name: 🇺🇸 США | 0xRadikal_configs.txt_9 | 5.40 Mbps 📺720p
+    grpc-service-name: service-c0a9d9d7eb6d
+- name: 🇺🇸 США | 0xRadikal_configs.txt_34 | 5.40 Mbps 📺360p
   type: ss
   server: 76.9.109.72
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇸 США | free18 Clash | 5.32 Mbps 📺720p
+- name: 🇯🇵 Япония | 0xRadikal_clash.yaml_33 | 2.59 Mbps 📺360p
   type: ss
-  server: 76.9.109.72
-  port: 19999
+  server: 8.216.8.135
+  port: 5555
   cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  password: '123456'
   udp: true
-- name: 🇯🇵 Япония | 0xRadikal_clash.yaml_39 | 2.64 Mbps 📺360p
+- name: 🇩🇪 Германия | Barabama_6 | 2.39 Mbps 📺360p
+  type: trojan
+  server: 45.129.228.124
+  port: 20003
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  udp: true
+  network: tcp
+  client-fingerprint: chrome
+  sni: 45.129.228.124
+  skip-cert-verify: true
+- name: 🇩🇪 Германия | alireza786786_Au1rxx-free-vpn-subscriptions-v2ray-base64-0001_unlimited.yaml
+    | 2.37 Mbps 📺360p
+  type: trojan
+  server: 45.129.228.124
+  port: 20003
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  udp: true
+  network: tcp
+  client-fingerprint: chrome
+  sni: 45.129.228.124
+  skip-cert-verify: true
+- name: 🇯🇵 Япония | 0xRadikal_clash.yaml_30 | 1.89 Mbps 📺360p
+  type: ss
+  server: 8.216.7.10
+  port: 6666
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 Япония | 0xRadikal_clash.yaml_39 | 1.56 Mbps 📺360p
   type: ss
   server: 47.91.18.202
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 Япония | 0xRadikal_clash.yaml_46 | 1.32 Mbps 📺360p
+  type: ss
+  server: 8.216.15.46
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇳🇱 Нидерланды | 0xRadikal_clash.yaml_42 | 1.25 Mbps 📺360p
+  type: ss
+  server: lists.damnsanket.link
+  port: 48048
+  cipher: chacha20-ietf-poly1305
+  password: wtrTx2LG4p1e237J4TyDWm8ubRE7j6mxPjjtr4CvMNqG23kMfzoiNSdgqfaTTkDe95whzu2wR11egEjwWn5Qg3AAYMrKTCsj
+  udp: true
+- name: 🇳🇱 Нидерланды | 0xRadikal_clash.yaml_14 | 1.02 Mbps 📺360p
+  type: ss
+  server: lists.damnsanket.link
+  port: 48048
+  cipher: chacha20-ietf-poly1305
+  password: FDKQkKoUQwkcm4V4ysPLL894ZVevZujsBSw8iTzyRpdngc86FMNbWH18knxqgUJfRCTYMVZSSutTYYKTzjgfxttmLiACttBy
+  udp: true
+- name: 🇯🇵 Япония | 0xRadikal_clash.yaml_28 | 0.70 Mbps 📺360p
+  type: ss
+  server: 8.209.253.213
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 Япония | 0xRadikal_clash.yaml_46 | 0.67 Mbps 📺360p
+  type: ss
+  server: 8.216.1.127
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 Япония | 0xRadikal_clash.yaml_33 | 0.67 Mbps 📺360p
+  type: ss
+  server: 47.74.49.154
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇳🇱 Нидерланды | 10Dream_mix.txt_2 | 0.40 Mbps 📺360p
+  type: ss
+  server: 174.140.226.228
+  port: 45341
+  cipher: chacha20-ietf-poly1305
+  password: 8Xv8eT5THS7ciPUVPrrT6TbhQkJPp1VjN2Bm2qnCQFbpwJAA2HrBkWDK9k5oaAYipzDT3EpvXWQB2hzPLhW28Y1Esq1bkY2v
+  udp: true
+- name: 🇯🇵 Япония | 0xRadikal_clash.yaml_43 | 0.37 Mbps 📺360p
+  type: ss
+  server: 8.216.8.185
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇳🇱 Нидерланды | 0xRadikal_clash.yaml_14 | 2.71 Mbps 📺360p
+  type: vless
+  server: 68.164.173.83
+  port: 2083
+  uuid: c43dd787-b10a-42cc-9209-8e0e8d3c385f
+  udp: true
+  tls: false
+  network: grpc
+  grpc-opts:
+    grpc-service-name: service-c0a9d9d7eb6d
+- name: 🇯🇵 Япония | 0xRadikal_clash.yaml_28 | 2.62 Mbps 📺360p
+  type: ss
+  server: 8.216.11.25
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
@@ -154,117 +225,6 @@ proxies:
   cipher: aes-256-gcm
   password: '123456'
   udp: true
-- name: 🇯🇵 Япония | 0xRadikal_clash.yaml_39 | 2.52 Mbps 📺360p
-  type: ss
-  server: 8.209.222.150
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 Япония | 0xRadikal_clash.yaml_43 | 2.49 Mbps 📺360p
-  type: ss
-  server: 47.245.32.129
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇩🇪 Германия | alireza786786_Au1rxx-free-vpn-subscriptions-v2ray-base64-0001_unlimited.yaml
-    | 1.95 Mbps 📺360p
-  type: trojan
-  server: 45.129.228.124
-  port: 20003
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  udp: true
-  network: tcp
-  client-fingerprint: chrome
-  skip-cert-verify: true
-- name: '🇩🇪 Германия | alireza786786_Au1rxx-free-vpn-subscriptions-v2ray-base64-0001_unlimited.yaml
-    | 1.95 Mbps 📺360p #2'
-  type: trojan
-  server: 45.129.228.124
-  port: 20003
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  udp: true
-  network: tcp
-  client-fingerprint: chrome
-  skip-cert-verify: true
-- name: 🇯🇵 Япония | 0xRadikal_clash.yaml_43 | 1.79 Mbps 📺360p
-  type: ss
-  server: 8.216.9.154
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇳🇱 Нидерланды | 0xRadikal_clash.yaml_42 | 0.88 Mbps 📺360p
-  type: ss
-  server: lists.damnsanket.link
-  port: 48048
-  cipher: chacha20-ietf-poly1305
-  password: wtrTx2LG4p1e237J4TyDWm8ubRE7j6mxPjjtr4CvMNqG23kMfzoiNSdgqfaTTkDe95whzu2wR11egEjwWn5Qg3AAYMrKTCsj
-  udp: true
-- name: 🇯🇵 Япония | 0xRadikal_clash.yaml_39 | 0.66 Mbps 📺360p
-  type: ss
-  server: 8.216.9.190
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 Япония | 0xRadikal_clash.yaml_22_2 | 0.44 Mbps 📺360p
-  type: ss
-  server: 8.216.18.189
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: '🇳🇱 Нидерланды | 10Dream_ipv4.txt | 0.39 Mbps 📺360p #2'
-  type: ss
-  server: 174.140.226.228
-  port: 45341
-  cipher: chacha20-ietf-poly1305
-  password: 8Xv8eT5THS7ciPUVPrrT6TbhQkJPp1VjN2Bm2qnCQFbpwJAA2HrBkWDK9k5oaAYipzDT3EpvXWQB2hzPLhW28Y1Esq1bkY2v
-  udp: true
-- name: 🇳🇱 Нидерланды | 10Dream_ipv4.txt | 0.39 Mbps 📺360p
-  type: ss
-  server: wiki.funnyzauber.monster
-  port: 45341
-  cipher: chacha20-ietf-poly1305
-  password: 8Xv8eT5THS7ciPUVPrrT6TbhQkJPp1VjN2Bm2qnCQFbpwJAA2HrBkWDK9k5oaAYipzDT3EpvXWQB2hzPLhW28Y1Esq1bkY2v
-  udp: true
-- name: '🇳🇱 Нидерланды | 10Dream_ipv4.txt | 0.39 Mbps 📺360p #3'
-  type: ss
-  server: wiki.funnyzauber.monster
-  port: 45341
-  cipher: chacha20-ietf-poly1305
-  password: 8Xv8eT5THS7ciPUVPrrT6TbhQkJPp1VjN2Bm2qnCQFbpwJAA2HrBkWDK9k5oaAYipzDT3EpvXWQB2hzPLhW28Y1Esq1bkY2v
-  udp: true
-- name: '🇳🇱 Нидерланды | 10Dream_ipv4.txt | 0.39 Mbps 📺360p #2 #2'
-  type: ss
-  server: 174.140.226.228
-  port: 45341
-  cipher: chacha20-ietf-poly1305
-  password: 8Xv8eT5THS7ciPUVPrrT6TbhQkJPp1VjN2Bm2qnCQFbpwJAA2HrBkWDK9k5oaAYipzDT3EpvXWQB2hzPLhW28Y1Esq1bkY2v
-  udp: true
-- name: 🇯🇵 Япония | 0xRadikal_clash.yaml_39 | 0.35 Mbps 📺360p
-  type: ss
-  server: 8.216.14.14
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇸🇪 Швеция | api_alive_bl.txt | 2.98 Mbps 📺360p
-  type: vless
-  server: 165.231.13.6
-  port: 443
-  uuid: 96c812e0-934d-4a3d-8469-33f51e7e1be3
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  servername: tisheshite.raptorz.biz
-  reality-opts:
-    public-key: pgG2grngQEtOFJImLfz0AEm-O2IodM2jCY4aMCYQI1U
-    short-id: '6aa2d2e950441a9a'
 - name: 🇯🇵 Япония | 0xRadikal_clash.yaml_39 | 2.55 Mbps 📺360p
   type: ss
   server: 8.216.9.190
@@ -279,9 +239,9 @@ proxies:
   cipher: aes-256-gcm
   password: '123456'
   udp: true
-- name: 🇯🇵 Япония | 0xRadikal_clash.yaml_28 | 1.49 Mbps 📺360p
+- name: 🇯🇵 Япония | 0xRadikal_clash.yaml_43 | 1.79 Mbps 📺360p
   type: ss
-  server: 8.216.15.46
+  server: 8.216.9.154
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
@@ -293,32 +253,10 @@ proxies:
   cipher: aes-256-gcm
   password: '123456'
   udp: true
-- name: 🇵🇱 Польша | 10Dream_luxxuria-harvester-ping_tested.yaml | 0.96 Mbps 📺360p
-  type: vless
-  server: bcfac2g.pl4.fernpath.top
-  port: 443
-  uuid: 2572194e-39b2-4c45-a0a5-a29d3fb4c722
-  udp: true
-  tls: true
-  network: grpc
-  client-fingerprint: firefox
-  servername: bcfac2g.pl4.fernpath.top
-  reality-opts:
-    public-key: dEIda9r6Fo14Rqh8CdPKgB19psrZub6Rs0UB2XmrUjY
-    short-id: ed2826587d6cd9a7
-  grpc-opts:
-    grpc-service-name: a3bc68a87656
-- name: 🇳🇱 Нидерланды | 10Dream_ipv4.txt | 0.79 Mbps 📺360p
-  type: ss
-  server: 174.140.226.228
-  port: 45341
-  cipher: chacha20-ietf-poly1305
-  password: 8Xv8eT5THS7ciPUVPrrT6TbhQkJPp1VjN2Bm2qnCQFbpwJAA2HrBkWDK9k5oaAYipzDT3EpvXWQB2hzPLhW28Y1Esq1bkY2v
-  udp: true
 proxy-providers:
   top_source:
     type: http
-    url: https://gitverse.ru/api/repos/bikinitw22/apelsintel/raw/branch/main/alive_bl.txt
+    url: https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/google/clash.yaml
     interval: 3600
     path: ./providers/top_source.yaml
     health-check:
@@ -336,36 +274,31 @@ proxy-groups:
 - name: 🌍 Без РФ
   type: url-test
   proxies:
-  - 🇨🇿 Чехия | api_alive_bl.txt | 4.69 Mbps 📺360p
-  - 🇺🇸 США | api_alive_bl.txt | 3.60 Mbps 📺360p
-  - 🇸🇪 Швеция | api_alive_bl.txt | 2.98 Mbps 📺360p
-  - 🇺🇸 США | 0xRadikal_configs.txt_9 | 5.40 Mbps 📺720p
-  - 🇺🇸 США | free18 Clash | 5.32 Mbps 📺720p
-  - 🇯🇵 Япония | 0xRadikal_clash.yaml_39 | 2.64 Mbps 📺360p
+  - 🇩🇪 Германия | Barabama_6 | 2.39 Mbps 📺360p
+  - 🇩🇪 Германия | alireza786786_Au1rxx-free-vpn-subscriptions-v2ray-base64-0001_unlimited.yaml
+    | 2.37 Mbps 📺360p
+  - 🇺🇸 США | 0xRadikal_configs.txt_34 | 5.40 Mbps 📺360p
+  - 🇺🇸 США | 0xRadikal_clash.yaml_14 | 5.23 Mbps 📺720p
+  - 🇯🇵 Япония | 0xRadikal_clash.yaml_33 | 2.59 Mbps 📺360p
+  - 🇳🇱 Нидерланды | 0xRadikal_clash.yaml_14 | 6.13 Mbps 📺360p
+  - 🇳🇱 Нидерланды | 0xRadikal_clash.yaml_14 | 2.71 Mbps 📺360p
+  - 🇯🇵 Япония | 0xRadikal_clash.yaml_30 | 1.89 Mbps 📺360p
+  - 🇯🇵 Япония | 0xRadikal_clash.yaml_39 | 1.56 Mbps 📺360p
+  - 🇯🇵 Япония | 0xRadikal_clash.yaml_46 | 1.32 Mbps 📺360p
+  - 🇳🇱 Нидерланды | 0xRadikal_clash.yaml_42 | 1.25 Mbps 📺360p
+  - 🇳🇱 Нидерланды | 0xRadikal_clash.yaml_14 | 1.02 Mbps 📺360p
+  - 🇯🇵 Япония | 0xRadikal_clash.yaml_28 | 0.70 Mbps 📺360p
+  - 🇯🇵 Япония | 0xRadikal_clash.yaml_46 | 0.67 Mbps 📺360p
+  - 🇯🇵 Япония | 0xRadikal_clash.yaml_33 | 0.67 Mbps 📺360p
+  - 🇳🇱 Нидерланды | 10Dream_mix.txt_2 | 0.40 Mbps 📺360p
+  - 🇯🇵 Япония | 0xRadikal_clash.yaml_43 | 0.37 Mbps 📺360p
+  - 🇯🇵 Япония | 0xRadikal_clash.yaml_28 | 2.62 Mbps 📺360p
   - 🇯🇵 Япония | 0xRadikal_clash.yaml_43 | 2.59 Mbps 📺360p
   - 🇯🇵 Япония | 0xRadikal_clash.yaml_33 | 2.55 Mbps 📺360p
-  - 🇯🇵 Япония | 0xRadikal_clash.yaml_39 | 2.52 Mbps 📺360p
-  - 🇯🇵 Япония | 0xRadikal_clash.yaml_43 | 2.49 Mbps 📺360p
-  - 🇨🇿 Чехия | api_alive_bl.txt | 1.49 Mbps 📺360p
-  - 🇩🇪 Германия | alireza786786_Au1rxx-free-vpn-subscriptions-v2ray-base64-0001_unlimited.yaml
-    | 1.95 Mbps 📺360p
-  - '🇩🇪 Германия | alireza786786_Au1rxx-free-vpn-subscriptions-v2ray-base64-0001_unlimited.yaml
-    | 1.95 Mbps 📺360p #2'
-  - 🇯🇵 Япония | 0xRadikal_clash.yaml_43 | 1.79 Mbps 📺360p
-  - 🇳🇱 Нидерланды | 0xRadikal_clash.yaml_42 | 0.88 Mbps 📺360p
-  - 🇯🇵 Япония | 0xRadikal_clash.yaml_39 | 0.66 Mbps 📺360p
-  - 🇯🇵 Япония | 0xRadikal_clash.yaml_22_2 | 0.44 Mbps 📺360p
-  - '🇳🇱 Нидерланды | 10Dream_ipv4.txt | 0.39 Mbps 📺360p #2'
-  - 🇳🇱 Нидерланды | 10Dream_ipv4.txt | 0.39 Mbps 📺360p
-  - '🇳🇱 Нидерланды | 10Dream_ipv4.txt | 0.39 Mbps 📺360p #3'
-  - '🇳🇱 Нидерланды | 10Dream_ipv4.txt | 0.39 Mbps 📺360p #2 #2'
-  - 🇯🇵 Япония | 0xRadikal_clash.yaml_39 | 0.35 Mbps 📺360p
   - 🇯🇵 Япония | 0xRadikal_clash.yaml_39 | 2.55 Mbps 📺360p
   - 🇯🇵 Япония | 0xRadikal_clash.yaml_28 | 2.01 Mbps 📺360p
-  - 🇯🇵 Япония | 0xRadikal_clash.yaml_28 | 1.49 Mbps 📺360p
+  - 🇯🇵 Япония | 0xRadikal_clash.yaml_43 | 1.79 Mbps 📺360p
   - 🇯🇵 Япония | 0xRadikal_clash.yaml_3_2 | 1.16 Mbps 📺360p
-  - 🇵🇱 Польша | 10Dream_luxxuria-harvester-ping_tested.yaml | 0.96 Mbps 📺360p
-  - 🇳🇱 Нидерланды | 10Dream_ipv4.txt | 0.79 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -379,59 +312,54 @@ proxy-groups:
   lazy: true
   expected-status: '204'
   proxies:
-  - 🇯🇵 Япония | 0xRadikal_clash.yaml_39 | 2.64 Mbps 📺360p
+  - 🇯🇵 Япония | 0xRadikal_clash.yaml_33 | 2.59 Mbps 📺360p
+  - 🇯🇵 Япония | 0xRadikal_clash.yaml_39 | 1.56 Mbps 📺360p
+  - 🇯🇵 Япония | 0xRadikal_clash.yaml_46 | 1.32 Mbps 📺360p
+  - 🇯🇵 Япония | 0xRadikal_clash.yaml_28 | 0.70 Mbps 📺360p
+  - 🇳🇱 Нидерланды | 0xRadikal_clash.yaml_42 | 1.25 Mbps 📺360p
+  - 🇳🇱 Нидерланды | 0xRadikal_clash.yaml_14 | 1.02 Mbps 📺360p
+  - 🇯🇵 Япония | 0xRadikal_clash.yaml_28 | 2.62 Mbps 📺360p
   - 🇯🇵 Япония | 0xRadikal_clash.yaml_43 | 2.59 Mbps 📺360p
   - 🇯🇵 Япония | 0xRadikal_clash.yaml_33 | 2.55 Mbps 📺360p
-  - 🇯🇵 Япония | 0xRadikal_clash.yaml_43 | 1.79 Mbps 📺360p
-  - 🇳🇱 Нидерланды | 0xRadikal_clash.yaml_42 | 0.88 Mbps 📺360p
   - 🇯🇵 Япония | 0xRadikal_clash.yaml_39 | 2.55 Mbps 📺360p
   - 🇯🇵 Япония | 0xRadikal_clash.yaml_28 | 2.01 Mbps 📺360p
-  - 🇯🇵 Япония | 0xRadikal_clash.yaml_28 | 1.49 Mbps 📺360p
+  - 🇯🇵 Япония | 0xRadikal_clash.yaml_43 | 1.79 Mbps 📺360p
   - 🇯🇵 Япония | 0xRadikal_clash.yaml_3_2 | 1.16 Mbps 📺360p
-  - 🇵🇱 Польша | 10Dream_luxxuria-harvester-ping_tested.yaml | 0.96 Mbps 📺360p
-  - 🇳🇱 Нидерланды | 10Dream_ipv4.txt | 0.79 Mbps 📺360p
 - name: 🌍 Страны
   type: select
   proxies:
   - 🗺 🇩🇪 Германия
   - 🗺 🇳🇱 Нидерланды
   - 🗺 🇺🇸 США
-  - 🗺 🇨🇿 Чехия
-  - 🗺 🇸🇪 Швеция
   - 🗺 🇯🇵 Япония
 - name: 🌐 Все серверы
   type: url-test
   proxies:
-  - 🇨🇿 Чехия | api_alive_bl.txt | 4.69 Mbps 📺360p
-  - 🇺🇸 США | api_alive_bl.txt | 3.60 Mbps 📺360p
-  - 🇨🇿 Чехия | api_alive_bl.txt | 1.49 Mbps 📺360p
-  - 🇺🇸 США | 0xRadikal_configs.txt_9 | 5.40 Mbps 📺720p
-  - 🇺🇸 США | free18 Clash | 5.32 Mbps 📺720p
-  - 🇯🇵 Япония | 0xRadikal_clash.yaml_39 | 2.64 Mbps 📺360p
+  - 🇺🇸 США | 0xRadikal_clash.yaml_14 | 5.23 Mbps 📺720p
+  - 🇳🇱 Нидерланды | 0xRadikal_clash.yaml_14 | 6.13 Mbps 📺360p
+  - 🇺🇸 США | 0xRadikal_configs.txt_34 | 5.40 Mbps 📺360p
+  - 🇯🇵 Япония | 0xRadikal_clash.yaml_33 | 2.59 Mbps 📺360p
+  - 🇩🇪 Германия | Barabama_6 | 2.39 Mbps 📺360p
+  - 🇩🇪 Германия | alireza786786_Au1rxx-free-vpn-subscriptions-v2ray-base64-0001_unlimited.yaml
+    | 2.37 Mbps 📺360p
+  - 🇯🇵 Япония | 0xRadikal_clash.yaml_30 | 1.89 Mbps 📺360p
+  - 🇯🇵 Япония | 0xRadikal_clash.yaml_39 | 1.56 Mbps 📺360p
+  - 🇯🇵 Япония | 0xRadikal_clash.yaml_46 | 1.32 Mbps 📺360p
+  - 🇳🇱 Нидерланды | 0xRadikal_clash.yaml_42 | 1.25 Mbps 📺360p
+  - 🇳🇱 Нидерланды | 0xRadikal_clash.yaml_14 | 1.02 Mbps 📺360p
+  - 🇯🇵 Япония | 0xRadikal_clash.yaml_28 | 0.70 Mbps 📺360p
+  - 🇯🇵 Япония | 0xRadikal_clash.yaml_46 | 0.67 Mbps 📺360p
+  - 🇯🇵 Япония | 0xRadikal_clash.yaml_33 | 0.67 Mbps 📺360p
+  - 🇳🇱 Нидерланды | 10Dream_mix.txt_2 | 0.40 Mbps 📺360p
+  - 🇯🇵 Япония | 0xRadikal_clash.yaml_43 | 0.37 Mbps 📺360p
+  - 🇳🇱 Нидерланды | 0xRadikal_clash.yaml_14 | 2.71 Mbps 📺360p
+  - 🇯🇵 Япония | 0xRadikal_clash.yaml_28 | 2.62 Mbps 📺360p
   - 🇯🇵 Япония | 0xRadikal_clash.yaml_43 | 2.59 Mbps 📺360p
   - 🇯🇵 Япония | 0xRadikal_clash.yaml_33 | 2.55 Mbps 📺360p
-  - 🇯🇵 Япония | 0xRadikal_clash.yaml_39 | 2.52 Mbps 📺360p
-  - 🇯🇵 Япония | 0xRadikal_clash.yaml_43 | 2.49 Mbps 📺360p
-  - 🇩🇪 Германия | alireza786786_Au1rxx-free-vpn-subscriptions-v2ray-base64-0001_unlimited.yaml
-    | 1.95 Mbps 📺360p
-  - '🇩🇪 Германия | alireza786786_Au1rxx-free-vpn-subscriptions-v2ray-base64-0001_unlimited.yaml
-    | 1.95 Mbps 📺360p #2'
-  - 🇯🇵 Япония | 0xRadikal_clash.yaml_43 | 1.79 Mbps 📺360p
-  - 🇳🇱 Нидерланды | 0xRadikal_clash.yaml_42 | 0.88 Mbps 📺360p
-  - 🇯🇵 Япония | 0xRadikal_clash.yaml_39 | 0.66 Mbps 📺360p
-  - 🇯🇵 Япония | 0xRadikal_clash.yaml_22_2 | 0.44 Mbps 📺360p
-  - '🇳🇱 Нидерланды | 10Dream_ipv4.txt | 0.39 Mbps 📺360p #2'
-  - 🇳🇱 Нидерланды | 10Dream_ipv4.txt | 0.39 Mbps 📺360p
-  - '🇳🇱 Нидерланды | 10Dream_ipv4.txt | 0.39 Mbps 📺360p #3'
-  - '🇳🇱 Нидерланды | 10Dream_ipv4.txt | 0.39 Mbps 📺360p #2 #2'
-  - 🇯🇵 Япония | 0xRadikal_clash.yaml_39 | 0.35 Mbps 📺360p
-  - 🇸🇪 Швеция | api_alive_bl.txt | 2.98 Mbps 📺360p
   - 🇯🇵 Япония | 0xRadikal_clash.yaml_39 | 2.55 Mbps 📺360p
   - 🇯🇵 Япония | 0xRadikal_clash.yaml_28 | 2.01 Mbps 📺360p
-  - 🇯🇵 Япония | 0xRadikal_clash.yaml_28 | 1.49 Mbps 📺360p
+  - 🇯🇵 Япония | 0xRadikal_clash.yaml_43 | 1.79 Mbps 📺360p
   - 🇯🇵 Япония | 0xRadikal_clash.yaml_3_2 | 1.16 Mbps 📺360p
-  - 🇵🇱 Польша | 10Dream_luxxuria-harvester-ping_tested.yaml | 0.96 Mbps 📺360p
-  - 🇳🇱 Нидерланды | 10Dream_ipv4.txt | 0.79 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -439,10 +367,9 @@ proxy-groups:
 - name: 🗺 🇩🇪 Германия
   type: url-test
   proxies:
+  - 🇩🇪 Германия | Barabama_6 | 2.39 Mbps 📺360p
   - 🇩🇪 Германия | alireza786786_Au1rxx-free-vpn-subscriptions-v2ray-base64-0001_unlimited.yaml
-    | 1.95 Mbps 📺360p
-  - '🇩🇪 Германия | alireza786786_Au1rxx-free-vpn-subscriptions-v2ray-base64-0001_unlimited.yaml
-    | 1.95 Mbps 📺360p #2'
+    | 2.37 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -450,12 +377,11 @@ proxy-groups:
 - name: 🗺 🇳🇱 Нидерланды
   type: url-test
   proxies:
-  - 🇳🇱 Нидерланды | 0xRadikal_clash.yaml_42 | 0.88 Mbps 📺360p
-  - '🇳🇱 Нидерланды | 10Dream_ipv4.txt | 0.39 Mbps 📺360p #2'
-  - 🇳🇱 Нидерланды | 10Dream_ipv4.txt | 0.39 Mbps 📺360p
-  - '🇳🇱 Нидерланды | 10Dream_ipv4.txt | 0.39 Mbps 📺360p #3'
-  - '🇳🇱 Нидерланды | 10Dream_ipv4.txt | 0.39 Mbps 📺360p #2 #2'
-  - 🇳🇱 Нидерланды | 10Dream_ipv4.txt | 0.79 Mbps 📺360p
+  - 🇳🇱 Нидерланды | 0xRadikal_clash.yaml_14 | 6.13 Mbps 📺360p
+  - 🇳🇱 Нидерланды | 0xRadikal_clash.yaml_14 | 2.71 Mbps 📺360p
+  - 🇳🇱 Нидерланды | 0xRadikal_clash.yaml_42 | 1.25 Mbps 📺360p
+  - 🇳🇱 Нидерланды | 0xRadikal_clash.yaml_14 | 1.02 Mbps 📺360p
+  - 🇳🇱 Нидерланды | 10Dream_mix.txt_2 | 0.40 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -463,26 +389,8 @@ proxy-groups:
 - name: 🗺 🇺🇸 США
   type: url-test
   proxies:
-  - 🇺🇸 США | 0xRadikal_configs.txt_9 | 5.40 Mbps 📺720p
-  - 🇺🇸 США | free18 Clash | 5.32 Mbps 📺720p
-  - 🇺🇸 США | api_alive_bl.txt | 3.60 Mbps 📺360p
-  url: https://www.gstatic.com/generate_204
-  interval: 20
-  tolerance: 10
-  lazy: true
-- name: 🗺 🇨🇿 Чехия
-  type: url-test
-  proxies:
-  - 🇨🇿 Чехия | api_alive_bl.txt | 4.69 Mbps 📺360p
-  - 🇨🇿 Чехия | api_alive_bl.txt | 1.49 Mbps 📺360p
-  url: https://www.gstatic.com/generate_204
-  interval: 20
-  tolerance: 10
-  lazy: true
-- name: 🗺 🇸🇪 Швеция
-  type: url-test
-  proxies:
-  - 🇸🇪 Швеция | api_alive_bl.txt | 2.98 Mbps 📺360p
+  - 🇺🇸 США | 0xRadikal_configs.txt_34 | 5.40 Mbps 📺360p
+  - 🇺🇸 США | 0xRadikal_clash.yaml_14 | 5.23 Mbps 📺720p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -490,18 +398,20 @@ proxy-groups:
 - name: 🗺 🇯🇵 Япония
   type: url-test
   proxies:
-  - 🇯🇵 Япония | 0xRadikal_clash.yaml_39 | 2.64 Mbps 📺360p
+  - 🇯🇵 Япония | 0xRadikal_clash.yaml_33 | 2.59 Mbps 📺360p
+  - 🇯🇵 Япония | 0xRadikal_clash.yaml_30 | 1.89 Mbps 📺360p
+  - 🇯🇵 Япония | 0xRadikal_clash.yaml_39 | 1.56 Mbps 📺360p
+  - 🇯🇵 Япония | 0xRadikal_clash.yaml_46 | 1.32 Mbps 📺360p
+  - 🇯🇵 Япония | 0xRadikal_clash.yaml_28 | 0.70 Mbps 📺360p
+  - 🇯🇵 Япония | 0xRadikal_clash.yaml_46 | 0.67 Mbps 📺360p
+  - 🇯🇵 Япония | 0xRadikal_clash.yaml_33 | 0.67 Mbps 📺360p
+  - 🇯🇵 Япония | 0xRadikal_clash.yaml_43 | 0.37 Mbps 📺360p
+  - 🇯🇵 Япония | 0xRadikal_clash.yaml_28 | 2.62 Mbps 📺360p
   - 🇯🇵 Япония | 0xRadikal_clash.yaml_43 | 2.59 Mbps 📺360p
   - 🇯🇵 Япония | 0xRadikal_clash.yaml_33 | 2.55 Mbps 📺360p
-  - 🇯🇵 Япония | 0xRadikal_clash.yaml_39 | 2.52 Mbps 📺360p
-  - 🇯🇵 Япония | 0xRadikal_clash.yaml_43 | 2.49 Mbps 📺360p
-  - 🇯🇵 Япония | 0xRadikal_clash.yaml_43 | 1.79 Mbps 📺360p
-  - 🇯🇵 Япония | 0xRadikal_clash.yaml_39 | 0.66 Mbps 📺360p
-  - 🇯🇵 Япония | 0xRadikal_clash.yaml_22_2 | 0.44 Mbps 📺360p
-  - 🇯🇵 Япония | 0xRadikal_clash.yaml_39 | 0.35 Mbps 📺360p
   - 🇯🇵 Япония | 0xRadikal_clash.yaml_39 | 2.55 Mbps 📺360p
   - 🇯🇵 Япония | 0xRadikal_clash.yaml_28 | 2.01 Mbps 📺360p
-  - 🇯🇵 Япония | 0xRadikal_clash.yaml_28 | 1.49 Mbps 📺360p
+  - 🇯🇵 Япония | 0xRadikal_clash.yaml_43 | 1.79 Mbps 📺360p
   - 🇯🇵 Япония | 0xRadikal_clash.yaml_3_2 | 1.16 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20

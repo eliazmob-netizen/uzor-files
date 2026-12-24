@@ -9,7 +9,8 @@
         "timeout": "3s"
       },
       "subjectSelector": [
-        "proxy"
+        "proxy",
+        "reserve"
       ]
     },
     "dns": {
@@ -87,6 +88,42 @@
         "settings": {
           "vnext": [
             {
+              "address": "cdn76.whitenetwork.cloud",
+              "port": 7452,
+              "users": [
+                {
+                  "id": "7914b0c4-dbef-437c-8034-13f45ea204ea",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "passport.yandex.ru",
+            "publicKey": "0w339GBhpDiYwa9Wgqu3z3epu8dHAzeYUFXPtvzK8To",
+            "shortId": "190c27ae5f2e4d2c",
+            "fingerprint": "firefox"
+          }
+        }
+      },
+      {
+        "protocol": "loopback",
+        "settings": {
+          "inboundTag": "from-failover"
+        },
+        "tag": "to-reserve"
+      },
+      {
+        "tag": "reserve",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
               "address": "155.212.191.144",
               "port": 443,
               "users": [
@@ -100,7 +137,7 @@
           ]
         },
         "streamSettings": {
-          "network": "raw",
+          "network": "tcp",
           "security": "reality",
           "realitySettings": {
             "serverName": "spsiuhaj72.qatttro.icu",
@@ -123,7 +160,7 @@
     "routing": {
       "balancers": [
         {
-          "fallbackTag": "proxy",
+          "fallbackTag": "to-reserve",
           "selector": [
             "proxy"
           ],
@@ -131,6 +168,16 @@
             "type": "leastPing"
           },
           "tag": "auto_balancer"
+        },
+        {
+          "fallbackTag": "reserve",
+          "selector": [
+            "reserve"
+          ],
+          "strategy": {
+            "type": "leastPing"
+          },
+          "tag": "reserve_balancer"
         }
       ],
       "domainMatcher": "hybrid",
@@ -231,6 +278,13 @@
             "bittorrent"
           ],
           "outboundTag": "direct"
+        },
+        {
+          "type": "field",
+          "inboundTag": [
+            "from-failover"
+          ],
+          "balancerTag": "reserve_balancer"
         },
         {
           "type": "field",

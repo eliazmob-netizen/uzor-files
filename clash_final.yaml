@@ -74,36 +74,56 @@ dns:
     ipcidr:
     - 240.0.0.0/4
 proxies:
-- name: 🇺🇸 США | 0xRadikal_shadowsocks_base64.txt | 5.72 Mbps 📺360p
+- name: 🇺🇸 США | 0xRadikal_shadowsocks_base64.txt | 5.45 Mbps 📺360p
   type: ss
   server: 68.67.199.198
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇸 США | 0xRadikal_clash.yaml_14 | 5.68 Mbps 📺360p
+- name: 🇺🇸 США | 0xRadikal_clash.yaml_14 | 4.33 Mbps 📺360p
   type: ss
   server: 68.67.199.198
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇩🇪 Германия | 10Dream_10Dream-VpnClashFaCollector-mixed.txt | 2.66 Mbps 📺360p
+- name: 🇩🇪 Германия | 10Dream_10Dream-VpnClashFaCollector-mixed.txt | 4.02 Mbps 📺360p
   type: ss
-  server: 108.129.235.95
+  server: 54.217.35.119
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
-  password: C1x3Ctb6zh3a8Q4XdzzysSfljLpV53eIEn4MKj71CoQ=
+  password: KNlr8CeAqO1kNifyIQ25Sk2ZlQLY4ioZcepG0PV6W6g=
   udp: true
-- name: 🇩🇪 Германия | 0xRadikal_clash.yaml_6_2 | 1.91 Mbps 📺360p
-  type: ss
-  server: 13.39.160.142
+- name: 🇩🇪 Германия | 10Dream_mix.txt_2 | 2.48 Mbps 📺360p
+  type: vless
+  server: cdn76.whitenetwork.cloud
+  port: 7452
+  uuid: 7914b0c4-dbef-437c-8034-13f45ea204ea
+  udp: true
+  tls: true
+  network: tcp
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  servername: passport.yandex.ru
+  reality-opts:
+    public-key: 0w339GBhpDiYwa9Wgqu3z3epu8dHAzeYUFXPtvzK8To
+    short-id: '190c27ae5f2e4d2c'
+- name: 🇵🇱 Польша | rtwo2_top.txt | 0.80 Mbps 📺360p
+  type: vless
+  server: 130.78.31.143
   port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
+  uuid: 61e35d06-e0a2-4088-bc62-cd0433cc3ff1
   udp: true
-- name: 🇷🇺 Россия - Москва | 10Dream_flaafix-AetrisVPN-black-list-configs_unlimited.yaml
-    | 1.03 Mbps 📺360p
+  tls: true
+  network: tcp
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  servername: pl2.wlvpn.store
+  reality-opts:
+    public-key: 43VFJrLFJ70ULVO_i4mG3zrlCgOCVpPhKFqwdhdacEU
+    short-id: ''
+- name: 🇷🇺 Россия - Москва | 10Dream_mix.txt_2 | 0.75 Mbps 📺360p
   type: vless
   server: 155.212.191.144
   port: 443
@@ -120,7 +140,7 @@ proxies:
 proxy-providers:
   top_source:
     type: http
-    url: https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/protocols/shadowsocks_base64.txt
+    url: https://raw.githubusercontent.com/10Dream/sub-mod/main/sub/normal/mix.txt
     interval: 3600
     path: ./providers/top_source.yaml
     health-check:
@@ -132,30 +152,36 @@ proxy-groups:
   type: select
   proxies:
   - 🌍 Без РФ
+  - 🧪 БС-кандидаты (LTE)
   - 🌍 Страны
   - 🇷🇺 Только РФ
   - 🌐 Все серверы
 - name: 🌍 Без РФ
   type: url-test
   proxies:
-  - 🇺🇸 США | 0xRadikal_shadowsocks_base64.txt | 5.72 Mbps 📺360p
-  - 🇺🇸 США | 0xRadikal_clash.yaml_14 | 5.68 Mbps 📺360p
-  - 🇩🇪 Германия | 10Dream_10Dream-VpnClashFaCollector-mixed.txt | 2.66 Mbps 📺360p
-  - 🇩🇪 Германия | 0xRadikal_clash.yaml_6_2 | 1.91 Mbps 📺360p
+  - 🇩🇪 Германия | 10Dream_mix.txt_2 | 2.48 Mbps 📺360p
+  - 🇺🇸 США | 0xRadikal_shadowsocks_base64.txt | 5.45 Mbps 📺360p
+  - 🇺🇸 США | 0xRadikal_clash.yaml_14 | 4.33 Mbps 📺360p
+  - 🇩🇪 Германия | 10Dream_10Dream-VpnClashFaCollector-mixed.txt | 4.02 Mbps 📺360p
+  - 🇵🇱 Польша | rtwo2_top.txt | 0.80 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
   lazy: true
+- name: 🧪 БС-кандидаты (LTE)
+  type: select
+  proxies:
+  - 🇩🇪 Германия | 10Dream_mix.txt_2 | 2.48 Mbps 📺360p
 - name: 🌍 Страны
   type: select
   proxies:
   - 🗺 🇩🇪 Германия
+  - 🗺 🇵🇱 Польша
   - 🗺 🇺🇸 США
 - name: 🇷🇺 Только РФ
   type: url-test
   proxies:
-  - 🇷🇺 Россия - Москва | 10Dream_flaafix-AetrisVPN-black-list-configs_unlimited.yaml
-    | 1.03 Mbps 📺360p
+  - 🇷🇺 Россия - Москва | 10Dream_mix.txt_2 | 0.75 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -163,12 +189,12 @@ proxy-groups:
 - name: 🌐 Все серверы
   type: url-test
   proxies:
-  - 🇺🇸 США | 0xRadikal_shadowsocks_base64.txt | 5.72 Mbps 📺360p
-  - 🇺🇸 США | 0xRadikal_clash.yaml_14 | 5.68 Mbps 📺360p
-  - 🇩🇪 Германия | 10Dream_10Dream-VpnClashFaCollector-mixed.txt | 2.66 Mbps 📺360p
-  - 🇩🇪 Германия | 0xRadikal_clash.yaml_6_2 | 1.91 Mbps 📺360p
-  - 🇷🇺 Россия - Москва | 10Dream_flaafix-AetrisVPN-black-list-configs_unlimited.yaml
-    | 1.03 Mbps 📺360p
+  - 🇺🇸 США | 0xRadikal_shadowsocks_base64.txt | 5.45 Mbps 📺360p
+  - 🇺🇸 США | 0xRadikal_clash.yaml_14 | 4.33 Mbps 📺360p
+  - 🇩🇪 Германия | 10Dream_10Dream-VpnClashFaCollector-mixed.txt | 4.02 Mbps 📺360p
+  - 🇩🇪 Германия | 10Dream_mix.txt_2 | 2.48 Mbps 📺360p
+  - 🇵🇱 Польша | rtwo2_top.txt | 0.80 Mbps 📺360p
+  - 🇷🇺 Россия - Москва | 10Dream_mix.txt_2 | 0.75 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -176,8 +202,16 @@ proxy-groups:
 - name: 🗺 🇩🇪 Германия
   type: url-test
   proxies:
-  - 🇩🇪 Германия | 10Dream_10Dream-VpnClashFaCollector-mixed.txt | 2.66 Mbps 📺360p
-  - 🇩🇪 Германия | 0xRadikal_clash.yaml_6_2 | 1.91 Mbps 📺360p
+  - 🇩🇪 Германия | 10Dream_10Dream-VpnClashFaCollector-mixed.txt | 4.02 Mbps 📺360p
+  - 🇩🇪 Германия | 10Dream_mix.txt_2 | 2.48 Mbps 📺360p
+  url: https://www.gstatic.com/generate_204
+  interval: 20
+  tolerance: 10
+  lazy: true
+- name: 🗺 🇵🇱 Польша
+  type: url-test
+  proxies:
+  - 🇵🇱 Польша | rtwo2_top.txt | 0.80 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -185,8 +219,8 @@ proxy-groups:
 - name: 🗺 🇺🇸 США
   type: url-test
   proxies:
-  - 🇺🇸 США | 0xRadikal_shadowsocks_base64.txt | 5.72 Mbps 📺360p
-  - 🇺🇸 США | 0xRadikal_clash.yaml_14 | 5.68 Mbps 📺360p
+  - 🇺🇸 США | 0xRadikal_shadowsocks_base64.txt | 5.45 Mbps 📺360p
+  - 🇺🇸 США | 0xRadikal_clash.yaml_14 | 4.33 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10

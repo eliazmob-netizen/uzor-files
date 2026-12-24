@@ -74,42 +74,49 @@ dns:
     ipcidr:
     - 240.0.0.0/4
 proxies:
-- name: 🇺🇸 США | 0xRadikal_shadowsocks_base64.txt | 5.45 Mbps 📺360p
+- name: 🇺🇸 США | 0xRadikal_shadowsocks_base64.txt | 5.85 Mbps 📺360p
   type: ss
   server: 68.67.199.198
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇸 США | 0xRadikal_clash.yaml_14 | 4.33 Mbps 📺360p
+- name: 🇺🇸 США | 0xRadikal_clash.yaml_14 | 4.94 Mbps 📺360p
   type: ss
   server: 68.67.199.198
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇩🇪 Германия | 10Dream_10Dream-VpnClashFaCollector-mixed.txt | 4.02 Mbps 📺360p
-  type: ss
-  server: 54.217.35.119
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: KNlr8CeAqO1kNifyIQ25Sk2ZlQLY4ioZcepG0PV6W6g=
-  udp: true
-- name: 🇩🇪 Германия | 10Dream_mix.txt_2 | 2.48 Mbps 📺360p
+- name: 🇬🇧 Великобритания | 10Dream_robin.nscl.ir.txt_2 | 4.53 Mbps 📺360p
   type: vless
-  server: cdn76.whitenetwork.cloud
-  port: 7452
-  uuid: 7914b0c4-dbef-437c-8034-13f45ea204ea
+  server: 191.44.46.177
+  port: 25567
+  uuid: a1c778c0-e423-44b0-9c4c-2bf890d25e79
   udp: true
   tls: true
   network: tcp
   client-fingerprint: firefox
   flow: xtls-rprx-vision
-  servername: passport.yandex.ru
+  servername: kookas.fi
   reality-opts:
-    public-key: 0w339GBhpDiYwa9Wgqu3z3epu8dHAzeYUFXPtvzK8To
-    short-id: '190c27ae5f2e4d2c'
-- name: 🇵🇱 Польша | rtwo2_top.txt | 0.80 Mbps 📺360p
+    public-key: qB_eMu3ZO_wGITnyIqJ7Kt39-h9oHFnHlQQEqA-r3VA
+    short-id: '43dcff53849b81e6'
+- name: 🇵🇱 Польша | rtwo2_top.txt | 0.98 Mbps 📺360p
+  type: vless
+  server: pl2.wlvpn.store
+  port: 443
+  uuid: 61e35d06-e0a2-4088-bc62-cd0433cc3ff1
+  udp: true
+  tls: true
+  network: tcp
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  servername: pl2.wlvpn.store
+  reality-opts:
+    public-key: 43VFJrLFJ70ULVO_i4mG3zrlCgOCVpPhKFqwdhdacEU
+    short-id: ''
+- name: '🇵🇱 Польша | rtwo2_top.txt | 0.98 Mbps 📺360p #2'
   type: vless
   server: 130.78.31.143
   port: 443
@@ -123,24 +130,10 @@ proxies:
   reality-opts:
     public-key: 43VFJrLFJ70ULVO_i4mG3zrlCgOCVpPhKFqwdhdacEU
     short-id: ''
-- name: 🇷🇺 Россия - Москва | 10Dream_mix.txt_2 | 0.75 Mbps 📺360p
-  type: vless
-  server: 155.212.191.144
-  port: 443
-  uuid: 6db20ded-2d32-44aa-bf42-ebdc8e7dfdf7
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  servername: spsiuhaj72.qatttro.icu
-  reality-opts:
-    public-key: LA15CI_BSYOsprKpRnP_5I6P14wSOpk72tOi4dAeaiA
-    short-id: 'eb9d2e55'
 proxy-providers:
   top_source:
     type: http
-    url: https://raw.githubusercontent.com/10Dream/sub-mod/main/sub/normal/mix.txt
+    url: https://raw.githubusercontent.com/rtwo2/FastNodes/outputs/sub/top.txt
     interval: 3600
     path: ./providers/top_source.yaml
     health-check:
@@ -152,58 +145,42 @@ proxy-groups:
   type: select
   proxies:
   - 🌍 Без РФ
-  - 🧪 БС-кандидаты (LTE)
   - 🌍 Страны
-  - 🇷🇺 Только РФ
   - 🌐 Все серверы
 - name: 🌍 Без РФ
   type: url-test
   proxies:
-  - 🇩🇪 Германия | 10Dream_mix.txt_2 | 2.48 Mbps 📺360p
-  - 🇺🇸 США | 0xRadikal_shadowsocks_base64.txt | 5.45 Mbps 📺360p
-  - 🇺🇸 США | 0xRadikal_clash.yaml_14 | 4.33 Mbps 📺360p
-  - 🇩🇪 Германия | 10Dream_10Dream-VpnClashFaCollector-mixed.txt | 4.02 Mbps 📺360p
-  - 🇵🇱 Польша | rtwo2_top.txt | 0.80 Mbps 📺360p
+  - 🇬🇧 Великобритания | 10Dream_robin.nscl.ir.txt_2 | 4.53 Mbps 📺360p
+  - 🇺🇸 США | 0xRadikal_shadowsocks_base64.txt | 5.85 Mbps 📺360p
+  - 🇺🇸 США | 0xRadikal_clash.yaml_14 | 4.94 Mbps 📺360p
+  - 🇵🇱 Польша | rtwo2_top.txt | 0.98 Mbps 📺360p
+  - '🇵🇱 Польша | rtwo2_top.txt | 0.98 Mbps 📺360p #2'
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
   lazy: true
-- name: 🧪 БС-кандидаты (LTE)
-  type: select
-  proxies:
-  - 🇩🇪 Германия | 10Dream_mix.txt_2 | 2.48 Mbps 📺360p
 - name: 🌍 Страны
   type: select
   proxies:
-  - 🗺 🇩🇪 Германия
+  - 🗺 🇬🇧 Великобритания
   - 🗺 🇵🇱 Польша
   - 🗺 🇺🇸 США
-- name: 🇷🇺 Только РФ
-  type: url-test
-  proxies:
-  - 🇷🇺 Россия - Москва | 10Dream_mix.txt_2 | 0.75 Mbps 📺360p
-  url: https://www.gstatic.com/generate_204
-  interval: 20
-  tolerance: 10
-  lazy: true
 - name: 🌐 Все серверы
   type: url-test
   proxies:
-  - 🇺🇸 США | 0xRadikal_shadowsocks_base64.txt | 5.45 Mbps 📺360p
-  - 🇺🇸 США | 0xRadikal_clash.yaml_14 | 4.33 Mbps 📺360p
-  - 🇩🇪 Германия | 10Dream_10Dream-VpnClashFaCollector-mixed.txt | 4.02 Mbps 📺360p
-  - 🇩🇪 Германия | 10Dream_mix.txt_2 | 2.48 Mbps 📺360p
-  - 🇵🇱 Польша | rtwo2_top.txt | 0.80 Mbps 📺360p
-  - 🇷🇺 Россия - Москва | 10Dream_mix.txt_2 | 0.75 Mbps 📺360p
+  - 🇺🇸 США | 0xRadikal_shadowsocks_base64.txt | 5.85 Mbps 📺360p
+  - 🇺🇸 США | 0xRadikal_clash.yaml_14 | 4.94 Mbps 📺360p
+  - 🇬🇧 Великобритания | 10Dream_robin.nscl.ir.txt_2 | 4.53 Mbps 📺360p
+  - 🇵🇱 Польша | rtwo2_top.txt | 0.98 Mbps 📺360p
+  - '🇵🇱 Польша | rtwo2_top.txt | 0.98 Mbps 📺360p #2'
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
   lazy: true
-- name: 🗺 🇩🇪 Германия
+- name: 🗺 🇬🇧 Великобритания
   type: url-test
   proxies:
-  - 🇩🇪 Германия | 10Dream_10Dream-VpnClashFaCollector-mixed.txt | 4.02 Mbps 📺360p
-  - 🇩🇪 Германия | 10Dream_mix.txt_2 | 2.48 Mbps 📺360p
+  - 🇬🇧 Великобритания | 10Dream_robin.nscl.ir.txt_2 | 4.53 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -211,7 +188,8 @@ proxy-groups:
 - name: 🗺 🇵🇱 Польша
   type: url-test
   proxies:
-  - 🇵🇱 Польша | rtwo2_top.txt | 0.80 Mbps 📺360p
+  - 🇵🇱 Польша | rtwo2_top.txt | 0.98 Mbps 📺360p
+  - '🇵🇱 Польша | rtwo2_top.txt | 0.98 Mbps 📺360p #2'
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -219,8 +197,8 @@ proxy-groups:
 - name: 🗺 🇺🇸 США
   type: url-test
   proxies:
-  - 🇺🇸 США | 0xRadikal_shadowsocks_base64.txt | 5.45 Mbps 📺360p
-  - 🇺🇸 США | 0xRadikal_clash.yaml_14 | 4.33 Mbps 📺360p
+  - 🇺🇸 США | 0xRadikal_shadowsocks_base64.txt | 5.85 Mbps 📺360p
+  - 🇺🇸 США | 0xRadikal_clash.yaml_14 | 4.94 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10

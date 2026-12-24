@@ -161,37 +161,6 @@
       "settings": {
         "vnext": [
           {
-            "address": "136.234.9.17",
-            "port": 22981,
-            "users": [
-              {
-                "id": "5a193882-3672-41cc-aef9-bb69bf6fa353",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "grpc",
-        "grpcSettings": {
-          "serviceName": "f96e79dee0d2"
-        },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "e62810g.de37.kettlemoor.icu",
-          "publicKey": "G_avFOulv6coaS7JSnRksQQrHtNPQfy_UccVvZTiPm0",
-          "shortId": "f630e6cd677c0acc",
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "tag": "proxy-5",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
             "address": "45.15.179.54",
             "port": 443,
             "users": [
@@ -215,12 +184,26 @@
       }
     },
     {
-      "tag": "proxy-6",
+      "tag": "proxy-5",
       "protocol": "shadowsocks",
       "settings": {
         "servers": [
           {
             "address": "173.249.164.54",
+            "port": 19999,
+            "method": "aes-256-gcm",
+            "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+          }
+        ]
+      }
+    },
+    {
+      "tag": "proxy-6",
+      "protocol": "shadowsocks",
+      "settings": {
+        "servers": [
+          {
+            "address": "173.249.164.9",
             "port": 19999,
             "method": "aes-256-gcm",
             "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -237,20 +220,6 @@
     },
     {
       "tag": "reserve",
-      "protocol": "shadowsocks",
-      "settings": {
-        "servers": [
-          {
-            "address": "173.249.164.9",
-            "port": 19999,
-            "method": "aes-256-gcm",
-            "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-          }
-        ]
-      }
-    },
-    {
-      "tag": "reserve-2",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -279,7 +248,7 @@
       }
     },
     {
-      "tag": "reserve-3",
+      "tag": "reserve-2",
       "protocol": "shadowsocks",
       "settings": {
         "servers": [
@@ -293,7 +262,7 @@
       }
     },
     {
-      "tag": "reserve-4",
+      "tag": "reserve-3",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -322,7 +291,7 @@
       }
     },
     {
-      "tag": "reserve-5",
+      "tag": "reserve-4",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -353,7 +322,7 @@
       }
     },
     {
-      "tag": "reserve-6",
+      "tag": "reserve-5",
       "protocol": "shadowsocks",
       "settings": {
         "servers": [

@@ -74,53 +74,33 @@ dns:
     ipcidr:
     - 240.0.0.0/4
 proxies:
-- name: 🇩🇪 Германия | Andrejewild_base64.txt_2 | 11.97 Mbps 📺720p
-  type: vless
-  server: bla-bla-bl.anti-zapret.com
-  port: 8443
-  uuid: ca3dc010-2348-eac4-9dae-98fec02c6e46
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: firefox
-  servername: bla-bla-bl.anti-zapret.com
-  reality-opts:
-    public-key: 0AVsyS7udTbxKRdSyQ2rtFC63icDQOVWq8FvAhhU-WY
-    short-id: 'cbb0a5c1dc905505'
-- name: 🇩🇪 Германия | AriyanMLZM_Sub3.txt_2 | 13.61 Mbps 📺360p
+- name: 🇩🇪 Германия | 10Dream_SoliSpirit-v2ray-configs-ss.txt | 13.81 Mbps 📺360p
   type: ss
-  server: 8.211.10.54
+  server: 47.254.142.167
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   udp: true
-- name: '🇩🇪 Германия | AriyanMLZM_Sub3.txt_2 | 13.61 Mbps 📺360p #2'
+- name: 🇺🇸 США | 0xRadikal_shadowsocks_base64.txt | 5.77 Mbps 📺360p
   type: ss
-  server: 8.211.10.54
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  server: 68.67.199.198
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇩🇪 Германия | AriyanMLZM_Sub1.txt_2 | 11.55 Mbps 📺360p
+- name: '🇺🇸 США | 0xRadikal_shadowsocks_base64.txt | 5.77 Mbps 📺360p #2'
+  type: ss
+  server: 68.67.199.198
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇩🇪 Германия | AriyanMLZM_Sub1.txt_2 | 5.09 Mbps 📺360p
   type: ss
   server: 8.209.110.41
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
-- name: 🇺🇸 США | 0xRadikal_shadowsocks_base64.txt | 5.75 Mbps 📺360p
-  type: ss
-  server: 68.67.199.198
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: '🇺🇸 США | 0xRadikal_shadowsocks_base64.txt | 5.75 Mbps 📺360p #2'
-  type: ss
-  server: 68.67.199.198
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇵🇱 Польша | api_alive_full.txt | 0.96 Mbps 📺360p
   type: vless
@@ -164,39 +144,21 @@ proxy-groups:
   type: select
   proxies:
   - 🌍 Без РФ
-  - 🧬 ИИ
   - 🌍 Страны
   - 🌐 Все серверы
 - name: 🌍 Без РФ
   type: url-test
   proxies:
-  - 🇩🇪 Германия | Andrejewild_base64.txt_2 | 11.97 Mbps 📺720p
-  - '🇩🇪 Германия | AriyanMLZM_Sub3.txt_2 | 13.61 Mbps 📺360p #2'
-  - 🇩🇪 Германия | AriyanMLZM_Sub3.txt_2 | 13.61 Mbps 📺360p
-  - 🇩🇪 Германия | AriyanMLZM_Sub1.txt_2 | 11.55 Mbps 📺360p
-  - 🇺🇸 США | 0xRadikal_shadowsocks_base64.txt | 5.75 Mbps 📺360p
-  - '🇺🇸 США | 0xRadikal_shadowsocks_base64.txt | 5.75 Mbps 📺360p #2'
+  - 🇩🇪 Германия | 10Dream_SoliSpirit-v2ray-configs-ss.txt | 13.81 Mbps 📺360p
+  - 🇺🇸 США | 0xRadikal_shadowsocks_base64.txt | 5.77 Mbps 📺360p
+  - '🇺🇸 США | 0xRadikal_shadowsocks_base64.txt | 5.77 Mbps 📺360p #2'
+  - 🇩🇪 Германия | AriyanMLZM_Sub1.txt_2 | 5.09 Mbps 📺360p
   - 🇵🇱 Польша | api_alive_full.txt | 0.96 Mbps 📺360p
   - 🇺🇸 США | api_alive_full.txt | 0.81 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
   lazy: true
-- name: 🧬 ИИ
-  type: select
-  proxies:
-  - ⚡ Авто ИИ
-  - 🇩🇪 Германия | Andrejewild_base64.txt_2 | 11.97 Mbps 📺720p
-- name: ⚡ Авто ИИ
-  type: fallback
-  url: https://www.gstatic.com/generate_204
-  interval: 180
-  timeout: 8000
-  max-failed-times: 3
-  lazy: true
-  expected-status: '204'
-  proxies:
-  - 🇩🇪 Германия | Andrejewild_base64.txt_2 | 11.97 Mbps 📺720p
 - name: 🌍 Страны
   type: select
   proxies:
@@ -206,12 +168,10 @@ proxy-groups:
 - name: 🌐 Все серверы
   type: url-test
   proxies:
-  - 🇩🇪 Германия | Andrejewild_base64.txt_2 | 11.97 Mbps 📺720p
-  - 🇩🇪 Германия | AriyanMLZM_Sub3.txt_2 | 13.61 Mbps 📺360p
-  - '🇩🇪 Германия | AriyanMLZM_Sub3.txt_2 | 13.61 Mbps 📺360p #2'
-  - 🇩🇪 Германия | AriyanMLZM_Sub1.txt_2 | 11.55 Mbps 📺360p
-  - 🇺🇸 США | 0xRadikal_shadowsocks_base64.txt | 5.75 Mbps 📺360p
-  - '🇺🇸 США | 0xRadikal_shadowsocks_base64.txt | 5.75 Mbps 📺360p #2'
+  - 🇩🇪 Германия | 10Dream_SoliSpirit-v2ray-configs-ss.txt | 13.81 Mbps 📺360p
+  - 🇺🇸 США | 0xRadikal_shadowsocks_base64.txt | 5.77 Mbps 📺360p
+  - '🇺🇸 США | 0xRadikal_shadowsocks_base64.txt | 5.77 Mbps 📺360p #2'
+  - 🇩🇪 Германия | AriyanMLZM_Sub1.txt_2 | 5.09 Mbps 📺360p
   - 🇵🇱 Польша | api_alive_full.txt | 0.96 Mbps 📺360p
   - 🇺🇸 США | api_alive_full.txt | 0.81 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
@@ -221,10 +181,8 @@ proxy-groups:
 - name: 🗺 🇩🇪 Германия
   type: url-test
   proxies:
-  - '🇩🇪 Германия | AriyanMLZM_Sub3.txt_2 | 13.61 Mbps 📺360p #2'
-  - 🇩🇪 Германия | Andrejewild_base64.txt_2 | 11.97 Mbps 📺720p
-  - 🇩🇪 Германия | AriyanMLZM_Sub1.txt_2 | 11.55 Mbps 📺360p
-  - 🇩🇪 Германия | AriyanMLZM_Sub3.txt_2 | 13.61 Mbps 📺360p
+  - 🇩🇪 Германия | 10Dream_SoliSpirit-v2ray-configs-ss.txt | 13.81 Mbps 📺360p
+  - 🇩🇪 Германия | AriyanMLZM_Sub1.txt_2 | 5.09 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -240,8 +198,8 @@ proxy-groups:
 - name: 🗺 🇺🇸 США
   type: url-test
   proxies:
-  - 🇺🇸 США | 0xRadikal_shadowsocks_base64.txt | 5.75 Mbps 📺360p
-  - '🇺🇸 США | 0xRadikal_shadowsocks_base64.txt | 5.75 Mbps 📺360p #2'
+  - 🇺🇸 США | 0xRadikal_shadowsocks_base64.txt | 5.77 Mbps 📺360p
+  - '🇺🇸 США | 0xRadikal_shadowsocks_base64.txt | 5.77 Mbps 📺360p #2'
   - 🇺🇸 США | api_alive_full.txt | 0.81 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
@@ -316,62 +274,6 @@ rule-providers:
     format: mrs
 rules:
 - AND,((NETWORK,UDP),(DST-PORT,443)),REJECT
-- DOMAIN-SUFFIX,gemini.google.com,🧬 ИИ
-- DOMAIN-SUFFIX,generativelanguage.googleapis.com,🧬 ИИ
-- DOMAIN-SUFFIX,aistudio.google.com,🧬 ИИ
-- DOMAIN-SUFFIX,makersuite.google.com,🧬 ИИ
-- DOMAIN-SUFFIX,bard.google.com,🧬 ИИ
-- DOMAIN-SUFFIX,geminiweb-pa.clients6.google.com,🧬 ИИ
-- DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com,🧬 ИИ
-- DOMAIN-SUFFIX,proactivebackend-pa.clients6.google.com,🧬 ИИ
-- DOMAIN-SUFFIX,alkalimakersuite-pa.clients6.google.com,🧬 ИИ
-- DOMAIN-SUFFIX,alkalimining-pa.googleapis.com,🧬 ИИ
-- DOMAIN-SUFFIX,geller-pa.googleapis.com,🧬 ИИ
-- DOMAIN-SUFFIX,waa-pa.clients6.google.com,🧬 ИИ
-- DOMAIN-SUFFIX,ai.google.dev,🧬 ИИ
-- DOMAIN-SUFFIX,gemini.gstatic.com,🧬 ИИ
-- DOMAIN-SUFFIX,accounts.google.com,🧬 ИИ
-- DOMAIN-SUFFIX,oauth2.googleapis.com,🧬 ИИ
-- DOMAIN-SUFFIX,apis.google.com,🧬 ИИ
-- DOMAIN-SUFFIX,signaler-pa.clients6.google.com,🧬 ИИ
-- DOMAIN-SUFFIX,googleusercontent.com,🧬 ИИ
-- DOMAIN-SUFFIX,usercontent.goog,🧬 ИИ
-- DOMAIN-SUFFIX,ggpht.com,🧬 ИИ
-- DOMAIN-SUFFIX,gvt1.com,🧬 ИИ
-- DOMAIN-SUFFIX,myaccount.google.com,🧬 ИИ
-- DOMAIN-SUFFIX,ogs.google.com,🧬 ИИ
-- DOMAIN-SUFFIX,consent.google.com,🧬 ИИ
-- DOMAIN-SUFFIX,recaptcha.net,🧬 ИИ
-- DOMAIN-SUFFIX,withgoogle.com,🧬 ИИ
-- DOMAIN-SUFFIX,notebooklm.google.com,🧬 ИИ
-- DOMAIN-SUFFIX,notebook.google.com,🧬 ИИ
-- DOMAIN-SUFFIX,notebook.google,🧬 ИИ
-- DOMAIN-SUFFIX,people-pa.clients6.google.com,🧬 ИИ
-- DOMAIN-SUFFIX,jnn-pa.googleapis.com,🧬 ИИ
-- DOMAIN-SUFFIX,www.google.com,🧬 ИИ
-- DOMAIN-SUFFIX,play.google.com,🧬 ИИ
-- DOMAIN-SUFFIX,policies.google.com,🧬 ИИ
-- DOMAIN-SUFFIX,support.google.com,🧬 ИИ
-- DOMAIN-SUFFIX,g.co,🧬 ИИ
-- DOMAIN-SUFFIX,clients2.google.com,🧬 ИИ
-- DOMAIN-SUFFIX,clients4.google.com,🧬 ИИ
-- DOMAIN-SUFFIX,clients5.google.com,🧬 ИИ
-- DOMAIN-SUFFIX,makersuite-pa.clients6.google.com,🧬 ИИ
-- DOMAIN-SUFFIX,googleapis.com,🧬 ИИ
-- DOMAIN-SUFFIX,clients6.google.com,🧬 ИИ
-- DOMAIN-SUFFIX,gstatic.com,🧬 ИИ
-- DOMAIN-SUFFIX,google.com,🧬 ИИ
-- DOMAIN-SUFFIX,claude.ai,🧬 ИИ
-- DOMAIN-SUFFIX,anthropic.com,🧬 ИИ
-- DOMAIN-SUFFIX,claude.com,🧬 ИИ
-- DOMAIN-SUFFIX,api.anthropic.com,🧬 ИИ
-- DOMAIN-SUFFIX,flow.google.com,🧬 ИИ
-- DOMAIN-SUFFIX,labs.google,🧬 ИИ
-- DOMAIN-SUFFIX,labs.google.com,🧬 ИИ
-- DOMAIN-SUFFIX,aisandbox-pa.googleapis.com,🧬 ИИ
-- DOMAIN-SUFFIX,aisandbox-pa-webchannel.clients6.google.com,🧬 ИИ
-- DOMAIN-SUFFIX,content-aisandbox-pa.googleapis.com,🧬 ИИ
-- DOMAIN-SUFFIX,storage.googleapis.com,🧬 ИИ
 - DOMAIN-SUFFIX,doubleclick.net,REJECT
 - DOMAIN-SUFFIX,googlesyndication.com,REJECT
 - DOMAIN-SUFFIX,googleadservices.com,REJECT

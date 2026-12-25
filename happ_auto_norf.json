@@ -116,42 +116,6 @@
       "settings": {
         "vnext": [
           {
-            "address": "141.133.198.106",
-            "port": 2053,
-            "users": [
-              {
-                "id": "494c39c8-59df-4039-a53e-ec17b49f5cd2",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "spb8.stonebridge-static.com",
-          "publicKey": "DQIoJ-G-2xbns2dSgApmowZ4vI7ntoyRL1RzY7tY1SU",
-          "shortId": "05420d55ec636448",
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "protocol": "loopback",
-      "settings": {
-        "inboundTag": "from-failover"
-      },
-      "tag": "to-reserve"
-    },
-    {
-      "tag": "reserve",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
             "address": "153.76.190.228",
             "port": 11443,
             "users": [
@@ -176,17 +140,39 @@
       }
     },
     {
-      "tag": "reserve-2",
-      "protocol": "shadowsocks",
+      "protocol": "loopback",
       "settings": {
-        "servers": [
+        "inboundTag": "from-failover"
+      },
+      "tag": "to-reserve"
+    },
+    {
+      "tag": "reserve",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
           {
-            "address": "68.67.199.198",
-            "port": 19999,
-            "method": "aes-256-gcm",
-            "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+            "address": "141.133.198.106",
+            "port": 2053,
+            "users": [
+              {
+                "id": "494c39c8-59df-4039-a53e-ec17b49f5cd2",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
+              }
+            ]
           }
         ]
+      },
+      "streamSettings": {
+        "network": "raw",
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "spb8.stonebridge-static.com",
+          "publicKey": "DQIoJ-G-2xbns2dSgApmowZ4vI7ntoyRL1RzY7tY1SU",
+          "shortId": "05420d55ec636448",
+          "fingerprint": "firefox"
+        }
       }
     },
     {

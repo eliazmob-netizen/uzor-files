@@ -140,34 +140,6 @@
       }
     },
     {
-      "tag": "proxy-3",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "84.75.64.22",
-            "port": 443,
-            "users": [
-              {
-                "id": "6ef0be70-f97a-449e-8172-3e7b81b65747",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "8505cct.nl22.marrowby.pics",
-          "publicKey": "9wcy7tBgb3KG8aP6MXlBo7yPAAl-d7ZWn4-_Ipb6rBQ",
-          "shortId": "390f716bd9801c59",
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
       "protocol": "loopback",
       "settings": {
         "inboundTag": "from-failover"
@@ -176,35 +148,6 @@
     },
     {
       "tag": "reserve",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "2.27.130.64",
-            "port": 443,
-            "users": [
-              {
-                "id": "2a33b816-991a-4a10-8dd4-d570758dc484",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "kz.pink-service.ru",
-          "publicKey": "2fgsbEAn-ALVpjnE4ZTPrzaZY70vVplYwldCnslInE0",
-          "shortId": "86b80f1e713a33ad",
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "tag": "reserve-2",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -230,20 +173,20 @@
           "serverName": "jetv.jetstoreapp.ru",
           "publicKey": "fZ44FiFINtaDHbv2gyj2WE_SgVQh4Y8hjpxQZxq2rxI",
           "shortId": "cef9befe30aa0fce",
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         }
       }
     },
     {
-      "tag": "reserve-3",
+      "tag": "reserve-2",
       "protocol": "shadowsocks",
       "settings": {
         "servers": [
           {
-            "address": "47.254.141.39",
-            "port": 443,
-            "method": "2022-blake3-chacha20-poly1305",
-            "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
+            "address": "172.252.128.36",
+            "port": 19999,
+            "method": "aes-256-gcm",
+            "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
           }
         ]
       }

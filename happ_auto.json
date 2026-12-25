@@ -9,7 +9,8 @@
         "timeout": "3s"
       },
       "subjectSelector": [
-        "proxy"
+        "proxy",
+        "reserve"
       ]
     },
     "dns": {
@@ -87,12 +88,13 @@
         "settings": {
           "vnext": [
             {
-              "address": "48.103.203.126",
+              "address": "84.32.215.40",
               "port": 443,
               "users": [
                 {
-                  "id": "9b75b2d0-2f22-4397-b8c2-4c416dcb5e54",
-                  "encryption": "none"
+                  "id": "7914b0c4-dbef-437c-8034-13f45ea204ea",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
                 }
               ]
             }
@@ -102,11 +104,32 @@
           "network": "tcp",
           "security": "reality",
           "realitySettings": {
-            "serverName": "pl.netvora.space",
-            "publicKey": "VthbHFyD4P2o4Kf4jPwScPNcDkEOwZMNDU1HV1pR9Gs",
-            "shortId": "953af45396913b64",
-            "fingerprint": "firefox"
+            "serverName": "ltnew.aether-runet.top",
+            "publicKey": "vrcsm8L_tY7sNbnCEdLCEjOthh_w9bdWS3wFPgsIomk",
+            "shortId": "4fa44664f6a566d3",
+            "fingerprint": "chrome"
           }
+        }
+      },
+      {
+        "protocol": "loopback",
+        "settings": {
+          "inboundTag": "from-failover"
+        },
+        "tag": "to-reserve"
+      },
+      {
+        "tag": "reserve",
+        "protocol": "shadowsocks",
+        "settings": {
+          "servers": [
+            {
+              "address": "47.254.141.39",
+              "port": 443,
+              "method": "2022-blake3-chacha20-poly1305",
+              "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
+            }
+          ]
         }
       },
       {
@@ -122,7 +145,7 @@
     "routing": {
       "balancers": [
         {
-          "fallbackTag": "proxy",
+          "fallbackTag": "to-reserve",
           "selector": [
             "proxy"
           ],
@@ -130,6 +153,16 @@
             "type": "leastPing"
           },
           "tag": "auto_balancer"
+        },
+        {
+          "fallbackTag": "reserve",
+          "selector": [
+            "reserve"
+          ],
+          "strategy": {
+            "type": "leastPing"
+          },
+          "tag": "reserve_balancer"
         }
       ],
       "domainMatcher": "hybrid",
@@ -230,6 +263,13 @@
             "bittorrent"
           ],
           "outboundTag": "direct"
+        },
+        {
+          "type": "field",
+          "inboundTag": [
+            "from-failover"
+          ],
+          "balancerTag": "reserve_balancer"
         },
         {
           "type": "field",

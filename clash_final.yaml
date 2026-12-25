@@ -74,64 +74,80 @@ dns:
     ipcidr:
     - 240.0.0.0/4
 proxies:
-- name: 🇵🇱 Польша | api_alive_full.txt | 4.60 Mbps 📺360p
-  type: vless
-  server: 48.103.203.126
-  port: 443
-  uuid: 9b75b2d0-2f22-4397-b8c2-4c416dcb5e54
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: firefox
-  servername: pl.netvora.space
-  reality-opts:
-    public-key: VthbHFyD4P2o4Kf4jPwScPNcDkEOwZMNDU1HV1pR9Gs
-    short-id: '953af45396913b64'
-- name: 🇩🇪 Германия | AriyanMLZM_Sub3.txt_2 | 14.39 Mbps 📺720p
-  type: ss
-  server: 8.211.10.54
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
-- name: 🇺🇸 США | 0xRadikal_shadowsocks_base64.txt | 5.18 Mbps 📺360p
-  type: ss
-  server: 68.67.199.198
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: '🇺🇸 США | 0xRadikal_shadowsocks_base64.txt | 5.18 Mbps 📺360p #2'
-  type: ss
-  server: 68.67.199.198
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇩🇪 Германия | 10Dream_SoliSpirit-v2ray-configs-ss.txt | 1.69 Mbps 📺360p
+- name: 🇩🇪 Германия | 10Dream_SoliSpirit-v2ray-configs-ss.txt | 15.97 Mbps 📺720p
   type: ss
   server: 47.254.142.167
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   udp: true
-- name: 🇵🇱 Польша | 10Dream_whoahaow-rjsxrd-bypass-all.txt | 4.33 Mbps 📺360p
-  type: vless
-  server: 48.103.203.126
+- name: 🇩🇪 Германия | AriyanMLZM_Sub3.txt_2 | 9.12 Mbps 📺720p
+  type: ss
+  server: 8.211.10.54
   port: 443
-  uuid: 9b75b2d0-2f22-4397-b8c2-4c416dcb5e54
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  udp: true
+- name: 🇺🇸 США | 0xRadikal_shadowsocks_base64.txt | 5.72 Mbps 📺360p
+  type: ss
+  server: 68.67.199.198
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: '🇺🇸 США | 0xRadikal_shadowsocks_base64.txt | 5.72 Mbps 📺360p #2'
+  type: ss
+  server: 68.67.199.198
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇩🇪 Германия | AriyanMLZM_Sub1.txt_2 | 1.00 Mbps 📺360p
+  type: ss
+  server: 8.209.110.41
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  udp: true
+- name: 🇱🇹 Литва | 4n0nymou3 | 1.01 Mbps 📺360p
+  type: vless
+  server: 84.32.215.40
+  port: 443
+  uuid: 7914b0c4-dbef-437c-8034-13f45ea204ea
   udp: true
   tls: true
   network: tcp
-  client-fingerprint: firefox
-  servername: pl.netvora.space
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  servername: ltnew.aether-runet.top
   reality-opts:
-    public-key: VthbHFyD4P2o4Kf4jPwScPNcDkEOwZMNDU1HV1pR9Gs
-    short-id: '953af45396913b64'
+    public-key: vrcsm8L_tY7sNbnCEdLCEjOthh_w9bdWS3wFPgsIomk
+    short-id: '4fa44664f6a566d3'
+- name: 🇷🇺 Россия - Москва | 4n0nymou3 | 1.01 Mbps 📺360p
+  type: vless
+  server: 185.86.147.201
+  port: 7452
+  uuid: 7914b0c4-dbef-437c-8034-13f45ea204ea
+  udp: true
+  tls: true
+  network: tcp
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  servername: passport.yandex.ru
+  reality-opts:
+    public-key: 0w339GBhpDiYwa9Wgqu3z3epu8dHAzeYUFXPtvzK8To
+    short-id: '190c27ae5f2e4d2c'
+- name: 🇩🇪 Германия | 10Dream_SoliSpirit-v2ray-configs-ss.txt | 1.87 Mbps 📺360p
+  type: ss
+  server: 47.254.141.39
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  udp: true
 proxy-providers:
   top_source:
     type: http
-    url: https://raw.githubusercontent.com/AriyanMLZM/github-v2ray-configs/main/Splitted/500/Sub3.txt
+    url: https://raw.githubusercontent.com/10Dream/sub-mod/main/sub/base64/SoliSpirit-v2ray-configs-ss.txt
     interval: 3600
     path: ./providers/top_source.yaml
     health-check:
@@ -144,16 +160,18 @@ proxy-groups:
   proxies:
   - 🌍 Без РФ
   - 🌍 Страны
+  - 🇷🇺 Только РФ
   - 🌐 Все серверы
 - name: 🌍 Без РФ
   type: url-test
   proxies:
-  - 🇵🇱 Польша | api_alive_full.txt | 4.60 Mbps 📺360p
-  - 🇵🇱 Польша | 10Dream_whoahaow-rjsxrd-bypass-all.txt | 4.33 Mbps 📺360p
-  - 🇩🇪 Германия | AriyanMLZM_Sub3.txt_2 | 14.39 Mbps 📺720p
-  - 🇺🇸 США | 0xRadikal_shadowsocks_base64.txt | 5.18 Mbps 📺360p
-  - '🇺🇸 США | 0xRadikal_shadowsocks_base64.txt | 5.18 Mbps 📺360p #2'
-  - 🇩🇪 Германия | 10Dream_SoliSpirit-v2ray-configs-ss.txt | 1.69 Mbps 📺360p
+  - 🇩🇪 Германия | 10Dream_SoliSpirit-v2ray-configs-ss.txt | 15.97 Mbps 📺720p
+  - 🇩🇪 Германия | AriyanMLZM_Sub3.txt_2 | 9.12 Mbps 📺720p
+  - 🇺🇸 США | 0xRadikal_shadowsocks_base64.txt | 5.72 Mbps 📺360p
+  - '🇺🇸 США | 0xRadikal_shadowsocks_base64.txt | 5.72 Mbps 📺360p #2'
+  - 🇱🇹 Литва | 4n0nymou3 | 1.01 Mbps 📺360p
+  - 🇩🇪 Германия | 10Dream_SoliSpirit-v2ray-configs-ss.txt | 1.87 Mbps 📺360p
+  - 🇩🇪 Германия | AriyanMLZM_Sub1.txt_2 | 1.00 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -162,17 +180,27 @@ proxy-groups:
   type: select
   proxies:
   - 🗺 🇩🇪 Германия
-  - 🗺 🇵🇱 Польша
+  - 🗺 🇱🇹 Литва
   - 🗺 🇺🇸 США
+- name: 🇷🇺 Только РФ
+  type: url-test
+  proxies:
+  - 🇷🇺 Россия - Москва | 4n0nymou3 | 1.01 Mbps 📺360p
+  url: https://www.gstatic.com/generate_204
+  interval: 20
+  tolerance: 10
+  lazy: true
 - name: 🌐 Все серверы
   type: url-test
   proxies:
-  - 🇵🇱 Польша | api_alive_full.txt | 4.60 Mbps 📺360p
-  - 🇩🇪 Германия | AriyanMLZM_Sub3.txt_2 | 14.39 Mbps 📺720p
-  - 🇺🇸 США | 0xRadikal_shadowsocks_base64.txt | 5.18 Mbps 📺360p
-  - '🇺🇸 США | 0xRadikal_shadowsocks_base64.txt | 5.18 Mbps 📺360p #2'
-  - 🇩🇪 Германия | 10Dream_SoliSpirit-v2ray-configs-ss.txt | 1.69 Mbps 📺360p
-  - 🇵🇱 Польша | 10Dream_whoahaow-rjsxrd-bypass-all.txt | 4.33 Mbps 📺360p
+  - 🇩🇪 Германия | 10Dream_SoliSpirit-v2ray-configs-ss.txt | 15.97 Mbps 📺720p
+  - 🇩🇪 Германия | AriyanMLZM_Sub3.txt_2 | 9.12 Mbps 📺720p
+  - 🇺🇸 США | 0xRadikal_shadowsocks_base64.txt | 5.72 Mbps 📺360p
+  - '🇺🇸 США | 0xRadikal_shadowsocks_base64.txt | 5.72 Mbps 📺360p #2'
+  - 🇩🇪 Германия | AriyanMLZM_Sub1.txt_2 | 1.00 Mbps 📺360p
+  - 🇱🇹 Литва | 4n0nymou3 | 1.01 Mbps 📺360p
+  - 🇷🇺 Россия - Москва | 4n0nymou3 | 1.01 Mbps 📺360p
+  - 🇩🇪 Германия | 10Dream_SoliSpirit-v2ray-configs-ss.txt | 1.87 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -180,17 +208,18 @@ proxy-groups:
 - name: 🗺 🇩🇪 Германия
   type: url-test
   proxies:
-  - 🇩🇪 Германия | AriyanMLZM_Sub3.txt_2 | 14.39 Mbps 📺720p
-  - 🇩🇪 Германия | 10Dream_SoliSpirit-v2ray-configs-ss.txt | 1.69 Mbps 📺360p
+  - 🇩🇪 Германия | 10Dream_SoliSpirit-v2ray-configs-ss.txt | 15.97 Mbps 📺720p
+  - 🇩🇪 Германия | AriyanMLZM_Sub3.txt_2 | 9.12 Mbps 📺720p
+  - 🇩🇪 Германия | 10Dream_SoliSpirit-v2ray-configs-ss.txt | 1.87 Mbps 📺360p
+  - 🇩🇪 Германия | AriyanMLZM_Sub1.txt_2 | 1.00 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
   lazy: true
-- name: 🗺 🇵🇱 Польша
+- name: 🗺 🇱🇹 Литва
   type: url-test
   proxies:
-  - 🇵🇱 Польша | api_alive_full.txt | 4.60 Mbps 📺360p
-  - 🇵🇱 Польша | 10Dream_whoahaow-rjsxrd-bypass-all.txt | 4.33 Mbps 📺360p
+  - 🇱🇹 Литва | 4n0nymou3 | 1.01 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -198,8 +227,8 @@ proxy-groups:
 - name: 🗺 🇺🇸 США
   type: url-test
   proxies:
-  - 🇺🇸 США | 0xRadikal_shadowsocks_base64.txt | 5.18 Mbps 📺360p
-  - '🇺🇸 США | 0xRadikal_shadowsocks_base64.txt | 5.18 Mbps 📺360p #2'
+  - 🇺🇸 США | 0xRadikal_shadowsocks_base64.txt | 5.72 Mbps 📺360p
+  - '🇺🇸 США | 0xRadikal_shadowsocks_base64.txt | 5.72 Mbps 📺360p #2'
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10

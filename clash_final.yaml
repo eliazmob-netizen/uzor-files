@@ -74,7 +74,7 @@ dns:
     ipcidr:
     - 240.0.0.0/4
 proxies:
-- name: 🇳🇱 Нидерланды | 10Dream_whoahaow-rjsxrd-bypass-all.txt | 13.34 Mbps 📺720p
+- name: 🇳🇱 Нидерланды | 10Dream_whoahaow-rjsxrd-bypass-all.txt | 13.27 Mbps 📺720p
   type: vless
   server: 212.46.33.89
   port: 443
@@ -88,7 +88,7 @@ proxies:
   reality-opts:
     public-key: z37XIezsPyfMgmdXyFd9qT4C4maDAs1OcRt-wfyrXVo
     short-id: '9c2378562188c3cb'
-- name: 🇳🇱 Нидерланды | 10Dream_whoahaow-rjsxrd-bypass-all_unlimited.yaml | 13.33
+- name: 🇳🇱 Нидерланды | 10Dream_whoahaow-rjsxrd-bypass-all_unlimited.yaml | 13.10
     Mbps 📺720p
   type: vless
   server: 212.46.33.89
@@ -103,21 +103,87 @@ proxies:
   reality-opts:
     public-key: z37XIezsPyfMgmdXyFd9qT4C4maDAs1OcRt-wfyrXVo
     short-id: '9c2378562188c3cb'
-- name: 🇳🇱 Нидерланды | 3inker_all_not_ru.txt | 9.36 Mbps 📺720p
+- name: 🇫🇮 Финляндия | 3inker_all_not_ru.txt | 5.67 Mbps 📺360p
   type: vless
-  server: netherlands2.tofreedom.ru
+  server: 217.60.134.38
   port: 443
-  uuid: 29eb7396-5092-5573-8125-5b25ffd99e92
+  uuid: d21b34d9-59af-42c1-87ed-1086c8f15678
+  udp: true
+  tls: true
+  network: grpc
+  client-fingerprint: firefox
+  servername: nordic-edge.deep-link.cloud
+  reality-opts:
+    public-key: S9UjQV00niR9YCdXIN-R7u2hwNES-NDvHScQ-N8aWxI
+    short-id: '9f24b7c183a6de50'
+  grpc-opts:
+    grpc-service-name: anycast
+- name: 🇩🇪 Германия | 10Dream_SoliSpirit-v2ray-configs-ss.txt | 16.81 Mbps 📺720p
+  type: ss
+  server: 47.254.142.167
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  udp: true
+- name: 🇩🇪 Германия | 10Dream_SoliSpirit-v2ray-configs-ss.txt | 14.57 Mbps 📺360p
+  type: ss
+  server: 8.211.10.54
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  udp: true
+- name: 🇺🇸 США | 0xRadikal_shadowsocks_base64.txt | 6.00 Mbps 📺360p
+  type: ss
+  server: 68.67.199.198
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 США | 0xRadikal_clash.yaml_14 | 5.86 Mbps 📺360p
+  type: ss
+  server: 68.67.199.198
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇩🇪 Германия | 10Dream_SoliSpirit-v2ray-configs-ss.txt | 0.89 Mbps 📺360p
+  type: ss
+  server: 47.254.141.39
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  udp: true
+- name: 🇺🇸 США | 10Dream_liketolivefree-kobabi-sub.txt_2 | 4.72 Mbps 📺360p
+  type: vless
+  server: 66.179.95.26
+  port: 443
+  uuid: 525253ff-1c7d-4303-a11a-5de41ad00ae1
+  udp: true
+  tls: true
+  network: xhttp
+  client-fingerprint: safari
+  servername: us1.waspguard.ru
+  reality-opts:
+    public-key: HNG3LMuumgm0WC7-8cvvQseY0Iz-1jyQfY_S1RMEsw8
+    short-id: 'ae15116a1fb99374'
+  xhttp-opts:
+    path: /api/geo/hjgkhjgkhjgk
+    host: us1.waspguard.ru
+    mode: auto
+- name: 🇵🇱 Польша | 10Dream_whoahaow-rjsxrd-bypass-all.yaml | 3.98 Mbps 📺360p
+  type: vless
+  server: 48.103.203.126
+  port: 443
+  uuid: 9b75b2d0-2f22-4397-b8c2-4c416dcb5e54
   udp: true
   tls: true
   network: tcp
   client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  servername: netherlands2.tofreedom.ru
+  servername: pl.netvora.space
   reality-opts:
-    public-key: nrVlHzZT1WZ7lS-RWMrWe4jeN-Ysgw_SAc4FaSBbIR4
-    short-id: '0abbcba361e36b47'
-- name: 🇫🇮 Финляндия | 10Dream_whoahaow-rjsxrd-bypass-all_unlimited.yaml | 9.55 Mbps
+    public-key: VthbHFyD4P2o4Kf4jPwScPNcDkEOwZMNDU1HV1pR9Gs
+    short-id: '953af45396913b64'
+- name: 🇫🇮 Финляндия | 10Dream_whoahaow-rjsxrd-bypass-all_unlimited.yaml | 3.42 Mbps
     📺360p
   type: vless
   server: 217.60.134.38
@@ -133,63 +199,7 @@ proxies:
     short-id: '9f24b7c183a6de50'
   grpc-opts:
     grpc-service-name: anycast
-- name: 🇵🇱 Польша | 10Dream_whoahaow-rjsxrd-bypass-all.yaml | 4.24 Mbps 📺360p
-  type: vless
-  server: 48.103.203.126
-  port: 443
-  uuid: 9b75b2d0-2f22-4397-b8c2-4c416dcb5e54
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: firefox
-  servername: pl.netvora.space
-  reality-opts:
-    public-key: VthbHFyD4P2o4Kf4jPwScPNcDkEOwZMNDU1HV1pR9Gs
-    short-id: '953af45396913b64'
-- name: 🇩🇪 Германия | 10Dream_SoliSpirit-v2ray-configs-ss.txt | 15.72 Mbps 📺720p
-  type: ss
-  server: 47.254.141.39
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
-- name: 🇩🇪 Германия | 10Dream_SoliSpirit-v2ray-configs-ss.txt | 15.20 Mbps 📺720p
-  type: ss
-  server: 47.254.142.167
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
-- name: 🇺🇸 США | 0xRadikal_shadowsocks_base64.txt | 4.68 Mbps 📺360p
-  type: ss
-  server: 68.67.199.198
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: '🇺🇸 США | 0xRadikal_shadowsocks_base64.txt | 4.68 Mbps 📺360p #2'
-  type: ss
-  server: 68.67.199.198
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇮 Финляндия | 3inker_all_not_ru.txt | 8.41 Mbps 📺360p
-  type: vless
-  server: 217.60.134.38
-  port: 443
-  uuid: d21b34d9-59af-42c1-87ed-1086c8f15678
-  udp: true
-  tls: true
-  network: grpc
-  client-fingerprint: firefox
-  servername: nordic-edge.deep-link.cloud
-  reality-opts:
-    public-key: S9UjQV00niR9YCdXIN-R7u2hwNES-NDvHScQ-N8aWxI
-    short-id: '9f24b7c183a6de50'
-  grpc-opts:
-    grpc-service-name: anycast
-- name: 🇺🇸 США | 10Dream_whoahaow-rjsxrd-bypass-all.txt | 2.11 Mbps 📺360p
+- name: 🇺🇸 США | 10Dream_whoahaow-rjsxrd-bypass-all.txt | 1.94 Mbps 📺360p
   type: vless
   server: us.song69.fun
   port: 2098
@@ -205,67 +215,24 @@ proxies:
   xhttp-opts:
     path: /static/free/v2
     mode: auto
-- name: 🇱🇻 Латвия | 3inker_all_not_ru.txt | 1.90 Mbps 📺360p
+- name: 🇳🇱 Нидерланды | 3inker_all_not_ru.txt | 0.89 Mbps 📺360p
   type: vless
-  server: 212.193.162.157
-  port: 9448
-  uuid: e619af60-043e-4636-878e-0add35e36791
-  udp: true
-  tls: true
-  network: grpc
-  client-fingerprint: firefox
-  servername: dzen.ru
-  reality-opts:
-    public-key: FQHucknbcDZArmJcsWHS8FEeVxooGL2jCRgf1yYK-ik
-    short-id: '7062de7476118c96'
-  grpc-opts:
-    grpc-service-name: sxlv9448
-- name: 🇵🇱 Польша | 10Dream_whoahaow-rjsxrd-bypass-all.txt | 1.59 Mbps 📺360p
-  type: vless
-  server: 48.103.203.126
+  server: 157.173.30.213
   port: 443
-  uuid: 9b75b2d0-2f22-4397-b8c2-4c416dcb5e54
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: firefox
-  servername: pl.netvora.space
-  reality-opts:
-    public-key: VthbHFyD4P2o4Kf4jPwScPNcDkEOwZMNDU1HV1pR9Gs
-    short-id: '953af45396913b64'
-- name: 🇷🇺 Россия | 4n0nymou3 | 1.43 Mbps 📺360p
-  type: vless
-  server: 185.86.147.201
-  port: 7452
-  uuid: 7914b0c4-dbef-437c-8034-13f45ea204ea
+  uuid: d21b34d9-59af-42c1-87ed-1086c8f15678
   udp: true
   tls: true
   network: tcp
   client-fingerprint: firefox
   flow: xtls-rprx-vision
-  servername: passport.yandex.ru
+  servername: distributed-content-api.deep-link.cloud
   reality-opts:
-    public-key: 0w339GBhpDiYwa9Wgqu3z3epu8dHAzeYUFXPtvzK8To
-    short-id: '190c27ae5f2e4d2c'
-- name: 🇫🇮 Финляндия | 10Dream_whoahaow-rjsxrd-bypass-all_unlimited.yaml | 1.21 Mbps
-    📺360p
-  type: vless
-  server: de1.song69.fun
-  port: 2119
-  uuid: 43af3730-a906-4937-8c78-058dafe6260a
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  servername: de1.song69.fun
-  reality-opts:
-    public-key: pvgNn1v3EzCHgrPLKSqxQzPQIdLfvLhhRnubL0jRJTI
-    short-id: ''
+    public-key: sygDe29H2AxStfgCFdMeYFEVtsHpjUV2yjLRh7R3X1g
+    short-id: '3e3535e340e5ea81'
 proxy-providers:
   top_source:
     type: http
-    url: https://raw.githubusercontent.com/10Dream/sub-mod/main/sub/clash/whoahaow-rjsxrd-bypass-all_unlimited.yaml
+    url: https://raw.githubusercontent.com/10Dream/sub-mod/main/sub/base64/SoliSpirit-v2ray-configs-ss.txt
     interval: 3600
     path: ./providers/top_source.yaml
     health-check:
@@ -279,26 +246,24 @@ proxy-groups:
   - 🌍 Без РФ
   - 🧬 ИИ
   - 🌍 Страны
-  - 🇷🇺 Только РФ
   - 🌐 Все серверы
 - name: 🌍 Без РФ
   type: url-test
   proxies:
-  - 🇳🇱 Нидерланды | 10Dream_whoahaow-rjsxrd-bypass-all.txt | 13.34 Mbps 📺720p
-  - 🇳🇱 Нидерланды | 10Dream_whoahaow-rjsxrd-bypass-all_unlimited.yaml | 13.33 Mbps
+  - 🇺🇸 США | 10Dream_liketolivefree-kobabi-sub.txt_2 | 4.72 Mbps 📺360p
+  - 🇳🇱 Нидерланды | 10Dream_whoahaow-rjsxrd-bypass-all.txt | 13.27 Mbps 📺720p
+  - 🇳🇱 Нидерланды | 10Dream_whoahaow-rjsxrd-bypass-all_unlimited.yaml | 13.10 Mbps
     📺720p
-  - 🇳🇱 Нидерланды | 3inker_all_not_ru.txt | 9.36 Mbps 📺720p
-  - 🇵🇱 Польша | 10Dream_whoahaow-rjsxrd-bypass-all.yaml | 4.24 Mbps 📺360p
-  - 🇫🇮 Финляндия | 10Dream_whoahaow-rjsxrd-bypass-all_unlimited.yaml | 9.55 Mbps 📺360p
-  - 🇫🇮 Финляндия | 3inker_all_not_ru.txt | 8.41 Mbps 📺360p
-  - 🇺🇸 США | 10Dream_whoahaow-rjsxrd-bypass-all.txt | 2.11 Mbps 📺360p
-  - 🇩🇪 Германия | 10Dream_SoliSpirit-v2ray-configs-ss.txt | 15.72 Mbps 📺720p
-  - 🇩🇪 Германия | 10Dream_SoliSpirit-v2ray-configs-ss.txt | 15.20 Mbps 📺720p
-  - 🇺🇸 США | 0xRadikal_shadowsocks_base64.txt | 4.68 Mbps 📺360p
-  - '🇺🇸 США | 0xRadikal_shadowsocks_base64.txt | 4.68 Mbps 📺360p #2'
-  - 🇵🇱 Польша | 10Dream_whoahaow-rjsxrd-bypass-all.txt | 1.59 Mbps 📺360p
-  - 🇫🇮 Финляндия | 10Dream_whoahaow-rjsxrd-bypass-all_unlimited.yaml | 1.21 Mbps 📺360p
-  - 🇱🇻 Латвия | 3inker_all_not_ru.txt | 1.90 Mbps 📺360p
+  - 🇫🇮 Финляндия | 3inker_all_not_ru.txt | 5.67 Mbps 📺360p
+  - 🇵🇱 Польша | 10Dream_whoahaow-rjsxrd-bypass-all.yaml | 3.98 Mbps 📺360p
+  - 🇫🇮 Финляндия | 10Dream_whoahaow-rjsxrd-bypass-all_unlimited.yaml | 3.42 Mbps 📺360p
+  - 🇩🇪 Германия | 10Dream_SoliSpirit-v2ray-configs-ss.txt | 16.81 Mbps 📺720p
+  - 🇩🇪 Германия | 10Dream_SoliSpirit-v2ray-configs-ss.txt | 14.57 Mbps 📺360p
+  - 🇺🇸 США | 0xRadikal_shadowsocks_base64.txt | 6.00 Mbps 📺360p
+  - 🇺🇸 США | 0xRadikal_clash.yaml_14 | 5.86 Mbps 📺360p
+  - 🇺🇸 США | 10Dream_whoahaow-rjsxrd-bypass-all.txt | 1.94 Mbps 📺360p
+  - 🇳🇱 Нидерланды | 3inker_all_not_ru.txt | 0.89 Mbps 📺360p
+  - 🇩🇪 Германия | 10Dream_SoliSpirit-v2ray-configs-ss.txt | 0.89 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -307,8 +272,8 @@ proxy-groups:
   type: select
   proxies:
   - ⚡ Авто ИИ
-  - 🇳🇱 Нидерланды | 10Dream_whoahaow-rjsxrd-bypass-all.txt | 13.34 Mbps 📺720p
-  - 🇳🇱 Нидерланды | 10Dream_whoahaow-rjsxrd-bypass-all_unlimited.yaml | 13.33 Mbps
+  - 🇳🇱 Нидерланды | 10Dream_whoahaow-rjsxrd-bypass-all.txt | 13.27 Mbps 📺720p
+  - 🇳🇱 Нидерланды | 10Dream_whoahaow-rjsxrd-bypass-all_unlimited.yaml | 13.10 Mbps
     📺720p
 - name: ⚡ Авто ИИ
   type: fallback
@@ -319,45 +284,34 @@ proxy-groups:
   lazy: true
   expected-status: '204'
   proxies:
-  - 🇳🇱 Нидерланды | 10Dream_whoahaow-rjsxrd-bypass-all.txt | 13.34 Mbps 📺720p
-  - 🇳🇱 Нидерланды | 10Dream_whoahaow-rjsxrd-bypass-all_unlimited.yaml | 13.33 Mbps
+  - 🇳🇱 Нидерланды | 10Dream_whoahaow-rjsxrd-bypass-all.txt | 13.27 Mbps 📺720p
+  - 🇳🇱 Нидерланды | 10Dream_whoahaow-rjsxrd-bypass-all_unlimited.yaml | 13.10 Mbps
     📺720p
 - name: 🌍 Страны
   type: select
   proxies:
   - 🗺 🇩🇪 Германия
-  - 🗺 🇱🇻 Латвия
   - 🗺 🇳🇱 Нидерланды
   - 🗺 🇵🇱 Польша
   - 🗺 🇺🇸 США
   - 🗺 🇫🇮 Финляндия
-- name: 🇷🇺 Только РФ
-  type: url-test
-  proxies:
-  - 🇷🇺 Россия | 4n0nymou3 | 1.43 Mbps 📺360p
-  url: https://www.gstatic.com/generate_204
-  interval: 20
-  tolerance: 10
-  lazy: true
 - name: 🌐 Все серверы
   type: url-test
   proxies:
-  - 🇳🇱 Нидерланды | 10Dream_whoahaow-rjsxrd-bypass-all.txt | 13.34 Mbps 📺720p
-  - 🇳🇱 Нидерланды | 10Dream_whoahaow-rjsxrd-bypass-all_unlimited.yaml | 13.33 Mbps
+  - 🇳🇱 Нидерланды | 10Dream_whoahaow-rjsxrd-bypass-all.txt | 13.27 Mbps 📺720p
+  - 🇳🇱 Нидерланды | 10Dream_whoahaow-rjsxrd-bypass-all_unlimited.yaml | 13.10 Mbps
     📺720p
-  - 🇳🇱 Нидерланды | 3inker_all_not_ru.txt | 9.36 Mbps 📺720p
-  - 🇫🇮 Финляндия | 10Dream_whoahaow-rjsxrd-bypass-all_unlimited.yaml | 9.55 Mbps 📺360p
-  - 🇵🇱 Польша | 10Dream_whoahaow-rjsxrd-bypass-all.yaml | 4.24 Mbps 📺360p
-  - 🇩🇪 Германия | 10Dream_SoliSpirit-v2ray-configs-ss.txt | 15.72 Mbps 📺720p
-  - 🇩🇪 Германия | 10Dream_SoliSpirit-v2ray-configs-ss.txt | 15.20 Mbps 📺720p
-  - 🇺🇸 США | 0xRadikal_shadowsocks_base64.txt | 4.68 Mbps 📺360p
-  - '🇺🇸 США | 0xRadikal_shadowsocks_base64.txt | 4.68 Mbps 📺360p #2'
-  - 🇫🇮 Финляндия | 3inker_all_not_ru.txt | 8.41 Mbps 📺360p
-  - 🇺🇸 США | 10Dream_whoahaow-rjsxrd-bypass-all.txt | 2.11 Mbps 📺360p
-  - 🇱🇻 Латвия | 3inker_all_not_ru.txt | 1.90 Mbps 📺360p
-  - 🇵🇱 Польша | 10Dream_whoahaow-rjsxrd-bypass-all.txt | 1.59 Mbps 📺360p
-  - 🇷🇺 Россия | 4n0nymou3 | 1.43 Mbps 📺360p
-  - 🇫🇮 Финляндия | 10Dream_whoahaow-rjsxrd-bypass-all_unlimited.yaml | 1.21 Mbps 📺360p
+  - 🇫🇮 Финляндия | 3inker_all_not_ru.txt | 5.67 Mbps 📺360p
+  - 🇩🇪 Германия | 10Dream_SoliSpirit-v2ray-configs-ss.txt | 16.81 Mbps 📺720p
+  - 🇩🇪 Германия | 10Dream_SoliSpirit-v2ray-configs-ss.txt | 14.57 Mbps 📺360p
+  - 🇺🇸 США | 0xRadikal_shadowsocks_base64.txt | 6.00 Mbps 📺360p
+  - 🇺🇸 США | 0xRadikal_clash.yaml_14 | 5.86 Mbps 📺360p
+  - 🇩🇪 Германия | 10Dream_SoliSpirit-v2ray-configs-ss.txt | 0.89 Mbps 📺360p
+  - 🇺🇸 США | 10Dream_liketolivefree-kobabi-sub.txt_2 | 4.72 Mbps 📺360p
+  - 🇵🇱 Польша | 10Dream_whoahaow-rjsxrd-bypass-all.yaml | 3.98 Mbps 📺360p
+  - 🇫🇮 Финляндия | 10Dream_whoahaow-rjsxrd-bypass-all_unlimited.yaml | 3.42 Mbps 📺360p
+  - 🇺🇸 США | 10Dream_whoahaow-rjsxrd-bypass-all.txt | 1.94 Mbps 📺360p
+  - 🇳🇱 Нидерланды | 3inker_all_not_ru.txt | 0.89 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -365,16 +319,9 @@ proxy-groups:
 - name: 🗺 🇩🇪 Германия
   type: url-test
   proxies:
-  - 🇩🇪 Германия | 10Dream_SoliSpirit-v2ray-configs-ss.txt | 15.72 Mbps 📺720p
-  - 🇩🇪 Германия | 10Dream_SoliSpirit-v2ray-configs-ss.txt | 15.20 Mbps 📺720p
-  url: https://www.gstatic.com/generate_204
-  interval: 20
-  tolerance: 10
-  lazy: true
-- name: 🗺 🇱🇻 Латвия
-  type: url-test
-  proxies:
-  - 🇱🇻 Латвия | 3inker_all_not_ru.txt | 1.90 Mbps 📺360p
+  - 🇩🇪 Германия | 10Dream_SoliSpirit-v2ray-configs-ss.txt | 16.81 Mbps 📺720p
+  - 🇩🇪 Германия | 10Dream_SoliSpirit-v2ray-configs-ss.txt | 14.57 Mbps 📺360p
+  - 🇩🇪 Германия | 10Dream_SoliSpirit-v2ray-configs-ss.txt | 0.89 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -382,10 +329,10 @@ proxy-groups:
 - name: 🗺 🇳🇱 Нидерланды
   type: url-test
   proxies:
-  - 🇳🇱 Нидерланды | 10Dream_whoahaow-rjsxrd-bypass-all.txt | 13.34 Mbps 📺720p
-  - 🇳🇱 Нидерланды | 10Dream_whoahaow-rjsxrd-bypass-all_unlimited.yaml | 13.33 Mbps
+  - 🇳🇱 Нидерланды | 10Dream_whoahaow-rjsxrd-bypass-all.txt | 13.27 Mbps 📺720p
+  - 🇳🇱 Нидерланды | 10Dream_whoahaow-rjsxrd-bypass-all_unlimited.yaml | 13.10 Mbps
     📺720p
-  - 🇳🇱 Нидерланды | 3inker_all_not_ru.txt | 9.36 Mbps 📺720p
+  - 🇳🇱 Нидерланды | 3inker_all_not_ru.txt | 0.89 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -393,8 +340,7 @@ proxy-groups:
 - name: 🗺 🇵🇱 Польша
   type: url-test
   proxies:
-  - 🇵🇱 Польша | 10Dream_whoahaow-rjsxrd-bypass-all.yaml | 4.24 Mbps 📺360p
-  - 🇵🇱 Польша | 10Dream_whoahaow-rjsxrd-bypass-all.txt | 1.59 Mbps 📺360p
+  - 🇵🇱 Польша | 10Dream_whoahaow-rjsxrd-bypass-all.yaml | 3.98 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -402,9 +348,10 @@ proxy-groups:
 - name: 🗺 🇺🇸 США
   type: url-test
   proxies:
-  - 🇺🇸 США | 0xRadikal_shadowsocks_base64.txt | 4.68 Mbps 📺360p
-  - '🇺🇸 США | 0xRadikal_shadowsocks_base64.txt | 4.68 Mbps 📺360p #2'
-  - 🇺🇸 США | 10Dream_whoahaow-rjsxrd-bypass-all.txt | 2.11 Mbps 📺360p
+  - 🇺🇸 США | 0xRadikal_shadowsocks_base64.txt | 6.00 Mbps 📺360p
+  - 🇺🇸 США | 0xRadikal_clash.yaml_14 | 5.86 Mbps 📺360p
+  - 🇺🇸 США | 10Dream_liketolivefree-kobabi-sub.txt_2 | 4.72 Mbps 📺360p
+  - 🇺🇸 США | 10Dream_whoahaow-rjsxrd-bypass-all.txt | 1.94 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -412,9 +359,8 @@ proxy-groups:
 - name: 🗺 🇫🇮 Финляндия
   type: url-test
   proxies:
-  - 🇫🇮 Финляндия | 10Dream_whoahaow-rjsxrd-bypass-all_unlimited.yaml | 9.55 Mbps 📺360p
-  - 🇫🇮 Финляндия | 3inker_all_not_ru.txt | 8.41 Mbps 📺360p
-  - 🇫🇮 Финляндия | 10Dream_whoahaow-rjsxrd-bypass-all_unlimited.yaml | 1.21 Mbps 📺360p
+  - 🇫🇮 Финляндия | 3inker_all_not_ru.txt | 5.67 Mbps 📺360p
+  - 🇫🇮 Финляндия | 10Dream_whoahaow-rjsxrd-bypass-all_unlimited.yaml | 3.42 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10

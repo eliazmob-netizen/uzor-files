@@ -87,19 +87,33 @@ proxies:
   reality-opts:
     public-key: VthbHFyD4P2o4Kf4jPwScPNcDkEOwZMNDU1HV1pR9Gs
     short-id: '953af45396913b64'
-- name: 🇺🇸 США | 0xRadikal_shadowsocks_base64.txt | 5.54 Mbps 📺360p
+- name: 🇩🇪 Германия | 10Dream_SoliSpirit-v2ray-configs-ss.txt | 6.26 Mbps 📺360p
+  type: ss
+  server: 47.254.142.167
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  udp: true
+- name: 🇺🇸 США | 0xRadikal_shadowsocks_base64.txt | 3.16 Mbps 📺360p
   type: ss
   server: 68.67.199.198
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇸 США | 0xRadikal_clash.yaml_14 | 5.45 Mbps 📺360p
+- name: '🇺🇸 США | 0xRadikal_shadowsocks_base64.txt | 3.16 Mbps 📺360p #2'
   type: ss
   server: 68.67.199.198
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇩🇪 Германия | 10Dream_SoliSpirit-v2ray-configs-ss.txt | 2.51 Mbps 📺360p
+  type: ss
+  server: 47.254.141.39
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   udp: true
 - name: 🇵🇱 Польша | 10Dream_whoahaow-rjsxrd-bypass-all.yaml | 1.59 Mbps 📺360p
   type: vless
@@ -117,7 +131,7 @@ proxies:
 proxy-providers:
   top_source:
     type: http
-    url: https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/protocols/shadowsocks_base64.txt
+    url: https://raw.githubusercontent.com/10Dream/sub-mod/main/sub/base64/SoliSpirit-v2ray-configs-ss.txt
     interval: 3600
     path: ./providers/top_source.yaml
     health-check:
@@ -134,8 +148,10 @@ proxy-groups:
 - name: 🌍 Без РФ
   type: url-test
   proxies:
-  - 🇺🇸 США | 0xRadikal_shadowsocks_base64.txt | 5.54 Mbps 📺360p
-  - 🇺🇸 США | 0xRadikal_clash.yaml_14 | 5.45 Mbps 📺360p
+  - 🇩🇪 Германия | 10Dream_SoliSpirit-v2ray-configs-ss.txt | 6.26 Mbps 📺360p
+  - 🇺🇸 США | 0xRadikal_shadowsocks_base64.txt | 3.16 Mbps 📺360p
+  - '🇺🇸 США | 0xRadikal_shadowsocks_base64.txt | 3.16 Mbps 📺360p #2'
+  - 🇩🇪 Германия | 10Dream_SoliSpirit-v2ray-configs-ss.txt | 2.51 Mbps 📺360p
   - 🇵🇱 Польша | 10Dream_whoahaow-rjsxrd-bypass-all.txt | 1.63 Mbps 📺360p
   - 🇵🇱 Польша | 10Dream_whoahaow-rjsxrd-bypass-all.yaml | 1.59 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
@@ -145,15 +161,27 @@ proxy-groups:
 - name: 🌍 Страны
   type: select
   proxies:
+  - 🗺 🇩🇪 Германия
   - 🗺 🇵🇱 Польша
   - 🗺 🇺🇸 США
 - name: 🌐 Все серверы
   type: url-test
   proxies:
   - 🇵🇱 Польша | 10Dream_whoahaow-rjsxrd-bypass-all.txt | 1.63 Mbps 📺360p
-  - 🇺🇸 США | 0xRadikal_shadowsocks_base64.txt | 5.54 Mbps 📺360p
-  - 🇺🇸 США | 0xRadikal_clash.yaml_14 | 5.45 Mbps 📺360p
+  - 🇩🇪 Германия | 10Dream_SoliSpirit-v2ray-configs-ss.txt | 6.26 Mbps 📺360p
+  - 🇺🇸 США | 0xRadikal_shadowsocks_base64.txt | 3.16 Mbps 📺360p
+  - '🇺🇸 США | 0xRadikal_shadowsocks_base64.txt | 3.16 Mbps 📺360p #2'
+  - 🇩🇪 Германия | 10Dream_SoliSpirit-v2ray-configs-ss.txt | 2.51 Mbps 📺360p
   - 🇵🇱 Польша | 10Dream_whoahaow-rjsxrd-bypass-all.yaml | 1.59 Mbps 📺360p
+  url: https://www.gstatic.com/generate_204
+  interval: 20
+  tolerance: 10
+  lazy: true
+- name: 🗺 🇩🇪 Германия
+  type: url-test
+  proxies:
+  - 🇩🇪 Германия | 10Dream_SoliSpirit-v2ray-configs-ss.txt | 6.26 Mbps 📺360p
+  - 🇩🇪 Германия | 10Dream_SoliSpirit-v2ray-configs-ss.txt | 2.51 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -170,8 +198,8 @@ proxy-groups:
 - name: 🗺 🇺🇸 США
   type: url-test
   proxies:
-  - 🇺🇸 США | 0xRadikal_shadowsocks_base64.txt | 5.54 Mbps 📺360p
-  - 🇺🇸 США | 0xRadikal_clash.yaml_14 | 5.45 Mbps 📺360p
+  - 🇺🇸 США | 0xRadikal_shadowsocks_base64.txt | 3.16 Mbps 📺360p
+  - '🇺🇸 США | 0xRadikal_shadowsocks_base64.txt | 3.16 Mbps 📺360p #2'
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10

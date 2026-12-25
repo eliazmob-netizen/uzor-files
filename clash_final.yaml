@@ -74,7 +74,7 @@ dns:
     ipcidr:
     - 240.0.0.0/4
 proxies:
-- name: 🇩🇪 Германия | Andrejewild_base64.txt_2 | 16.12 Mbps 📺720p
+- name: 🇩🇪 Германия | Andrejewild_base64.txt_2 | 11.94 Mbps 📺720p
   type: vless
   server: bla-bla-bl.anti-zapret.com
   port: 8443
@@ -87,7 +87,7 @@ proxies:
   reality-opts:
     public-key: 0AVsyS7udTbxKRdSyQ2rtFC63icDQOVWq8FvAhhU-WY
     short-id: 'cbb0a5c1dc905505'
-- name: 🇳🇱 Нидерланды | 10Dream_whoahaow-rjsxrd-bypass-all.txt | 13.53 Mbps 📺720p
+- name: 🇳🇱 Нидерланды | Andrejewild_base64.txt_2 | 8.75 Mbps 📺720p
   type: vless
   server: 212.46.33.89
   port: 443
@@ -101,7 +101,7 @@ proxies:
   reality-opts:
     public-key: z37XIezsPyfMgmdXyFd9qT4C4maDAs1OcRt-wfyrXVo
     short-id: '9c2378562188c3cb'
-- name: 🇳🇱 Нидерланды | Andrejewild_base64.txt_2 | 12.52 Mbps 📺720p
+- name: 🇳🇱 Нидерланды | api_alive_full.txt | 7.93 Mbps 📺720p
   type: vless
   server: 212.46.33.89
   port: 443
@@ -115,73 +115,41 @@ proxies:
   reality-opts:
     public-key: z37XIezsPyfMgmdXyFd9qT4C4maDAs1OcRt-wfyrXVo
     short-id: '9c2378562188c3cb'
-- name: 🇩🇪 Германия | 0xRadikal_configs.txt_5 | 12.78 Mbps 📺720p
+- name: 🇩🇪 Германия | 10Dream_SoliSpirit-v2ray-configs-ss.txt | 0.81 Mbps 📺360p
   type: ss
-  server: 13.39.160.142
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
-  udp: true
-- name: 🇩🇪 Германия | 10Dream_SoliSpirit-v2ray-configs-ss.txt | 15.90 Mbps 📺360p
-  type: ss
-  server: 8.211.10.54
+  server: 47.254.141.39
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   udp: true
-- name: 🇺🇸 США | 0xRadikal_shadowsocks_base64.txt | 5.92 Mbps 📺360p
+- name: 🇺🇸 США | 0xRadikal_shadowsocks_base64.txt | 5.85 Mbps 📺360p
   type: ss
   server: 68.67.199.198
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇸 США | 0xRadikal_clash.yaml_14 | 4.83 Mbps 📺360p
+- name: '🇺🇸 США | 0xRadikal_shadowsocks_base64.txt | 5.85 Mbps 📺360p #2'
   type: ss
   server: 68.67.199.198
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇩🇪 Германия | 10Dream_SoliSpirit-v2ray-configs-ss.txt | 3.01 Mbps 📺360p
-  type: ss
-  server: 47.254.142.167
+- name: 🇵🇱 Польша | api_alive_full.txt | 4.50 Mbps 📺360p
+  type: vless
+  server: 48.103.203.126
   port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
-- name: 🇫🇷 Франция | 3inker_all_not_ru.txt | 1.00 Mbps 📺360p
-  type: vless
-  server: 212.193.162.157
-  port: 4053
-  uuid: 96544c2f-2199-4cf2-bffc-df7e0105051e
+  uuid: 9b75b2d0-2f22-4397-b8c2-4c416dcb5e54
   udp: true
   tls: true
-  network: grpc
+  network: tcp
   client-fingerprint: firefox
-  servername: dzen.ru
+  servername: pl.netvora.space
   reality-opts:
-    public-key: n6_DOqb7eFbKW-fCiy4slU072LLdyF710Xgm2c0ioT8
-    short-id: 'c9feee60'
-  grpc-opts:
-    grpc-service-name: sx2053
-- name: '🇫🇷 Франция | 3inker_all_not_ru.txt | 1.00 Mbps 📺360p #2'
-  type: vless
-  server: 212.193.162.157
-  port: 8445
-  uuid: 96544c2f-2199-4cf2-bffc-df7e0105051e
-  udp: true
-  tls: true
-  network: xhttp
-  client-fingerprint: firefox
-  servername: dzen.ru
-  reality-opts:
-    public-key: n6_DOqb7eFbKW-fCiy4slU072LLdyF710Xgm2c0ioT8
-    short-id: 'c9feee60'
-  xhttp-opts:
-    path: /api/v3/feed
-    mode: auto
-- name: 🇺🇸 США | api_alive_full.txt | 0.74 Mbps 📺360p
+    public-key: VthbHFyD4P2o4Kf4jPwScPNcDkEOwZMNDU1HV1pR9Gs
+    short-id: '953af45396913b64'
+- name: 🇺🇸 США | api_alive_full.txt | 1.00 Mbps 📺360p
   type: vless
   server: 34.3.99.122
   port: 40715
@@ -195,23 +163,17 @@ proxies:
   reality-opts:
     public-key: yOR7lE6IaVPBWISiIYvTQf5wUx6HaQBb-KfgPTMaCVE
     short-id: 'cf'
-- name: 🇵🇱 Польша | 10Dream_whoahaow-rjsxrd-bypass-all.txt | 0.71 Mbps 📺360p
-  type: vless
-  server: 48.103.203.126
+- name: '🇩🇪 Германия | 10Dream_SoliSpirit-v2ray-configs-ss.txt | 0.81 Mbps 📺360p #2'
+  type: ss
+  server: 47.254.141.39
   port: 443
-  uuid: 9b75b2d0-2f22-4397-b8c2-4c416dcb5e54
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: firefox
-  servername: pl.netvora.space
-  reality-opts:
-    public-key: VthbHFyD4P2o4Kf4jPwScPNcDkEOwZMNDU1HV1pR9Gs
-    short-id: '953af45396913b64'
 proxy-providers:
   top_source:
     type: http
-    url: https://raw.githubusercontent.com/Andrejewild/vless-free-keys-russia/HEAD/base64.txt
+    url: https://gitverse.ru/api/repos/bikinitw22/apelsintel/raw/branch/main/alive_full.txt
     interval: 3600
     path: ./providers/top_source.yaml
     health-check:
@@ -229,18 +191,15 @@ proxy-groups:
 - name: 🌍 Без РФ
   type: url-test
   proxies:
-  - 🇩🇪 Германия | Andrejewild_base64.txt_2 | 16.12 Mbps 📺720p
-  - 🇳🇱 Нидерланды | 10Dream_whoahaow-rjsxrd-bypass-all.txt | 13.53 Mbps 📺720p
-  - 🇳🇱 Нидерланды | Andrejewild_base64.txt_2 | 12.52 Mbps 📺720p
-  - 🇩🇪 Германия | 10Dream_SoliSpirit-v2ray-configs-ss.txt | 15.90 Mbps 📺360p
-  - 🇩🇪 Германия | 0xRadikal_configs.txt_5 | 12.78 Mbps 📺720p
-  - 🇺🇸 США | 0xRadikal_shadowsocks_base64.txt | 5.92 Mbps 📺360p
-  - 🇺🇸 США | 0xRadikal_clash.yaml_14 | 4.83 Mbps 📺360p
-  - 🇩🇪 Германия | 10Dream_SoliSpirit-v2ray-configs-ss.txt | 3.01 Mbps 📺360p
-  - '🇫🇷 Франция | 3inker_all_not_ru.txt | 1.00 Mbps 📺360p #2'
-  - 🇺🇸 США | api_alive_full.txt | 0.74 Mbps 📺360p
-  - 🇵🇱 Польша | 10Dream_whoahaow-rjsxrd-bypass-all.txt | 0.71 Mbps 📺360p
-  - 🇫🇷 Франция | 3inker_all_not_ru.txt | 1.00 Mbps 📺360p
+  - 🇩🇪 Германия | Andrejewild_base64.txt_2 | 11.94 Mbps 📺720p
+  - 🇳🇱 Нидерланды | Andrejewild_base64.txt_2 | 8.75 Mbps 📺720p
+  - 🇳🇱 Нидерланды | api_alive_full.txt | 7.93 Mbps 📺720p
+  - 🇵🇱 Польша | api_alive_full.txt | 4.50 Mbps 📺360p
+  - 🇺🇸 США | 0xRadikal_shadowsocks_base64.txt | 5.85 Mbps 📺360p
+  - '🇺🇸 США | 0xRadikal_shadowsocks_base64.txt | 5.85 Mbps 📺360p #2'
+  - 🇺🇸 США | api_alive_full.txt | 1.00 Mbps 📺360p
+  - 🇩🇪 Германия | 10Dream_SoliSpirit-v2ray-configs-ss.txt | 0.81 Mbps 📺360p
+  - '🇩🇪 Германия | 10Dream_SoliSpirit-v2ray-configs-ss.txt | 0.81 Mbps 📺360p #2'
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -249,9 +208,7 @@ proxy-groups:
   type: select
   proxies:
   - ⚡ Авто ИИ
-  - 🇳🇱 Нидерланды | 10Dream_whoahaow-rjsxrd-bypass-all.txt | 13.53 Mbps 📺720p
-  - 🇳🇱 Нидерланды | Andrejewild_base64.txt_2 | 12.52 Mbps 📺720p
-  - 🇩🇪 Германия | Andrejewild_base64.txt_2 | 16.12 Mbps 📺720p
+  - 🇩🇪 Германия | Andrejewild_base64.txt_2 | 11.94 Mbps 📺720p
 - name: ⚡ Авто ИИ
   type: fallback
   url: https://www.gstatic.com/generate_204
@@ -261,9 +218,7 @@ proxy-groups:
   lazy: true
   expected-status: '204'
   proxies:
-  - 🇳🇱 Нидерланды | 10Dream_whoahaow-rjsxrd-bypass-all.txt | 13.53 Mbps 📺720p
-  - 🇳🇱 Нидерланды | Andrejewild_base64.txt_2 | 12.52 Mbps 📺720p
-  - 🇩🇪 Германия | Andrejewild_base64.txt_2 | 16.12 Mbps 📺720p
+  - 🇩🇪 Германия | Andrejewild_base64.txt_2 | 11.94 Mbps 📺720p
 - name: 🌍 Страны
   type: select
   proxies:
@@ -271,22 +226,18 @@ proxy-groups:
   - 🗺 🇳🇱 Нидерланды
   - 🗺 🇵🇱 Польша
   - 🗺 🇺🇸 США
-  - 🗺 🇫🇷 Франция
 - name: 🌐 Все серверы
   type: url-test
   proxies:
-  - 🇩🇪 Германия | Andrejewild_base64.txt_2 | 16.12 Mbps 📺720p
-  - 🇳🇱 Нидерланды | 10Dream_whoahaow-rjsxrd-bypass-all.txt | 13.53 Mbps 📺720p
-  - 🇳🇱 Нидерланды | Andrejewild_base64.txt_2 | 12.52 Mbps 📺720p
-  - 🇩🇪 Германия | 0xRadikal_configs.txt_5 | 12.78 Mbps 📺720p
-  - 🇩🇪 Германия | 10Dream_SoliSpirit-v2ray-configs-ss.txt | 15.90 Mbps 📺360p
-  - 🇺🇸 США | 0xRadikal_shadowsocks_base64.txt | 5.92 Mbps 📺360p
-  - 🇺🇸 США | 0xRadikal_clash.yaml_14 | 4.83 Mbps 📺360p
-  - 🇩🇪 Германия | 10Dream_SoliSpirit-v2ray-configs-ss.txt | 3.01 Mbps 📺360p
-  - 🇫🇷 Франция | 3inker_all_not_ru.txt | 1.00 Mbps 📺360p
-  - '🇫🇷 Франция | 3inker_all_not_ru.txt | 1.00 Mbps 📺360p #2'
-  - 🇺🇸 США | api_alive_full.txt | 0.74 Mbps 📺360p
-  - 🇵🇱 Польша | 10Dream_whoahaow-rjsxrd-bypass-all.txt | 0.71 Mbps 📺360p
+  - 🇩🇪 Германия | Andrejewild_base64.txt_2 | 11.94 Mbps 📺720p
+  - 🇳🇱 Нидерланды | Andrejewild_base64.txt_2 | 8.75 Mbps 📺720p
+  - 🇳🇱 Нидерланды | api_alive_full.txt | 7.93 Mbps 📺720p
+  - 🇩🇪 Германия | 10Dream_SoliSpirit-v2ray-configs-ss.txt | 0.81 Mbps 📺360p
+  - 🇺🇸 США | 0xRadikal_shadowsocks_base64.txt | 5.85 Mbps 📺360p
+  - '🇺🇸 США | 0xRadikal_shadowsocks_base64.txt | 5.85 Mbps 📺360p #2'
+  - 🇵🇱 Польша | api_alive_full.txt | 4.50 Mbps 📺360p
+  - 🇺🇸 США | api_alive_full.txt | 1.00 Mbps 📺360p
+  - '🇩🇪 Германия | 10Dream_SoliSpirit-v2ray-configs-ss.txt | 0.81 Mbps 📺360p #2'
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -294,10 +245,9 @@ proxy-groups:
 - name: 🗺 🇩🇪 Германия
   type: url-test
   proxies:
-  - 🇩🇪 Германия | Andrejewild_base64.txt_2 | 16.12 Mbps 📺720p
-  - 🇩🇪 Германия | 10Dream_SoliSpirit-v2ray-configs-ss.txt | 15.90 Mbps 📺360p
-  - 🇩🇪 Германия | 0xRadikal_configs.txt_5 | 12.78 Mbps 📺720p
-  - 🇩🇪 Германия | 10Dream_SoliSpirit-v2ray-configs-ss.txt | 3.01 Mbps 📺360p
+  - 🇩🇪 Германия | Andrejewild_base64.txt_2 | 11.94 Mbps 📺720p
+  - 🇩🇪 Германия | 10Dream_SoliSpirit-v2ray-configs-ss.txt | 0.81 Mbps 📺360p
+  - '🇩🇪 Германия | 10Dream_SoliSpirit-v2ray-configs-ss.txt | 0.81 Mbps 📺360p #2'
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -305,8 +255,8 @@ proxy-groups:
 - name: 🗺 🇳🇱 Нидерланды
   type: url-test
   proxies:
-  - 🇳🇱 Нидерланды | 10Dream_whoahaow-rjsxrd-bypass-all.txt | 13.53 Mbps 📺720p
-  - 🇳🇱 Нидерланды | Andrejewild_base64.txt_2 | 12.52 Mbps 📺720p
+  - 🇳🇱 Нидерланды | Andrejewild_base64.txt_2 | 8.75 Mbps 📺720p
+  - 🇳🇱 Нидерланды | api_alive_full.txt | 7.93 Mbps 📺720p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -314,7 +264,7 @@ proxy-groups:
 - name: 🗺 🇵🇱 Польша
   type: url-test
   proxies:
-  - 🇵🇱 Польша | 10Dream_whoahaow-rjsxrd-bypass-all.txt | 0.71 Mbps 📺360p
+  - 🇵🇱 Польша | api_alive_full.txt | 4.50 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -322,18 +272,9 @@ proxy-groups:
 - name: 🗺 🇺🇸 США
   type: url-test
   proxies:
-  - 🇺🇸 США | 0xRadikal_shadowsocks_base64.txt | 5.92 Mbps 📺360p
-  - 🇺🇸 США | 0xRadikal_clash.yaml_14 | 4.83 Mbps 📺360p
-  - 🇺🇸 США | api_alive_full.txt | 0.74 Mbps 📺360p
-  url: https://www.gstatic.com/generate_204
-  interval: 20
-  tolerance: 10
-  lazy: true
-- name: 🗺 🇫🇷 Франция
-  type: url-test
-  proxies:
-  - 🇫🇷 Франция | 3inker_all_not_ru.txt | 1.00 Mbps 📺360p
-  - '🇫🇷 Франция | 3inker_all_not_ru.txt | 1.00 Mbps 📺360p #2'
+  - 🇺🇸 США | 0xRadikal_shadowsocks_base64.txt | 5.85 Mbps 📺360p
+  - '🇺🇸 США | 0xRadikal_shadowsocks_base64.txt | 5.85 Mbps 📺360p #2'
+  - 🇺🇸 США | api_alive_full.txt | 1.00 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10

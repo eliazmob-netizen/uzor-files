@@ -8,7 +8,8 @@
       "timeout": "3s"
     },
     "subjectSelector": [
-      "proxy"
+      "proxy",
+      "reserve"
     ]
   },
   "dns": {
@@ -86,12 +87,13 @@
       "settings": {
         "vnext": [
           {
-            "address": "48.103.203.126",
-            "port": 443,
+            "address": "135.126.114.57",
+            "port": 9443,
             "users": [
               {
-                "id": "9b75b2d0-2f22-4397-b8c2-4c416dcb5e54",
-                "encryption": "none"
+                "id": "a5073f2f-980e-4692-9228-2a9b9612641a",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
               }
             ]
           }
@@ -101,9 +103,45 @@
         "network": "tcp",
         "security": "reality",
         "realitySettings": {
-          "serverName": "pl.netvora.space",
-          "publicKey": "VthbHFyD4P2o4Kf4jPwScPNcDkEOwZMNDU1HV1pR9Gs",
-          "shortId": "953af45396913b64",
+          "serverName": "sirnichki.online",
+          "publicKey": "WQhZMnljsxHuDLtQARxRT3PfjeUWeyGagb3iNpaEF0g",
+          "shortId": "5df35bd583ca9bb0",
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "protocol": "loopback",
+      "settings": {
+        "inboundTag": "from-failover"
+      },
+      "tag": "to-reserve"
+    },
+    {
+      "tag": "reserve",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "edge-b7e591.cdn-edge-cache.art",
+            "port": 443,
+            "users": [
+              {
+                "id": "cb78e163-72ac-40ef-91a7-f75490b60484",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "edge-b7e591.cdn-edge-cache.art",
+          "publicKey": "KKC8ZQVWcEuxJ61AV941ZZQTVLz5duT0Sf4ETBO3bE0",
+          "shortId": "6115ddcda222a62f",
           "fingerprint": "firefox"
         }
       }
@@ -121,7 +159,7 @@
   "routing": {
     "balancers": [
       {
-        "fallbackTag": "proxy",
+        "fallbackTag": "to-reserve",
         "selector": [
           "proxy"
         ],
@@ -129,6 +167,16 @@
           "type": "leastPing"
         },
         "tag": "auto_balancer"
+      },
+      {
+        "fallbackTag": "reserve",
+        "selector": [
+          "reserve"
+        ],
+        "strategy": {
+          "type": "leastPing"
+        },
+        "tag": "reserve_balancer"
       }
     ],
     "domainMatcher": "hybrid",
@@ -229,6 +277,13 @@
           "bittorrent"
         ],
         "outboundTag": "direct"
+      },
+      {
+        "type": "field",
+        "inboundTag": [
+          "from-failover"
+        ],
+        "balancerTag": "reserve_balancer"
       },
       {
         "type": "field",

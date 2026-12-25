@@ -111,6 +111,35 @@
         }
       },
       {
+        "tag": "proxy-2",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "191.44.49.144",
+              "port": 25565,
+              "users": [
+                {
+                  "id": "a1c778c0-e423-44b0-9c4c-2bf890d25e79",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "kookas.fi",
+            "publicKey": "qB_eMu3ZO_wGITnyIqJ7Kt39-h9oHFnHlQQEqA-r3VA",
+            "shortId": "43dcff53849b81e6",
+            "fingerprint": "firefox"
+          }
+        }
+      },
+      {
         "protocol": "loopback",
         "settings": {
           "inboundTag": "from-failover"
@@ -123,12 +152,13 @@
         "settings": {
           "vnext": [
             {
-              "address": "203.27.106.51",
-              "port": 443,
+              "address": "de1.song69.fun",
+              "port": 2119,
               "users": [
                 {
-                  "id": "e75a9a41-8a5b-4856-b374-cba1b4e31c38",
-                  "encryption": "none"
+                  "id": "43af3730-a906-4937-8c78-058dafe6260a",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
                 }
               ]
             }
@@ -138,10 +168,41 @@
           "network": "tcp",
           "security": "reality",
           "realitySettings": {
-            "serverName": "www.cloudflare.com",
-            "publicKey": "ea6ODQW7vOyKr7Xz9fp1hkHIQr-IiR1Id97kocOE4js",
-            "shortId": "61c7ad85793e9bb4",
-            "fingerprint": "chrome"
+            "serverName": "de1.song69.fun",
+            "publicKey": "pvgNn1v3EzCHgrPLKSqxQzPQIdLfvLhhRnubL0jRJTI",
+            "shortId": "",
+            "fingerprint": "firefox"
+          }
+        }
+      },
+      {
+        "tag": "reserve-2",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "217.60.134.38",
+              "port": 443,
+              "users": [
+                {
+                  "id": "d21b34d9-59af-42c1-87ed-1086c8f15678",
+                  "encryption": "none"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "grpc",
+          "grpcSettings": {
+            "serviceName": "anycast"
+          },
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "nordic-edge.deep-link.cloud",
+            "publicKey": "S9UjQV00niR9YCdXIN-R7u2hwNES-NDvHScQ-N8aWxI",
+            "shortId": "9f24b7c183a6de50",
+            "fingerprint": "firefox"
           }
         }
       },

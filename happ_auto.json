@@ -88,6 +88,42 @@
         "settings": {
           "vnext": [
             {
+              "address": "34.3.99.122",
+              "port": 40715,
+              "users": [
+                {
+                  "id": "713fa0ab-72af-4e50-b42e-474125c56795",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "raw",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "amazon.com",
+            "publicKey": "yOR7lE6IaVPBWISiIYvTQf5wUx6HaQBb-KfgPTMaCVE",
+            "shortId": "cf",
+            "fingerprint": "safari"
+          }
+        }
+      },
+      {
+        "protocol": "loopback",
+        "settings": {
+          "inboundTag": "from-failover"
+        },
+        "tag": "to-reserve"
+      },
+      {
+        "tag": "reserve",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
               "address": "48.103.203.126",
               "port": 443,
               "users": [
@@ -108,87 +144,6 @@
             "shortId": "953af45396913b64",
             "fingerprint": "firefox"
           }
-        }
-      },
-      {
-        "tag": "proxy-2",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "157.173.30.213",
-              "port": 443,
-              "users": [
-                {
-                  "id": "d21b34d9-59af-42c1-87ed-1086c8f15678",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "distributed-content-api.deep-link.cloud",
-            "publicKey": "sygDe29H2AxStfgCFdMeYFEVtsHpjUV2yjLRh7R3X1g",
-            "shortId": "3e3535e340e5ea81",
-            "fingerprint": "firefox"
-          }
-        }
-      },
-      {
-        "protocol": "loopback",
-        "settings": {
-          "inboundTag": "from-failover"
-        },
-        "tag": "to-reserve"
-      },
-      {
-        "tag": "reserve",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "217.60.134.38",
-              "port": 443,
-              "users": [
-                {
-                  "id": "d21b34d9-59af-42c1-87ed-1086c8f15678",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "grpc",
-          "grpcSettings": {
-            "serviceName": "anycast"
-          },
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "nordic-edge.deep-link.cloud",
-            "publicKey": "S9UjQV00niR9YCdXIN-R7u2hwNES-NDvHScQ-N8aWxI",
-            "shortId": "9f24b7c183a6de50",
-            "fingerprint": "firefox"
-          }
-        }
-      },
-      {
-        "tag": "reserve-2",
-        "protocol": "shadowsocks",
-        "settings": {
-          "servers": [
-            {
-              "address": "47.254.141.39",
-              "port": 443,
-              "method": "2022-blake3-chacha20-poly1305",
-              "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
-            }
-          ]
         }
       },
       {

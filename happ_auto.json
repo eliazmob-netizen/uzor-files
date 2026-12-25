@@ -88,11 +88,11 @@
         "settings": {
           "vnext": [
             {
-              "address": "153.76.190.228",
-              "port": 11443,
+              "address": "191.44.46.177",
+              "port": 25567,
               "users": [
                 {
-                  "id": "34840579-7feb-4b0d-ba02-70e5aee611e1",
+                  "id": "a1c778c0-e423-44b0-9c4c-2bf890d25e79",
                   "encryption": "none",
                   "flow": "xtls-rprx-vision"
                 }
@@ -104,43 +104,15 @@
           "network": "tcp",
           "security": "reality",
           "realitySettings": {
-            "serverName": "153.76.190.38",
-            "publicKey": "iADr-jlZ699Py-KTqIDOtkCM7Oe33_WGm8LNQ569YCY",
-            "shortId": "2469c9b9343568c6",
+            "serverName": "kookas.fi",
+            "publicKey": "qB_eMu3ZO_wGITnyIqJ7Kt39-h9oHFnHlQQEqA-r3VA",
+            "shortId": "43dcff53849b81e6",
             "fingerprint": "firefox"
           }
         }
       },
       {
         "tag": "proxy-2",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "84.75.64.22",
-              "port": 443,
-              "users": [
-                {
-                  "id": "6ef0be70-f97a-449e-8172-3e7b81b65747",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "8505cct.nl22.marrowby.pics",
-            "publicKey": "9wcy7tBgb3KG8aP6MXlBo7yPAAl-d7ZWn4-_Ipb6rBQ",
-            "shortId": "390f716bd9801c59",
-            "fingerprint": "firefox"
-          }
-        }
-      },
-      {
-        "tag": "proxy-3",
         "protocol": "vless",
         "settings": {
           "vnext": [
@@ -181,12 +153,13 @@
         "settings": {
           "vnext": [
             {
-              "address": "156.9.34.27",
-              "port": 7443,
+              "address": "153.76.190.228",
+              "port": 11443,
               "users": [
                 {
-                  "id": "e7c59fc7-3af4-4e58-804e-4c49b1fd2b1e",
-                  "encryption": "none"
+                  "id": "34840579-7feb-4b0d-ba02-70e5aee611e1",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
                 }
               ]
             }
@@ -196,9 +169,9 @@
           "network": "tcp",
           "security": "reality",
           "realitySettings": {
-            "serverName": "www.nespresso.com",
-            "publicKey": "8lVMcx9pDO-yvO1Qb0wEXCqecntCUzrWuD-O8NNp1jY",
-            "shortId": "245653b9",
+            "serverName": "153.76.190.38",
+            "publicKey": "iADr-jlZ699Py-KTqIDOtkCM7Oe33_WGm8LNQ569YCY",
+            "shortId": "2469c9b9343568c6",
             "fingerprint": "firefox"
           }
         }
@@ -210,20 +183,6 @@
           "servers": [
             {
               "address": "68.67.199.198",
-              "port": 19999,
-              "method": "aes-256-gcm",
-              "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-            }
-          ]
-        }
-      },
-      {
-        "tag": "reserve-3",
-        "protocol": "shadowsocks",
-        "settings": {
-          "servers": [
-            {
-              "address": "172.252.128.36",
               "port": 19999,
               "method": "aes-256-gcm",
               "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -464,14 +423,7 @@
         }
       },
       {
-        "protocol": "loopback",
-        "settings": {
-          "inboundTag": "from-failover"
-        },
-        "tag": "to-reserve"
-      },
-      {
-        "tag": "reserve",
+        "tag": "proxy-2",
         "protocol": "shadowsocks",
         "settings": {
           "servers": [
@@ -482,6 +434,42 @@
               "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
             }
           ]
+        }
+      },
+      {
+        "protocol": "loopback",
+        "settings": {
+          "inboundTag": "from-failover"
+        },
+        "tag": "to-reserve"
+      },
+      {
+        "tag": "reserve",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "153.76.190.228",
+              "port": 11443,
+              "users": [
+                {
+                  "id": "34840579-7feb-4b0d-ba02-70e5aee611e1",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "153.76.190.38",
+            "publicKey": "iADr-jlZ699Py-KTqIDOtkCM7Oe33_WGm8LNQ569YCY",
+            "shortId": "2469c9b9343568c6",
+            "fingerprint": "firefox"
+          }
         }
       },
       {

@@ -8,8 +8,7 @@
       "timeout": "3s"
     },
     "subjectSelector": [
-      "proxy",
-      "reserve"
+      "proxy"
     ]
   },
   "dns": {
@@ -87,35 +86,6 @@
       "settings": {
         "vnext": [
           {
-            "address": "191.44.49.144",
-            "port": 25565,
-            "users": [
-              {
-                "id": "a1c778c0-e423-44b0-9c4c-2bf890d25e79",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "kookas.fi",
-          "publicKey": "qB_eMu3ZO_wGITnyIqJ7Kt39-h9oHFnHlQQEqA-r3VA",
-          "shortId": "43dcff53849b81e6",
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "tag": "proxy-2",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
             "address": "48.103.203.126",
             "port": 443,
             "users": [
@@ -139,27 +109,6 @@
       }
     },
     {
-      "protocol": "loopback",
-      "settings": {
-        "inboundTag": "from-failover"
-      },
-      "tag": "to-reserve"
-    },
-    {
-      "tag": "reserve",
-      "protocol": "shadowsocks",
-      "settings": {
-        "servers": [
-          {
-            "address": "47.254.141.39",
-            "port": 443,
-            "method": "2022-blake3-chacha20-poly1305",
-            "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
-          }
-        ]
-      }
-    },
-    {
       "protocol": "freedom",
       "tag": "direct"
     },
@@ -172,7 +121,7 @@
   "routing": {
     "balancers": [
       {
-        "fallbackTag": "to-reserve",
+        "fallbackTag": "proxy",
         "selector": [
           "proxy"
         ],
@@ -180,16 +129,6 @@
           "type": "leastPing"
         },
         "tag": "auto_balancer"
-      },
-      {
-        "fallbackTag": "reserve",
-        "selector": [
-          "reserve"
-        ],
-        "strategy": {
-          "type": "leastPing"
-        },
-        "tag": "reserve_balancer"
       }
     ],
     "domainMatcher": "hybrid",
@@ -290,13 +229,6 @@
           "bittorrent"
         ],
         "outboundTag": "direct"
-      },
-      {
-        "type": "field",
-        "inboundTag": [
-          "from-failover"
-        ],
-        "balancerTag": "reserve_balancer"
       },
       {
         "type": "field",

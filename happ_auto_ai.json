@@ -8,7 +8,8 @@
       "timeout": "3s"
     },
     "subjectSelector": [
-      "proxy"
+      "proxy",
+      "reserve"
     ]
   },
   "dns": {
@@ -83,6 +84,27 @@
       }
     },
     {
+      "protocol": "loopback",
+      "settings": {
+        "inboundTag": "from-failover"
+      },
+      "tag": "to-reserve"
+    },
+    {
+      "tag": "reserve",
+      "protocol": "shadowsocks",
+      "settings": {
+        "servers": [
+          {
+            "address": "173.249.164.9",
+            "port": 19999,
+            "method": "aes-256-gcm",
+            "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+          }
+        ]
+      }
+    },
+    {
       "protocol": "freedom",
       "tag": "direct"
     },
@@ -95,7 +117,7 @@
   "routing": {
     "balancers": [
       {
-        "fallbackTag": "proxy",
+        "fallbackTag": "to-reserve",
         "selector": [
           "proxy"
         ],
@@ -103,6 +125,16 @@
           "type": "leastPing"
         },
         "tag": "auto_balancer"
+      },
+      {
+        "fallbackTag": "reserve",
+        "selector": [
+          "reserve"
+        ],
+        "strategy": {
+          "type": "leastPing"
+        },
+        "tag": "reserve_balancer"
       }
     ],
     "domainMatcher": "hybrid",
@@ -186,6 +218,13 @@
           "bittorrent"
         ],
         "outboundTag": "direct"
+      },
+      {
+        "type": "field",
+        "inboundTag": [
+          "from-failover"
+        ],
+        "balancerTag": "reserve_balancer"
       },
       {
         "type": "field",

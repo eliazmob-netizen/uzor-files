@@ -88,39 +88,11 @@
         "settings": {
           "vnext": [
             {
-              "address": "84.75.64.22",
-              "port": 443,
+              "address": "191.44.46.177",
+              "port": 25570,
               "users": [
                 {
-                  "id": "6ef0be70-f97a-449e-8172-3e7b81b65747",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "8505cct.nl22.marrowby.pics",
-            "publicKey": "9wcy7tBgb3KG8aP6MXlBo7yPAAl-d7ZWn4-_Ipb6rBQ",
-            "shortId": "390f716bd9801c59",
-            "fingerprint": "firefox"
-          }
-        }
-      },
-      {
-        "tag": "proxy-2",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "2.27.130.64",
-              "port": 443,
-              "users": [
-                {
-                  "id": "2a33b816-991a-4a10-8dd4-d570758dc484",
+                  "id": "a1c778c0-e423-44b0-9c4c-2bf890d25e79",
                   "encryption": "none",
                   "flow": "xtls-rprx-vision"
                 }
@@ -129,18 +101,18 @@
           ]
         },
         "streamSettings": {
-          "network": "tcp",
+          "network": "raw",
           "security": "reality",
           "realitySettings": {
-            "serverName": "kz.pink-service.ru",
-            "publicKey": "2fgsbEAn-ALVpjnE4ZTPrzaZY70vVplYwldCnslInE0",
-            "shortId": "86b80f1e713a33ad",
+            "serverName": "kookas.fi",
+            "publicKey": "qB_eMu3ZO_wGITnyIqJ7Kt39-h9oHFnHlQQEqA-r3VA",
+            "shortId": "43dcff53849b81e6",
             "fingerprint": "firefox"
           }
         }
       },
       {
-        "tag": "proxy-3",
+        "tag": "proxy-2",
         "protocol": "vless",
         "settings": {
           "vnext": [
@@ -169,6 +141,34 @@
         }
       },
       {
+        "tag": "proxy-3",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "84.75.64.22",
+              "port": 443,
+              "users": [
+                {
+                  "id": "6ef0be70-f97a-449e-8172-3e7b81b65747",
+                  "encryption": "none"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "8505cct.nl22.marrowby.pics",
+            "publicKey": "9wcy7tBgb3KG8aP6MXlBo7yPAAl-d7ZWn4-_Ipb6rBQ",
+            "shortId": "390f716bd9801c59",
+            "fingerprint": "firefox"
+          }
+        }
+      },
+      {
         "protocol": "loopback",
         "settings": {
           "inboundTag": "from-failover"
@@ -181,11 +181,11 @@
         "settings": {
           "vnext": [
             {
-              "address": "45.144.177.157",
-              "port": 243,
+              "address": "2.27.130.64",
+              "port": 443,
               "users": [
                 {
-                  "id": "9168f445-80c2-4f08-b907-4d33c11ee527",
+                  "id": "2a33b816-991a-4a10-8dd4-d570758dc484",
                   "encryption": "none",
                   "flow": "xtls-rprx-vision"
                 }
@@ -197,9 +197,9 @@
           "network": "tcp",
           "security": "reality",
           "realitySettings": {
-            "serverName": "luxe.warsa.site",
-            "publicKey": "u60VyvMtx43qZ4LXAax3MYpwCPIhmUJaCcCw4912Bk4",
-            "shortId": "f30326a091ba43cd",
+            "serverName": "kz.pink-service.ru",
+            "publicKey": "2fgsbEAn-ALVpjnE4ZTPrzaZY70vVplYwldCnslInE0",
+            "shortId": "86b80f1e713a33ad",
             "fingerprint": "firefox"
           }
         }
@@ -233,6 +233,20 @@
             "shortId": "cef9befe30aa0fce",
             "fingerprint": "chrome"
           }
+        }
+      },
+      {
+        "tag": "reserve-3",
+        "protocol": "shadowsocks",
+        "settings": {
+          "servers": [
+            {
+              "address": "47.254.141.39",
+              "port": 443,
+              "method": "2022-blake3-chacha20-poly1305",
+              "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
+            }
+          ]
         }
       },
       {

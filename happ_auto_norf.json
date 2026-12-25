@@ -8,8 +8,7 @@
       "timeout": "3s"
     },
     "subjectSelector": [
-      "proxy",
-      "reserve"
+      "proxy"
     ]
   },
   "dns": {
@@ -110,56 +109,6 @@
       }
     },
     {
-      "tag": "proxy-2",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "34.3.99.122",
-            "port": 40715,
-            "users": [
-              {
-                "id": "713fa0ab-72af-4e50-b42e-474125c56795",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "raw",
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "amazon.com",
-          "publicKey": "yOR7lE6IaVPBWISiIYvTQf5wUx6HaQBb-KfgPTMaCVE",
-          "shortId": "cf",
-          "fingerprint": "safari"
-        }
-      }
-    },
-    {
-      "protocol": "loopback",
-      "settings": {
-        "inboundTag": "from-failover"
-      },
-      "tag": "to-reserve"
-    },
-    {
-      "tag": "reserve",
-      "protocol": "shadowsocks",
-      "settings": {
-        "servers": [
-          {
-            "address": "47.254.141.39",
-            "port": 443,
-            "method": "2022-blake3-chacha20-poly1305",
-            "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
-          }
-        ]
-      }
-    },
-    {
       "protocol": "freedom",
       "tag": "direct"
     },
@@ -172,7 +121,7 @@
   "routing": {
     "balancers": [
       {
-        "fallbackTag": "to-reserve",
+        "fallbackTag": "proxy",
         "selector": [
           "proxy"
         ],
@@ -180,16 +129,6 @@
           "type": "leastPing"
         },
         "tag": "auto_balancer"
-      },
-      {
-        "fallbackTag": "reserve",
-        "selector": [
-          "reserve"
-        ],
-        "strategy": {
-          "type": "leastPing"
-        },
-        "tag": "reserve_balancer"
       }
     ],
     "domainMatcher": "hybrid",
@@ -290,13 +229,6 @@
           "bittorrent"
         ],
         "outboundTag": "direct"
-      },
-      {
-        "type": "field",
-        "inboundTag": [
-          "from-failover"
-        ],
-        "balancerTag": "reserve_balancer"
       },
       {
         "type": "field",

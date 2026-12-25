@@ -88,38 +88,6 @@
         "settings": {
           "vnext": [
             {
-              "address": "us.song69.fun",
-              "port": 2098,
-              "users": [
-                {
-                  "id": "43af3730-a906-4937-8c78-058dafe6260a",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "xhttp",
-          "xhttpSettings": {
-            "path": "/static/free/v2",
-            "mode": "auto"
-          },
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "us.song69.fun",
-            "publicKey": "ulqvx_FnKfQ0iZoeMpzBbcgxvR39LLNtfY5zdO5Eayk",
-            "shortId": "",
-            "fingerprint": "firefox"
-          }
-        }
-      },
-      {
-        "tag": "proxy-2",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
               "address": "48.103.203.126",
               "port": 443,
               "users": [
@@ -143,14 +111,7 @@
         }
       },
       {
-        "protocol": "loopback",
-        "settings": {
-          "inboundTag": "from-failover"
-        },
-        "tag": "to-reserve"
-      },
-      {
-        "tag": "reserve",
+        "tag": "proxy-2",
         "protocol": "vless",
         "settings": {
           "vnext": [
@@ -179,7 +140,14 @@
         }
       },
       {
-        "tag": "reserve-2",
+        "protocol": "loopback",
+        "settings": {
+          "inboundTag": "from-failover"
+        },
+        "tag": "to-reserve"
+      },
+      {
+        "tag": "reserve",
         "protocol": "vless",
         "settings": {
           "vnext": [
@@ -207,6 +175,20 @@
             "shortId": "9f24b7c183a6de50",
             "fingerprint": "firefox"
           }
+        }
+      },
+      {
+        "tag": "reserve-2",
+        "protocol": "shadowsocks",
+        "settings": {
+          "servers": [
+            {
+              "address": "47.254.141.39",
+              "port": 443,
+              "method": "2022-blake3-chacha20-poly1305",
+              "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
+            }
+          ]
         }
       },
       {
@@ -433,6 +415,37 @@
         "settings": {
           "vnext": [
             {
+              "address": "201.10.75.78",
+              "port": 25812,
+              "users": [
+                {
+                  "id": "1e8ba274-ed2a-4374-bab9-e0f4372af9a7",
+                  "encryption": "none"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "grpc",
+          "grpcSettings": {
+            "serviceName": "a77d1f0dc312"
+          },
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "fi.jetstoreapp.ru",
+            "publicKey": "D1yUOFX3NqwRZUwpH9zQuOQa36xJ-wJGLTXYjuD83nA",
+            "shortId": "8d55e7b36527a52c",
+            "fingerprint": "firefox"
+          }
+        }
+      },
+      {
+        "tag": "proxy-2",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
               "address": "155.212.191.144",
               "port": 443,
               "users": [
@@ -457,7 +470,7 @@
         }
       },
       {
-        "tag": "proxy-2",
+        "tag": "proxy-3",
         "protocol": "vless",
         "settings": {
           "vnext": [
@@ -486,7 +499,7 @@
         }
       },
       {
-        "tag": "proxy-3",
+        "tag": "proxy-4",
         "protocol": "vless",
         "settings": {
           "vnext": [
@@ -517,7 +530,7 @@
         }
       },
       {
-        "tag": "proxy-4",
+        "tag": "proxy-5",
         "protocol": "vless",
         "settings": {
           "vnext": [
@@ -546,7 +559,7 @@
         }
       },
       {
-        "tag": "proxy-5",
+        "tag": "proxy-6",
         "protocol": "vless",
         "settings": {
           "vnext": [
@@ -579,7 +592,7 @@
         }
       },
       {
-        "tag": "proxy-6",
+        "tag": "proxy-7",
         "protocol": "vless",
         "settings": {
           "vnext": [
@@ -607,7 +620,7 @@
         }
       },
       {
-        "tag": "proxy-7",
+        "tag": "proxy-8",
         "protocol": "vless",
         "settings": {
           "vnext": [
@@ -636,7 +649,7 @@
         }
       },
       {
-        "tag": "proxy-8",
+        "tag": "proxy-9",
         "protocol": "vless",
         "settings": {
           "vnext": [
@@ -665,7 +678,7 @@
         }
       },
       {
-        "tag": "proxy-9",
+        "tag": "proxy-10",
         "protocol": "vless",
         "settings": {
           "vnext": [
@@ -694,7 +707,14 @@
         }
       },
       {
-        "tag": "proxy-10",
+        "protocol": "loopback",
+        "settings": {
+          "inboundTag": "from-failover"
+        },
+        "tag": "to-reserve"
+      },
+      {
+        "tag": "reserve",
         "protocol": "vless",
         "settings": {
           "vnext": [
@@ -722,14 +742,7 @@
         }
       },
       {
-        "protocol": "loopback",
-        "settings": {
-          "inboundTag": "from-failover"
-        },
-        "tag": "to-reserve"
-      },
-      {
-        "tag": "reserve",
+        "tag": "reserve-2",
         "protocol": "shadowsocks",
         "settings": {
           "servers": [
@@ -743,7 +756,7 @@
         }
       },
       {
-        "tag": "reserve-2",
+        "tag": "reserve-3",
         "protocol": "shadowsocks",
         "settings": {
           "servers": [
@@ -757,7 +770,7 @@
         }
       },
       {
-        "tag": "reserve-3",
+        "tag": "reserve-4",
         "protocol": "vless",
         "settings": {
           "vnext": [
@@ -786,7 +799,7 @@
         }
       },
       {
-        "tag": "reserve-4",
+        "tag": "reserve-5",
         "protocol": "shadowsocks",
         "settings": {
           "servers": [
@@ -800,7 +813,7 @@
         }
       },
       {
-        "tag": "reserve-5",
+        "tag": "reserve-6",
         "protocol": "vless",
         "settings": {
           "vnext": [
@@ -829,7 +842,7 @@
         }
       },
       {
-        "tag": "reserve-6",
+        "tag": "reserve-7",
         "protocol": "vless",
         "settings": {
           "vnext": [
@@ -858,7 +871,7 @@
         }
       },
       {
-        "tag": "reserve-7",
+        "tag": "reserve-8",
         "protocol": "vless",
         "settings": {
           "vnext": [
@@ -887,7 +900,7 @@
         }
       },
       {
-        "tag": "reserve-8",
+        "tag": "reserve-9",
         "protocol": "vless",
         "settings": {
           "vnext": [
@@ -916,26 +929,12 @@
         }
       },
       {
-        "tag": "reserve-9",
-        "protocol": "shadowsocks",
-        "settings": {
-          "servers": [
-            {
-              "address": "87.82.61.54",
-              "port": 19999,
-              "method": "aes-256-gcm",
-              "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-            }
-          ]
-        }
-      },
-      {
         "tag": "reserve-10",
         "protocol": "shadowsocks",
         "settings": {
           "servers": [
             {
-              "address": "178.83.209.9",
+              "address": "87.82.61.54",
               "port": 19999,
               "method": "aes-256-gcm",
               "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="

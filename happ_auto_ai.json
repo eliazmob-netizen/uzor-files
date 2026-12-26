@@ -138,30 +138,31 @@
     },
     {
       "tag": "reserve",
-      "protocol": "shadowsocks",
+      "protocol": "vless",
       "settings": {
-        "servers": [
+        "vnext": [
           {
-            "address": "173.249.164.54",
-            "port": 19999,
-            "method": "aes-256-gcm",
-            "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+            "address": "191.217.163.246",
+            "port": 443,
+            "users": [
+              {
+                "id": "8a10e16a-9040-4edd-a118-120aaee349c1",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
+              }
+            ]
           }
         ]
-      }
-    },
-    {
-      "tag": "reserve-2",
-      "protocol": "shadowsocks",
-      "settings": {
-        "servers": [
-          {
-            "address": "173.249.164.9",
-            "port": 19999,
-            "method": "aes-256-gcm",
-            "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-          }
-        ]
+      },
+      "streamSettings": {
+        "network": "raw",
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "1059d3ddd8d0.cdn.cachefleet.com",
+          "publicKey": "3oc3Bt6nu-g8W2UNnp7vn5TBASo0VvCSD1wm4k-LYxk",
+          "shortId": "fc9f1bcb",
+          "fingerprint": "firefox"
+        }
       }
     },
     {

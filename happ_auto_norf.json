@@ -8,8 +8,7 @@
       "timeout": "3s"
     },
     "subjectSelector": [
-      "proxy",
-      "reserve"
+      "proxy"
     ]
   },
   "dns": {
@@ -87,50 +86,27 @@
       "settings": {
         "vnext": [
           {
-            "address": "46.8.113.72",
-            "port": 25812,
+            "address": "45.9.88.243",
+            "port": 443,
             "users": [
               {
-                "id": "1e8ba274-ed2a-4374-bab9-e0f4372af9a7",
-                "encryption": "none"
+                "id": "0dc8ef64-8680-4552-bbc2-282a28e9219c",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "grpc",
-        "grpcSettings": {
-          "serviceName": "jetcz23b433908d6"
-        },
+        "network": "raw",
         "security": "reality",
         "realitySettings": {
-          "serverName": "jetv.jetstoreapp.ru",
-          "publicKey": "fZ44FiFINtaDHbv2gyj2WE_SgVQh4Y8hjpxQZxq2rxI",
-          "shortId": "cef9befe30aa0fce",
+          "serverName": "vkontakte.com",
+          "publicKey": "295w2CwR-u_xgumoM0ci9gUZvQL_ZuADRTTiQCH-zHk",
+          "shortId": "7127",
           "fingerprint": "firefox"
         }
-      }
-    },
-    {
-      "protocol": "loopback",
-      "settings": {
-        "inboundTag": "from-failover"
-      },
-      "tag": "to-reserve"
-    },
-    {
-      "tag": "reserve",
-      "protocol": "shadowsocks",
-      "settings": {
-        "servers": [
-          {
-            "address": "172.252.128.36",
-            "port": 19999,
-            "method": "aes-256-gcm",
-            "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-          }
-        ]
       }
     },
     {
@@ -146,7 +122,7 @@
   "routing": {
     "balancers": [
       {
-        "fallbackTag": "to-reserve",
+        "fallbackTag": "proxy",
         "selector": [
           "proxy"
         ],
@@ -154,16 +130,6 @@
           "type": "leastPing"
         },
         "tag": "auto_balancer"
-      },
-      {
-        "fallbackTag": "reserve",
-        "selector": [
-          "reserve"
-        ],
-        "strategy": {
-          "type": "leastPing"
-        },
-        "tag": "reserve_balancer"
       }
     ],
     "domainMatcher": "hybrid",
@@ -264,13 +230,6 @@
           "bittorrent"
         ],
         "outboundTag": "direct"
-      },
-      {
-        "type": "field",
-        "inboundTag": [
-          "from-failover"
-        ],
-        "balancerTag": "reserve_balancer"
       },
       {
         "type": "field",

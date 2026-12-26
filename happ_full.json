@@ -88,45 +88,6 @@
         "settings": {
           "vnext": [
             {
-              "address": "155.212.185.162",
-              "port": 19462,
-              "users": [
-                {
-                  "id": "c7e6ab00-89dd-48b5-acf0-759eb3ade519",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "xhttp",
-          "xhttpSettings": {
-            "path": "/vectra-xhttp-test",
-            "mode": "auto"
-          },
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "155.212.185.162",
-            "publicKey": "2tnOAUw6s8KDWgwpBKGbVEewW31avmNSaCGH1DCd-Hg",
-            "shortId": "fe51a8683abd815c",
-            "fingerprint": "chrome"
-          }
-        }
-      },
-      {
-        "protocol": "loopback",
-        "settings": {
-          "inboundTag": "from-failover"
-        },
-        "tag": "to-reserve"
-      },
-      {
-        "tag": "reserve",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
               "address": "187.54.9.239",
               "port": 443,
               "users": [
@@ -146,6 +107,42 @@
             "serverName": "ro.static-s3.org",
             "publicKey": "b7LoNCPHVQSt6ZXHMDasUiZDQGaxem1_0JR832Fisyg",
             "shortId": "1fc0086b06f0c819",
+            "fingerprint": "firefox"
+          }
+        }
+      },
+      {
+        "protocol": "loopback",
+        "settings": {
+          "inboundTag": "from-failover"
+        },
+        "tag": "to-reserve"
+      },
+      {
+        "tag": "reserve",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "45.9.88.243",
+              "port": 443,
+              "users": [
+                {
+                  "id": "0dc8ef64-8680-4552-bbc2-282a28e9219c",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "raw",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "vkontakte.com",
+            "publicKey": "295w2CwR-u_xgumoM0ci9gUZvQL_ZuADRTTiQCH-zHk",
+            "shortId": "7127",
             "fingerprint": "firefox"
           }
         }
@@ -307,8 +304,7 @@
         "timeout": "3s"
       },
       "subjectSelector": [
-        "proxy",
-        "reserve"
+        "proxy"
       ]
     },
     "dns": {
@@ -400,42 +396,6 @@
         }
       },
       {
-        "protocol": "loopback",
-        "settings": {
-          "inboundTag": "from-failover"
-        },
-        "tag": "to-reserve"
-      },
-      {
-        "tag": "reserve",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "191.217.163.246",
-              "port": 443,
-              "users": [
-                {
-                  "id": "8a10e16a-9040-4edd-a118-120aaee349c1",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "raw",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "1059d3ddd8d0.cdn.cachefleet.com",
-            "publicKey": "3oc3Bt6nu-g8W2UNnp7vn5TBASo0VvCSD1wm4k-LYxk",
-            "shortId": "fc9f1bcb",
-            "fingerprint": "firefox"
-          }
-        }
-      },
-      {
         "protocol": "freedom",
         "tag": "direct"
       },
@@ -448,7 +408,7 @@
     "routing": {
       "balancers": [
         {
-          "fallbackTag": "to-reserve",
+          "fallbackTag": "proxy",
           "selector": [
             "proxy"
           ],
@@ -456,16 +416,6 @@
             "type": "leastPing"
           },
           "tag": "auto_balancer"
-        },
-        {
-          "fallbackTag": "reserve",
-          "selector": [
-            "reserve"
-          ],
-          "strategy": {
-            "type": "leastPing"
-          },
-          "tag": "reserve_balancer"
         }
       ],
       "domainMatcher": "hybrid",
@@ -549,13 +499,6 @@
             "bittorrent"
           ],
           "outboundTag": "direct"
-        },
-        {
-          "type": "field",
-          "inboundTag": [
-            "from-failover"
-          ],
-          "balancerTag": "reserve_balancer"
         },
         {
           "type": "field",
@@ -828,194 +771,6 @@
       "servers": [
         "https://family.adguard-dns.com/dns-query",
         "https://dns.adguard-dns.com/dns-query",
-        "https://9.9.9.9/dns-query"
-      ]
-    },
-    "inbounds": [
-      {
-        "listen": "127.0.0.1",
-        "port": 10808,
-        "protocol": "socks",
-        "settings": {
-          "auth": "noauth",
-          "udp": true
-        },
-        "sniffing": {
-          "destOverride": [
-            "http",
-            "tls",
-            "quic"
-          ],
-          "enabled": true,
-          "routeOnly": false
-        },
-        "tag": "socks"
-      },
-      {
-        "listen": "127.0.0.1",
-        "port": 10809,
-        "protocol": "http",
-        "settings": {
-          "allowTransparent": false
-        },
-        "sniffing": {
-          "destOverride": [
-            "http",
-            "tls",
-            "quic"
-          ],
-          "enabled": true,
-          "routeOnly": false
-        },
-        "tag": "http"
-      }
-    ],
-    "log": {
-      "loglevel": "warning"
-    },
-    "meta": null,
-    "outbounds": [
-      {
-        "tag": "proxy",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "191.217.163.246",
-              "port": 443,
-              "users": [
-                {
-                  "id": "8a10e16a-9040-4edd-a118-120aaee349c1",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "raw",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "1059d3ddd8d0.cdn.cachefleet.com",
-            "publicKey": "3oc3Bt6nu-g8W2UNnp7vn5TBASo0VvCSD1wm4k-LYxk",
-            "shortId": "fc9f1bcb",
-            "fingerprint": "firefox"
-          }
-        }
-      },
-      {
-        "protocol": "freedom",
-        "tag": "direct"
-      },
-      {
-        "protocol": "blackhole",
-        "tag": "block"
-      }
-    ],
-    "remarks": "🧬 ИИ | 🇧🇬 BG | 9.08 Mbps | 🧬 Только ИИ",
-    "routing": {
-      "domainMatcher": "hybrid",
-      "domainStrategy": "AsIs",
-      "rules": [
-        {
-          "type": "field",
-          "network": "udp",
-          "port": "443",
-          "outboundTag": "block"
-        },
-        {
-          "type": "field",
-          "domain": [
-            "geosite:category-ads-all",
-            "domain:doubleclick.net",
-            "domain:googlesyndication.com",
-            "domain:googleadservices.com",
-            "domain:pagead2.googlesyndication.com",
-            "domain:adservice.google.com",
-            "domain:an.yandex.ru",
-            "domain:adfox.ru",
-            "domain:adfox.net",
-            "domain:adfox.yandex.ru",
-            "domain:ads.adfox.ru",
-            "domain:yabs.yandex.ru",
-            "domain:bs.yandex.ru",
-            "domain:awaps.yandex.ru",
-            "domain:ads.yandex.ru",
-            "domain:yandexadexchange.net",
-            "domain:mc.yandex.ru",
-            "domain:appmetrica.yandex.ru",
-            "domain:ssp.rambler.ru",
-            "domain:top-fwz1.mail.ru",
-            "domain:counter.yadro.ru",
-            "domain:r.mradx.net",
-            "domain:rs.mail.ru",
-            "domain:trg.mail.ru",
-            "domain:ad.mail.ru",
-            "domain:app-measurement.com",
-            "domain:adjust.com",
-            "domain:appsflyer.com",
-            "domain:taboola.com",
-            "domain:outbrain.com",
-            "domain:criteo.com",
-            "domain:pubmatic.com",
-            "domain:rubiconproject.com",
-            "domain:openx.net",
-            "domain:adsrvr.org",
-            "domain:adnxs.com"
-          ],
-          "outboundTag": "block"
-        },
-        {
-          "type": "field",
-          "domain": [
-            "geosite:category-porn"
-          ],
-          "outboundTag": "block"
-        },
-        {
-          "type": "field",
-          "domain": [
-            "geosite:private"
-          ],
-          "outboundTag": "direct"
-        },
-        {
-          "type": "field",
-          "ip": [
-            "geoip:private",
-            "10.0.0.0/8",
-            "172.16.0.0/12",
-            "192.168.0.0/16"
-          ],
-          "outboundTag": "direct"
-        },
-        {
-          "type": "field",
-          "protocol": [
-            "bittorrent"
-          ],
-          "outboundTag": "direct"
-        },
-        {
-          "type": "field",
-          "network": "tcp,udp",
-          "outboundTag": "proxy"
-        }
-      ]
-    }
-  },
-  {
-    "dns": {
-      "queryStrategy": "UseIPv4",
-      "hosts": {
-        "family.adguard-dns.com": "94.140.14.15",
-        "dns.adguard-dns.com": "94.140.14.14",
-        "dns.quad9.net": "9.9.9.9"
-      },
-      "servers": [
-        "https://family.adguard-dns.com/dns-query",
-        "https://dns.adguard-dns.com/dns-query",
         "https://9.9.9.9/dns-query",
         {
           "address": "localhost",
@@ -1081,29 +836,26 @@
         "settings": {
           "vnext": [
             {
-              "address": "155.212.185.162",
-              "port": 19462,
+              "address": "187.54.9.239",
+              "port": 443,
               "users": [
                 {
-                  "id": "c7e6ab00-89dd-48b5-acf0-759eb3ade519",
-                  "encryption": "none"
+                  "id": "8d235a6e-1f0a-4960-987f-24c488d39877",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
                 }
               ]
             }
           ]
         },
         "streamSettings": {
-          "network": "xhttp",
-          "xhttpSettings": {
-            "path": "/vectra-xhttp-test",
-            "mode": "auto"
-          },
+          "network": "tcp",
           "security": "reality",
           "realitySettings": {
-            "serverName": "155.212.185.162",
-            "publicKey": "2tnOAUw6s8KDWgwpBKGbVEewW31avmNSaCGH1DCd-Hg",
-            "shortId": "fe51a8683abd815c",
-            "fingerprint": "chrome"
+            "serverName": "ro.static-s3.org",
+            "publicKey": "b7LoNCPHVQSt6ZXHMDasUiZDQGaxem1_0JR832Fisyg",
+            "shortId": "1fc0086b06f0c819",
+            "fingerprint": "firefox"
           }
         }
       },
@@ -1116,7 +868,7 @@
         "tag": "block"
       }
     ],
-    "remarks": "🇷🇺 Россия",
+    "remarks": "🇷🇴 Румыния",
     "routing": {
       "domainMatcher": "hybrid",
       "domainStrategy": "AsIs",
@@ -1292,11 +1044,11 @@
         "settings": {
           "vnext": [
             {
-              "address": "187.54.9.239",
+              "address": "45.9.88.243",
               "port": 443,
               "users": [
                 {
-                  "id": "8d235a6e-1f0a-4960-987f-24c488d39877",
+                  "id": "0dc8ef64-8680-4552-bbc2-282a28e9219c",
                   "encryption": "none",
                   "flow": "xtls-rprx-vision"
                 }
@@ -1305,12 +1057,12 @@
           ]
         },
         "streamSettings": {
-          "network": "tcp",
+          "network": "raw",
           "security": "reality",
           "realitySettings": {
-            "serverName": "ro.static-s3.org",
-            "publicKey": "b7LoNCPHVQSt6ZXHMDasUiZDQGaxem1_0JR832Fisyg",
-            "shortId": "1fc0086b06f0c819",
+            "serverName": "vkontakte.com",
+            "publicKey": "295w2CwR-u_xgumoM0ci9gUZvQL_ZuADRTTiQCH-zHk",
+            "shortId": "7127",
             "fingerprint": "firefox"
           }
         }
@@ -1324,7 +1076,7 @@
         "tag": "block"
       }
     ],
-    "remarks": "🇷🇴 Румыния",
+    "remarks": "🇳🇱 Нидерланды",
     "routing": {
       "domainMatcher": "hybrid",
       "domainStrategy": "AsIs",

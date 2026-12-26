@@ -9,8 +9,7 @@
         "timeout": "3s"
       },
       "subjectSelector": [
-        "proxy",
-        "reserve"
+        "proxy"
       ]
     },
     "dns": {
@@ -88,42 +87,6 @@
         "settings": {
           "vnext": [
             {
-              "address": "187.54.9.239",
-              "port": 443,
-              "users": [
-                {
-                  "id": "8d235a6e-1f0a-4960-987f-24c488d39877",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "ro.static-s3.org",
-            "publicKey": "b7LoNCPHVQSt6ZXHMDasUiZDQGaxem1_0JR832Fisyg",
-            "shortId": "1fc0086b06f0c819",
-            "fingerprint": "firefox"
-          }
-        }
-      },
-      {
-        "protocol": "loopback",
-        "settings": {
-          "inboundTag": "from-failover"
-        },
-        "tag": "to-reserve"
-      },
-      {
-        "tag": "reserve",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
               "address": "45.9.88.243",
               "port": 443,
               "users": [
@@ -137,7 +100,7 @@
           ]
         },
         "streamSettings": {
-          "network": "raw",
+          "network": "tcp",
           "security": "reality",
           "realitySettings": {
             "serverName": "vkontakte.com",
@@ -160,7 +123,7 @@
     "routing": {
       "balancers": [
         {
-          "fallbackTag": "to-reserve",
+          "fallbackTag": "proxy",
           "selector": [
             "proxy"
           ],
@@ -168,16 +131,6 @@
             "type": "leastPing"
           },
           "tag": "auto_balancer"
-        },
-        {
-          "fallbackTag": "reserve",
-          "selector": [
-            "reserve"
-          ],
-          "strategy": {
-            "type": "leastPing"
-          },
-          "tag": "reserve_balancer"
         }
       ],
       "domainMatcher": "hybrid",
@@ -281,13 +234,6 @@
         },
         {
           "type": "field",
-          "inboundTag": [
-            "from-failover"
-          ],
-          "balancerTag": "reserve_balancer"
-        },
-        {
-          "type": "field",
           "network": "tcp,udp",
           "balancerTag": "auto_balancer"
         }
@@ -370,27 +316,25 @@
         "settings": {
           "vnext": [
             {
-              "address": "5.178.101.178",
+              "address": "2.26.150.159",
               "port": 443,
               "users": [
                 {
-                  "id": "1e8ba274-ed2a-4374-bab9-e0f4372af9a7",
-                  "encryption": "none"
+                  "id": "156e8a8c-4641-4b2b-bd6f-dc3f3614922d",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
                 }
               ]
             }
           ]
         },
         "streamSettings": {
-          "network": "grpc",
-          "grpcSettings": {
-            "serviceName": "jetde3"
-          },
+          "network": "tcp",
           "security": "reality",
           "realitySettings": {
-            "serverName": "jetstoreapp.ru",
-            "publicKey": "iHrC80piUiw4dDS9829K4l2UTOrqEmijYt1WKvV93U4",
-            "shortId": "8e0909e7bd328a02",
+            "serverName": "panel.meadowlaneatelier.com",
+            "publicKey": "v4KbDbBuBZ7pDlHpPECqm68dc85eYnoWvKHZ4lFqfSY",
+            "shortId": "5b42cb87986a4fae",
             "fingerprint": "firefox"
           }
         }

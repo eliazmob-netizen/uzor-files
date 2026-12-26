@@ -130,7 +130,7 @@
           ]
         },
         "streamSettings": {
-          "network": "tcp",
+          "network": "raw",
           "security": "reality",
           "realitySettings": {
             "serverName": "vkontakte.com",
@@ -141,7 +141,14 @@
         }
       },
       {
-        "tag": "proxy-3",
+        "protocol": "loopback",
+        "settings": {
+          "inboundTag": "from-failover"
+        },
+        "tag": "to-reserve"
+      },
+      {
+        "tag": "reserve",
         "protocol": "vless",
         "settings": {
           "vnext": [
@@ -170,71 +177,7 @@
         }
       },
       {
-        "protocol": "loopback",
-        "settings": {
-          "inboundTag": "from-failover"
-        },
-        "tag": "to-reserve"
-      },
-      {
-        "tag": "reserve",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "84.75.64.22",
-              "port": 443,
-              "users": [
-                {
-                  "id": "6ef0be70-f97a-449e-8172-3e7b81b65747",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "8505cct.nl22.marrowby.pics",
-            "publicKey": "9wcy7tBgb3KG8aP6MXlBo7yPAAl-d7ZWn4-_Ipb6rBQ",
-            "shortId": "390f716bd9801c59",
-            "fingerprint": "firefox"
-          }
-        }
-      },
-      {
         "tag": "reserve-2",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "2.27.130.64",
-              "port": 443,
-              "users": [
-                {
-                  "id": "2a33b816-991a-4a10-8dd4-d570758dc484",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "raw",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "kz.pink-service.ru",
-            "publicKey": "2fgsbEAn-ALVpjnE4ZTPrzaZY70vVplYwldCnslInE0",
-            "shortId": "86b80f1e713a33ad",
-            "fingerprint": "firefox"
-          }
-        }
-      },
-      {
-        "tag": "reserve-3",
         "protocol": "vless",
         "settings": {
           "vnext": [
@@ -421,7 +364,8 @@
         "timeout": "3s"
       },
       "subjectSelector": [
-        "proxy"
+        "proxy",
+        "reserve"
       ]
     },
     "dns": {
@@ -511,6 +455,42 @@
         }
       },
       {
+        "protocol": "loopback",
+        "settings": {
+          "inboundTag": "from-failover"
+        },
+        "tag": "to-reserve"
+      },
+      {
+        "tag": "reserve",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "45.144.177.157",
+              "port": 243,
+              "users": [
+                {
+                  "id": "9168f445-80c2-4f08-b907-4d33c11ee527",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "luxe.warsa.site",
+            "publicKey": "u60VyvMtx43qZ4LXAax3MYpwCPIhmUJaCcCw4912Bk4",
+            "shortId": "f30326a091ba43cd",
+            "fingerprint": "firefox"
+          }
+        }
+      },
+      {
         "protocol": "freedom",
         "tag": "direct"
       },
@@ -523,7 +503,7 @@
     "routing": {
       "balancers": [
         {
-          "fallbackTag": "proxy",
+          "fallbackTag": "to-reserve",
           "selector": [
             "proxy"
           ],
@@ -531,6 +511,16 @@
             "type": "leastPing"
           },
           "tag": "auto_balancer"
+        },
+        {
+          "fallbackTag": "reserve",
+          "selector": [
+            "reserve"
+          ],
+          "strategy": {
+            "type": "leastPing"
+          },
+          "tag": "reserve_balancer"
         }
       ],
       "domainMatcher": "hybrid",
@@ -614,6 +604,13 @@
             "bittorrent"
           ],
           "outboundTag": "direct"
+        },
+        {
+          "type": "field",
+          "inboundTag": [
+            "from-failover"
+          ],
+          "balancerTag": "reserve_balancer"
         },
         {
           "type": "field",

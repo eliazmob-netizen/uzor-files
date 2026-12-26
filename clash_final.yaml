@@ -74,7 +74,34 @@ dns:
     ipcidr:
     - 240.0.0.0/4
 proxies:
-- name: 🇭🇰 Гонконг | kilib1k_subscription.txt | 3.72 Mbps 📺360p
+- name: 🇧🇬 Болгария | gh_configs_base64.txt | 3.72 Mbps 📺360p
+  type: vless
+  server: 187.54.4.233
+  port: 443
+  uuid: 8045f409-8bee-4719-9ca0-724d851628a3
+  udp: true
+  tls: true
+  network: tcp
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  servername: bg-adapt.static-s3.org
+  reality-opts:
+    public-key: LhcTGnqGTs7rJgD52NUKBWH3-mPJBdkMJKLmz-M4jnk
+    short-id: '486a1a9c7288b70e'
+- name: 🇪🇪 Эстония | Diversan313_alive_bl.yaml | 1.42 Mbps 📺360p
+  type: vless
+  server: 79.182.72.202
+  port: 443
+  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
+  udp: true
+  tls: true
+  network: tcp
+  client-fingerprint: firefox
+  servername: ea3933t.ee5.tidalnest.shop
+  reality-opts:
+    public-key: WAUjpahuVwoBV0yxsKiEUQZC5lm5IGAm7DwRMAo6ogY
+    short-id: '8bb8b79f1b956c75'
+- name: 🇭🇰 Гонконг | kilib1k_subscription.txt | 0.90 Mbps 📺360p
   type: vless
   server: 204.115.18.156
   port: 443
@@ -88,7 +115,7 @@ proxies:
   reality-opts:
     public-key: l2LZUHHMVVbZwaIhBlMr-Vdpfo7I6_oFyOQdgZywOjI
     short-id: '2fa9b0474b689aff'
-- name: 🇪🇪 Эстония | flaafix_configs.txt | 1.32 Mbps 📺360p
+- name: 🇪🇪 Эстония | flaafix_configs.txt | 0.85 Mbps 📺360p
   type: vless
   server: 79.182.72.202
   port: 443
@@ -101,29 +128,23 @@ proxies:
   reality-opts:
     public-key: WAUjpahuVwoBV0yxsKiEUQZC5lm5IGAm7DwRMAo6ogY
     short-id: '8bb8b79f1b956c75'
-- name: 🇪🇪 Эстония | Diversan313_alive_bl.yaml | 1.11 Mbps 📺360p
-  type: vless
-  server: 79.182.72.202
-  port: 443
-  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: firefox
-  servername: ea3933t.ee5.tidalnest.shop
-  reality-opts:
-    public-key: WAUjpahuVwoBV0yxsKiEUQZC5lm5IGAm7DwRMAo6ogY
-    short-id: '8bb8b79f1b956c75'
-- name: 🇩🇪 Германия - Франкфурт | kort0881_ss.txt | 17.17 Mbps 📺720p
+- name: 🇩🇪 Германия - Франкфурт | kort0881_ss.txt | 16.46 Mbps 📺720p
   type: ss
   server: 47.91.91.123
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   udp: true
-- name: 🇮🇹 Италия | gh_configs_base64.txt | 8.62 Mbps 📺720p
+- name: 🇮🇹 Италия | gh_configs_base64.txt | 7.26 Mbps 📺720p
   type: ss
   server: 202.50.253.92
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 США | 0xRadikal_clash.yaml_14 | 5.53 Mbps 📺720p
+  type: ss
+  server: 173.232.182.72
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -135,56 +156,56 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇸 США | 0xRadikal_clash.yaml_14 | 5.34 Mbps 📺720p
+- name: 🇺🇸 США | 0xRadikal_configs.txt_34 | 5.88 Mbps 📺360p
   type: ss
-  server: 173.232.182.72
+  server: 68.67.199.198
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇩🇪 Германия | 10Dream_mix.txt_2 | 15.26 Mbps 📺360p
+- name: 🇺🇸 США | 0xRadikal_clash.yaml_14 | 5.81 Mbps 📺360p
+  type: ss
+  server: 68.67.199.198
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇩🇪 Германия | 10Dream_mix.txt_2 | 4.98 Mbps 📺360p
   type: ss
   server: 8.211.10.54
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   udp: true
-- name: 🇺🇸 США | 0xRadikal_configs.txt_34 | 5.72 Mbps 📺360p
-  type: ss
-  server: 68.67.199.198
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 США | 0xRadikal_clash.yaml_14 | 5.67 Mbps 📺360p
-  type: ss
-  server: 68.67.199.198
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 США | gh_configs_base64.txt | 4.60 Mbps 📺360p
+- name: 🇺🇸 США | gh_configs_base64.txt | 4.61 Mbps 📺360p
   type: ss
   server: 172.252.128.45
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇸 США | 0xRadikal_clash.yaml_14 | 4.59 Mbps 📺360p
+- name: 🇺🇸 США | 0xRadikal_configs.txt_34 | 4.49 Mbps 📺360p
   type: ss
   server: 172.252.128.36
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇸 США | 0xRadikal_configs.txt_34 | 4.09 Mbps 📺360p
+- name: 🇺🇸 США | looomix_config.yaml | 4.49 Mbps 📺360p
+  type: ss
+  server: 45.43.206.144
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 США | 0xRadikal_clash.yaml_14 | 4.39 Mbps 📺360p
   type: ss
   server: 172.252.128.36
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇸🇪 Швеция | gh_configs_base64.txt | 7.63 Mbps 📺360p
+- name: 🇸🇪 Швеция | gh_configs_base64.txt | 11.32 Mbps 📺360p
   type: vless
   server: 187.54.13.69
   port: 8443
@@ -200,69 +221,22 @@ proxies:
   xhttp-opts:
     path: /api
     mode: auto
-- name: 🇳🇱 Нидерланды | kilib1k_subscription.txt | 7.49 Mbps 📺360p
+- name: 🇨🇿 Чехия | kilib1k_subscription.txt | 6.53 Mbps 📺360p
   type: vless
-  server: 2.26.150.159
-  port: 2096
-  uuid: 156e8a8c-4641-4b2b-bd6f-dc3f3614922d
+  server: 46.8.113.72
+  port: 25812
+  uuid: 1e8ba274-ed2a-4374-bab9-e0f4372af9a7
   udp: true
   tls: true
-  network: xhttp
-  client-fingerprint: firefox
-  servername: panel.meadowlaneatelier.com
-  reality-opts:
-    public-key: Ct-oon9Ix7be8TIGae3RmYubcKCAPBZnfJmr7_DvdgU
-    short-id: 'e72dacc58a4b470e'
-  xhttp-opts:
-    path: /api/v2
-    mode: packet-up
-- name: 🇫🇷 Франция | kilib1k_subscription.txt | 5.36 Mbps 📺360p
-  type: vless
-  server: 155.212.185.162
-  port: 19458
-  uuid: c7e6ab00-89dd-48b5-acf0-759eb3ade519
-  udp: true
-  tls: true
-  network: xhttp
+  network: grpc
   client-fingerprint: chrome
-  servername: 155.212.185.162
+  servername: jetv.jetstoreapp.ru
   reality-opts:
-    public-key: tTrD3NPf57eDH6IExYorVODefZ_hMXn_kDLSqgQ0cBw
-    short-id: '01aab7b64049fae9'
-  xhttp-opts:
-    path: /vectra-xhttp-test
-    mode: auto
-- name: 🇳🇱 Нидерланды | kilib1k_subscription.txt | 5.33 Mbps 📺360p
-  type: vless
-  server: 2.26.150.159
-  port: 443
-  uuid: 156e8a8c-4641-4b2b-bd6f-dc3f3614922d
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  servername: panel.meadowlaneatelier.com
-  reality-opts:
-    public-key: v4KbDbBuBZ7pDlHpPECqm68dc85eYnoWvKHZ4lFqfSY
-    short-id: '5b42cb87986a4fae'
-- name: 🇱🇹 Литва | kilib1k_subscription.txt | 4.72 Mbps 📺360p
-  type: vless
-  server: 155.212.185.162
-  port: 19467
-  uuid: c7e6ab00-89dd-48b5-acf0-759eb3ade519
-  udp: true
-  tls: true
-  network: xhttp
-  client-fingerprint: chrome
-  servername: 155.212.185.162
-  reality-opts:
-    public-key: DqcRkXEAPBVMHjRzO3Nh71MipvozvfluQCu-_WOuUXc
-    short-id: 'c39ac10c96e3f8e2'
-  xhttp-opts:
-    path: /vectra-xhttp-test
-    mode: auto
-- name: 🇳🇱 Нидерланды | kilib1k_subscription.txt | 4.47 Mbps 📺360p
+    public-key: fZ44FiFINtaDHbv2gyj2WE_SgVQh4Y8hjpxQZxq2rxI
+    short-id: 'cef9befe30aa0fce'
+  grpc-opts:
+    grpc-service-name: jetcz23b433908d6
+- name: 🇳🇱 Нидерланды | kilib1k_subscription.txt | 6.53 Mbps 📺360p
   type: vless
   server: 5.178.101.178
   port: 443
@@ -278,35 +252,23 @@ proxies:
     support-x25519mlkem768: true
   grpc-opts:
     grpc-service-name: jetde3
-- name: 🇳🇱 Нидерланды | api_alive_bs.txt | 4.29 Mbps 📺360p
+- name: 🇱🇹 Литва | kilib1k_subscription.txt | 3.78 Mbps 📺360p
   type: vless
-  server: 45.9.88.243
-  port: 443
-  uuid: 0dc8ef64-8680-4552-bbc2-282a28e9219c
+  server: 155.212.185.162
+  port: 19467
+  uuid: c7e6ab00-89dd-48b5-acf0-759eb3ade519
   udp: true
   tls: true
-  network: tcp
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  servername: vkontakte.com
+  network: xhttp
+  client-fingerprint: chrome
+  servername: 155.212.185.162
   reality-opts:
-    public-key: 295w2CwR-u_xgumoM0ci9gUZvQL_ZuADRTTiQCH-zHk
-    short-id: '7127'
-- name: 🇧🇬 Болгария | gh_configs_base64.txt | 3.53 Mbps 📺360p
-  type: vless
-  server: 187.54.4.233
-  port: 443
-  uuid: 8045f409-8bee-4719-9ca0-724d851628a3
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  servername: bg-adapt.static-s3.org
-  reality-opts:
-    public-key: LhcTGnqGTs7rJgD52NUKBWH3-mPJBdkMJKLmz-M4jnk
-    short-id: '486a1a9c7288b70e'
-- name: 🇷🇴 Румыния | gh_configs_base64.txt | 3.40 Mbps 📺360p
+    public-key: DqcRkXEAPBVMHjRzO3Nh71MipvozvfluQCu-_WOuUXc
+    short-id: 'c39ac10c96e3f8e2'
+  xhttp-opts:
+    path: /vectra-xhttp-test
+    mode: auto
+- name: 🇷🇴 Румыния | gh_configs_base64.txt | 3.48 Mbps 📺360p
   type: vless
   server: 187.54.9.239
   port: 443
@@ -320,35 +282,65 @@ proxies:
   reality-opts:
     public-key: b7LoNCPHVQSt6ZXHMDasUiZDQGaxem1_0JR832Fisyg
     short-id: '1fc0086b06f0c819'
-- name: 🇰🇿 Казахстан | gh_list.b64 | 1.79 Mbps 📺360p
+- name: 🇧🇬 Болгария | kilib1k_subscription.txt | 3.33 Mbps 📺360p
   type: vless
-  server: bridge.cxhub.su
-  port: 243
-  uuid: 9168f445-80c2-4f08-b907-4d33c11ee527
+  server: 187.54.4.233
+  port: 443
+  uuid: 8045f409-8bee-4719-9ca0-724d851628a3
   udp: true
   tls: true
   network: tcp
   client-fingerprint: firefox
   flow: xtls-rprx-vision
-  servername: luxe.warsa.site
+  servername: bg-adapt.static-s3.org
   reality-opts:
-    public-key: u60VyvMtx43qZ4LXAax3MYpwCPIhmUJaCcCw4912Bk4
-    short-id: 'f30326a091ba43cd'
-- name: 🇩🇪 Германия | EPODONIOSz_nodes.txt | 1.09 Mbps 📺360p
+    public-key: LhcTGnqGTs7rJgD52NUKBWH3-mPJBdkMJKLmz-M4jnk
+    short-id: '486a1a9c7288b70e'
+- name: 🇫🇷 Франция | kilib1k_subscription.txt | 3.00 Mbps 📺360p
   type: vless
-  server: 185.86.147.201
-  port: 7452
-  uuid: 7914b0c4-dbef-437c-8034-13f45ea204ea
+  server: 155.212.185.162
+  port: 19458
+  uuid: c7e6ab00-89dd-48b5-acf0-759eb3ade519
+  udp: true
+  tls: true
+  network: xhttp
+  client-fingerprint: chrome
+  servername: 155.212.185.162
+  reality-opts:
+    public-key: tTrD3NPf57eDH6IExYorVODefZ_hMXn_kDLSqgQ0cBw
+    short-id: '01aab7b64049fae9'
+  xhttp-opts:
+    path: /vectra-xhttp-test
+    mode: auto
+- name: 🇵🇱 Польша | kilib1k_subscription.txt | 0.93 Mbps 📺360p
+  type: vless
+  server: 2.26.224.79
+  port: 443
+  uuid: 156e8a8c-4641-4b2b-bd6f-dc3f3614922d
   udp: true
   tls: true
   network: tcp
-  client-fingerprint: chrome
+  client-fingerprint: firefox
   flow: xtls-rprx-vision
-  servername: passport.yandex.ru
+  servername: journal.meadowlaneatelier.com
   reality-opts:
-    public-key: 0w339GBhpDiYwa9Wgqu3z3epu8dHAzeYUFXPtvzK8To
-    short-id: '190c27ae5f2e4d2c'
-- name: 🇭🇰 Гонконг | gh_configs_base64.txt | 1.04 Mbps 📺360p
+    public-key: QOf5GD8PgupPZ7cWdH1cINavnPWIdmlU--l4AqYEK1Q
+    short-id: '6c7862b86452e920'
+- name: 🇳🇱 Нидерланды | kilib1k_subscription.txt | 0.93 Mbps 📺360p
+  type: vless
+  server: 2.26.150.159
+  port: 443
+  uuid: 156e8a8c-4641-4b2b-bd6f-dc3f3614922d
+  udp: true
+  tls: true
+  network: tcp
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  servername: panel.meadowlaneatelier.com
+  reality-opts:
+    public-key: v4KbDbBuBZ7pDlHpPECqm68dc85eYnoWvKHZ4lFqfSY
+    short-id: '5b42cb87986a4fae'
+- name: 🇭🇰 Гонконг | gh_configs_base64.txt | 0.86 Mbps 📺360p
   type: vless
   server: 204.115.18.156
   port: 443
@@ -362,20 +354,6 @@ proxies:
   reality-opts:
     public-key: l2LZUHHMVVbZwaIhBlMr-Vdpfo7I6_oFyOQdgZywOjI
     short-id: '2fa9b0474b689aff'
-- name: 🇺🇸 США | 0xRadikal_configs.txt_34 | 2.37 Mbps 📺360p
-  type: ss
-  server: 68.67.199.189
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 США | 0xRadikal_configs.txt_34 | 1.87 Mbps 📺360p
-  type: ss
-  server: 172.252.128.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 proxy-providers:
   top_source:
     type: http
@@ -392,39 +370,36 @@ proxy-groups:
   proxies:
   - 🌍 Без РФ
   - 🧬 ИИ
-  - 🧪 БС-кандидаты (LTE)
   - 🌍 Страны
   - 🌐 Все серверы
 - name: 🌍 Без РФ
   type: url-test
   proxies:
-  - 🇸🇪 Швеция | gh_configs_base64.txt | 7.63 Mbps 📺360p
-  - 🇳🇱 Нидерланды | kilib1k_subscription.txt | 7.49 Mbps 📺360p
-  - 🇫🇷 Франция | kilib1k_subscription.txt | 5.36 Mbps 📺360p
-  - 🇱🇹 Литва | kilib1k_subscription.txt | 4.72 Mbps 📺360p
-  - 🇳🇱 Нидерланды | kilib1k_subscription.txt | 5.33 Mbps 📺360p
-  - 🇳🇱 Нидерланды | api_alive_bs.txt | 4.29 Mbps 📺360p
-  - 🇳🇱 Нидерланды | kilib1k_subscription.txt | 4.47 Mbps 📺360p
-  - 🇭🇰 Гонконг | kilib1k_subscription.txt | 3.72 Mbps 📺360p
-  - 🇧🇬 Болгария | gh_configs_base64.txt | 3.53 Mbps 📺360p
-  - 🇷🇴 Румыния | gh_configs_base64.txt | 3.40 Mbps 📺360p
-  - 🇩🇪 Германия - Франкфурт | kort0881_ss.txt | 17.17 Mbps 📺720p
-  - 🇩🇪 Германия | 10Dream_mix.txt_2 | 15.26 Mbps 📺360p
-  - 🇮🇹 Италия | gh_configs_base64.txt | 8.62 Mbps 📺720p
-  - 🇺🇸 США | 0xRadikal_configs.txt_34 | 5.72 Mbps 📺360p
-  - 🇺🇸 США | 0xRadikal_clash.yaml_14 | 5.67 Mbps 📺360p
+  - 🇸🇪 Швеция | gh_configs_base64.txt | 11.32 Mbps 📺360p
+  - 🇨🇿 Чехия | kilib1k_subscription.txt | 6.53 Mbps 📺360p
+  - 🇳🇱 Нидерланды | kilib1k_subscription.txt | 6.53 Mbps 📺360p
+  - 🇱🇹 Литва | kilib1k_subscription.txt | 3.78 Mbps 📺360p
+  - 🇫🇷 Франция | kilib1k_subscription.txt | 3.00 Mbps 📺360p
+  - 🇧🇬 Болгария | gh_configs_base64.txt | 3.72 Mbps 📺360p
+  - 🇷🇴 Румыния | gh_configs_base64.txt | 3.48 Mbps 📺360p
+  - 🇧🇬 Болгария | kilib1k_subscription.txt | 3.33 Mbps 📺360p
+  - 🇩🇪 Германия - Франкфурт | kort0881_ss.txt | 16.46 Mbps 📺720p
+  - 🇮🇹 Италия | gh_configs_base64.txt | 7.26 Mbps 📺720p
+  - 🇺🇸 США | 0xRadikal_configs.txt_34 | 5.88 Mbps 📺360p
+  - 🇺🇸 США | 0xRadikal_clash.yaml_14 | 5.81 Mbps 📺360p
+  - 🇺🇸 США | 0xRadikal_clash.yaml_14 | 5.53 Mbps 📺720p
   - 🇺🇸 США | 0xRadikal_configs.txt_34 | 5.51 Mbps 📺720p
-  - 🇺🇸 США | 0xRadikal_clash.yaml_14 | 5.34 Mbps 📺720p
-  - 🇺🇸 США | gh_configs_base64.txt | 4.60 Mbps 📺360p
-  - 🇺🇸 США | 0xRadikal_clash.yaml_14 | 4.59 Mbps 📺360p
-  - 🇺🇸 США | 0xRadikal_configs.txt_34 | 4.09 Mbps 📺360p
-  - 🇺🇸 США | 0xRadikal_configs.txt_34 | 2.37 Mbps 📺360p
-  - 🇰🇿 Казахстан | gh_list.b64 | 1.79 Mbps 📺360p
-  - 🇪🇪 Эстония | flaafix_configs.txt | 1.32 Mbps 📺360p
-  - 🇪🇪 Эстония | Diversan313_alive_bl.yaml | 1.11 Mbps 📺360p
-  - 🇩🇪 Германия | EPODONIOSz_nodes.txt | 1.09 Mbps 📺360p
-  - 🇭🇰 Гонконг | gh_configs_base64.txt | 1.04 Mbps 📺360p
-  - 🇺🇸 США | 0xRadikal_configs.txt_34 | 1.87 Mbps 📺360p
+  - 🇩🇪 Германия | 10Dream_mix.txt_2 | 4.98 Mbps 📺360p
+  - 🇺🇸 США | gh_configs_base64.txt | 4.61 Mbps 📺360p
+  - 🇺🇸 США | 0xRadikal_configs.txt_34 | 4.49 Mbps 📺360p
+  - 🇺🇸 США | looomix_config.yaml | 4.49 Mbps 📺360p
+  - 🇺🇸 США | 0xRadikal_clash.yaml_14 | 4.39 Mbps 📺360p
+  - 🇪🇪 Эстония | Diversan313_alive_bl.yaml | 1.42 Mbps 📺360p
+  - 🇵🇱 Польша | kilib1k_subscription.txt | 0.93 Mbps 📺360p
+  - 🇳🇱 Нидерланды | kilib1k_subscription.txt | 0.93 Mbps 📺360p
+  - 🇭🇰 Гонконг | kilib1k_subscription.txt | 0.90 Mbps 📺360p
+  - 🇭🇰 Гонконг | gh_configs_base64.txt | 0.86 Mbps 📺360p
+  - 🇪🇪 Эстония | flaafix_configs.txt | 0.85 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -433,7 +408,9 @@ proxy-groups:
   type: select
   proxies:
   - ⚡ Авто ИИ
-  - 🇳🇱 Нидерланды | kilib1k_subscription.txt | 4.47 Mbps 📺360p
+  - 🇺🇸 США | 0xRadikal_configs.txt_34 | 5.88 Mbps 📺360p
+  - 🇺🇸 США | 0xRadikal_clash.yaml_14 | 5.81 Mbps 📺360p
+  - 🇳🇱 Нидерланды | kilib1k_subscription.txt | 6.53 Mbps 📺360p
 - name: ⚡ Авто ИИ
   type: fallback
   url: https://www.gstatic.com/generate_204
@@ -443,11 +420,9 @@ proxy-groups:
   lazy: true
   expected-status: '204'
   proxies:
-  - 🇳🇱 Нидерланды | kilib1k_subscription.txt | 4.47 Mbps 📺360p
-- name: 🧪 БС-кандидаты (LTE)
-  type: select
-  proxies:
-  - 🇩🇪 Германия | EPODONIOSz_nodes.txt | 1.09 Mbps 📺360p
+  - 🇺🇸 США | 0xRadikal_configs.txt_34 | 5.88 Mbps 📺360p
+  - 🇺🇸 США | 0xRadikal_clash.yaml_14 | 5.81 Mbps 📺360p
+  - 🇳🇱 Нидерланды | kilib1k_subscription.txt | 6.53 Mbps 📺360p
 - name: 🌍 Страны
   type: select
   proxies:
@@ -455,44 +430,43 @@ proxy-groups:
   - 🗺 🇩🇪 Германия
   - 🗺 🇭🇰 Гонконг
   - 🗺 🇮🇹 Италия
-  - 🗺 🇰🇿 Казахстан
   - 🗺 🇱🇹 Литва
   - 🗺 🇳🇱 Нидерланды
+  - 🗺 🇵🇱 Польша
   - 🗺 🇷🇴 Румыния
   - 🗺 🇺🇸 США
   - 🗺 🇫🇷 Франция
+  - 🗺 🇨🇿 Чехия
   - 🗺 🇸🇪 Швеция
   - 🗺 🇪🇪 Эстония
 - name: 🌐 Все серверы
   type: url-test
   proxies:
-  - 🇭🇰 Гонконг | kilib1k_subscription.txt | 3.72 Mbps 📺360p
-  - 🇪🇪 Эстония | flaafix_configs.txt | 1.32 Mbps 📺360p
-  - 🇪🇪 Эстония | Diversan313_alive_bl.yaml | 1.11 Mbps 📺360p
-  - 🇩🇪 Германия - Франкфурт | kort0881_ss.txt | 17.17 Mbps 📺720p
-  - 🇮🇹 Италия | gh_configs_base64.txt | 8.62 Mbps 📺720p
+  - 🇧🇬 Болгария | gh_configs_base64.txt | 3.72 Mbps 📺360p
+  - 🇪🇪 Эстония | Diversan313_alive_bl.yaml | 1.42 Mbps 📺360p
+  - 🇭🇰 Гонконг | kilib1k_subscription.txt | 0.90 Mbps 📺360p
+  - 🇪🇪 Эстония | flaafix_configs.txt | 0.85 Mbps 📺360p
+  - 🇩🇪 Германия - Франкфурт | kort0881_ss.txt | 16.46 Mbps 📺720p
+  - 🇮🇹 Италия | gh_configs_base64.txt | 7.26 Mbps 📺720p
+  - 🇺🇸 США | 0xRadikal_clash.yaml_14 | 5.53 Mbps 📺720p
   - 🇺🇸 США | 0xRadikal_configs.txt_34 | 5.51 Mbps 📺720p
-  - 🇺🇸 США | 0xRadikal_clash.yaml_14 | 5.34 Mbps 📺720p
-  - 🇩🇪 Германия | 10Dream_mix.txt_2 | 15.26 Mbps 📺360p
-  - 🇺🇸 США | 0xRadikal_configs.txt_34 | 5.72 Mbps 📺360p
-  - 🇺🇸 США | 0xRadikal_clash.yaml_14 | 5.67 Mbps 📺360p
-  - 🇺🇸 США | gh_configs_base64.txt | 4.60 Mbps 📺360p
-  - 🇺🇸 США | 0xRadikal_clash.yaml_14 | 4.59 Mbps 📺360p
-  - 🇺🇸 США | 0xRadikal_configs.txt_34 | 4.09 Mbps 📺360p
-  - 🇸🇪 Швеция | gh_configs_base64.txt | 7.63 Mbps 📺360p
-  - 🇳🇱 Нидерланды | kilib1k_subscription.txt | 7.49 Mbps 📺360p
-  - 🇫🇷 Франция | kilib1k_subscription.txt | 5.36 Mbps 📺360p
-  - 🇳🇱 Нидерланды | kilib1k_subscription.txt | 5.33 Mbps 📺360p
-  - 🇱🇹 Литва | kilib1k_subscription.txt | 4.72 Mbps 📺360p
-  - 🇳🇱 Нидерланды | kilib1k_subscription.txt | 4.47 Mbps 📺360p
-  - 🇳🇱 Нидерланды | api_alive_bs.txt | 4.29 Mbps 📺360p
-  - 🇧🇬 Болгария | gh_configs_base64.txt | 3.53 Mbps 📺360p
-  - 🇷🇴 Румыния | gh_configs_base64.txt | 3.40 Mbps 📺360p
-  - 🇰🇿 Казахстан | gh_list.b64 | 1.79 Mbps 📺360p
-  - 🇩🇪 Германия | EPODONIOSz_nodes.txt | 1.09 Mbps 📺360p
-  - 🇭🇰 Гонконг | gh_configs_base64.txt | 1.04 Mbps 📺360p
-  - 🇺🇸 США | 0xRadikal_configs.txt_34 | 2.37 Mbps 📺360p
-  - 🇺🇸 США | 0xRadikal_configs.txt_34 | 1.87 Mbps 📺360p
+  - 🇺🇸 США | 0xRadikal_configs.txt_34 | 5.88 Mbps 📺360p
+  - 🇺🇸 США | 0xRadikal_clash.yaml_14 | 5.81 Mbps 📺360p
+  - 🇩🇪 Германия | 10Dream_mix.txt_2 | 4.98 Mbps 📺360p
+  - 🇺🇸 США | gh_configs_base64.txt | 4.61 Mbps 📺360p
+  - 🇺🇸 США | 0xRadikal_configs.txt_34 | 4.49 Mbps 📺360p
+  - 🇺🇸 США | looomix_config.yaml | 4.49 Mbps 📺360p
+  - 🇺🇸 США | 0xRadikal_clash.yaml_14 | 4.39 Mbps 📺360p
+  - 🇸🇪 Швеция | gh_configs_base64.txt | 11.32 Mbps 📺360p
+  - 🇨🇿 Чехия | kilib1k_subscription.txt | 6.53 Mbps 📺360p
+  - 🇳🇱 Нидерланды | kilib1k_subscription.txt | 6.53 Mbps 📺360p
+  - 🇱🇹 Литва | kilib1k_subscription.txt | 3.78 Mbps 📺360p
+  - 🇷🇴 Румыния | gh_configs_base64.txt | 3.48 Mbps 📺360p
+  - 🇧🇬 Болгария | kilib1k_subscription.txt | 3.33 Mbps 📺360p
+  - 🇫🇷 Франция | kilib1k_subscription.txt | 3.00 Mbps 📺360p
+  - 🇵🇱 Польша | kilib1k_subscription.txt | 0.93 Mbps 📺360p
+  - 🇳🇱 Нидерланды | kilib1k_subscription.txt | 0.93 Mbps 📺360p
+  - 🇭🇰 Гонконг | gh_configs_base64.txt | 0.86 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -500,7 +474,8 @@ proxy-groups:
 - name: 🗺 🇧🇬 Болгария
   type: url-test
   proxies:
-  - 🇧🇬 Болгария | gh_configs_base64.txt | 3.53 Mbps 📺360p
+  - 🇧🇬 Болгария | gh_configs_base64.txt | 3.72 Mbps 📺360p
+  - 🇧🇬 Болгария | kilib1k_subscription.txt | 3.33 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -508,9 +483,8 @@ proxy-groups:
 - name: 🗺 🇩🇪 Германия
   type: url-test
   proxies:
-  - 🇩🇪 Германия - Франкфурт | kort0881_ss.txt | 17.17 Mbps 📺720p
-  - 🇩🇪 Германия | 10Dream_mix.txt_2 | 15.26 Mbps 📺360p
-  - 🇩🇪 Германия | EPODONIOSz_nodes.txt | 1.09 Mbps 📺360p
+  - 🇩🇪 Германия - Франкфурт | kort0881_ss.txt | 16.46 Mbps 📺720p
+  - 🇩🇪 Германия | 10Dream_mix.txt_2 | 4.98 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -518,8 +492,8 @@ proxy-groups:
 - name: 🗺 🇭🇰 Гонконг
   type: url-test
   proxies:
-  - 🇭🇰 Гонконг | kilib1k_subscription.txt | 3.72 Mbps 📺360p
-  - 🇭🇰 Гонконг | gh_configs_base64.txt | 1.04 Mbps 📺360p
+  - 🇭🇰 Гонконг | kilib1k_subscription.txt | 0.90 Mbps 📺360p
+  - 🇭🇰 Гонконг | gh_configs_base64.txt | 0.86 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -527,15 +501,7 @@ proxy-groups:
 - name: 🗺 🇮🇹 Италия
   type: url-test
   proxies:
-  - 🇮🇹 Италия | gh_configs_base64.txt | 8.62 Mbps 📺720p
-  url: https://www.gstatic.com/generate_204
-  interval: 20
-  tolerance: 10
-  lazy: true
-- name: 🗺 🇰🇿 Казахстан
-  type: url-test
-  proxies:
-  - 🇰🇿 Казахстан | gh_list.b64 | 1.79 Mbps 📺360p
+  - 🇮🇹 Италия | gh_configs_base64.txt | 7.26 Mbps 📺720p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -543,7 +509,7 @@ proxy-groups:
 - name: 🗺 🇱🇹 Литва
   type: url-test
   proxies:
-  - 🇱🇹 Литва | kilib1k_subscription.txt | 4.72 Mbps 📺360p
+  - 🇱🇹 Литва | kilib1k_subscription.txt | 3.78 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -551,10 +517,16 @@ proxy-groups:
 - name: 🗺 🇳🇱 Нидерланды
   type: url-test
   proxies:
-  - 🇳🇱 Нидерланды | kilib1k_subscription.txt | 7.49 Mbps 📺360p
-  - 🇳🇱 Нидерланды | kilib1k_subscription.txt | 5.33 Mbps 📺360p
-  - 🇳🇱 Нидерланды | kilib1k_subscription.txt | 4.47 Mbps 📺360p
-  - 🇳🇱 Нидерланды | api_alive_bs.txt | 4.29 Mbps 📺360p
+  - 🇳🇱 Нидерланды | kilib1k_subscription.txt | 6.53 Mbps 📺360p
+  - 🇳🇱 Нидерланды | kilib1k_subscription.txt | 0.93 Mbps 📺360p
+  url: https://www.gstatic.com/generate_204
+  interval: 20
+  tolerance: 10
+  lazy: true
+- name: 🗺 🇵🇱 Польша
+  type: url-test
+  proxies:
+  - 🇵🇱 Польша | kilib1k_subscription.txt | 0.93 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -562,7 +534,7 @@ proxy-groups:
 - name: 🗺 🇷🇴 Румыния
   type: url-test
   proxies:
-  - 🇷🇴 Румыния | gh_configs_base64.txt | 3.40 Mbps 📺360p
+  - 🇷🇴 Румыния | gh_configs_base64.txt | 3.48 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -570,15 +542,14 @@ proxy-groups:
 - name: 🗺 🇺🇸 США
   type: url-test
   proxies:
-  - 🇺🇸 США | 0xRadikal_configs.txt_34 | 5.72 Mbps 📺360p
-  - 🇺🇸 США | 0xRadikal_clash.yaml_14 | 5.67 Mbps 📺360p
+  - 🇺🇸 США | 0xRadikal_configs.txt_34 | 5.88 Mbps 📺360p
+  - 🇺🇸 США | 0xRadikal_clash.yaml_14 | 5.81 Mbps 📺360p
+  - 🇺🇸 США | 0xRadikal_clash.yaml_14 | 5.53 Mbps 📺720p
   - 🇺🇸 США | 0xRadikal_configs.txt_34 | 5.51 Mbps 📺720p
-  - 🇺🇸 США | 0xRadikal_clash.yaml_14 | 5.34 Mbps 📺720p
-  - 🇺🇸 США | gh_configs_base64.txt | 4.60 Mbps 📺360p
-  - 🇺🇸 США | 0xRadikal_clash.yaml_14 | 4.59 Mbps 📺360p
-  - 🇺🇸 США | 0xRadikal_configs.txt_34 | 4.09 Mbps 📺360p
-  - 🇺🇸 США | 0xRadikal_configs.txt_34 | 2.37 Mbps 📺360p
-  - 🇺🇸 США | 0xRadikal_configs.txt_34 | 1.87 Mbps 📺360p
+  - 🇺🇸 США | gh_configs_base64.txt | 4.61 Mbps 📺360p
+  - 🇺🇸 США | 0xRadikal_configs.txt_34 | 4.49 Mbps 📺360p
+  - 🇺🇸 США | looomix_config.yaml | 4.49 Mbps 📺360p
+  - 🇺🇸 США | 0xRadikal_clash.yaml_14 | 4.39 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -586,7 +557,15 @@ proxy-groups:
 - name: 🗺 🇫🇷 Франция
   type: url-test
   proxies:
-  - 🇫🇷 Франция | kilib1k_subscription.txt | 5.36 Mbps 📺360p
+  - 🇫🇷 Франция | kilib1k_subscription.txt | 3.00 Mbps 📺360p
+  url: https://www.gstatic.com/generate_204
+  interval: 20
+  tolerance: 10
+  lazy: true
+- name: 🗺 🇨🇿 Чехия
+  type: url-test
+  proxies:
+  - 🇨🇿 Чехия | kilib1k_subscription.txt | 6.53 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -594,7 +573,7 @@ proxy-groups:
 - name: 🗺 🇸🇪 Швеция
   type: url-test
   proxies:
-  - 🇸🇪 Швеция | gh_configs_base64.txt | 7.63 Mbps 📺360p
+  - 🇸🇪 Швеция | gh_configs_base64.txt | 11.32 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -602,8 +581,8 @@ proxy-groups:
 - name: 🗺 🇪🇪 Эстония
   type: url-test
   proxies:
-  - 🇪🇪 Эстония | flaafix_configs.txt | 1.32 Mbps 📺360p
-  - 🇪🇪 Эстония | Diversan313_alive_bl.yaml | 1.11 Mbps 📺360p
+  - 🇪🇪 Эстония | Diversan313_alive_bl.yaml | 1.42 Mbps 📺360p
+  - 🇪🇪 Эстония | flaafix_configs.txt | 0.85 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10

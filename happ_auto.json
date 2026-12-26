@@ -9,7 +9,8 @@
         "timeout": "3s"
       },
       "subjectSelector": [
-        "proxy"
+        "proxy",
+        "reserve"
       ]
     },
     "dns": {
@@ -83,6 +84,44 @@
     "outbounds": [
       {
         "tag": "proxy",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "46.8.113.72",
+              "port": 25812,
+              "users": [
+                {
+                  "id": "1e8ba274-ed2a-4374-bab9-e0f4372af9a7",
+                  "encryption": "none"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "grpc",
+          "grpcSettings": {
+            "serviceName": "jetcz23b433908d6"
+          },
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "jetv.jetstoreapp.ru",
+            "publicKey": "fZ44FiFINtaDHbv2gyj2WE_SgVQh4Y8hjpxQZxq2rxI",
+            "shortId": "cef9befe30aa0fce",
+            "fingerprint": "chrome"
+          }
+        }
+      },
+      {
+        "protocol": "loopback",
+        "settings": {
+          "inboundTag": "from-failover"
+        },
+        "tag": "to-reserve"
+      },
+      {
+        "tag": "reserve",
         "protocol": "shadowsocks",
         "settings": {
           "servers": [
@@ -108,7 +147,7 @@
     "routing": {
       "balancers": [
         {
-          "fallbackTag": "proxy",
+          "fallbackTag": "to-reserve",
           "selector": [
             "proxy"
           ],
@@ -116,6 +155,16 @@
             "type": "leastPing"
           },
           "tag": "auto_balancer"
+        },
+        {
+          "fallbackTag": "reserve",
+          "selector": [
+            "reserve"
+          ],
+          "strategy": {
+            "type": "leastPing"
+          },
+          "tag": "reserve_balancer"
         }
       ],
       "domainMatcher": "hybrid",
@@ -216,6 +265,13 @@
             "bittorrent"
           ],
           "outboundTag": "direct"
+        },
+        {
+          "type": "field",
+          "inboundTag": [
+            "from-failover"
+          ],
+          "balancerTag": "reserve_balancer"
         },
         {
           "type": "field",

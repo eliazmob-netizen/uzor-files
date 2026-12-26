@@ -8,7 +8,8 @@
       "timeout": "3s"
     },
     "subjectSelector": [
-      "proxy"
+      "proxy",
+      "reserve"
     ]
   },
   "dns": {
@@ -97,6 +98,126 @@
       }
     },
     {
+      "tag": "proxy-2",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "66.90.116.6",
+            "port": 443,
+            "users": [
+              {
+                "id": "4be71a5d-e218-4eff-9c03-314744957519",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "sg01.importmsk.org",
+          "publicKey": "uFDV2gwiXJLwiBiYdbZ6JDZJNbw7alxas-lk9ZUCwmA",
+          "shortId": "0a5e85f2b078666b",
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "tag": "proxy-3",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "13.53.67.34",
+            "port": 52784,
+            "users": [
+              {
+                "id": "04fa7947-c1e9-4739-898b-1c5236851277",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "wwwqa.microsoft.com",
+          "publicKey": "TXRffrRQbk-exwQVs4VfI686Hj9-ILd8m5japIazLn8",
+          "shortId": "972f",
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "protocol": "loopback",
+      "settings": {
+        "inboundTag": "from-failover"
+      },
+      "tag": "to-reserve"
+    },
+    {
+      "tag": "reserve",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "51.20.94.245",
+            "port": 52784,
+            "users": [
+              {
+                "id": "04fa7947-c1e9-4739-898b-1c5236851277",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "wwwqa.microsoft.com",
+          "publicKey": "TXRffrRQbk-exwQVs4VfI686Hj9-ILd8m5japIazLn8",
+          "shortId": "972f",
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "reserve-2",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "51.20.129.233",
+            "port": 52784,
+            "users": [
+              {
+                "id": "04fa7947-c1e9-4739-898b-1c5236851277",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "wwwqa.microsoft.com",
+          "publicKey": "TXRffrRQbk-exwQVs4VfI686Hj9-ILd8m5japIazLn8",
+          "shortId": "972f",
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
       "protocol": "freedom",
       "tag": "direct"
     },
@@ -109,7 +230,7 @@
   "routing": {
     "balancers": [
       {
-        "fallbackTag": "proxy",
+        "fallbackTag": "to-reserve",
         "selector": [
           "proxy"
         ],
@@ -117,6 +238,16 @@
           "type": "leastPing"
         },
         "tag": "auto_balancer"
+      },
+      {
+        "fallbackTag": "reserve",
+        "selector": [
+          "reserve"
+        ],
+        "strategy": {
+          "type": "leastPing"
+        },
+        "tag": "reserve_balancer"
       }
     ],
     "domainMatcher": "hybrid",
@@ -200,6 +331,13 @@
           "bittorrent"
         ],
         "outboundTag": "direct"
+      },
+      {
+        "type": "field",
+        "inboundTag": [
+          "from-failover"
+        ],
+        "balancerTag": "reserve_balancer"
       },
       {
         "type": "field",

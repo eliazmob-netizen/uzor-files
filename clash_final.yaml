@@ -74,83 +74,76 @@ dns:
     ipcidr:
     - 240.0.0.0/4
 proxies:
-- name: 🇮🇹 Италия | gh_configs_base64.txt | 12.05 Mbps 📺720p
+- name: 🇮🇹 Италия | gh_configs_base64.txt | 6.39 Mbps 📺720p
   type: ss
   server: 202.50.253.92
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇸 США | 0xRadikal_configs.txt_34 | 5.71 Mbps 📺720p
+- name: 🇺🇸 США | 0xRadikal_configs.txt_34 | 5.87 Mbps 📺720p
   type: ss
   server: 68.67.199.198
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇸 США | 0xRadikal_clash.yaml_14 | 5.62 Mbps 📺720p
+- name: 🇺🇸 США | 0xRadikal_clash.yaml_14 | 5.68 Mbps 📺720p
   type: ss
   server: 68.67.199.198
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇸 США | 0xRadikal_clash.yaml_14 | 5.33 Mbps 📺720p
+- name: 🇺🇸 США | 0xRadikal_configs.txt_34 | 5.46 Mbps 📺720p
   type: ss
   server: 173.232.182.72
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇸 США | 0xRadikal_configs.txt_34 | 4.69 Mbps 📺360p
+- name: 🇺🇸 США | 0xRadikal_clash.yaml_14 | 5.40 Mbps 📺720p
   type: ss
   server: 173.232.182.72
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇸 США | looomix_config.yaml | 4.66 Mbps 📺360p
+- name: 🇩🇪 Германия | kort0881_ss.txt | 7.63 Mbps 📺360p
+  type: ss
+  server: 47.91.91.123
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  udp: true
+- name: 🇺🇸 США | looomix_config.yaml | 4.56 Mbps 📺360p
   type: ss
   server: 45.43.206.144
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇸 США | 0xRadikal_clash.yaml_14 | 4.66 Mbps 📺360p
-  type: ss
-  server: 172.252.128.36
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 США | gh_configs_base64.txt | 4.62 Mbps 📺360p
+- name: 🇺🇸 США | gh_configs_base64.txt | 4.37 Mbps 📺360p
   type: ss
   server: 172.252.128.45
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇸 США | 0xRadikal_configs.txt_34 | 4.46 Mbps 📺360p
+- name: 🇺🇸 США | 0xRadikal_clash.yaml_14 | 4.10 Mbps 📺360p
   type: ss
   server: 172.252.128.36
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇳🇱 Нидерланды | flaafix_configs.txt | 0.64 Mbps 📺360p
-  type: vless
-  server: 45.9.88.243
-  port: 443
-  uuid: 0dc8ef64-8680-4552-bbc2-282a28e9219c
+- name: '🇺🇸 США | 0xRadikal_clash.yaml_14 | 4.10 Mbps 📺360p #2'
+  type: ss
+  server: 172.252.128.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  servername: vkontakte.com
-  reality-opts:
-    public-key: 295w2CwR-u_xgumoM0ci9gUZvQL_ZuADRTTiQCH-zHk
-    short-id: '7127'
 proxy-providers:
   top_source:
     type: http
@@ -171,16 +164,16 @@ proxy-groups:
 - name: 🌍 Без РФ
   type: url-test
   proxies:
-  - 🇮🇹 Италия | gh_configs_base64.txt | 12.05 Mbps 📺720p
-  - 🇺🇸 США | 0xRadikal_configs.txt_34 | 5.71 Mbps 📺720p
-  - 🇺🇸 США | 0xRadikal_clash.yaml_14 | 5.62 Mbps 📺720p
-  - 🇺🇸 США | 0xRadikal_clash.yaml_14 | 5.33 Mbps 📺720p
-  - 🇺🇸 США | 0xRadikal_configs.txt_34 | 4.69 Mbps 📺360p
-  - 🇺🇸 США | looomix_config.yaml | 4.66 Mbps 📺360p
-  - 🇺🇸 США | 0xRadikal_clash.yaml_14 | 4.66 Mbps 📺360p
-  - 🇺🇸 США | gh_configs_base64.txt | 4.62 Mbps 📺360p
-  - 🇺🇸 США | 0xRadikal_configs.txt_34 | 4.46 Mbps 📺360p
-  - 🇳🇱 Нидерланды | flaafix_configs.txt | 0.64 Mbps 📺360p
+  - 🇩🇪 Германия | kort0881_ss.txt | 7.63 Mbps 📺360p
+  - 🇮🇹 Италия | gh_configs_base64.txt | 6.39 Mbps 📺720p
+  - 🇺🇸 США | 0xRadikal_configs.txt_34 | 5.87 Mbps 📺720p
+  - 🇺🇸 США | 0xRadikal_clash.yaml_14 | 5.68 Mbps 📺720p
+  - 🇺🇸 США | 0xRadikal_configs.txt_34 | 5.46 Mbps 📺720p
+  - 🇺🇸 США | 0xRadikal_clash.yaml_14 | 5.40 Mbps 📺720p
+  - 🇺🇸 США | looomix_config.yaml | 4.56 Mbps 📺360p
+  - 🇺🇸 США | gh_configs_base64.txt | 4.37 Mbps 📺360p
+  - 🇺🇸 США | 0xRadikal_clash.yaml_14 | 4.10 Mbps 📺360p
+  - '🇺🇸 США | 0xRadikal_clash.yaml_14 | 4.10 Mbps 📺360p #2'
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -188,22 +181,30 @@ proxy-groups:
 - name: 🌍 Страны
   type: select
   proxies:
+  - 🗺 🇩🇪 Германия
   - 🗺 🇮🇹 Италия
-  - 🗺 🇳🇱 Нидерланды
   - 🗺 🇺🇸 США
 - name: 🌐 Все серверы
   type: url-test
   proxies:
-  - 🇮🇹 Италия | gh_configs_base64.txt | 12.05 Mbps 📺720p
-  - 🇺🇸 США | 0xRadikal_configs.txt_34 | 5.71 Mbps 📺720p
-  - 🇺🇸 США | 0xRadikal_clash.yaml_14 | 5.62 Mbps 📺720p
-  - 🇺🇸 США | 0xRadikal_clash.yaml_14 | 5.33 Mbps 📺720p
-  - 🇺🇸 США | 0xRadikal_configs.txt_34 | 4.69 Mbps 📺360p
-  - 🇺🇸 США | looomix_config.yaml | 4.66 Mbps 📺360p
-  - 🇺🇸 США | 0xRadikal_clash.yaml_14 | 4.66 Mbps 📺360p
-  - 🇺🇸 США | gh_configs_base64.txt | 4.62 Mbps 📺360p
-  - 🇺🇸 США | 0xRadikal_configs.txt_34 | 4.46 Mbps 📺360p
-  - 🇳🇱 Нидерланды | flaafix_configs.txt | 0.64 Mbps 📺360p
+  - 🇮🇹 Италия | gh_configs_base64.txt | 6.39 Mbps 📺720p
+  - 🇺🇸 США | 0xRadikal_configs.txt_34 | 5.87 Mbps 📺720p
+  - 🇺🇸 США | 0xRadikal_clash.yaml_14 | 5.68 Mbps 📺720p
+  - 🇺🇸 США | 0xRadikal_configs.txt_34 | 5.46 Mbps 📺720p
+  - 🇺🇸 США | 0xRadikal_clash.yaml_14 | 5.40 Mbps 📺720p
+  - 🇩🇪 Германия | kort0881_ss.txt | 7.63 Mbps 📺360p
+  - 🇺🇸 США | looomix_config.yaml | 4.56 Mbps 📺360p
+  - 🇺🇸 США | gh_configs_base64.txt | 4.37 Mbps 📺360p
+  - 🇺🇸 США | 0xRadikal_clash.yaml_14 | 4.10 Mbps 📺360p
+  - '🇺🇸 США | 0xRadikal_clash.yaml_14 | 4.10 Mbps 📺360p #2'
+  url: https://www.gstatic.com/generate_204
+  interval: 20
+  tolerance: 10
+  lazy: true
+- name: 🗺 🇩🇪 Германия
+  type: url-test
+  proxies:
+  - 🇩🇪 Германия | kort0881_ss.txt | 7.63 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -211,15 +212,7 @@ proxy-groups:
 - name: 🗺 🇮🇹 Италия
   type: url-test
   proxies:
-  - 🇮🇹 Италия | gh_configs_base64.txt | 12.05 Mbps 📺720p
-  url: https://www.gstatic.com/generate_204
-  interval: 20
-  tolerance: 10
-  lazy: true
-- name: 🗺 🇳🇱 Нидерланды
-  type: url-test
-  proxies:
-  - 🇳🇱 Нидерланды | flaafix_configs.txt | 0.64 Mbps 📺360p
+  - 🇮🇹 Италия | gh_configs_base64.txt | 6.39 Mbps 📺720p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -227,14 +220,14 @@ proxy-groups:
 - name: 🗺 🇺🇸 США
   type: url-test
   proxies:
-  - 🇺🇸 США | 0xRadikal_configs.txt_34 | 5.71 Mbps 📺720p
-  - 🇺🇸 США | 0xRadikal_clash.yaml_14 | 5.62 Mbps 📺720p
-  - 🇺🇸 США | 0xRadikal_clash.yaml_14 | 5.33 Mbps 📺720p
-  - 🇺🇸 США | 0xRadikal_configs.txt_34 | 4.69 Mbps 📺360p
-  - 🇺🇸 США | looomix_config.yaml | 4.66 Mbps 📺360p
-  - 🇺🇸 США | 0xRadikal_clash.yaml_14 | 4.66 Mbps 📺360p
-  - 🇺🇸 США | gh_configs_base64.txt | 4.62 Mbps 📺360p
-  - 🇺🇸 США | 0xRadikal_configs.txt_34 | 4.46 Mbps 📺360p
+  - 🇺🇸 США | 0xRadikal_configs.txt_34 | 5.87 Mbps 📺720p
+  - 🇺🇸 США | 0xRadikal_clash.yaml_14 | 5.68 Mbps 📺720p
+  - 🇺🇸 США | 0xRadikal_configs.txt_34 | 5.46 Mbps 📺720p
+  - 🇺🇸 США | 0xRadikal_clash.yaml_14 | 5.40 Mbps 📺720p
+  - 🇺🇸 США | looomix_config.yaml | 4.56 Mbps 📺360p
+  - 🇺🇸 США | gh_configs_base64.txt | 4.37 Mbps 📺360p
+  - 🇺🇸 США | 0xRadikal_clash.yaml_14 | 4.10 Mbps 📺360p
+  - '🇺🇸 США | 0xRadikal_clash.yaml_14 | 4.10 Mbps 📺360p #2'
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10

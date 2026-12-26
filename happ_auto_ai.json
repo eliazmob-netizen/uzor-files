@@ -8,7 +8,8 @@
       "timeout": "3s"
     },
     "subjectSelector": [
-      "proxy"
+      "proxy",
+      "reserve"
     ]
   },
   "dns": {
@@ -70,33 +71,37 @@
   "outbounds": [
     {
       "tag": "proxy",
-      "protocol": "vless",
+      "protocol": "shadowsocks",
       "settings": {
-        "vnext": [
+        "servers": [
           {
-            "address": "5.178.101.178",
-            "port": 443,
-            "users": [
-              {
-                "id": "1e8ba274-ed2a-4374-bab9-e0f4372af9a7",
-                "encryption": "none"
-              }
-            ]
+            "address": "173.249.164.54",
+            "port": 19999,
+            "method": "aes-256-gcm",
+            "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
           }
         ]
+      }
+    },
+    {
+      "protocol": "loopback",
+      "settings": {
+        "inboundTag": "from-failover"
       },
-      "streamSettings": {
-        "network": "grpc",
-        "grpcSettings": {
-          "serviceName": "jetde3"
-        },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "jetstoreapp.ru",
-          "publicKey": "iHrC80piUiw4dDS9829K4l2UTOrqEmijYt1WKvV93U4",
-          "shortId": "8e0909e7bd328a02",
-          "fingerprint": "firefox"
-        }
+      "tag": "to-reserve"
+    },
+    {
+      "tag": "reserve",
+      "protocol": "shadowsocks",
+      "settings": {
+        "servers": [
+          {
+            "address": "173.249.164.9",
+            "port": 19999,
+            "method": "aes-256-gcm",
+            "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+          }
+        ]
       }
     },
     {
@@ -112,7 +117,7 @@
   "routing": {
     "balancers": [
       {
-        "fallbackTag": "proxy",
+        "fallbackTag": "to-reserve",
         "selector": [
           "proxy"
         ],
@@ -120,6 +125,16 @@
           "type": "leastPing"
         },
         "tag": "auto_balancer"
+      },
+      {
+        "fallbackTag": "reserve",
+        "selector": [
+          "reserve"
+        ],
+        "strategy": {
+          "type": "leastPing"
+        },
+        "tag": "reserve_balancer"
       }
     ],
     "domainMatcher": "hybrid",
@@ -203,6 +218,13 @@
           "bittorrent"
         ],
         "outboundTag": "direct"
+      },
+      {
+        "type": "field",
+        "inboundTag": [
+          "from-failover"
+        ],
+        "balancerTag": "reserve_balancer"
       },
       {
         "type": "field",

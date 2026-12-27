@@ -177,28 +177,74 @@
     },
     {
       "tag": "reserve",
-      "protocol": "shadowsocks",
+      "protocol": "vless",
       "settings": {
-        "servers": [
+        "vnext": [
           {
-            "address": "64.204.147.216",
-            "port": 19999,
-            "method": "aes-256-gcm",
-            "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+            "address": "179.254.130.212",
+            "port": 24443,
+            "users": [
+              {
+                "id": "fd6e9ec2-72bc-4a78-b11b-a5c6d389e5e0",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
+              }
+            ]
           }
         ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "cdn.onecloudstream.com",
+          "publicKey": "mdU4ieHxAbVj_4zHCvd6GmhC6hVC013GimCkODkY2DU",
+          "shortId": "630ef6ed156efe69",
+          "fingerprint": "firefox"
+        }
       }
     },
     {
       "tag": "reserve-2",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "135.126.114.147",
+            "port": 8443,
+            "users": [
+              {
+                "id": "5cc7f1d7-fbf6-4a2d-ad1d-20e215b3ecb9",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "grpc",
+        "grpcSettings": {
+          "serviceName": "telemetry.v1.IngestService/StreamEvents"
+        },
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "brook-sl9l5.lockhit.tech",
+          "publicKey": "ztyqyXwi51jCqTOtXgFT43PChF7lcL-GfPynaEFNcwc",
+          "shortId": "88cca0a0",
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "reserve-3",
       "protocol": "shadowsocks",
       "settings": {
         "servers": [
           {
-            "address": "47.91.91.123",
-            "port": 443,
-            "method": "2022-blake3-chacha20-poly1305",
-            "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
+            "address": "136.176.124.9",
+            "port": 19999,
+            "method": "aes-256-gcm",
+            "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
           }
         ]
       }

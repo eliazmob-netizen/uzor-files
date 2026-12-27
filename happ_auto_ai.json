@@ -75,11 +75,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "153.52.145.77",
+            "address": "185.241.194.230",
             "port": 443,
             "users": [
               {
-                "id": "708ac540-7d10-4476-9cda-8c09535b937a",
+                "id": "4f0b730e-9284-9668-8bba-50e963b5871f",
                 "encryption": "none",
                 "flow": "xtls-rprx-vision"
               }
@@ -91,9 +91,9 @@
         "network": "tcp",
         "security": "reality",
         "realitySettings": {
-          "serverName": "us1.global-cdn.org",
-          "publicKey": "TQMU8SNr1pGL1gE0dLb6B5XI5jiTXeomqU_KiL1jiTU",
-          "shortId": "9dbeeab4855037fa",
+          "serverName": "ru-onet.formulacloud.top",
+          "publicKey": "2uLqhxlCpJjWkmIDcTnsWc1TEmHlSWglbZeCyiKCdxU",
+          "shortId": "ebbca1d791204192",
           "fingerprint": "firefox"
         }
       }
@@ -104,7 +104,7 @@
       "settings": {
         "vnext": [
           {
-            "address": "66.90.116.6",
+            "address": "38.17.65.162",
             "port": 443,
             "users": [
               {
@@ -120,15 +120,55 @@
         "network": "tcp",
         "security": "reality",
         "realitySettings": {
-          "serverName": "sg01.importmsk.org",
-          "publicKey": "uFDV2gwiXJLwiBiYdbZ6JDZJNbw7alxas-lk9ZUCwmA",
-          "shortId": "0a5e85f2b078666b",
+          "serverName": "tr01.importmsk.org",
+          "publicKey": "vmfBYuIZJyp4UALCypVQObv91pn1NfkpYnOePp4JyDI",
+          "shortId": "",
           "fingerprint": "firefox"
         }
       }
     },
     {
       "tag": "proxy-3",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "93.157.138.97",
+            "port": 443,
+            "users": [
+              {
+                "id": "def79bee-a0fe-4537-b86b-83732f3f19f4",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "xhttp",
+        "xhttpSettings": {
+          "path": "/8b0/sjotjogkg0",
+          "host": "files.docspace.cfd",
+          "mode": "auto"
+        },
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "files.docspace.cfd",
+          "publicKey": "EiTmHelDR99lp2AHtHK67m992UTS51G0dAKjljbfmHs",
+          "shortId": "ed364769a8b1e540",
+          "fingerprint": "edge"
+        }
+      }
+    },
+    {
+      "protocol": "loopback",
+      "settings": {
+        "inboundTag": "from-failover"
+      },
+      "tag": "to-reserve"
+    },
+    {
+      "tag": "reserve",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -157,14 +197,7 @@
       }
     },
     {
-      "protocol": "loopback",
-      "settings": {
-        "inboundTag": "from-failover"
-      },
-      "tag": "to-reserve"
-    },
-    {
-      "tag": "reserve",
+      "tag": "reserve-2",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -188,35 +221,6 @@
           "serverName": "google.com",
           "publicKey": "x_p1aqkMPDV7BAUjUHf-jPewtb8B0XQNabpqlWcbwjQ",
           "shortId": "1b2a3f",
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "tag": "reserve-2",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "turk.gramstar.online",
-            "port": 443,
-            "users": [
-              {
-                "id": "1bfd5099-9a9b-4bdf-8246-768c539c7cc1",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "turk.gramstar.online",
-          "publicKey": "j9DHD5-d7LZNY3QE-FY9vDHmvPHVwJnrhPDJGxgfI34",
-          "shortId": "356e1f17650145d8",
           "fingerprint": "firefox"
         }
       }

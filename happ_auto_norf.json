@@ -83,31 +83,16 @@
   "outbounds": [
     {
       "tag": "proxy",
-      "protocol": "vless",
+      "protocol": "shadowsocks",
       "settings": {
-        "vnext": [
+        "servers": [
           {
-            "address": "179.254.130.212",
-            "port": 24443,
-            "users": [
-              {
-                "id": "fd6e9ec2-72bc-4a78-b11b-a5c6d389e5e0",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
+            "address": "64.204.147.216",
+            "port": 19999,
+            "method": "aes-256-gcm",
+            "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
           }
         ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "cdn.onecloudstream.com",
-          "publicKey": "mdU4ieHxAbVj_4zHCvd6GmhC6hVC013GimCkODkY2DU",
-          "shortId": "630ef6ed156efe69",
-          "fingerprint": "firefox"
-        }
       }
     },
     {
@@ -137,10 +122,10 @@
       "settings": {
         "servers": [
           {
-            "address": "47.254.144.142",
-            "port": 443,
-            "method": "2022-blake3-chacha20-poly1305",
-            "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
+            "address": "172.252.128.36",
+            "port": 19999,
+            "method": "aes-256-gcm",
+            "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
           }
         ]
       }

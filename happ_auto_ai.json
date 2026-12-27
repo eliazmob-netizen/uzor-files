@@ -104,30 +104,26 @@
       "settings": {
         "vnext": [
           {
-            "address": "93.157.138.97",
-            "port": 443,
+            "address": "5.180.20.205",
+            "port": 10443,
             "users": [
               {
-                "id": "def79bee-a0fe-4537-b86b-83732f3f19f4",
-                "encryption": "none"
+                "id": "be0b86c7-0784-4f34-8776-10f8410d9220",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "xhttp",
-        "xhttpSettings": {
-          "path": "/8b0/sjotjogkg0",
-          "host": "files.docspace.cfd",
-          "mode": "auto"
-        },
+        "network": "tcp",
         "security": "reality",
         "realitySettings": {
-          "serverName": "files.docspace.cfd",
-          "publicKey": "EiTmHelDR99lp2AHtHK67m992UTS51G0dAKjljbfmHs",
-          "shortId": "ed364769a8b1e540",
-          "fingerprint": "edge"
+          "serverName": "kz1.myspeedytest.org",
+          "publicKey": "3iQcZzGuajRuGh2aR9Px1mRUQ7jQ7PU_5e_gZOaK7kY",
+          "shortId": "34dcdcbf662be8f8",
+          "fingerprint": "firefox"
         }
       }
     },
@@ -179,7 +175,7 @@
         ]
       },
       "streamSettings": {
-        "network": "tcp",
+        "network": "raw",
         "security": "reality",
         "realitySettings": {
           "serverName": "google.com",
@@ -224,6 +220,46 @@
       "settings": {
         "vnext": [
           {
+            "address": "93.157.138.97",
+            "port": 443,
+            "users": [
+              {
+                "id": "def79bee-a0fe-4537-b86b-83732f3f19f4",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "xhttp",
+        "xhttpSettings": {
+          "path": "/8b0/sjotjogkg0",
+          "host": "files.docspace.cfd",
+          "mode": "auto"
+        },
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "files.docspace.cfd",
+          "publicKey": "EiTmHelDR99lp2AHtHK67m992UTS51G0dAKjljbfmHs",
+          "shortId": "ed364769a8b1e540",
+          "fingerprint": "edge"
+        }
+      }
+    },
+    {
+      "protocol": "loopback",
+      "settings": {
+        "inboundTag": "from-failover"
+      },
+      "tag": "to-reserve"
+    },
+    {
+      "tag": "reserve",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
             "address": "185.241.194.230",
             "port": 443,
             "users": [
@@ -248,14 +284,7 @@
       }
     },
     {
-      "protocol": "loopback",
-      "settings": {
-        "inboundTag": "from-failover"
-      },
-      "tag": "to-reserve"
-    },
-    {
-      "tag": "reserve",
+      "tag": "reserve-2",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -284,7 +313,7 @@
       }
     },
     {
-      "tag": "reserve-2",
+      "tag": "reserve-3",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -313,65 +342,7 @@
       }
     },
     {
-      "tag": "reserve-3",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "5.180.20.205",
-            "port": 10443,
-            "users": [
-              {
-                "id": "be0b86c7-0784-4f34-8776-10f8410d9220",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "kz1.myspeedytest.org",
-          "publicKey": "3iQcZzGuajRuGh2aR9Px1mRUQ7jQ7PU_5e_gZOaK7kY",
-          "shortId": "34dcdcbf662be8f8",
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
       "tag": "reserve-4",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "201.50.115.101",
-            "port": 443,
-            "users": [
-              {
-                "id": "1bfd5099-9a9b-4bdf-8246-768c539c7cc1",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "turk.gramstar.online",
-          "publicKey": "j9DHD5-d7LZNY3QE-FY9vDHmvPHVwJnrhPDJGxgfI34",
-          "shortId": "356e1f17650145d8",
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "tag": "reserve-5",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -400,7 +371,7 @@
       }
     },
     {
-      "tag": "reserve-6",
+      "tag": "reserve-5",
       "protocol": "vless",
       "settings": {
         "vnext": [

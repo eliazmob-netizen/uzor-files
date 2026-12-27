@@ -107,6 +107,35 @@
       "settings": {
         "vnext": [
           {
+            "address": "omsk.forno-pizza.online",
+            "port": 443,
+            "users": [
+              {
+                "id": "073ae8ca-120b-47d1-b3e7-711f262511d0",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "raw",
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "omsk.forno-pizza.online",
+          "publicKey": "rVkRX1g5AoJk0DlZqDWLVZnSdHQk8t969l3ROqqIbWQ",
+          "shortId": "f3163765d37a3f15",
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "tag": "proxy-3",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
             "address": "ufa.forno-pizza.online",
             "port": 443,
             "users": [
@@ -131,7 +160,45 @@
       }
     },
     {
-      "tag": "proxy-3",
+      "tag": "proxy-4",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "2.27.14.26",
+            "port": 443,
+            "users": [
+              {
+                "id": "e44ee249-d33d-4c07-9865-53d18f3f821e",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "grpc",
+        "grpcSettings": {
+          "serviceName": "grpc"
+        },
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "zov.pikofiles.lat",
+          "publicKey": "FiuQgYIDbCD-XwIkJSRNRmzUAlxx2rhfeYgTQlE9mX4",
+          "shortId": "",
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "protocol": "loopback",
+      "settings": {
+        "inboundTag": "from-failover"
+      },
+      "tag": "to-reserve"
+    },
+    {
+      "tag": "reserve",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -155,71 +222,6 @@
           "serverName": "it.rawivpn.com",
           "publicKey": "TI-thw5OuTcaFZpWBTSNcvyx1dcwU0e5saZb9-uoeEc",
           "shortId": "7c3e1c9c574c663c",
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "tag": "proxy-4",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "volgograd.forno-pizza.online",
-            "port": 443,
-            "users": [
-              {
-                "id": "073ae8ca-120b-47d1-b3e7-711f262511d0",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "raw",
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "volgograd.forno-pizza.online",
-          "publicKey": "gSMsz6EsupEvOk0b0ykP1BG29WL5S0j2RKR-aXlxd0Q",
-          "shortId": "b263612d6483938e",
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "protocol": "loopback",
-      "settings": {
-        "inboundTag": "from-failover"
-      },
-      "tag": "to-reserve"
-    },
-    {
-      "tag": "reserve",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "omsk.forno-pizza.online",
-            "port": 443,
-            "users": [
-              {
-                "id": "073ae8ca-120b-47d1-b3e7-711f262511d0",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "raw",
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "omsk.forno-pizza.online",
-          "publicKey": "rVkRX1g5AoJk0DlZqDWLVZnSdHQk8t969l3ROqqIbWQ",
-          "shortId": "f3163765d37a3f15",
           "fingerprint": "firefox"
         }
       }
@@ -280,6 +282,37 @@
           "serverName": "api-01.maxcdn.cx",
           "publicKey": "1A9loATtqTbKfErpj24clMebWdbmBRDgUIADwtlvtAw",
           "shortId": "70c20a2f5a7d542e",
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "tag": "reserve-4",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "e2a58ax.ch5.tidalnest.shop",
+            "port": 443,
+            "users": [
+              {
+                "id": "d6eaeee8-a38b-496a-9db1-2108a9776597",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "xhttp",
+        "xhttpSettings": {
+          "path": "/e7c63d5821b7"
+        },
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "e2a58ax.ch5.tidalnest.shop",
+          "publicKey": "qozFP6zYjbUk7W6xSbAEjZzRtiE9OH7PjuWIMUPB_i4",
+          "shortId": "f19ef150a177d3de",
           "fingerprint": "firefox"
         }
       }

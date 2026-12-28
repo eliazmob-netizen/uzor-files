@@ -75,6 +75,71 @@
       "settings": {
         "vnext": [
           {
+            "address": "geminiatletico.info",
+            "port": 443,
+            "users": [
+              {
+                "id": "bb544be2-276d-4b82-8a2a-a07dd811d8e6",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "xhttp",
+        "xhttpSettings": {
+          "path": "/1ce55ccba63a/20277e52",
+          "host": "geminiatletico.info",
+          "mode": "auto"
+        },
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "geminiatletico.info",
+          "publicKey": "tMgZQTyECGI1cuFcA5TZpY47VncBZiOrPiRGRWnNlRM",
+          "shortId": "4a8e46c6b9ab6829",
+          "fingerprint": "qq"
+        }
+      }
+    },
+    {
+      "tag": "proxy-2",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "201.10.72.62",
+            "port": 6443,
+            "users": [
+              {
+                "id": "7974d395-98c2-48a8-aed1-850d303a9c4c",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "xhttp",
+        "xhttpSettings": {
+          "path": "/api/v1/update",
+          "mode": "auto"
+        },
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "nl.crynet.top",
+          "publicKey": "Dny2ZInvgyAdmFn3yquhHu_Pl684JyXqesItkqdiSlg",
+          "shortId": "abcdef01",
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "tag": "proxy-3",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
             "address": "187.54.9.239",
             "port": 443,
             "users": [
@@ -99,7 +164,14 @@
       }
     },
     {
-      "tag": "proxy-2",
+      "protocol": "loopback",
+      "settings": {
+        "inboundTag": "from-failover"
+      },
+      "tag": "to-reserve"
+    },
+    {
+      "tag": "reserve",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -128,23 +200,16 @@
       }
     },
     {
-      "protocol": "loopback",
-      "settings": {
-        "inboundTag": "from-failover"
-      },
-      "tag": "to-reserve"
-    },
-    {
-      "tag": "reserve",
+      "tag": "reserve-2",
       "protocol": "vless",
       "settings": {
         "vnext": [
           {
-            "address": "img-e277ecda.edgestore.info",
+            "address": "93.115.24.237",
             "port": 443,
             "users": [
               {
-                "id": "317e2159-9b1e-40db-82b8-9e4b88c5b6e9",
+                "id": "2863984f-8c52-4ed9-a9a0-e718386b2047",
                 "encryption": "none",
                 "flow": "xtls-rprx-vision"
               }
@@ -156,20 +221,20 @@
         "network": "tcp",
         "security": "reality",
         "realitySettings": {
-          "serverName": "img-e277ecda.edgestore.info",
-          "publicKey": "1FTEvxd2f-dCyc0eumJ0nVhYihZwAbUgQ31-vo1qIz8",
-          "shortId": "1f001298492a984e",
+          "serverName": "de.cosmograff.com",
+          "publicKey": "EVmZyqEbtEI8d93h1MkFjNVj-DVZRATr9C1Dh1OODmE",
+          "shortId": "",
           "fingerprint": "firefox"
         }
       }
     },
     {
-      "tag": "reserve-2",
+      "tag": "reserve-3",
       "protocol": "shadowsocks",
       "settings": {
         "servers": [
           {
-            "address": "45.43.206.144",
+            "address": "178.83.209.81",
             "port": 19999,
             "method": "aes-256-gcm",
             "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="

@@ -75,30 +75,26 @@
       "settings": {
         "vnext": [
           {
-            "address": "geminiatletico.info",
+            "address": "109.121.44.183",
             "port": 443,
             "users": [
               {
-                "id": "bb544be2-276d-4b82-8a2a-a07dd811d8e6",
-                "encryption": "none"
+                "id": "42de76fb-537b-0062-bf93-2fbbc9e3a953",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "xhttp",
-        "xhttpSettings": {
-          "path": "/1ce55ccba63a/20277e52",
-          "host": "geminiatletico.info",
-          "mode": "auto"
-        },
+        "network": "tcp",
         "security": "reality",
         "realitySettings": {
-          "serverName": "geminiatletico.info",
-          "publicKey": "tMgZQTyECGI1cuFcA5TZpY47VncBZiOrPiRGRWnNlRM",
-          "shortId": "4a8e46c6b9ab6829",
-          "fingerprint": "qq"
+          "serverName": "nl.moodweb.top",
+          "publicKey": "x5wWYR882y-VlYTQNLz-jgS1L1Jx6DPXSVm4ecwkyzw",
+          "shortId": "b3c4d5e6",
+          "fingerprint": "firefox"
         }
       }
     },
@@ -108,28 +104,25 @@
       "settings": {
         "vnext": [
           {
-            "address": "201.10.72.62",
-            "port": 6443,
+            "address": "s3.dortem.uk",
+            "port": 443,
             "users": [
               {
-                "id": "7974d395-98c2-48a8-aed1-850d303a9c4c",
-                "encryption": "none"
+                "id": "cab33ce2-4826-4e89-9f37-4d5262f42052",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "xhttp",
-        "xhttpSettings": {
-          "path": "/api/v1/update",
-          "mode": "auto"
-        },
+        "network": "tcp",
         "security": "reality",
         "realitySettings": {
-          "serverName": "nl.crynet.top",
-          "publicKey": "Dny2ZInvgyAdmFn3yquhHu_Pl684JyXqesItkqdiSlg",
-          "shortId": "abcdef01",
+          "serverName": "s3.dortem.uk",
+          "publicKey": "0O1jqAe18CuhHntqt8KtCMhabpvdp1j8SvcB1hfpQR0",
+          "shortId": "63a3f3ebcfb1babb",
           "fingerprint": "firefox"
         }
       }
@@ -164,6 +157,20 @@
       }
     },
     {
+      "tag": "proxy-4",
+      "protocol": "shadowsocks",
+      "settings": {
+        "servers": [
+          {
+            "address": "45.129.133.209",
+            "port": 19999,
+            "method": "aes-256-gcm",
+            "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+          }
+        ]
+      }
+    },
+    {
       "protocol": "loopback",
       "settings": {
         "inboundTag": "from-failover"
@@ -172,31 +179,16 @@
     },
     {
       "tag": "reserve",
-      "protocol": "vless",
+      "protocol": "shadowsocks",
       "settings": {
-        "vnext": [
+        "servers": [
           {
-            "address": "217.60.100.143",
-            "port": 443,
-            "users": [
-              {
-                "id": "2f760737-2ca5-4ad3-8881-8cbf7f285e70",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
+            "address": "68.67.199.72",
+            "port": 19999,
+            "method": "aes-256-gcm",
+            "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
           }
         ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "galmira.embercascade.org",
-          "publicKey": "GgDVXWgb8cfOPlhlDjdXqfYVK5bKJzFhw4J2XIULvDw",
-          "shortId": "",
-          "fingerprint": "firefox"
-        }
       }
     },
     {
@@ -230,6 +222,20 @@
     },
     {
       "tag": "reserve-3",
+      "protocol": "shadowsocks",
+      "settings": {
+        "servers": [
+          {
+            "address": "45.43.206.144",
+            "port": 19999,
+            "method": "aes-256-gcm",
+            "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+          }
+        ]
+      }
+    },
+    {
+      "tag": "reserve-4",
       "protocol": "shadowsocks",
       "settings": {
         "servers": [

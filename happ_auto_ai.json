@@ -71,31 +71,16 @@
   "outbounds": [
     {
       "tag": "proxy",
-      "protocol": "vless",
+      "protocol": "shadowsocks",
       "settings": {
-        "vnext": [
+        "servers": [
           {
-            "address": "109.121.44.183",
-            "port": 443,
-            "users": [
-              {
-                "id": "42de76fb-537b-0062-bf93-2fbbc9e3a953",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
+            "address": "45.129.133.209",
+            "port": 19999,
+            "method": "aes-256-gcm",
+            "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
           }
         ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "nl.moodweb.top",
-          "publicKey": "x5wWYR882y-VlYTQNLz-jgS1L1Jx6DPXSVm4ecwkyzw",
-          "shortId": "b3c4d5e6",
-          "fingerprint": "firefox"
-        }
       }
     },
     {
@@ -104,11 +89,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "s3.dortem.uk",
+            "address": "93.115.24.237",
             "port": 443,
             "users": [
               {
-                "id": "cab33ce2-4826-4e89-9f37-4d5262f42052",
+                "id": "2863984f-8c52-4ed9-a9a0-e718386b2047",
                 "encryption": "none",
                 "flow": "xtls-rprx-vision"
               }
@@ -120,9 +105,9 @@
         "network": "tcp",
         "security": "reality",
         "realitySettings": {
-          "serverName": "s3.dortem.uk",
-          "publicKey": "0O1jqAe18CuhHntqt8KtCMhabpvdp1j8SvcB1hfpQR0",
-          "shortId": "63a3f3ebcfb1babb",
+          "serverName": "de.cosmograff.com",
+          "publicKey": "EVmZyqEbtEI8d93h1MkFjNVj-DVZRATr9C1Dh1OODmE",
+          "shortId": "",
           "fingerprint": "firefox"
         }
       }
@@ -157,20 +142,6 @@
       }
     },
     {
-      "tag": "proxy-4",
-      "protocol": "shadowsocks",
-      "settings": {
-        "servers": [
-          {
-            "address": "45.129.133.209",
-            "port": 19999,
-            "method": "aes-256-gcm",
-            "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-          }
-        ]
-      }
-    },
-    {
       "protocol": "loopback",
       "settings": {
         "inboundTag": "from-failover"
@@ -179,29 +150,15 @@
     },
     {
       "tag": "reserve",
-      "protocol": "shadowsocks",
-      "settings": {
-        "servers": [
-          {
-            "address": "68.67.199.72",
-            "port": 19999,
-            "method": "aes-256-gcm",
-            "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-          }
-        ]
-      }
-    },
-    {
-      "tag": "reserve-2",
       "protocol": "vless",
       "settings": {
         "vnext": [
           {
-            "address": "93.115.24.237",
+            "address": "s3.dortem.uk",
             "port": 443,
             "users": [
               {
-                "id": "2863984f-8c52-4ed9-a9a0-e718386b2047",
+                "id": "cab33ce2-4826-4e89-9f37-4d5262f42052",
                 "encryption": "none",
                 "flow": "xtls-rprx-vision"
               }
@@ -213,39 +170,43 @@
         "network": "tcp",
         "security": "reality",
         "realitySettings": {
-          "serverName": "de.cosmograff.com",
-          "publicKey": "EVmZyqEbtEI8d93h1MkFjNVj-DVZRATr9C1Dh1OODmE",
-          "shortId": "",
+          "serverName": "s3.dortem.uk",
+          "publicKey": "0O1jqAe18CuhHntqt8KtCMhabpvdp1j8SvcB1hfpQR0",
+          "shortId": "63a3f3ebcfb1babb",
           "fingerprint": "firefox"
         }
       }
     },
     {
-      "tag": "reserve-3",
-      "protocol": "shadowsocks",
+      "tag": "reserve-2",
+      "protocol": "vless",
       "settings": {
-        "servers": [
+        "vnext": [
           {
-            "address": "45.43.206.144",
-            "port": 19999,
-            "method": "aes-256-gcm",
-            "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+            "address": "201.10.72.62",
+            "port": 6443,
+            "users": [
+              {
+                "id": "7974d395-98c2-48a8-aed1-850d303a9c4c",
+                "encryption": "none"
+              }
+            ]
           }
         ]
-      }
-    },
-    {
-      "tag": "reserve-4",
-      "protocol": "shadowsocks",
-      "settings": {
-        "servers": [
-          {
-            "address": "178.83.209.81",
-            "port": 19999,
-            "method": "aes-256-gcm",
-            "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-          }
-        ]
+      },
+      "streamSettings": {
+        "network": "xhttp",
+        "xhttpSettings": {
+          "path": "/api/v1/update",
+          "mode": "auto"
+        },
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "nl.crynet.top",
+          "publicKey": "Dny2ZInvgyAdmFn3yquhHu_Pl684JyXqesItkqdiSlg",
+          "shortId": "abcdef01",
+          "fingerprint": "firefox"
+        }
       }
     },
     {

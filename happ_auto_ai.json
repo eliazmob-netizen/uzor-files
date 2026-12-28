@@ -71,16 +71,31 @@
   "outbounds": [
     {
       "tag": "proxy",
-      "protocol": "shadowsocks",
+      "protocol": "vless",
       "settings": {
-        "servers": [
+        "vnext": [
           {
-            "address": "45.129.133.209",
-            "port": 19999,
-            "method": "aes-256-gcm",
-            "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+            "address": "188.68.220.238",
+            "port": 443,
+            "users": [
+              {
+                "id": "188f83ee-2c07-410e-b4fa-186cd4e85c19",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
+              }
+            ]
           }
         ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "tea-notes.online",
+          "publicKey": "7geNrt8zrhhuHpHU2pXrOUxO9Ru3K_XAWBkW4doP1Do",
+          "shortId": "9b4763fb945788d6",
+          "fingerprint": "ios"
+        }
       }
     },
     {
@@ -114,31 +129,16 @@
     },
     {
       "tag": "proxy-3",
-      "protocol": "vless",
+      "protocol": "shadowsocks",
       "settings": {
-        "vnext": [
+        "servers": [
           {
-            "address": "193.233.217.135",
-            "port": 443,
-            "users": [
-              {
-                "id": "91a840e8-f33e-42f4-8d82-1612ec893581",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
+            "address": "45.129.133.209",
+            "port": 19999,
+            "method": "aes-256-gcm",
+            "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
           }
         ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "aesp.upd-media.com",
-          "publicKey": "_ileup_YdEL-hwQfw0y53sk19WagtvhBqqzlI6zlZFY",
-          "shortId": "11f454655be5a94a",
-          "fingerprint": "firefox"
-        }
       }
     },
     {
@@ -164,31 +164,16 @@
     },
     {
       "tag": "reserve-2",
-      "protocol": "vless",
+      "protocol": "shadowsocks",
       "settings": {
-        "vnext": [
+        "servers": [
           {
-            "address": "s3.dortem.uk",
-            "port": 443,
-            "users": [
-              {
-                "id": "cab33ce2-4826-4e89-9f37-4d5262f42052",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
+            "address": "68.67.199.72",
+            "port": 19999,
+            "method": "aes-256-gcm",
+            "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
           }
         ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "s3.dortem.uk",
-          "publicKey": "0O1jqAe18CuhHntqt8KtCMhabpvdp1j8SvcB1hfpQR0",
-          "shortId": "63a3f3ebcfb1babb",
-          "fingerprint": "firefox"
-        }
       }
     },
     {
@@ -197,7 +182,7 @@
       "settings": {
         "servers": [
           {
-            "address": "68.67.199.72",
+            "address": "202.50.253.110",
             "port": 19999,
             "method": "aes-256-gcm",
             "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="

@@ -117,47 +117,18 @@
         ]
       },
       "streamSettings": {
-        "network": "raw",
+        "network": "tcp",
         "security": "reality",
         "realitySettings": {
           "serverName": "271406t.us6.brisbyne.shop",
           "publicKey": "-KBzt9ibCbViMEiRz52IkmCdOzH1FPK8rNcH7gtuYQ4",
           "shortId": "692d9ed6155c3a47",
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         }
       }
     },
     {
       "tag": "proxy-3",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "217.199.253.251",
-            "port": 8450,
-            "users": [
-              {
-                "id": "fd2d497a-8aa5-4786-a0ef-5ac778d249f3",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "www.proserve.nl",
-          "publicKey": "OiVtWvPLqJE7txxfOAgh5LB90JW3f88TYCHwNes3VDw",
-          "shortId": "681529e72742472e",
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "tag": "proxy-4",
       "protocol": "shadowsocks",
       "settings": {
         "servers": [
@@ -168,6 +139,34 @@
             "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
           }
         ]
+      }
+    },
+    {
+      "tag": "proxy-4",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "95.81.123.150",
+            "port": 8443,
+            "users": [
+              {
+                "id": "3f053e97-3329-459c-bf20-d8c74ca7d03a",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "make-academy.ru",
+          "publicKey": "oRgfT_i7AzI-jnMtdxD1rUTQPTYZYQT2azgGN4xyMWs",
+          "shortId": "11fabcaec9235f38",
+          "fingerprint": "chrome"
+        }
       }
     },
     {
@@ -315,26 +314,29 @@
       "settings": {
         "vnext": [
           {
-            "address": "151.244.213.52",
-            "port": 52014,
+            "address": "93.183.127.54",
+            "port": 2087,
             "users": [
               {
-                "id": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
+                "id": "9acefc01-f649-42f8-a09e-9d62414f140b",
+                "encryption": "none"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "tcp",
+        "network": "xhttp",
+        "xhttpSettings": {
+          "path": "/v2/sync/6e9367",
+          "mode": "auto"
+        },
         "security": "reality",
         "realitySettings": {
-          "serverName": "cloudflare.com",
-          "publicKey": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "shortId": "d4b7e8c1a9f2b3e5",
-          "fingerprint": "random"
+          "serverName": "harbor.blog-forme.ru",
+          "publicKey": "mbi4BZAuiq_L6pfhG2xxWmtosq0Z1Pzf18fvNSWKMxY",
+          "shortId": "3258252d44113e23",
+          "fingerprint": "edge"
         }
       }
     },
@@ -344,7 +346,7 @@
       "settings": {
         "vnext": [
           {
-            "address": "157.254.25.7",
+            "address": "151.244.213.52",
             "port": 52014,
             "users": [
               {

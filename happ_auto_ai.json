@@ -88,7 +88,7 @@
         ]
       },
       "streamSettings": {
-        "network": "raw",
+        "network": "tcp",
         "security": "reality",
         "realitySettings": {
           "serverName": "271406t.us6.brisbyne.shop",
@@ -117,7 +117,7 @@
         ]
       },
       "streamSettings": {
-        "network": "tcp",
+        "network": "raw",
         "security": "reality",
         "realitySettings": {
           "serverName": "271406t.us6.brisbyne.shop",
@@ -176,6 +176,35 @@
       "settings": {
         "vnext": [
           {
+            "address": "188.191.111.57",
+            "port": 52014,
+            "users": [
+              {
+                "id": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "cloudflare.com",
+          "publicKey": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "shortId": "d4b7e8c1a9f2b3e5",
+          "fingerprint": "random"
+        }
+      }
+    },
+    {
+      "tag": "proxy-6",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
             "address": "188.68.220.238",
             "port": 443,
             "users": [
@@ -200,7 +229,7 @@
       }
     },
     {
-      "tag": "proxy-6",
+      "tag": "proxy-7",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -286,38 +315,6 @@
       "settings": {
         "vnext": [
           {
-            "address": "93.183.127.54",
-            "port": 2087,
-            "users": [
-              {
-                "id": "9acefc01-f649-42f8-a09e-9d62414f140b",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "xhttp",
-        "xhttpSettings": {
-          "path": "/v2/sync/6e9367",
-          "mode": "auto"
-        },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "harbor.blog-forme.ru",
-          "publicKey": "mbi4BZAuiq_L6pfhG2xxWmtosq0Z1Pzf18fvNSWKMxY",
-          "shortId": "3258252d44113e23",
-          "fingerprint": "edge"
-        }
-      }
-    },
-    {
-      "tag": "reserve-4",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
             "address": "151.244.213.52",
             "port": 52014,
             "users": [
@@ -342,12 +339,12 @@
       }
     },
     {
-      "tag": "reserve-5",
+      "tag": "reserve-4",
       "protocol": "vless",
       "settings": {
         "vnext": [
           {
-            "address": "82.152.192.248",
+            "address": "157.254.25.7",
             "port": 52014,
             "users": [
               {
@@ -366,8 +363,22 @@
           "serverName": "cloudflare.com",
           "publicKey": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
           "shortId": "d4b7e8c1a9f2b3e5",
-          "fingerprint": "chrome"
+          "fingerprint": "random"
         }
+      }
+    },
+    {
+      "tag": "reserve-5",
+      "protocol": "shadowsocks",
+      "settings": {
+        "servers": [
+          {
+            "address": "43.173.115.131",
+            "port": 36666,
+            "method": "chacha20-ietf-poly1305",
+            "password": "I1NdqCK5wP7UC4Md4aRp"
+          }
+        ]
       }
     },
     {

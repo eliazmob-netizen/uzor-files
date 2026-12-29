@@ -75,64 +75,6 @@
       "settings": {
         "vnext": [
           {
-            "address": "188.68.220.238",
-            "port": 443,
-            "users": [
-              {
-                "id": "188f83ee-2c07-410e-b4fa-186cd4e85c19",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "tea-notes.online",
-          "publicKey": "7geNrt8zrhhuHpHU2pXrOUxO9Ru3K_XAWBkW4doP1Do",
-          "shortId": "9b4763fb945788d6",
-          "fingerprint": "edge"
-        }
-      }
-    },
-    {
-      "tag": "proxy-2",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "188.68.220.238",
-            "port": 443,
-            "users": [
-              {
-                "id": "188f83ee-2c07-410e-b4fa-186cd4e85c19",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "tea-notes.online",
-          "publicKey": "7geNrt8zrhhuHpHU2pXrOUxO9Ru3K_XAWBkW4doP1Do",
-          "shortId": "9b4763fb945788d6",
-          "fingerprint": "safari"
-        }
-      }
-    },
-    {
-      "tag": "proxy-3",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
             "address": "87.228.92.119",
             "port": 39156,
             "users": [
@@ -157,7 +99,7 @@
       }
     },
     {
-      "tag": "proxy-4",
+      "tag": "proxy-2",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -181,12 +123,12 @@
           "serverName": "271406t.us6.brisbyne.shop",
           "publicKey": "-KBzt9ibCbViMEiRz52IkmCdOzH1FPK8rNcH7gtuYQ4",
           "shortId": "692d9ed6155c3a47",
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         }
       }
     },
     {
-      "tag": "proxy-5",
+      "tag": "proxy-3",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -215,7 +157,7 @@
       }
     },
     {
-      "tag": "proxy-6",
+      "tag": "proxy-4",
       "protocol": "shadowsocks",
       "settings": {
         "servers": [
@@ -229,14 +171,36 @@
       }
     },
     {
-      "protocol": "loopback",
+      "tag": "proxy-5",
+      "protocol": "vless",
       "settings": {
-        "inboundTag": "from-failover"
+        "vnext": [
+          {
+            "address": "188.68.220.238",
+            "port": 443,
+            "users": [
+              {
+                "id": "188f83ee-2c07-410e-b4fa-186cd4e85c19",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
+              }
+            ]
+          }
+        ]
       },
-      "tag": "to-reserve"
+      "streamSettings": {
+        "network": "tcp",
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "tea-notes.online",
+          "publicKey": "7geNrt8zrhhuHpHU2pXrOUxO9Ru3K_XAWBkW4doP1Do",
+          "shortId": "9b4763fb945788d6",
+          "fingerprint": "safari"
+        }
+      }
     },
     {
-      "tag": "reserve",
+      "tag": "proxy-6",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -265,7 +229,14 @@
       }
     },
     {
-      "tag": "reserve-2",
+      "protocol": "loopback",
+      "settings": {
+        "inboundTag": "from-failover"
+      },
+      "tag": "to-reserve"
+    },
+    {
+      "tag": "reserve",
       "protocol": "shadowsocks",
       "settings": {
         "servers": [
@@ -279,7 +250,7 @@
       }
     },
     {
-      "tag": "reserve-3",
+      "tag": "reserve-2",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -306,6 +277,38 @@
           "publicKey": "dEIda9r6Fo14Rqh8CdPKgB19psrZub6Rs0UB2XmrUjY",
           "shortId": "ed2826587d6cd9a7",
           "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "tag": "reserve-3",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "93.183.127.54",
+            "port": 2087,
+            "users": [
+              {
+                "id": "9acefc01-f649-42f8-a09e-9d62414f140b",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "xhttp",
+        "xhttpSettings": {
+          "path": "/v2/sync/6e9367",
+          "mode": "auto"
+        },
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "harbor.blog-forme.ru",
+          "publicKey": "mbi4BZAuiq_L6pfhG2xxWmtosq0Z1Pzf18fvNSWKMxY",
+          "shortId": "3258252d44113e23",
+          "fingerprint": "edge"
         }
       }
     },

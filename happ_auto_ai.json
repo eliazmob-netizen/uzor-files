@@ -71,35 +71,6 @@
   "outbounds": [
     {
       "tag": "proxy",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "81.180.93.162",
-            "port": 858,
-            "users": [
-              {
-                "id": "fd2d497a-8aa5-4786-a0ef-5ac778d249f3",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "mobile.telekom.ro",
-          "publicKey": "pkXw-bIo_cCG58wzJX_U2IDxnLnrevJk3Zdo4ft2eTE",
-          "shortId": "b25fad35f7a026d8",
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "tag": "proxy-2",
       "protocol": "shadowsocks",
       "settings": {
         "servers": [
@@ -110,6 +81,37 @@
             "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
           }
         ]
+      }
+    },
+    {
+      "tag": "proxy-2",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "136.234.36.148",
+            "port": 64029,
+            "users": [
+              {
+                "id": "2572194e-39b2-4c45-a0a5-a29d3fb4c722",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "grpc",
+        "grpcSettings": {
+          "serviceName": "a3bc68a87656"
+        },
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "bcfac2g.pl4.fernpath.top",
+          "publicKey": "dEIda9r6Fo14Rqh8CdPKgB19psrZub6Rs0UB2XmrUjY",
+          "shortId": "ed2826587d6cd9a7",
+          "fingerprint": "firefox"
+        }
       }
     },
     {
@@ -146,27 +148,44 @@
       "settings": {
         "vnext": [
           {
-            "address": "31.77.118.7",
-            "port": 52014,
+            "address": "93.183.127.54",
+            "port": 2087,
             "users": [
               {
-                "id": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
+                "id": "9acefc01-f649-42f8-a09e-9d62414f140b",
+                "encryption": "none"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "tcp",
+        "network": "xhttp",
+        "xhttpSettings": {
+          "path": "/v2/sync/6e9367",
+          "mode": "auto"
+        },
         "security": "reality",
         "realitySettings": {
-          "serverName": "cloudflare.com",
-          "publicKey": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "shortId": "d4b7e8c1a9f2b3e5",
-          "fingerprint": "random"
+          "serverName": "harbor.blog-forme.ru",
+          "publicKey": "mbi4BZAuiq_L6pfhG2xxWmtosq0Z1Pzf18fvNSWKMxY",
+          "shortId": "3258252d44113e23",
+          "fingerprint": "edge"
         }
+      }
+    },
+    {
+      "tag": "proxy-5",
+      "protocol": "shadowsocks",
+      "settings": {
+        "servers": [
+          {
+            "address": "68.67.199.72",
+            "port": 19999,
+            "method": "aes-256-gcm",
+            "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+          }
+        ]
       }
     },
     {
@@ -182,20 +201,6 @@
       "settings": {
         "servers": [
           {
-            "address": "68.67.199.72",
-            "port": 19999,
-            "method": "aes-256-gcm",
-            "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-          }
-        ]
-      }
-    },
-    {
-      "tag": "reserve-2",
-      "protocol": "shadowsocks",
-      "settings": {
-        "servers": [
-          {
             "address": "188.221.79.63",
             "port": 19999,
             "method": "aes-256-gcm",
@@ -205,7 +210,7 @@
       }
     },
     {
-      "tag": "reserve-3",
+      "tag": "reserve-2",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -234,7 +239,7 @@
       }
     },
     {
-      "tag": "reserve-4",
+      "tag": "reserve-3",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -259,6 +264,35 @@
           "publicKey": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
           "shortId": "d4b7e8c1a9f2b3e5",
           "fingerprint": "random"
+        }
+      }
+    },
+    {
+      "tag": "reserve-4",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "81.180.93.162",
+            "port": 858,
+            "users": [
+              {
+                "id": "fd2d497a-8aa5-4786-a0ef-5ac778d249f3",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "mobile.telekom.ro",
+          "publicKey": "pkXw-bIo_cCG58wzJX_U2IDxnLnrevJk3Zdo4ft2eTE",
+          "shortId": "b25fad35f7a026d8",
+          "fingerprint": "chrome"
         }
       }
     },

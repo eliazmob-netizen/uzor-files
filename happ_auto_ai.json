@@ -75,62 +75,6 @@
       "settings": {
         "vnext": [
           {
-            "address": "95.81.123.150",
-            "port": 8443,
-            "users": [
-              {
-                "id": "3f053e97-3329-459c-bf20-d8c74ca7d03a",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "make-academy.ru",
-          "publicKey": "oRgfT_i7AzI-jnMtdxD1rUTQPTYZYQT2azgGN4xyMWs",
-          "shortId": "11fabcaec9235f38",
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "tag": "proxy-2",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "95.81.123.150",
-            "port": 8443,
-            "users": [
-              {
-                "id": "3f053e97-3329-459c-bf20-d8c74ca7d03a",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "make-academy.ru",
-          "publicKey": "oRgfT_i7AzI-jnMtdxD1rUTQPTYZYQT2azgGN4xyMWs",
-          "shortId": "11fabcaec9235f38",
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "tag": "proxy-3",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
             "address": "87.228.92.119",
             "port": 39156,
             "users": [
@@ -155,7 +99,7 @@
       }
     },
     {
-      "tag": "proxy-4",
+      "tag": "proxy-2",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -184,7 +128,7 @@
       }
     },
     {
-      "tag": "proxy-5",
+      "tag": "proxy-3",
       "protocol": "shadowsocks",
       "settings": {
         "servers": [
@@ -198,7 +142,7 @@
       }
     },
     {
-      "tag": "proxy-6",
+      "tag": "proxy-4",
       "protocol": "shadowsocks",
       "settings": {
         "servers": [
@@ -212,38 +156,7 @@
       }
     },
     {
-      "tag": "proxy-7",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "102.130.127.217",
-            "port": 443,
-            "users": [
-              {
-                "id": "5fbf2cbb-54cd-488a-a343-ccfd17eb556d",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "grpc",
-        "grpcSettings": {
-          "serviceName": "grpc"
-        },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "dl.google.com",
-          "publicKey": "FiuQgYIDbCD-XwIkJSRNRmzUAlxx2rhfeYgTQlE9mX4",
-          "shortId": "",
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "tag": "proxy-8",
+      "tag": "proxy-5",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -272,14 +185,7 @@
       }
     },
     {
-      "protocol": "loopback",
-      "settings": {
-        "inboundTag": "from-failover"
-      },
-      "tag": "to-reserve"
-    },
-    {
-      "tag": "reserve",
+      "tag": "proxy-6",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -308,7 +214,14 @@
       }
     },
     {
-      "tag": "reserve-2",
+      "protocol": "loopback",
+      "settings": {
+        "inboundTag": "from-failover"
+      },
+      "tag": "to-reserve"
+    },
+    {
+      "tag": "reserve",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -337,7 +250,7 @@
       }
     },
     {
-      "tag": "reserve-3",
+      "tag": "reserve-2",
       "protocol": "shadowsocks",
       "settings": {
         "servers": [
@@ -351,7 +264,7 @@
       }
     },
     {
-      "tag": "reserve-4",
+      "tag": "reserve-3",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -382,7 +295,7 @@
       }
     },
     {
-      "tag": "reserve-5",
+      "tag": "reserve-4",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -414,7 +327,7 @@
       }
     },
     {
-      "tag": "reserve-6",
+      "tag": "reserve-5",
       "protocol": "shadowsocks",
       "settings": {
         "servers": [
@@ -425,37 +338,6 @@
             "password": "VIJ+wuvgdM65pBsmgo4DzA=="
           }
         ]
-      }
-    },
-    {
-      "tag": "reserve-7",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "89.124.252.147",
-            "port": 20446,
-            "users": [
-              {
-                "id": "6b2724c5-f87b-45d3-b357-39a592fc6f43",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "grpc",
-        "grpcSettings": {
-          "serviceName": "vnegrpc"
-        },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "lainaaheti.fi",
-          "publicKey": "1-mBr4zj15bagyIjzJB7uo81mjElXjyxgMhzLGCZ5UA",
-          "shortId": "42e1e8e8fa1f97e9",
-          "fingerprint": "chrome"
-        }
       }
     },
     {

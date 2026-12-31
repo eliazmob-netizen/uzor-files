@@ -94,7 +94,7 @@
           "serverName": "tea-notes.online",
           "publicKey": "7geNrt8zrhhuHpHU2pXrOUxO9Ru3K_XAWBkW4doP1Do",
           "shortId": "9b4763fb945788d6",
-          "fingerprint": "edge"
+          "fingerprint": "safari"
         }
       }
     },
@@ -123,7 +123,7 @@
           "serverName": "tea-notes.online",
           "publicKey": "7geNrt8zrhhuHpHU2pXrOUxO9Ru3K_XAWBkW4doP1Do",
           "shortId": "9b4763fb945788d6",
-          "fingerprint": "firefox"
+          "fingerprint": "ios"
         }
       }
     },
@@ -204,7 +204,7 @@
       "settings": {
         "servers": [
           {
-            "address": "45.43.206.99",
+            "address": "188.221.79.63",
             "port": 19999,
             "method": "aes-256-gcm",
             "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -218,10 +218,10 @@
       "settings": {
         "servers": [
           {
-            "address": "45.43.206.63",
-            "port": 19999,
-            "method": "aes-256-gcm",
-            "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+            "address": "107.174.178.50",
+            "port": 10093,
+            "method": "aes-128-gcm",
+            "password": "zbks5bFgbYeSpZyEQ6QY0Xiw"
           }
         ]
       }
@@ -232,24 +232,10 @@
       "settings": {
         "servers": [
           {
-            "address": "188.221.79.63",
+            "address": "45.43.206.63",
             "port": 19999,
             "method": "aes-256-gcm",
             "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-          }
-        ]
-      }
-    },
-    {
-      "tag": "proxy-10",
-      "protocol": "shadowsocks",
-      "settings": {
-        "servers": [
-          {
-            "address": "107.174.178.50",
-            "port": 10093,
-            "method": "aes-128-gcm",
-            "password": "zbks5bFgbYeSpZyEQ6QY0Xiw"
           }
         ]
       }
@@ -263,31 +249,16 @@
     },
     {
       "tag": "reserve",
-      "protocol": "vless",
+      "protocol": "shadowsocks",
       "settings": {
-        "vnext": [
+        "servers": [
           {
-            "address": "143.246.201.69",
-            "port": 8446,
-            "users": [
-              {
-                "id": "fd2d497a-8aa5-4786-a0ef-5ac778d249f3",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
+            "address": "45.43.206.99",
+            "port": 19999,
+            "method": "aes-256-gcm",
+            "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
           }
         ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "www.proserve.nl",
-          "publicKey": "GqsTslB2ay1iUS_FprIQ2lwelI5z96x_wExnU74dEgA",
-          "shortId": "cd3ade0b0177207c",
-          "fingerprint": "firefox"
-        }
       }
     },
     {
@@ -306,35 +277,6 @@
     },
     {
       "tag": "reserve-3",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "87.228.92.119",
-            "port": 39156,
-            "users": [
-              {
-                "id": "bf6acab3-43b1-4bd2-b96f-3033076d3c67",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "271406t.us6.brisbyne.shop",
-          "publicKey": "-KBzt9ibCbViMEiRz52IkmCdOzH1FPK8rNcH7gtuYQ4",
-          "shortId": "692d9ed6155c3a47",
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "tag": "reserve-4",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -363,7 +305,7 @@
       }
     },
     {
-      "tag": "reserve-5",
+      "tag": "reserve-4",
       "protocol": "shadowsocks",
       "settings": {
         "servers": [
@@ -377,7 +319,7 @@
       }
     },
     {
-      "tag": "reserve-6",
+      "tag": "reserve-5",
       "protocol": "shadowsocks",
       "settings": {
         "servers": [
@@ -391,7 +333,7 @@
       }
     },
     {
-      "tag": "reserve-7",
+      "tag": "reserve-6",
       "protocol": "shadowsocks",
       "settings": {
         "servers": [
@@ -405,35 +347,7 @@
       }
     },
     {
-      "tag": "reserve-8",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "95.81.123.150",
-            "port": 8443,
-            "users": [
-              {
-                "id": "3f053e97-3329-459c-bf20-d8c74ca7d03a",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "make-academy.ru",
-          "publicKey": "oRgfT_i7AzI-jnMtdxD1rUTQPTYZYQT2azgGN4xyMWs",
-          "shortId": "11fabcaec9235f38",
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "tag": "reserve-9",
+      "tag": "reserve-7",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -462,7 +376,7 @@
       }
     },
     {
-      "tag": "reserve-10",
+      "tag": "reserve-8",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -489,6 +403,35 @@
           "publicKey": "dEIda9r6Fo14Rqh8CdPKgB19psrZub6Rs0UB2XmrUjY",
           "shortId": "ed2826587d6cd9a7",
           "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "tag": "reserve-9",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "188.221.171.16",
+            "port": 52014,
+            "users": [
+              {
+                "id": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "cloudflare.com",
+          "publicKey": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "shortId": "d4b7e8c1a9f2b3e5",
+          "fingerprint": "random"
         }
       }
     },

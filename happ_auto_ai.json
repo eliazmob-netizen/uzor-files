@@ -75,37 +75,6 @@
       "settings": {
         "vnext": [
           {
-            "address": "185.147.26.219",
-            "port": 8443,
-            "users": [
-              {
-                "id": "e14ada0a-75a3-561e-b714-2d53022f7bfa",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "xhttp",
-        "xhttpSettings": {
-          "path": "/"
-        },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "sso.illusion-id.ru",
-          "publicKey": "L44ElLSfe-KeR0VgNkBIscg3PpU4a3RMWDyrufazv3M",
-          "shortId": "b10536b04c51294d",
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "tag": "proxy-2",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
             "address": "185.147.26.218",
             "port": 8443,
             "users": [
@@ -133,7 +102,70 @@
       }
     },
     {
+      "tag": "proxy-2",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "185.147.26.219",
+            "port": 8443,
+            "users": [
+              {
+                "id": "e14ada0a-75a3-561e-b714-2d53022f7bfa",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "xhttp",
+        "xhttpSettings": {
+          "path": "/"
+        },
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "sso.illusion-id.ru",
+          "publicKey": "L44ElLSfe-KeR0VgNkBIscg3PpU4a3RMWDyrufazv3M",
+          "shortId": "b10536b04c51294d",
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
       "tag": "proxy-3",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "185.147.26.219",
+            "port": 8443,
+            "users": [
+              {
+                "id": "e14ada0a-75a3-561e-b714-2d53022f7bfa",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "xhttp",
+        "xhttpSettings": {
+          "path": "/",
+          "mode": "auto"
+        },
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "sso.illusion-id.ru",
+          "publicKey": "L44ElLSfe-KeR0VgNkBIscg3PpU4a3RMWDyrufazv3M",
+          "shortId": "b10536b04c51294d",
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "tag": "proxy-4",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -162,7 +194,7 @@
       }
     },
     {
-      "tag": "proxy-4",
+      "tag": "proxy-5",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -186,12 +218,12 @@
           "serverName": "cdn-84.antiviruses.cc",
           "publicKey": "gTA-nG-APnxj6Eby-ynDRnJCppV0Ga6twDxUqbXg1yg",
           "shortId": "59ed248434b1c168",
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         }
       }
     },
     {
-      "tag": "proxy-5",
+      "tag": "proxy-6",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -220,35 +252,7 @@
       }
     },
     {
-      "tag": "proxy-6",
-      "protocol": "shadowsocks",
-      "settings": {
-        "servers": [
-          {
-            "address": "45.129.133.209",
-            "port": 19999,
-            "method": "aes-256-gcm",
-            "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-          }
-        ]
-      }
-    },
-    {
       "tag": "proxy-7",
-      "protocol": "shadowsocks",
-      "settings": {
-        "servers": [
-          {
-            "address": "172.96.194.51",
-            "port": 18760,
-            "method": "aes-256-gcm",
-            "password": "5aUzhw8fGV8xRvVz"
-          }
-        ]
-      }
-    },
-    {
-      "tag": "proxy-8",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -287,34 +291,34 @@
     },
     {
       "tag": "reserve",
-      "protocol": "vless",
+      "protocol": "shadowsocks",
       "settings": {
-        "vnext": [
+        "servers": [
           {
-            "address": "95.81.123.150",
-            "port": 8443,
-            "users": [
-              {
-                "id": "3f053e97-3329-459c-bf20-d8c74ca7d03a",
-                "encryption": "none"
-              }
-            ]
+            "address": "45.129.133.209",
+            "port": 19999,
+            "method": "aes-256-gcm",
+            "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
           }
         ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "make-academy.ru",
-          "publicKey": "oRgfT_i7AzI-jnMtdxD1rUTQPTYZYQT2azgGN4xyMWs",
-          "shortId": "11fabcaec9235f38",
-          "fingerprint": "firefox"
-        }
       }
     },
     {
       "tag": "reserve-2",
+      "protocol": "shadowsocks",
+      "settings": {
+        "servers": [
+          {
+            "address": "38.150.35.70",
+            "port": 8444,
+            "method": "2022-blake3-aes-128-gcm",
+            "password": "GzDq2RhPrmHZZfKXYXntzw=="
+          }
+        ]
+      }
+    },
+    {
+      "tag": "reserve-3",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -343,7 +347,7 @@
       }
     },
     {
-      "tag": "reserve-3",
+      "tag": "reserve-4",
       "protocol": "shadowsocks",
       "settings": {
         "servers": [
@@ -357,44 +361,16 @@
       }
     },
     {
-      "tag": "reserve-4",
-      "protocol": "shadowsocks",
-      "settings": {
-        "servers": [
-          {
-            "address": "45.43.206.153",
-            "port": 19999,
-            "method": "aes-256-gcm",
-            "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-          }
-        ]
-      }
-    },
-    {
       "tag": "reserve-5",
-      "protocol": "shadowsocks",
-      "settings": {
-        "servers": [
-          {
-            "address": "188.221.79.63",
-            "port": 19999,
-            "method": "aes-256-gcm",
-            "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-          }
-        ]
-      }
-    },
-    {
-      "tag": "reserve-6",
       "protocol": "vless",
       "settings": {
         "vnext": [
           {
-            "address": "lists.soloramtin.cyou",
-            "port": 443,
+            "address": "91.224.75.143",
+            "port": 8444,
             "users": [
               {
-                "id": "67eb6b17-7797-4ded-bf52-423c4c5f6cbd",
+                "id": "b3cf6df0-b91e-4dbd-91c9-9071a2cc208a",
                 "encryption": "none",
                 "flow": "xtls-rprx-vision"
               }
@@ -406,11 +382,25 @@
         "network": "tcp",
         "security": "reality",
         "realitySettings": {
-          "serverName": "www.foxsports.com",
-          "publicKey": "G7bpUPFSW28-oE6ff8qZac1_apU6PiJ-GHmi7tAPDSY",
-          "shortId": "91af08b1ce1f",
-          "fingerprint": "chrome"
+          "serverName": "pl.crynet.top",
+          "publicKey": "qtV6sw18cTnaX_UlYDMMbxXU7FjFYo4GZcKEbJkjrC0",
+          "shortId": "91b8648d",
+          "fingerprint": "firefox"
         }
+      }
+    },
+    {
+      "tag": "reserve-6",
+      "protocol": "shadowsocks",
+      "settings": {
+        "servers": [
+          {
+            "address": "45.43.206.153",
+            "port": 19999,
+            "method": "aes-256-gcm",
+            "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+          }
+        ]
       }
     },
     {
@@ -438,35 +428,6 @@
           "publicKey": "Tqaj1t2O6IgtkpPSv864aEteMBYI8soPDCYsaJ93BRE",
           "shortId": "6ab3373ea7da156f",
           "fingerprint": "edge"
-        }
-      }
-    },
-    {
-      "tag": "reserve-8",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "171.22.136.144",
-            "port": 443,
-            "users": [
-              {
-                "id": "67eb6b17-7797-4ded-bf52-423c4c5f6cbd",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "www.foxsports.com",
-          "publicKey": "G7bpUPFSW28-oE6ff8qZac1_apU6PiJ-GHmi7tAPDSY",
-          "shortId": "91af08b1ce1f",
-          "fingerprint": "chrome"
         }
       }
     },

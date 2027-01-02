@@ -74,9 +74,9 @@ dns:
     ipcidr:
     - 240.0.0.0/4
 proxies:
-- name: 🇵🇱 Польша | mani-moh_cdn-ws-grpc.txt | 11.09 Mbps 📺1080p
+- name: 🇵🇱 Польша | mheidari98_vless | 16.48 Mbps 📺1080p
   type: vless
-  server: 185.147.26.219
+  server: 185.147.26.218
   port: 8443
   uuid: e14ada0a-75a3-561e-b714-2d53022f7bfa
   udp: true
@@ -89,9 +89,24 @@ proxies:
     short-id: 'b10536b04c51294d'
   xhttp-opts:
     path: /
-    host: sso.illusion-id.ru
     mode: auto
-- name: 🇷🇺 Россия | https:_config.yaml | 7.11 Mbps 📺360p
+- name: '🇵🇱 Польша | mheidari98_vless | 16.48 Mbps 📺1080p #2'
+  type: vless
+  server: 185.147.26.218
+  port: 8443
+  uuid: e14ada0a-75a3-561e-b714-2d53022f7bfa
+  udp: true
+  tls: true
+  network: xhttp
+  client-fingerprint: firefox
+  servername: sso.illusion-id.ru
+  reality-opts:
+    public-key: L44ElLSfe-KeR0VgNkBIscg3PpU4a3RMWDyrufazv3M
+    short-id: 'b10536b04c51294d'
+  xhttp-opts:
+    path: /
+    mode: auto
+- name: 🇷🇺 Россия | EPODONIOSz_nodes.txt | 8.07 Mbps 📺360p
   type: vless
   server: 136.234.36.154
   port: 443
@@ -106,7 +121,7 @@ proxies:
     short-id: '36042356472229fd'
   grpc-opts:
     grpc-service-name: df15f9ab7ee1
-- name: 🇸🇪 Швеция | EPODONIOSz_nodes.txt | 7.40 Mbps 📺360p
+- name: 🇸🇪 Швеция | EPODONIOSz_nodes.txt | 7.89 Mbps 📺360p
   type: vless
   server: 185.147.26.219
   port: 8443
@@ -122,51 +137,7 @@ proxies:
   xhttp-opts:
     path: /
     mode: auto
-- name: 🇵🇱 Польша | 10Dream_ipv4_unlimited.yaml | 6.43 Mbps 📺360p
-  type: vless
-  server: 185.147.26.218
-  port: 8443
-  uuid: e14ada0a-75a3-561e-b714-2d53022f7bfa
-  udp: true
-  tls: true
-  network: xhttp
-  client-fingerprint: firefox
-  servername: sso.illusion-id.ru
-  reality-opts:
-    public-key: L44ElLSfe-KeR0VgNkBIscg3PpU4a3RMWDyrufazv3M
-    short-id: 'b10536b04c51294d'
-  xhttp-opts:
-    path: /
-    mode: auto
-- name: 🇫🇮 Финляндия | 10Dream_ipv4_unlimited.yaml | 5.07 Mbps 📺360p
-  type: vless
-  server: 45.131.41.209
-  port: 443
-  uuid: 188f83ee-2c07-410e-b4fa-186cd4e85c19
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  servername: park-notes.online
-  reality-opts:
-    public-key: 0OWu3q6ENJ_8UHRttMNU_hbpHuo24fFO-RFDGNlBmEE
-    short-id: '468c24cd9125cb78'
-- name: 🇫🇮 Финляндия | elvisl8_merged-clash.yaml_9 | 6.05 Mbps 📺360p
-  type: vless
-  server: 188.68.220.238
-  port: 443
-  uuid: 188f83ee-2c07-410e-b4fa-186cd4e85c19
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: ios
-  flow: xtls-rprx-vision
-  servername: tea-notes.online
-  reality-opts:
-    public-key: 7geNrt8zrhhuHpHU2pXrOUxO9Ru3K_XAWBkW4doP1Do
-    short-id: '9b4763fb945788d6'
-- name: 🇫🇮 Финляндия | 10Dream_whoahaow-rjsxrd-bypass-all.yaml | 5.73 Mbps 📺360p
+- name: 🇫🇮 Финляндия | cbusifabcap_README.md_26 | 6.79 Mbps 📺360p
   type: vless
   server: 37.228.117.66
   port: 443
@@ -180,35 +151,21 @@ proxies:
   reality-opts:
     public-key: ElHk6nPKYHoqOKpCjhat3QemQQj-0M1fkPkqlvhd8yE
     short-id: '0ce2fa2646efd228'
-- name: 🇱🇹 Литва | api_alive_bs.txt | 5.33 Mbps 📺360p
+- name: 🇫🇮 Финляндия | 10Dream_ipv4_unlimited.yaml | 4.68 Mbps 📺360p
   type: vless
-  server: 157.22.192.234
+  server: 45.131.41.209
   port: 443
-  uuid: d96d4e3a-a2ff-4f63-979e-632b79d16fcb
+  uuid: 188f83ee-2c07-410e-b4fa-186cd4e85c19
   udp: true
   tls: true
   network: tcp
   client-fingerprint: chrome
   flow: xtls-rprx-vision
-  servername: www.lamoda.ru
+  servername: park-notes.online
   reality-opts:
-    public-key: 0QKHNeUlTml7kO4c7nGYQTs8za2_lG1S4m3aRcR0yWg
-    short-id: '14b06766e0c1d3b2'
-- name: 🇳🇱 Нидерланды | 0xRadikal_configs.txt_4 | 5.06 Mbps 📺360p
-  type: vless
-  server: 91.132.190.191
-  port: 443
-  uuid: 86fc90d5-67de-46cb-b1b9-c98067c80df9
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  servername: www.wildberries.ru
-  reality-opts:
-    public-key: vWMmS5PpMYt2jF5Y8b2pABi0tkCUvN5SaHMOi8uMHjs
-    short-id: '793396d68d218397'
-- name: 🇫🇷 Франция | EPODONIOSz_nodes.txt | 4.70 Mbps 📺360p
+    public-key: 0OWu3q6ENJ_8UHRttMNU_hbpHuo24fFO-RFDGNlBmEE
+    short-id: '468c24cd9125cb78'
+- name: 🇫🇷 Франция | mani-moh_fr.txt | 4.88 Mbps 📺360p
   type: vless
   server: 45.8.147.155
   port: 443
@@ -216,13 +173,13 @@ proxies:
   udp: true
   tls: true
   network: tcp
-  client-fingerprint: chrome
+  client-fingerprint: firefox
   flow: xtls-rprx-vision
   servername: www.asus.com
   reality-opts:
     public-key: jcB3MqFtGVXmofVa9--aw6gXowR-GkyBUlynqLlBbQA
     short-id: '66b0cc1f14a27ff9'
-- name: 🇳🇱 Нидерланды | mheidari98_vless | 4.29 Mbps 📺360p
+- name: 🇳🇱 Нидерланды | mani-moh_vless.txt | 4.44 Mbps 📺360p
   type: vless
   server: 141.133.200.109
   port: 9443
@@ -237,7 +194,8 @@ proxies:
     public-key: LBe5_y9W6CbViM2AiTa1IxjrlQmrmaaIDGzIk8zyxX4
     short-id: 'e927cb88fe53a2a9'
     support-x25519mlkem768: true
-- name: 🇱🇻 Латвия | gh_all.txt_3 | 4.28 Mbps 📺360p
+- name: 🇱🇻 Латвия | 10Dream_whoahaow-rjsxrd-bypass-all_unlimited.yaml | 4.19 Mbps
+    📺360p
   type: vless
   server: 194.55.245.93
   port: 443
@@ -251,7 +209,21 @@ proxies:
   reality-opts:
     public-key: OO9Wo9lS8krZGRCqE7LfulT1ge4yUvWL18npqlswynI
     short-id: '14cb261561314187'
-- name: 🇩🇪 Германия | 10Dream_0xRadikal-Free-v2ray-secure_unlimited.yaml | 3.73 Mbps
+- name: 🇳🇱 Нидерланды | penhandev_1 | 3.08 Mbps 📺360p
+  type: vless
+  server: 141.0.187.7
+  port: 11443
+  uuid: df198807-16c0-4ad9-b6e5-db6e97f42b03
+  udp: true
+  tls: true
+  network: tcp
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  servername: 141.0.187.6
+  reality-opts:
+    public-key: 945vNebBQgPKkgABK0nHHRh35q3gVrmaUbShAVBRSWg
+    short-id: '21bb339df984afbd'
+- name: 🇩🇪 Германия | 10Dream_0xRadikal-Free-v2ray-secure_unlimited.yaml | 3.92 Mbps
     📺360p
   type: vless
   server: cdn-84.antiviruses.cc
@@ -267,21 +239,21 @@ proxies:
     public-key: gTA-nG-APnxj6Eby-ynDRnJCppV0Ga6twDxUqbXg1yg
     short-id: '59ed248434b1c168'
     support-x25519mlkem768: true
-- name: 🇳🇱 Нидерланды | rekt0ro_all-clash.yaml | 2.87 Mbps 📺360p
+- name: 🇩🇪 Германия | rtwo2_ipv4_only.txt | 3.71 Mbps 📺360p
   type: vless
-  server: 141.0.187.7
-  port: 11443
-  uuid: df198807-16c0-4ad9-b6e5-db6e97f42b03
+  server: 176.98.176.60
+  port: 443
+  uuid: 9079c417-1540-4e4f-b405-e63aa4df7842
   udp: true
   tls: true
   network: tcp
   client-fingerprint: chrome
   flow: xtls-rprx-vision
-  servername: 141.0.187.6
+  servername: cdn-84.antiviruses.cc
   reality-opts:
-    public-key: 945vNebBQgPKkgABK0nHHRh35q3gVrmaUbShAVBRSWg
-    short-id: '21bb339df984afbd'
-- name: 🇺🇸 США | mani-moh_iran-optimized.txt | 3.37 Mbps 📺360p
+    public-key: gTA-nG-APnxj6Eby-ynDRnJCppV0Ga6twDxUqbXg1yg
+    short-id: '59ed248434b1c168'
+- name: 🇺🇸 США | mani-moh_iran-optimized.txt | 3.47 Mbps 📺360p
   type: vless
   server: 80.85.155.172
   port: 41449
@@ -295,7 +267,7 @@ proxies:
   reality-opts:
     public-key: EbXSjwJKAI1cmU2TK3af62qS2k58x8Rnct1525c0m1I
     short-id: 'e5f60718293a4b5c'
-- name: 🇵🇱 Польша | mani-moh_reality.txt | 2.04 Mbps 📺360p
+- name: 🇵🇱 Польша | https:_config.yaml | 1.36 Mbps 📺360p
   type: vless
   server: 136.234.36.148
   port: 64029
@@ -310,20 +282,7 @@ proxies:
     short-id: 'ed2826587d6cd9a7'
   grpc-opts:
     grpc-service-name: a3bc68a87656
-- name: 🇨🇦 Канада | looomix_AllProtocols.txt | 2.22 Mbps 📺360p
-  type: vless
-  server: 95.81.123.150
-  port: 8443
-  uuid: 3f053e97-3329-459c-bf20-d8c74ca7d03a
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: chrome
-  servername: make-academy.ru
-  reality-opts:
-    public-key: oRgfT_i7AzI-jnMtdxD1rUTQPTYZYQT2azgGN4xyMWs
-    short-id: '11fabcaec9235f38'
-- name: 🇺🇸 США | gh_all.yaml_2 | 1.57 Mbps 📺360p
+- name: 🇺🇸 США | looomix_AllProtocols.txt | 1.59 Mbps 📺360p
   type: vless
   server: 87.228.92.119
   port: 39156
@@ -337,35 +296,28 @@ proxies:
   reality-opts:
     public-key: -KBzt9ibCbViMEiRz52IkmCdOzH1FPK8rNcH7gtuYQ4
     short-id: '692d9ed6155c3a47'
-- name: 🇩🇪 Германия | mheidari98_ss | 3.81 Mbps 📺360p
+- name: 🇩🇪 Германия | mheidari98_ss | 4.13 Mbps 📺360p
   type: ss
   server: 52.18.192.112
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: lNIprZ7dw/sFCyr5bKcYqpx8x3R7UiuNaL3gcWSdvFk=
   udp: true
-- name: 🇺🇸 США | 0xRadikal_configs.txt_34 | 2.35 Mbps 📺360p
+- name: 🇺🇸 США | 0xRadikal_configs.txt_34 | 2.31 Mbps 📺360p
   type: ss
   server: 45.129.133.209
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇸 США | 10Dream_mix.txt_2 | 1.73 Mbps 📺360p
-  type: ss
-  server: 45.43.206.54
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 США | 10Dream_hamedp-71-Sub_Checker_Creator-final.txt | 0.99 Mbps 📺360p
+- name: 🇺🇸 США | 10Dream_hamedp-71-Sub_Checker_Creator-final.txt | 1.60 Mbps 📺360p
   type: ss
   server: 45.43.206.153
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: '🇷🇺 Россия | https:_config.yaml | 7.11 Mbps 📺360p #2'
+- name: '🇷🇺 Россия | EPODONIOSz_nodes.txt | 8.07 Mbps 📺360p #2'
   type: vless
   server: 136.234.36.154
   port: 443
@@ -380,9 +332,9 @@ proxies:
     short-id: '36042356472229fd'
   grpc-opts:
     grpc-service-name: df15f9ab7ee1
-- name: '🇵🇱 Польша | 10Dream_ipv4_unlimited.yaml | 6.43 Mbps 📺360p #2'
+- name: 🇵🇱 Польша | 10Dream_ipv4_unlimited.yaml | 6.87 Mbps 📺360p
   type: vless
-  server: 185.147.26.218
+  server: 185.147.26.219
   port: 8443
   uuid: e14ada0a-75a3-561e-b714-2d53022f7bfa
   udp: true
@@ -395,22 +347,7 @@ proxies:
     short-id: 'b10536b04c51294d'
   xhttp-opts:
     path: /
-- name: '🇫🇮 Финляндия | elvisl8_merged-clash.yaml_9 | 6.05 Mbps 📺360p #2'
-  type: vless
-  server: 188.68.220.238
-  port: 443
-  uuid: 188f83ee-2c07-410e-b4fa-186cd4e85c19
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  servername: tea-notes.online
-  reality-opts:
-    public-key: 7geNrt8zrhhuHpHU2pXrOUxO9Ru3K_XAWBkW4doP1Do
-    short-id: '9b4763fb945788d6'
-- name: '🇫🇮 Финляндия | 10Dream_whoahaow-rjsxrd-bypass-all.yaml | 5.73 Mbps 📺360p
-    #2'
+- name: '🇫🇮 Финляндия | cbusifabcap_README.md_26 | 6.79 Mbps 📺360p #2'
   type: vless
   server: 37.228.117.66
   port: 443
@@ -418,55 +355,13 @@ proxies:
   udp: true
   tls: true
   network: tcp
-  client-fingerprint: firefox
+  client-fingerprint: chrome
   flow: xtls-rprx-vision
   servername: city-notes.ru
   reality-opts:
     public-key: ElHk6nPKYHoqOKpCjhat3QemQQj-0M1fkPkqlvhd8yE
     short-id: '0ce2fa2646efd228'
-- name: '🇫🇮 Финляндия | 10Dream_ipv4_unlimited.yaml | 5.07 Mbps 📺360p #2'
-  type: vless
-  server: 45.131.41.209
-  port: 443
-  uuid: 188f83ee-2c07-410e-b4fa-186cd4e85c19
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  servername: park-notes.online
-  reality-opts:
-    public-key: 0OWu3q6ENJ_8UHRttMNU_hbpHuo24fFO-RFDGNlBmEE
-    short-id: '468c24cd9125cb78'
-- name: 🇱🇹 Литва | EPODONIOSz_nodes.txt | 4.99 Mbps 📺360p
-  type: vless
-  server: 157.22.192.234
-  port: 443
-  uuid: d96d4e3a-a2ff-4f63-979e-632b79d16fcb
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  servername: www.lamoda.ru
-  reality-opts:
-    public-key: 0QKHNeUlTml7kO4c7nGYQTs8za2_lG1S4m3aRcR0yWg
-    short-id: '14b06766e0c1d3b2'
-- name: '🇫🇷 Франция | EPODONIOSz_nodes.txt | 4.70 Mbps 📺360p #2'
-  type: vless
-  server: 45.8.147.155
-  port: 443
-  uuid: ea773469-7fe9-42fb-9373-a4587bcd29ed
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  servername: www.asus.com
-  reality-opts:
-    public-key: jcB3MqFtGVXmofVa9--aw6gXowR-GkyBUlynqLlBbQA
-    short-id: '66b0cc1f14a27ff9'
-- name: 🇳🇱 Нидерланды | 10Dream_ipv4.txt | 4.70 Mbps 📺360p
+- name: 🇳🇱 Нидерланды | mani-moh_reality.txt | 4.89 Mbps 📺360p
   type: vless
   server: 91.132.190.191
   port: 443
@@ -480,7 +375,35 @@ proxies:
   reality-opts:
     public-key: vWMmS5PpMYt2jF5Y8b2pABi0tkCUvN5SaHMOi8uMHjs
     short-id: '793396d68d218397'
-- name: '🇳🇱 Нидерланды | mheidari98_vless | 4.29 Mbps 📺360p #2'
+- name: 🇫🇷 Франция | 0xRadikal_configs.txt_4 | 4.69 Mbps 📺360p
+  type: vless
+  server: 45.8.147.155
+  port: 443
+  uuid: ea773469-7fe9-42fb-9373-a4587bcd29ed
+  udp: true
+  tls: true
+  network: tcp
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  servername: www.asus.com
+  reality-opts:
+    public-key: jcB3MqFtGVXmofVa9--aw6gXowR-GkyBUlynqLlBbQA
+    short-id: '66b0cc1f14a27ff9'
+- name: '🇫🇮 Финляндия | 10Dream_ipv4_unlimited.yaml | 4.68 Mbps 📺360p #2'
+  type: vless
+  server: 45.131.41.209
+  port: 443
+  uuid: 188f83ee-2c07-410e-b4fa-186cd4e85c19
+  udp: true
+  tls: true
+  network: tcp
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  servername: park-notes.online
+  reality-opts:
+    public-key: 0OWu3q6ENJ_8UHRttMNU_hbpHuo24fFO-RFDGNlBmEE
+    short-id: '468c24cd9125cb78'
+- name: '🇳🇱 Нидерланды | mani-moh_vless.txt | 4.44 Mbps 📺360p #2'
   type: vless
   server: 141.133.200.109
   port: 9443
@@ -495,7 +418,8 @@ proxies:
     public-key: LBe5_y9W6CbViM2AiTa1IxjrlQmrmaaIDGzIk8zyxX4
     short-id: 'e927cb88fe53a2a9'
     support-x25519mlkem768: true
-- name: '🇱🇻 Латвия | gh_all.txt_3 | 4.28 Mbps 📺360p #2'
+- name: '🇱🇻 Латвия | 10Dream_whoahaow-rjsxrd-bypass-all_unlimited.yaml | 4.19 Mbps
+    📺360p #2'
   type: vless
   server: 194.55.245.93
   port: 443
@@ -509,21 +433,7 @@ proxies:
   reality-opts:
     public-key: OO9Wo9lS8krZGRCqE7LfulT1ge4yUvWL18npqlswynI
     short-id: '14cb261561314187'
-- name: 🇱🇻 Латвия | EPODONIOSz_nodes.txt | 4.13 Mbps 📺360p
-  type: vless
-  server: lve.chick-chirik.com
-  port: 443
-  uuid: fe46a700-2331-4940-9b05-21c9d5ae87b1
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  servername: lv-forward-test.chick-chirik.com
-  reality-opts:
-    public-key: OO9Wo9lS8krZGRCqE7LfulT1ge4yUvWL18npqlswynI
-    short-id: '14cb261561314187'
-- name: 🇩🇪 Германия | 0xRadikal_configs.txt_4 | 3.71 Mbps 📺360p
+- name: 🇩🇪 Германия | mheidari98_vless | 3.73 Mbps 📺360p
   type: vless
   server: cdn-84.antiviruses.cc
   port: 443
@@ -537,22 +447,7 @@ proxies:
   reality-opts:
     public-key: gTA-nG-APnxj6Eby-ynDRnJCppV0Ga6twDxUqbXg1yg
     short-id: '59ed248434b1c168'
-    support-x25519mlkem768: true
-- name: 🇩🇪 Германия | Arfench | 3.65 Mbps 📺360p
-  type: vless
-  server: 129.101.102.246
-  port: 443
-  uuid: 9079c417-1540-4e4f-b405-e63aa4df7842
-  udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  servername: starling.antiviruses.cc
-  reality-opts:
-    public-key: JAnDjHKuc2biWdqqXD9nPtARVsR2oJ8DgqpTljhcfUM
-    short-id: '5483a67ef2a63f1a'
-- name: 🇩🇪 Германия | rtwo2_ipv4_only.txt | 3.57 Mbps 📺360p
+- name: '🇩🇪 Германия | rtwo2_ipv4_only.txt | 3.71 Mbps 📺360p #2'
   type: vless
   server: 176.98.176.60
   port: 443
@@ -566,7 +461,7 @@ proxies:
   reality-opts:
     public-key: gTA-nG-APnxj6Eby-ynDRnJCppV0Ga6twDxUqbXg1yg
     short-id: '59ed248434b1c168'
-- name: 🇺🇸 США | igareck_WHITE-CIDR-RU-all-v2rayN.txt | 3.24 Mbps 📺360p
+- name: 🇺🇸 США | igareck_WHITE-CIDR-RU-all-v2rayN.txt | 3.40 Mbps 📺360p
   type: vless
   server: 80.85.155.172
   port: 41449
@@ -580,7 +475,7 @@ proxies:
   reality-opts:
     public-key: EbXSjwJKAI1cmU2TK3af62qS2k58x8Rnct1525c0m1I
     short-id: 'e5f60718293a4b5c'
-- name: '🇳🇱 Нидерланды | rekt0ro_all-clash.yaml | 2.87 Mbps 📺360p #2'
+- name: '🇳🇱 Нидерланды | penhandev_1 | 3.08 Mbps 📺360p #2'
   type: vless
   server: 141.0.187.7
   port: 11443
@@ -594,20 +489,62 @@ proxies:
   reality-opts:
     public-key: 945vNebBQgPKkgABK0nHHRh35q3gVrmaUbShAVBRSWg
     short-id: '21bb339df984afbd'
-- name: '🇨🇦 Канада | looomix_AllProtocols.txt | 2.22 Mbps 📺360p #2'
+- name: 🇱🇻 Латвия | EPODONIOSz_nodes.txt | 2.75 Mbps 📺360p
   type: vless
-  server: 95.81.123.150
-  port: 8443
-  uuid: 3f053e97-3329-459c-bf20-d8c74ca7d03a
+  server: lve.chick-chirik.com
+  port: 443
+  uuid: fe46a700-2331-4940-9b05-21c9d5ae87b1
+  udp: true
+  tls: true
+  network: tcp
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  servername: lv-forward-test.chick-chirik.com
+  reality-opts:
+    public-key: OO9Wo9lS8krZGRCqE7LfulT1ge4yUvWL18npqlswynI
+    short-id: '14cb261561314187'
+- name: 🇫🇷 Франция | SoliSpirit_3 | 1.76 Mbps 📺360p
+  type: vless
+  server: binder.kedrnet-02.ru
+  port: 443
+  uuid: ddf5c7b1-5730-4f9c-996b-e63fcf0a6276
+  udp: true
+  tls: true
+  network: tcp
+  client-fingerprint: chrome
+  servername: binder.kedrnet-02.ru
+  reality-opts:
+    public-key: mdZMAQMBb5zGUIu6i68FpdUJAPoa7QBnNXPy0-RhGEc
+    short-id: 'd472c32579e666bd'
+- name: '🇺🇸 США | looomix_AllProtocols.txt | 1.59 Mbps 📺360p #2'
+  type: vless
+  server: 87.228.92.119
+  port: 39156
+  uuid: bf6acab3-43b1-4bd2-b96f-3033076d3c67
   udp: true
   tls: true
   network: tcp
   client-fingerprint: firefox
-  servername: make-academy.ru
+  flow: xtls-rprx-vision
+  servername: 271406t.us6.brisbyne.shop
   reality-opts:
-    public-key: oRgfT_i7AzI-jnMtdxD1rUTQPTYZYQT2azgGN4xyMWs
-    short-id: '11fabcaec9235f38'
-- name: '🇵🇱 Польша | mani-moh_reality.txt | 2.04 Mbps 📺360p #2'
+    public-key: -KBzt9ibCbViMEiRz52IkmCdOzH1FPK8rNcH7gtuYQ4
+    short-id: '692d9ed6155c3a47'
+- name: 🇩🇪 Германия | Arfench | 1.54 Mbps 📺360p
+  type: vless
+  server: 129.101.102.246
+  port: 443
+  uuid: 9079c417-1540-4e4f-b405-e63aa4df7842
+  udp: true
+  tls: true
+  network: tcp
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  servername: starling.antiviruses.cc
+  reality-opts:
+    public-key: JAnDjHKuc2biWdqqXD9nPtARVsR2oJ8DgqpTljhcfUM
+    short-id: '5483a67ef2a63f1a'
+- name: '🇵🇱 Польша | https:_config.yaml | 1.36 Mbps 📺360p #2'
   type: vless
   server: 136.234.36.148
   port: 64029
@@ -622,77 +559,70 @@ proxies:
     short-id: 'ed2826587d6cd9a7'
   grpc-opts:
     grpc-service-name: a3bc68a87656
-- name: '🇺🇸 США | gh_all.yaml_2 | 1.57 Mbps 📺360p #2'
-  type: vless
-  server: 87.228.92.119
-  port: 39156
-  uuid: bf6acab3-43b1-4bd2-b96f-3033076d3c67
+- name: 🇩🇪 Германия | sub_9 | 5.34 Mbps 📺360p
+  type: ss
+  server: 47.245.163.238
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
   udp: true
-  tls: true
-  network: tcp
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  servername: 271406t.us6.brisbyne.shop
-  reality-opts:
-    public-key: -KBzt9ibCbViMEiRz52IkmCdOzH1FPK8rNcH7gtuYQ4
-    short-id: '692d9ed6155c3a47'
-- name: 🇩🇪 Германия | rtwo2_ipv4_only.txt | 4.68 Mbps 📺360p
+- name: 🇩🇪 Германия | rtwo2_ipv4_only.txt | 4.44 Mbps 📺360p
   type: ss
   server: 15.237.177.156
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
   udp: true
-- name: 🇩🇪 Германия | mix-free-sub | 4.41 Mbps 📺360p
+- name: 🇩🇪 Германия | mix-free-sub | 4.42 Mbps 📺360p
   type: ss
   server: 15.237.214.186
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
   udp: true
-- name: '🇩🇪 Германия | mix-free-sub | 4.41 Mbps 📺360p #2'
+- name: '🇩🇪 Германия | mix-free-sub | 4.42 Mbps 📺360p #2'
   type: ss
   server: 15.237.180.18
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
   udp: true
-- name: 🇩🇪 Германия | NiREvil | 4.01 Mbps 📺360p
-  type: ss
-  server: 108.129.251.196
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: EPtcvS7bapHc9outEx40+em4XrfUNve+bNoKXkzenqY=
-  udp: true
-- name: '🇩🇪 Германия | mheidari98_ss | 3.81 Mbps 📺360p #2'
+- name: '🇩🇪 Германия | mheidari98_ss | 4.13 Mbps 📺360p #2'
   type: ss
   server: 52.18.192.112
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: lNIprZ7dw/sFCyr5bKcYqpx8x3R7UiuNaL3gcWSdvFk=
   udp: true
-- name: 🇺🇸 США | 10Dream_mix.txt_2 | 2.26 Mbps 📺360p
+- name: 🇩🇪 Германия | NiREvil | 4.04 Mbps 📺360p
+  type: ss
+  server: 108.129.251.196
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: EPtcvS7bapHc9outEx40+em4XrfUNve+bNoKXkzenqY=
+  udp: true
+- name: '🇺🇸 США | 0xRadikal_configs.txt_34 | 2.31 Mbps 📺360p #2'
   type: ss
   server: 45.129.133.209
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇸 США | pie-with-jam_1.txt | 1.97 Mbps 📺360p
+- name: 🇺🇸 США | pie-with-jam_1.txt | 2.01 Mbps 📺360p
   type: ss
   server: 104.247.222.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: '🇺🇸 США | 10Dream_mix.txt_2 | 1.73 Mbps 📺360p #2'
+- name: '🇺🇸 США | 10Dream_mix.txt_2 | 1.86 Mbps 📺360p #2'
   type: ss
-  server: 45.43.206.54
+  server: 173.232.201.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: '🇺🇸 США | 10Dream_hamedp-71-Sub_Checker_Creator-final.txt | 0.99 Mbps 📺360p
+- name: '🇺🇸 США | 10Dream_hamedp-71-Sub_Checker_Creator-final.txt | 1.60 Mbps 📺360p
     #2'
   type: ss
   server: 45.43.206.153
@@ -756,10 +686,39 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
+- name: 🇩🇪 Германия | 10Dream_10ium-telegram-configs-collector-reality_2 | 14.30 Mbps
+    📺720p
+  type: vless
+  server: 45.8.146.172
+  port: 443
+  uuid: 75c597e2-f34e-41b0-acf9-5b6bc05f7ec7
+  udp: true
+  tls: true
+  network: tcp
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  servername: www.logitech.com
+  reality-opts:
+    public-key: RPpZBgbYec03gpZKXBxGFfUnyufczcEsMwi_OFXCiDg
+    short-id: f78bf48629ccc913
 - name: 🇩🇰 Дания | 10Dream_0xRadikal-Free-v2ray-secure_unlimited.yaml | 13.89 Mbps
     📺1080p
   type: vless
   server: 31.77.118.7
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  network: tcp
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇳🇱 Нидерланды | ChatGPT-053 | 13.21 Mbps 📺720p
+  type: vless
+  server: 95.155.131.88
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
@@ -809,57 +768,59 @@ proxy-groups:
 - name: 🌍 Без РФ
   type: url-test
   proxies:
-  - 🇵🇱 Польша | mani-moh_cdn-ws-grpc.txt | 11.09 Mbps 📺1080p
-  - 🇸🇪 Швеция | EPODONIOSz_nodes.txt | 7.40 Mbps 📺360p
-  - 🇵🇱 Польша | 10Dream_ipv4_unlimited.yaml | 6.43 Mbps 📺360p
-  - '🇵🇱 Польша | 10Dream_ipv4_unlimited.yaml | 6.43 Mbps 📺360p #2'
-  - 🇫🇮 Финляндия | elvisl8_merged-clash.yaml_9 | 6.05 Mbps 📺360p
-  - '🇫🇮 Финляндия | elvisl8_merged-clash.yaml_9 | 6.05 Mbps 📺360p #2'
-  - 🇫🇮 Финляндия | 10Dream_whoahaow-rjsxrd-bypass-all.yaml | 5.73 Mbps 📺360p
-  - '🇫🇮 Финляндия | 10Dream_whoahaow-rjsxrd-bypass-all.yaml | 5.73 Mbps 📺360p #2'
-  - 🇱🇹 Литва | api_alive_bs.txt | 5.33 Mbps 📺360p
-  - 🇫🇮 Финляндия | 10Dream_ipv4_unlimited.yaml | 5.07 Mbps 📺360p
-  - '🇫🇮 Финляндия | 10Dream_ipv4_unlimited.yaml | 5.07 Mbps 📺360p #2'
-  - 🇳🇱 Нидерланды | 0xRadikal_configs.txt_4 | 5.06 Mbps 📺360p
-  - 🇱🇹 Литва | EPODONIOSz_nodes.txt | 4.99 Mbps 📺360p
-  - 🇫🇷 Франция | EPODONIOSz_nodes.txt | 4.70 Mbps 📺360p
-  - '🇫🇷 Франция | EPODONIOSz_nodes.txt | 4.70 Mbps 📺360p #2'
-  - 🇳🇱 Нидерланды | 10Dream_ipv4.txt | 4.70 Mbps 📺360p
-  - 🇳🇱 Нидерланды | mheidari98_vless | 4.29 Mbps 📺360p
-  - '🇳🇱 Нидерланды | mheidari98_vless | 4.29 Mbps 📺360p #2'
-  - 🇱🇻 Латвия | gh_all.txt_3 | 4.28 Mbps 📺360p
-  - '🇱🇻 Латвия | gh_all.txt_3 | 4.28 Mbps 📺360p #2'
-  - 🇱🇻 Латвия | EPODONIOSz_nodes.txt | 4.13 Mbps 📺360p
-  - 🇩🇪 Германия | 10Dream_0xRadikal-Free-v2ray-secure_unlimited.yaml | 3.73 Mbps 📺360p
-  - 🇩🇪 Германия | 0xRadikal_configs.txt_4 | 3.71 Mbps 📺360p
-  - 🇩🇪 Германия | Arfench | 3.65 Mbps 📺360p
-  - 🇩🇪 Германия | rtwo2_ipv4_only.txt | 3.57 Mbps 📺360p
-  - 🇺🇸 США | mani-moh_iran-optimized.txt | 3.37 Mbps 📺360p
-  - 🇺🇸 США | igareck_WHITE-CIDR-RU-all-v2rayN.txt | 3.24 Mbps 📺360p
-  - 🇳🇱 Нидерланды | rekt0ro_all-clash.yaml | 2.87 Mbps 📺360p
-  - '🇳🇱 Нидерланды | rekt0ro_all-clash.yaml | 2.87 Mbps 📺360p #2'
-  - 🇨🇦 Канада | looomix_AllProtocols.txt | 2.22 Mbps 📺360p
-  - '🇨🇦 Канада | looomix_AllProtocols.txt | 2.22 Mbps 📺360p #2'
-  - 🇵🇱 Польша | mani-moh_reality.txt | 2.04 Mbps 📺360p
-  - '🇵🇱 Польша | mani-moh_reality.txt | 2.04 Mbps 📺360p #2'
-  - 🇩🇪 Германия | rtwo2_ipv4_only.txt | 4.68 Mbps 📺360p
-  - 🇩🇪 Германия | mix-free-sub | 4.41 Mbps 📺360p
-  - '🇩🇪 Германия | mix-free-sub | 4.41 Mbps 📺360p #2'
-  - 🇩🇪 Германия | NiREvil | 4.01 Mbps 📺360p
-  - 🇩🇪 Германия | mheidari98_ss | 3.81 Mbps 📺360p
-  - '🇩🇪 Германия | mheidari98_ss | 3.81 Mbps 📺360p #2'
-  - 🇺🇸 США | 0xRadikal_configs.txt_34 | 2.35 Mbps 📺360p
-  - 🇺🇸 США | 10Dream_mix.txt_2 | 2.26 Mbps 📺360p
-  - 🇺🇸 США | gh_all.yaml_2 | 1.57 Mbps 📺360p
-  - '🇺🇸 США | gh_all.yaml_2 | 1.57 Mbps 📺360p #2'
-  - 🇺🇸 США | pie-with-jam_1.txt | 1.97 Mbps 📺360p
-  - 🇺🇸 США | 10Dream_mix.txt_2 | 1.73 Mbps 📺360p
-  - '🇺🇸 США | 10Dream_mix.txt_2 | 1.73 Mbps 📺360p #2'
-  - 🇺🇸 США | 10Dream_hamedp-71-Sub_Checker_Creator-final.txt | 0.99 Mbps 📺360p
-  - '🇺🇸 США | 10Dream_hamedp-71-Sub_Checker_Creator-final.txt | 0.99 Mbps 📺360p #2'
+  - 🇵🇱 Польша | mheidari98_vless | 16.48 Mbps 📺1080p
+  - '🇵🇱 Польша | mheidari98_vless | 16.48 Mbps 📺1080p #2'
+  - 🇸🇪 Швеция | EPODONIOSz_nodes.txt | 7.89 Mbps 📺360p
+  - 🇵🇱 Польша | 10Dream_ipv4_unlimited.yaml | 6.87 Mbps 📺360p
+  - 🇫🇮 Финляндия | cbusifabcap_README.md_26 | 6.79 Mbps 📺360p
+  - '🇫🇮 Финляндия | cbusifabcap_README.md_26 | 6.79 Mbps 📺360p #2'
+  - 🇳🇱 Нидерланды | mani-moh_reality.txt | 4.89 Mbps 📺360p
+  - 🇫🇷 Франция | mani-moh_fr.txt | 4.88 Mbps 📺360p
+  - 🇫🇷 Франция | 0xRadikal_configs.txt_4 | 4.69 Mbps 📺360p
+  - 🇫🇮 Финляндия | 10Dream_ipv4_unlimited.yaml | 4.68 Mbps 📺360p
+  - '🇫🇮 Финляндия | 10Dream_ipv4_unlimited.yaml | 4.68 Mbps 📺360p #2'
+  - 🇳🇱 Нидерланды | mani-moh_vless.txt | 4.44 Mbps 📺360p
+  - '🇳🇱 Нидерланды | mani-moh_vless.txt | 4.44 Mbps 📺360p #2'
+  - 🇱🇻 Латвия | 10Dream_whoahaow-rjsxrd-bypass-all_unlimited.yaml | 4.19 Mbps 📺360p
+  - '🇱🇻 Латвия | 10Dream_whoahaow-rjsxrd-bypass-all_unlimited.yaml | 4.19 Mbps 📺360p
+    #2'
+  - 🇩🇪 Германия | 10Dream_0xRadikal-Free-v2ray-secure_unlimited.yaml | 3.92 Mbps 📺360p
+  - 🇩🇪 Германия | mheidari98_vless | 3.73 Mbps 📺360p
+  - 🇩🇪 Германия | rtwo2_ipv4_only.txt | 3.71 Mbps 📺360p
+  - '🇩🇪 Германия | rtwo2_ipv4_only.txt | 3.71 Mbps 📺360p #2'
+  - 🇺🇸 США | mani-moh_iran-optimized.txt | 3.47 Mbps 📺360p
+  - 🇺🇸 США | igareck_WHITE-CIDR-RU-all-v2rayN.txt | 3.40 Mbps 📺360p
+  - 🇳🇱 Нидерланды | penhandev_1 | 3.08 Mbps 📺360p
+  - '🇳🇱 Нидерланды | penhandev_1 | 3.08 Mbps 📺360p #2'
+  - 🇱🇻 Латвия | EPODONIOSz_nodes.txt | 2.75 Mbps 📺360p
+  - 🇩🇪 Германия | sub_9 | 5.34 Mbps 📺360p
+  - 🇩🇪 Германия | rtwo2_ipv4_only.txt | 4.44 Mbps 📺360p
+  - 🇩🇪 Германия | mix-free-sub | 4.42 Mbps 📺360p
+  - '🇩🇪 Германия | mix-free-sub | 4.42 Mbps 📺360p #2'
+  - 🇩🇪 Германия | mheidari98_ss | 4.13 Mbps 📺360p
+  - '🇩🇪 Германия | mheidari98_ss | 4.13 Mbps 📺360p #2'
+  - 🇩🇪 Германия | NiREvil | 4.04 Mbps 📺360p
+  - 🇺🇸 США | 0xRadikal_configs.txt_34 | 2.31 Mbps 📺360p
+  - '🇺🇸 США | 0xRadikal_configs.txt_34 | 2.31 Mbps 📺360p #2'
+  - 🇺🇸 США | pie-with-jam_1.txt | 2.01 Mbps 📺360p
+  - 🇫🇷 Франция | SoliSpirit_3 | 1.76 Mbps 📺360p
+  - 🇺🇸 США | looomix_AllProtocols.txt | 1.59 Mbps 📺360p
+  - '🇺🇸 США | looomix_AllProtocols.txt | 1.59 Mbps 📺360p #2'
+  - 🇩🇪 Германия | Arfench | 1.54 Mbps 📺360p
+  - 🇵🇱 Польша | https:_config.yaml | 1.36 Mbps 📺360p
+  - '🇵🇱 Польша | https:_config.yaml | 1.36 Mbps 📺360p #2'
+  - '🇺🇸 США | 10Dream_mix.txt_2 | 1.86 Mbps 📺360p #2'
+  - 🇺🇸 США | 10Dream_hamedp-71-Sub_Checker_Creator-final.txt | 1.60 Mbps 📺360p
+  - '🇺🇸 США | 10Dream_hamedp-71-Sub_Checker_Creator-final.txt | 1.60 Mbps 📺360p #2'
+  - 🇩🇪 Германия | 10Dream_10ium-telegram-configs-collector-reality_2 | 14.30 Mbps
+    📺720p
   - 🇩🇰 Дания | 10Dream_0xRadikal-Free-v2ray-secure_unlimited.yaml | 13.89 Mbps 📺1080p
+  - 🇳🇱 Нидерланды | ChatGPT-053 | 13.21 Mbps 📺720p
   - '🇩🇪 Германия | 10Dream_VOID-Anonymity-V.O.I.D-VPN_Bypass-url_work.txt_2 | 12.84
     Mbps 📺720p #2'
+  - 🇩🇪 Германия | 10Dream_mix.txt_2 | 13.84 Mbps 📺720p
+  - 🇳🇱 Нидерланды | Barabama_merged.txt | 12.59 Mbps 📺720p
+  - 🇳🇱 Нидерланды | 0xRadikal_configs.txt_34 | 12.35 Mbps 📺720p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -868,23 +829,19 @@ proxy-groups:
   type: select
   proxies:
   - ⚡ Авто ИИ
-  - '🇫🇮 Финляндия | elvisl8_merged-clash.yaml_9 | 6.05 Mbps 📺360p #2'
-  - 🇫🇮 Финляндия | elvisl8_merged-clash.yaml_9 | 6.05 Mbps 📺360p
-  - 🇩🇪 Германия | 10Dream_0xRadikal-Free-v2ray-secure_unlimited.yaml | 3.73 Mbps 📺360p
-  - 🇩🇪 Германия | 0xRadikal_configs.txt_4 | 3.71 Mbps 📺360p
-  - 🇩🇪 Германия | rtwo2_ipv4_only.txt | 3.57 Mbps 📺360p
-  - 🇳🇱 Нидерланды | mheidari98_vless | 4.29 Mbps 📺360p
-  - '🇳🇱 Нидерланды | mheidari98_vless | 4.29 Mbps 📺360p #2'
-  - '🇨🇦 Канада | looomix_AllProtocols.txt | 2.22 Mbps 📺360p #2'
-  - 🇨🇦 Канада | looomix_AllProtocols.txt | 2.22 Mbps 📺360p
-  - '🇺🇸 США | gh_all.yaml_2 | 1.57 Mbps 📺360p #2'
-  - 🇺🇸 США | gh_all.yaml_2 | 1.57 Mbps 📺360p
-  - '🇵🇱 Польша | mani-moh_reality.txt | 2.04 Mbps 📺360p #2'
-  - 🇵🇱 Польша | mani-moh_reality.txt | 2.04 Mbps 📺360p
-  - 🇺🇸 США | 0xRadikal_configs.txt_34 | 2.35 Mbps 📺360p
-  - 🇺🇸 США | 10Dream_mix.txt_2 | 2.26 Mbps 📺360p
-  - '🇺🇸 США | 10Dream_hamedp-71-Sub_Checker_Creator-final.txt | 0.99 Mbps 📺360p #2'
-  - 🇺🇸 США | 10Dream_hamedp-71-Sub_Checker_Creator-final.txt | 0.99 Mbps 📺360p
+  - 🇩🇪 Германия | 10Dream_0xRadikal-Free-v2ray-secure_unlimited.yaml | 3.92 Mbps 📺360p
+  - 🇩🇪 Германия | mheidari98_vless | 3.73 Mbps 📺360p
+  - 🇩🇪 Германия | rtwo2_ipv4_only.txt | 3.71 Mbps 📺360p
+  - '🇩🇪 Германия | rtwo2_ipv4_only.txt | 3.71 Mbps 📺360p #2'
+  - 🇳🇱 Нидерланды | mani-moh_vless.txt | 4.44 Mbps 📺360p
+  - '🇳🇱 Нидерланды | mani-moh_vless.txt | 4.44 Mbps 📺360p #2'
+  - '🇺🇸 США | looomix_AllProtocols.txt | 1.59 Mbps 📺360p #2'
+  - 🇺🇸 США | looomix_AllProtocols.txt | 1.59 Mbps 📺360p
+  - 🇺🇸 США | 0xRadikal_configs.txt_34 | 2.31 Mbps 📺360p
+  - '🇺🇸 США | 0xRadikal_configs.txt_34 | 2.31 Mbps 📺360p #2'
+  - '🇺🇸 США | 10Dream_mix.txt_2 | 1.86 Mbps 📺360p #2'
+  - '🇵🇱 Польша | https:_config.yaml | 1.36 Mbps 📺360p #2'
+  - 🇵🇱 Польша | https:_config.yaml | 1.36 Mbps 📺360p
   - 🇩🇪 Германия | 10Dream_mix.txt_2 | 13.84 Mbps 📺720p
   - 🇳🇱 Нидерланды | Barabama_merged.txt | 12.59 Mbps 📺720p
   - 🇳🇱 Нидерланды | 0xRadikal_configs.txt_34 | 12.35 Mbps 📺720p
@@ -899,23 +856,19 @@ proxy-groups:
   lazy: true
   expected-status: '204'
   proxies:
-  - '🇫🇮 Финляндия | elvisl8_merged-clash.yaml_9 | 6.05 Mbps 📺360p #2'
-  - 🇫🇮 Финляндия | elvisl8_merged-clash.yaml_9 | 6.05 Mbps 📺360p
-  - 🇩🇪 Германия | 10Dream_0xRadikal-Free-v2ray-secure_unlimited.yaml | 3.73 Mbps 📺360p
-  - 🇩🇪 Германия | 0xRadikal_configs.txt_4 | 3.71 Mbps 📺360p
-  - 🇩🇪 Германия | rtwo2_ipv4_only.txt | 3.57 Mbps 📺360p
-  - 🇳🇱 Нидерланды | mheidari98_vless | 4.29 Mbps 📺360p
-  - '🇳🇱 Нидерланды | mheidari98_vless | 4.29 Mbps 📺360p #2'
-  - '🇨🇦 Канада | looomix_AllProtocols.txt | 2.22 Mbps 📺360p #2'
-  - 🇨🇦 Канада | looomix_AllProtocols.txt | 2.22 Mbps 📺360p
-  - '🇺🇸 США | gh_all.yaml_2 | 1.57 Mbps 📺360p #2'
-  - 🇺🇸 США | gh_all.yaml_2 | 1.57 Mbps 📺360p
-  - '🇵🇱 Польша | mani-moh_reality.txt | 2.04 Mbps 📺360p #2'
-  - 🇵🇱 Польша | mani-moh_reality.txt | 2.04 Mbps 📺360p
-  - 🇺🇸 США | 0xRadikal_configs.txt_34 | 2.35 Mbps 📺360p
-  - 🇺🇸 США | 10Dream_mix.txt_2 | 2.26 Mbps 📺360p
-  - '🇺🇸 США | 10Dream_hamedp-71-Sub_Checker_Creator-final.txt | 0.99 Mbps 📺360p #2'
-  - 🇺🇸 США | 10Dream_hamedp-71-Sub_Checker_Creator-final.txt | 0.99 Mbps 📺360p
+  - 🇩🇪 Германия | 10Dream_0xRadikal-Free-v2ray-secure_unlimited.yaml | 3.92 Mbps 📺360p
+  - 🇩🇪 Германия | mheidari98_vless | 3.73 Mbps 📺360p
+  - 🇩🇪 Германия | rtwo2_ipv4_only.txt | 3.71 Mbps 📺360p
+  - '🇩🇪 Германия | rtwo2_ipv4_only.txt | 3.71 Mbps 📺360p #2'
+  - 🇳🇱 Нидерланды | mani-moh_vless.txt | 4.44 Mbps 📺360p
+  - '🇳🇱 Нидерланды | mani-moh_vless.txt | 4.44 Mbps 📺360p #2'
+  - '🇺🇸 США | looomix_AllProtocols.txt | 1.59 Mbps 📺360p #2'
+  - 🇺🇸 США | looomix_AllProtocols.txt | 1.59 Mbps 📺360p
+  - 🇺🇸 США | 0xRadikal_configs.txt_34 | 2.31 Mbps 📺360p
+  - '🇺🇸 США | 0xRadikal_configs.txt_34 | 2.31 Mbps 📺360p #2'
+  - '🇺🇸 США | 10Dream_mix.txt_2 | 1.86 Mbps 📺360p #2'
+  - '🇵🇱 Польша | https:_config.yaml | 1.36 Mbps 📺360p #2'
+  - 🇵🇱 Польша | https:_config.yaml | 1.36 Mbps 📺360p
   - 🇩🇪 Германия | 10Dream_mix.txt_2 | 13.84 Mbps 📺720p
   - 🇳🇱 Нидерланды | Barabama_merged.txt | 12.59 Mbps 📺720p
   - 🇳🇱 Нидерланды | 0xRadikal_configs.txt_34 | 12.35 Mbps 📺720p
@@ -925,9 +878,7 @@ proxy-groups:
   type: select
   proxies:
   - 🗺 🇩🇪 Германия
-  - 🗺 🇨🇦 Канада
   - 🗺 🇱🇻 Латвия
-  - 🗺 🇱🇹 Литва
   - 🗺 🇳🇱 Нидерланды
   - 🗺 🇵🇱 Польша
   - 🗺 🇺🇸 США
@@ -937,8 +888,8 @@ proxy-groups:
 - name: 🇷🇺 Только РФ
   type: url-test
   proxies:
-  - 🇷🇺 Россия | https:_config.yaml | 7.11 Mbps 📺360p
-  - '🇷🇺 Россия | https:_config.yaml | 7.11 Mbps 📺360p #2'
+  - 🇷🇺 Россия | EPODONIOSz_nodes.txt | 8.07 Mbps 📺360p
+  - '🇷🇺 Россия | EPODONIOSz_nodes.txt | 8.07 Mbps 📺360p #2'
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -946,56 +897,52 @@ proxy-groups:
 - name: 🌐 Все серверы
   type: url-test
   proxies:
-  - 🇵🇱 Польша | mani-moh_cdn-ws-grpc.txt | 11.09 Mbps 📺1080p
-  - 🇷🇺 Россия | https:_config.yaml | 7.11 Mbps 📺360p
-  - 🇸🇪 Швеция | EPODONIOSz_nodes.txt | 7.40 Mbps 📺360p
-  - 🇵🇱 Польша | 10Dream_ipv4_unlimited.yaml | 6.43 Mbps 📺360p
-  - 🇫🇮 Финляндия | 10Dream_ipv4_unlimited.yaml | 5.07 Mbps 📺360p
-  - 🇫🇮 Финляндия | elvisl8_merged-clash.yaml_9 | 6.05 Mbps 📺360p
-  - 🇫🇮 Финляндия | 10Dream_whoahaow-rjsxrd-bypass-all.yaml | 5.73 Mbps 📺360p
-  - 🇱🇹 Литва | api_alive_bs.txt | 5.33 Mbps 📺360p
-  - 🇳🇱 Нидерланды | 0xRadikal_configs.txt_4 | 5.06 Mbps 📺360p
-  - 🇫🇷 Франция | EPODONIOSz_nodes.txt | 4.70 Mbps 📺360p
-  - 🇳🇱 Нидерланды | mheidari98_vless | 4.29 Mbps 📺360p
-  - 🇱🇻 Латвия | gh_all.txt_3 | 4.28 Mbps 📺360p
-  - 🇩🇪 Германия | 10Dream_0xRadikal-Free-v2ray-secure_unlimited.yaml | 3.73 Mbps 📺360p
-  - 🇳🇱 Нидерланды | rekt0ro_all-clash.yaml | 2.87 Mbps 📺360p
-  - 🇺🇸 США | mani-moh_iran-optimized.txt | 3.37 Mbps 📺360p
-  - 🇵🇱 Польша | mani-moh_reality.txt | 2.04 Mbps 📺360p
-  - 🇨🇦 Канада | looomix_AllProtocols.txt | 2.22 Mbps 📺360p
-  - 🇺🇸 США | gh_all.yaml_2 | 1.57 Mbps 📺360p
-  - 🇩🇪 Германия | mheidari98_ss | 3.81 Mbps 📺360p
-  - 🇺🇸 США | 0xRadikal_configs.txt_34 | 2.35 Mbps 📺360p
-  - 🇺🇸 США | 10Dream_mix.txt_2 | 1.73 Mbps 📺360p
-  - 🇺🇸 США | 10Dream_hamedp-71-Sub_Checker_Creator-final.txt | 0.99 Mbps 📺360p
-  - '🇷🇺 Россия | https:_config.yaml | 7.11 Mbps 📺360p #2'
-  - '🇵🇱 Польша | 10Dream_ipv4_unlimited.yaml | 6.43 Mbps 📺360p #2'
-  - '🇫🇮 Финляндия | elvisl8_merged-clash.yaml_9 | 6.05 Mbps 📺360p #2'
-  - '🇫🇮 Финляндия | 10Dream_whoahaow-rjsxrd-bypass-all.yaml | 5.73 Mbps 📺360p #2'
-  - '🇫🇮 Финляндия | 10Dream_ipv4_unlimited.yaml | 5.07 Mbps 📺360p #2'
-  - 🇱🇹 Литва | EPODONIOSz_nodes.txt | 4.99 Mbps 📺360p
-  - '🇫🇷 Франция | EPODONIOSz_nodes.txt | 4.70 Mbps 📺360p #2'
-  - 🇳🇱 Нидерланды | 10Dream_ipv4.txt | 4.70 Mbps 📺360p
-  - '🇳🇱 Нидерланды | mheidari98_vless | 4.29 Mbps 📺360p #2'
-  - '🇱🇻 Латвия | gh_all.txt_3 | 4.28 Mbps 📺360p #2'
-  - 🇱🇻 Латвия | EPODONIOSz_nodes.txt | 4.13 Mbps 📺360p
-  - 🇩🇪 Германия | 0xRadikal_configs.txt_4 | 3.71 Mbps 📺360p
-  - 🇩🇪 Германия | Arfench | 3.65 Mbps 📺360p
-  - 🇩🇪 Германия | rtwo2_ipv4_only.txt | 3.57 Mbps 📺360p
-  - 🇺🇸 США | igareck_WHITE-CIDR-RU-all-v2rayN.txt | 3.24 Mbps 📺360p
-  - '🇳🇱 Нидерланды | rekt0ro_all-clash.yaml | 2.87 Mbps 📺360p #2'
-  - '🇨🇦 Канада | looomix_AllProtocols.txt | 2.22 Mbps 📺360p #2'
-  - '🇵🇱 Польша | mani-moh_reality.txt | 2.04 Mbps 📺360p #2'
-  - '🇺🇸 США | gh_all.yaml_2 | 1.57 Mbps 📺360p #2'
-  - 🇩🇪 Германия | rtwo2_ipv4_only.txt | 4.68 Mbps 📺360p
-  - 🇩🇪 Германия | mix-free-sub | 4.41 Mbps 📺360p
-  - '🇩🇪 Германия | mix-free-sub | 4.41 Mbps 📺360p #2'
-  - 🇩🇪 Германия | NiREvil | 4.01 Mbps 📺360p
-  - '🇩🇪 Германия | mheidari98_ss | 3.81 Mbps 📺360p #2'
-  - 🇺🇸 США | 10Dream_mix.txt_2 | 2.26 Mbps 📺360p
-  - 🇺🇸 США | pie-with-jam_1.txt | 1.97 Mbps 📺360p
-  - '🇺🇸 США | 10Dream_mix.txt_2 | 1.73 Mbps 📺360p #2'
-  - '🇺🇸 США | 10Dream_hamedp-71-Sub_Checker_Creator-final.txt | 0.99 Mbps 📺360p #2'
+  - 🇵🇱 Польша | mheidari98_vless | 16.48 Mbps 📺1080p
+  - '🇵🇱 Польша | mheidari98_vless | 16.48 Mbps 📺1080p #2'
+  - 🇷🇺 Россия | EPODONIOSz_nodes.txt | 8.07 Mbps 📺360p
+  - 🇸🇪 Швеция | EPODONIOSz_nodes.txt | 7.89 Mbps 📺360p
+  - 🇫🇮 Финляндия | cbusifabcap_README.md_26 | 6.79 Mbps 📺360p
+  - 🇫🇮 Финляндия | 10Dream_ipv4_unlimited.yaml | 4.68 Mbps 📺360p
+  - 🇫🇷 Франция | mani-moh_fr.txt | 4.88 Mbps 📺360p
+  - 🇳🇱 Нидерланды | mani-moh_vless.txt | 4.44 Mbps 📺360p
+  - 🇱🇻 Латвия | 10Dream_whoahaow-rjsxrd-bypass-all_unlimited.yaml | 4.19 Mbps 📺360p
+  - 🇳🇱 Нидерланды | penhandev_1 | 3.08 Mbps 📺360p
+  - 🇩🇪 Германия | 10Dream_0xRadikal-Free-v2ray-secure_unlimited.yaml | 3.92 Mbps 📺360p
+  - 🇩🇪 Германия | rtwo2_ipv4_only.txt | 3.71 Mbps 📺360p
+  - 🇺🇸 США | mani-moh_iran-optimized.txt | 3.47 Mbps 📺360p
+  - 🇵🇱 Польша | https:_config.yaml | 1.36 Mbps 📺360p
+  - 🇺🇸 США | looomix_AllProtocols.txt | 1.59 Mbps 📺360p
+  - 🇩🇪 Германия | mheidari98_ss | 4.13 Mbps 📺360p
+  - 🇺🇸 США | 0xRadikal_configs.txt_34 | 2.31 Mbps 📺360p
+  - 🇺🇸 США | 10Dream_hamedp-71-Sub_Checker_Creator-final.txt | 1.60 Mbps 📺360p
+  - '🇷🇺 Россия | EPODONIOSz_nodes.txt | 8.07 Mbps 📺360p #2'
+  - 🇵🇱 Польша | 10Dream_ipv4_unlimited.yaml | 6.87 Mbps 📺360p
+  - '🇫🇮 Финляндия | cbusifabcap_README.md_26 | 6.79 Mbps 📺360p #2'
+  - 🇳🇱 Нидерланды | mani-moh_reality.txt | 4.89 Mbps 📺360p
+  - 🇫🇷 Франция | 0xRadikal_configs.txt_4 | 4.69 Mbps 📺360p
+  - '🇫🇮 Финляндия | 10Dream_ipv4_unlimited.yaml | 4.68 Mbps 📺360p #2'
+  - '🇳🇱 Нидерланды | mani-moh_vless.txt | 4.44 Mbps 📺360p #2'
+  - '🇱🇻 Латвия | 10Dream_whoahaow-rjsxrd-bypass-all_unlimited.yaml | 4.19 Mbps 📺360p
+    #2'
+  - 🇩🇪 Германия | mheidari98_vless | 3.73 Mbps 📺360p
+  - '🇩🇪 Германия | rtwo2_ipv4_only.txt | 3.71 Mbps 📺360p #2'
+  - 🇺🇸 США | igareck_WHITE-CIDR-RU-all-v2rayN.txt | 3.40 Mbps 📺360p
+  - '🇳🇱 Нидерланды | penhandev_1 | 3.08 Mbps 📺360p #2'
+  - 🇱🇻 Латвия | EPODONIOSz_nodes.txt | 2.75 Mbps 📺360p
+  - 🇫🇷 Франция | SoliSpirit_3 | 1.76 Mbps 📺360p
+  - '🇺🇸 США | looomix_AllProtocols.txt | 1.59 Mbps 📺360p #2'
+  - 🇩🇪 Германия | Arfench | 1.54 Mbps 📺360p
+  - '🇵🇱 Польша | https:_config.yaml | 1.36 Mbps 📺360p #2'
+  - 🇩🇪 Германия | sub_9 | 5.34 Mbps 📺360p
+  - 🇩🇪 Германия | rtwo2_ipv4_only.txt | 4.44 Mbps 📺360p
+  - 🇩🇪 Германия | mix-free-sub | 4.42 Mbps 📺360p
+  - '🇩🇪 Германия | mix-free-sub | 4.42 Mbps 📺360p #2'
+  - '🇩🇪 Германия | mheidari98_ss | 4.13 Mbps 📺360p #2'
+  - 🇩🇪 Германия | NiREvil | 4.04 Mbps 📺360p
+  - '🇺🇸 США | 0xRadikal_configs.txt_34 | 2.31 Mbps 📺360p #2'
+  - 🇺🇸 США | pie-with-jam_1.txt | 2.01 Mbps 📺360p
+  - '🇺🇸 США | 10Dream_mix.txt_2 | 1.86 Mbps 📺360p #2'
+  - '🇺🇸 США | 10Dream_hamedp-71-Sub_Checker_Creator-final.txt | 1.60 Mbps 📺360p #2'
   - 🇩🇪 Германия | 10Dream_mix.txt_2 | 13.84 Mbps 📺720p
   - 🇳🇱 Нидерланды | Barabama_merged.txt | 12.59 Mbps 📺720p
   - 🇳🇱 Нидерланды | 0xRadikal_configs.txt_34 | 12.35 Mbps 📺720p
@@ -1008,7 +955,8 @@ proxy-groups:
 - name: 📺 YouTube 1080
   type: url-test
   proxies:
-  - 🇵🇱 Польша | mani-moh_cdn-ws-grpc.txt | 11.09 Mbps 📺1080p
+  - 🇵🇱 Польша | mheidari98_vless | 16.48 Mbps 📺1080p
+  - '🇵🇱 Польша | mheidari98_vless | 16.48 Mbps 📺1080p #2'
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -1016,26 +964,19 @@ proxy-groups:
 - name: 🗺 🇩🇪 Германия
   type: url-test
   proxies:
-  - 🇩🇪 Германия | rtwo2_ipv4_only.txt | 4.68 Mbps 📺360p
-  - 🇩🇪 Германия | mix-free-sub | 4.41 Mbps 📺360p
-  - '🇩🇪 Германия | mix-free-sub | 4.41 Mbps 📺360p #2'
-  - 🇩🇪 Германия | mheidari98_ss | 3.81 Mbps 📺360p
-  - 🇩🇪 Германия | NiREvil | 4.01 Mbps 📺360p
-  - '🇩🇪 Германия | mheidari98_ss | 3.81 Mbps 📺360p #2'
-  - 🇩🇪 Германия | 10Dream_0xRadikal-Free-v2ray-secure_unlimited.yaml | 3.73 Mbps 📺360p
-  - 🇩🇪 Германия | 0xRadikal_configs.txt_4 | 3.71 Mbps 📺360p
-  - 🇩🇪 Германия | Arfench | 3.65 Mbps 📺360p
-  - 🇩🇪 Германия | rtwo2_ipv4_only.txt | 3.57 Mbps 📺360p
+  - 🇩🇪 Германия | sub_9 | 5.34 Mbps 📺360p
+  - 🇩🇪 Германия | rtwo2_ipv4_only.txt | 4.44 Mbps 📺360p
+  - 🇩🇪 Германия | mix-free-sub | 4.42 Mbps 📺360p
+  - '🇩🇪 Германия | mix-free-sub | 4.42 Mbps 📺360p #2'
+  - 🇩🇪 Германия | mheidari98_ss | 4.13 Mbps 📺360p
+  - '🇩🇪 Германия | mheidari98_ss | 4.13 Mbps 📺360p #2'
+  - 🇩🇪 Германия | NiREvil | 4.04 Mbps 📺360p
+  - 🇩🇪 Германия | 10Dream_0xRadikal-Free-v2ray-secure_unlimited.yaml | 3.92 Mbps 📺360p
+  - 🇩🇪 Германия | rtwo2_ipv4_only.txt | 3.71 Mbps 📺360p
+  - 🇩🇪 Германия | mheidari98_vless | 3.73 Mbps 📺360p
+  - '🇩🇪 Германия | rtwo2_ipv4_only.txt | 3.71 Mbps 📺360p #2'
+  - 🇩🇪 Германия | Arfench | 1.54 Mbps 📺360p
   - 🇩🇪 Германия | 10Dream_mix.txt_2 | 13.84 Mbps 📺720p
-  url: https://www.gstatic.com/generate_204
-  interval: 20
-  tolerance: 10
-  lazy: true
-- name: 🗺 🇨🇦 Канада
-  type: url-test
-  proxies:
-  - 🇨🇦 Канада | looomix_AllProtocols.txt | 2.22 Mbps 📺360p
-  - '🇨🇦 Канада | looomix_AllProtocols.txt | 2.22 Mbps 📺360p #2'
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -1043,18 +984,10 @@ proxy-groups:
 - name: 🗺 🇱🇻 Латвия
   type: url-test
   proxies:
-  - 🇱🇻 Латвия | gh_all.txt_3 | 4.28 Mbps 📺360p
-  - '🇱🇻 Латвия | gh_all.txt_3 | 4.28 Mbps 📺360p #2'
-  - 🇱🇻 Латвия | EPODONIOSz_nodes.txt | 4.13 Mbps 📺360p
-  url: https://www.gstatic.com/generate_204
-  interval: 20
-  tolerance: 10
-  lazy: true
-- name: 🗺 🇱🇹 Литва
-  type: url-test
-  proxies:
-  - 🇱🇹 Литва | api_alive_bs.txt | 5.33 Mbps 📺360p
-  - 🇱🇹 Литва | EPODONIOSz_nodes.txt | 4.99 Mbps 📺360p
+  - 🇱🇻 Латвия | 10Dream_whoahaow-rjsxrd-bypass-all_unlimited.yaml | 4.19 Mbps 📺360p
+  - '🇱🇻 Латвия | 10Dream_whoahaow-rjsxrd-bypass-all_unlimited.yaml | 4.19 Mbps 📺360p
+    #2'
+  - 🇱🇻 Латвия | EPODONIOSz_nodes.txt | 2.75 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -1062,12 +995,11 @@ proxy-groups:
 - name: 🗺 🇳🇱 Нидерланды
   type: url-test
   proxies:
-  - 🇳🇱 Нидерланды | 0xRadikal_configs.txt_4 | 5.06 Mbps 📺360p
-  - 🇳🇱 Нидерланды | 10Dream_ipv4.txt | 4.70 Mbps 📺360p
-  - 🇳🇱 Нидерланды | mheidari98_vless | 4.29 Mbps 📺360p
-  - '🇳🇱 Нидерланды | mheidari98_vless | 4.29 Mbps 📺360p #2'
-  - 🇳🇱 Нидерланды | rekt0ro_all-clash.yaml | 2.87 Mbps 📺360p
-  - '🇳🇱 Нидерланды | rekt0ro_all-clash.yaml | 2.87 Mbps 📺360p #2'
+  - 🇳🇱 Нидерланды | mani-moh_reality.txt | 4.89 Mbps 📺360p
+  - 🇳🇱 Нидерланды | mani-moh_vless.txt | 4.44 Mbps 📺360p
+  - '🇳🇱 Нидерланды | mani-moh_vless.txt | 4.44 Mbps 📺360p #2'
+  - 🇳🇱 Нидерланды | penhandev_1 | 3.08 Mbps 📺360p
+  - '🇳🇱 Нидерланды | penhandev_1 | 3.08 Mbps 📺360p #2'
   - 🇳🇱 Нидерланды | Barabama_merged.txt | 12.59 Mbps 📺720p
   - 🇳🇱 Нидерланды | 0xRadikal_configs.txt_34 | 12.35 Mbps 📺720p
   url: https://www.gstatic.com/generate_204
@@ -1077,11 +1009,11 @@ proxy-groups:
 - name: 🗺 🇵🇱 Польша
   type: url-test
   proxies:
-  - 🇵🇱 Польша | mani-moh_cdn-ws-grpc.txt | 11.09 Mbps 📺1080p
-  - 🇵🇱 Польша | 10Dream_ipv4_unlimited.yaml | 6.43 Mbps 📺360p
-  - '🇵🇱 Польша | 10Dream_ipv4_unlimited.yaml | 6.43 Mbps 📺360p #2'
-  - 🇵🇱 Польша | mani-moh_reality.txt | 2.04 Mbps 📺360p
-  - '🇵🇱 Польша | mani-moh_reality.txt | 2.04 Mbps 📺360p #2'
+  - 🇵🇱 Польша | mheidari98_vless | 16.48 Mbps 📺1080p
+  - '🇵🇱 Польша | mheidari98_vless | 16.48 Mbps 📺1080p #2'
+  - 🇵🇱 Польша | 10Dream_ipv4_unlimited.yaml | 6.87 Mbps 📺360p
+  - 🇵🇱 Польша | https:_config.yaml | 1.36 Mbps 📺360p
+  - '🇵🇱 Польша | https:_config.yaml | 1.36 Mbps 📺360p #2'
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -1089,17 +1021,16 @@ proxy-groups:
 - name: 🗺 🇺🇸 США
   type: url-test
   proxies:
-  - 🇺🇸 США | mani-moh_iran-optimized.txt | 3.37 Mbps 📺360p
-  - 🇺🇸 США | igareck_WHITE-CIDR-RU-all-v2rayN.txt | 3.24 Mbps 📺360p
-  - 🇺🇸 США | 0xRadikal_configs.txt_34 | 2.35 Mbps 📺360p
-  - 🇺🇸 США | 10Dream_mix.txt_2 | 2.26 Mbps 📺360p
-  - 🇺🇸 США | pie-with-jam_1.txt | 1.97 Mbps 📺360p
-  - 🇺🇸 США | 10Dream_mix.txt_2 | 1.73 Mbps 📺360p
-  - 🇺🇸 США | 10Dream_hamedp-71-Sub_Checker_Creator-final.txt | 0.99 Mbps 📺360p
-  - '🇺🇸 США | 10Dream_mix.txt_2 | 1.73 Mbps 📺360p #2'
-  - 🇺🇸 США | gh_all.yaml_2 | 1.57 Mbps 📺360p
-  - '🇺🇸 США | gh_all.yaml_2 | 1.57 Mbps 📺360p #2'
-  - '🇺🇸 США | 10Dream_hamedp-71-Sub_Checker_Creator-final.txt | 0.99 Mbps 📺360p #2'
+  - 🇺🇸 США | mani-moh_iran-optimized.txt | 3.47 Mbps 📺360p
+  - 🇺🇸 США | igareck_WHITE-CIDR-RU-all-v2rayN.txt | 3.40 Mbps 📺360p
+  - 🇺🇸 США | 0xRadikal_configs.txt_34 | 2.31 Mbps 📺360p
+  - '🇺🇸 США | 0xRadikal_configs.txt_34 | 2.31 Mbps 📺360p #2'
+  - 🇺🇸 США | pie-with-jam_1.txt | 2.01 Mbps 📺360p
+  - 🇺🇸 США | 10Dream_hamedp-71-Sub_Checker_Creator-final.txt | 1.60 Mbps 📺360p
+  - '🇺🇸 США | 10Dream_mix.txt_2 | 1.86 Mbps 📺360p #2'
+  - '🇺🇸 США | 10Dream_hamedp-71-Sub_Checker_Creator-final.txt | 1.60 Mbps 📺360p #2'
+  - 🇺🇸 США | looomix_AllProtocols.txt | 1.59 Mbps 📺360p
+  - '🇺🇸 США | looomix_AllProtocols.txt | 1.59 Mbps 📺360p #2'
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -1107,12 +1038,10 @@ proxy-groups:
 - name: 🗺 🇫🇮 Финляндия
   type: url-test
   proxies:
-  - 🇫🇮 Финляндия | 10Dream_ipv4_unlimited.yaml | 5.07 Mbps 📺360p
-  - 🇫🇮 Финляндия | elvisl8_merged-clash.yaml_9 | 6.05 Mbps 📺360p
-  - '🇫🇮 Финляндия | elvisl8_merged-clash.yaml_9 | 6.05 Mbps 📺360p #2'
-  - 🇫🇮 Финляндия | 10Dream_whoahaow-rjsxrd-bypass-all.yaml | 5.73 Mbps 📺360p
-  - '🇫🇮 Финляндия | 10Dream_whoahaow-rjsxrd-bypass-all.yaml | 5.73 Mbps 📺360p #2'
-  - '🇫🇮 Финляндия | 10Dream_ipv4_unlimited.yaml | 5.07 Mbps 📺360p #2'
+  - 🇫🇮 Финляндия | cbusifabcap_README.md_26 | 6.79 Mbps 📺360p
+  - '🇫🇮 Финляндия | cbusifabcap_README.md_26 | 6.79 Mbps 📺360p #2'
+  - 🇫🇮 Финляндия | 10Dream_ipv4_unlimited.yaml | 4.68 Mbps 📺360p
+  - '🇫🇮 Финляндия | 10Dream_ipv4_unlimited.yaml | 4.68 Mbps 📺360p #2'
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -1120,8 +1049,9 @@ proxy-groups:
 - name: 🗺 🇫🇷 Франция
   type: url-test
   proxies:
-  - 🇫🇷 Франция | EPODONIOSz_nodes.txt | 4.70 Mbps 📺360p
-  - '🇫🇷 Франция | EPODONIOSz_nodes.txt | 4.70 Mbps 📺360p #2'
+  - 🇫🇷 Франция | mani-moh_fr.txt | 4.88 Mbps 📺360p
+  - 🇫🇷 Франция | 0xRadikal_configs.txt_4 | 4.69 Mbps 📺360p
+  - 🇫🇷 Франция | SoliSpirit_3 | 1.76 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10
@@ -1129,7 +1059,7 @@ proxy-groups:
 - name: 🗺 🇸🇪 Швеция
   type: url-test
   proxies:
-  - 🇸🇪 Швеция | EPODONIOSz_nodes.txt | 7.40 Mbps 📺360p
+  - 🇸🇪 Швеция | EPODONIOSz_nodes.txt | 7.89 Mbps 📺360p
   url: https://www.gstatic.com/generate_204
   interval: 20
   tolerance: 10

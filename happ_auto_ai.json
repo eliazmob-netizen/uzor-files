@@ -75,6 +75,67 @@
       "settings": {
         "vnext": [
           {
+            "address": "185.147.26.218",
+            "port": 8443,
+            "users": [
+              {
+                "id": "e14ada0a-75a3-561e-b714-2d53022f7bfa",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "xhttp",
+        "xhttpSettings": {
+          "path": "/",
+          "mode": "auto"
+        },
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "sso.illusion-id.ru",
+          "publicKey": "L44ElLSfe-KeR0VgNkBIscg3PpU4a3RMWDyrufazv3M",
+          "shortId": "b10536b04c51294d",
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "tag": "proxy-2",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "188.68.220.238",
+            "port": 443,
+            "users": [
+              {
+                "id": "188f83ee-2c07-410e-b4fa-186cd4e85c19",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "tea-notes.online",
+          "publicKey": "7geNrt8zrhhuHpHU2pXrOUxO9Ru3K_XAWBkW4doP1Do",
+          "shortId": "9b4763fb945788d6",
+          "fingerprint": "ios"
+        }
+      }
+    },
+    {
+      "tag": "proxy-3",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
             "address": "176.98.176.60",
             "port": 443,
             "users": [
@@ -99,7 +160,63 @@
       }
     },
     {
-      "tag": "proxy-2",
+      "tag": "proxy-4",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "95.81.123.150",
+            "port": 8443,
+            "users": [
+              {
+                "id": "3f053e97-3329-459c-bf20-d8c74ca7d03a",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "make-academy.ru",
+          "publicKey": "oRgfT_i7AzI-jnMtdxD1rUTQPTYZYQT2azgGN4xyMWs",
+          "shortId": "11fabcaec9235f38",
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "proxy-5",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "95.81.123.150",
+            "port": 8443,
+            "users": [
+              {
+                "id": "3f053e97-3329-459c-bf20-d8c74ca7d03a",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "make-academy.ru",
+          "publicKey": "oRgfT_i7AzI-jnMtdxD1rUTQPTYZYQT2azgGN4xyMWs",
+          "shortId": "11fabcaec9235f38",
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "tag": "proxy-6",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -128,7 +245,7 @@
       }
     },
     {
-      "tag": "proxy-3",
+      "tag": "proxy-7",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -157,7 +274,7 @@
       }
     },
     {
-      "tag": "proxy-4",
+      "tag": "proxy-8",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -181,12 +298,12 @@
           "serverName": "nether.lunavpn.one",
           "publicKey": "LBe5_y9W6CbViM2AiTa1IxjrlQmrmaaIDGzIk8zyxX4",
           "shortId": "e927cb88fe53a2a9",
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         }
       }
     },
     {
-      "tag": "proxy-5",
+      "tag": "proxy-9",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -217,7 +334,14 @@
       }
     },
     {
-      "tag": "proxy-6",
+      "protocol": "loopback",
+      "settings": {
+        "inboundTag": "from-failover"
+      },
+      "tag": "to-reserve"
+    },
+    {
+      "tag": "reserve",
       "protocol": "shadowsocks",
       "settings": {
         "servers": [
@@ -231,7 +355,7 @@
       }
     },
     {
-      "tag": "proxy-7",
+      "tag": "reserve-2",
       "protocol": "shadowsocks",
       "settings": {
         "servers": [
@@ -245,16 +369,16 @@
       }
     },
     {
-      "tag": "proxy-8",
+      "tag": "reserve-3",
       "protocol": "vless",
       "settings": {
         "vnext": [
           {
-            "address": "188.68.220.238",
+            "address": "cdn-84.antiviruses.cc",
             "port": 443,
             "users": [
               {
-                "id": "188f83ee-2c07-410e-b4fa-186cd4e85c19",
+                "id": "9079c417-1540-4e4f-b405-e63aa4df7842",
                 "encryption": "none",
                 "flow": "xtls-rprx-vision"
               }
@@ -266,50 +390,15 @@
         "network": "tcp",
         "security": "reality",
         "realitySettings": {
-          "serverName": "tea-notes.online",
-          "publicKey": "7geNrt8zrhhuHpHU2pXrOUxO9Ru3K_XAWBkW4doP1Do",
-          "shortId": "9b4763fb945788d6",
-          "fingerprint": "ios"
-        }
-      }
-    },
-    {
-      "tag": "proxy-9",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "95.81.123.150",
-            "port": 8443,
-            "users": [
-              {
-                "id": "3f053e97-3329-459c-bf20-d8c74ca7d03a",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "make-academy.ru",
-          "publicKey": "oRgfT_i7AzI-jnMtdxD1rUTQPTYZYQT2azgGN4xyMWs",
-          "shortId": "11fabcaec9235f38",
+          "serverName": "cdn-84.antiviruses.cc",
+          "publicKey": "gTA-nG-APnxj6Eby-ynDRnJCppV0Ga6twDxUqbXg1yg",
+          "shortId": "59ed248434b1c168",
           "fingerprint": "chrome"
         }
       }
     },
     {
-      "protocol": "loopback",
-      "settings": {
-        "inboundTag": "from-failover"
-      },
-      "tag": "to-reserve"
-    },
-    {
-      "tag": "reserve",
+      "tag": "reserve-4",
       "protocol": "shadowsocks",
       "settings": {
         "servers": [
@@ -323,39 +412,7 @@
       }
     },
     {
-      "tag": "reserve-2",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "185.147.26.218",
-            "port": 8443,
-            "users": [
-              {
-                "id": "e14ada0a-75a3-561e-b714-2d53022f7bfa",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "xhttp",
-        "xhttpSettings": {
-          "path": "/",
-          "mode": "auto"
-        },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "sso.illusion-id.ru",
-          "publicKey": "L44ElLSfe-KeR0VgNkBIscg3PpU4a3RMWDyrufazv3M",
-          "shortId": "b10536b04c51294d",
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "tag": "reserve-3",
+      "tag": "reserve-5",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -387,18 +444,31 @@
       }
     },
     {
-      "tag": "reserve-4",
+      "tag": "reserve-6",
+      "protocol": "shadowsocks",
+      "settings": {
+        "servers": [
+          {
+            "address": "188.221.79.63",
+            "port": 19999,
+            "method": "aes-256-gcm",
+            "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+          }
+        ]
+      }
+    },
+    {
+      "tag": "reserve-7",
       "protocol": "vless",
       "settings": {
         "vnext": [
           {
             "address": "209.127.114.231",
-            "port": 443,
+            "port": 8444,
             "users": [
               {
-                "id": "f2adcaac-4855-49ed-80a2-d20e05e9f05e",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
+                "id": "a893a8a6-4abb-4327-8a19-0ad8da544c6c",
+                "encryption": "none"
               }
             ]
           }
@@ -416,36 +486,7 @@
       }
     },
     {
-      "tag": "reserve-5",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "188.221.171.7",
-            "port": 52014,
-            "users": [
-              {
-                "id": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "cloudflare.com",
-          "publicKey": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "shortId": "d4b7e8c1a9f2b3e5",
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "tag": "reserve-6",
+      "tag": "reserve-8",
       "protocol": "shadowsocks",
       "settings": {
         "servers": [
@@ -459,7 +500,7 @@
       }
     },
     {
-      "tag": "reserve-7",
+      "tag": "reserve-9",
       "protocol": "shadowsocks",
       "settings": {
         "servers": [
@@ -470,49 +511,6 @@
             "password": "rkNqU6U3TSbqsET81+XXz2omLJrPEStpZrO4+waMn2c="
           }
         ]
-      }
-    },
-    {
-      "tag": "reserve-8",
-      "protocol": "shadowsocks",
-      "settings": {
-        "servers": [
-          {
-            "address": "192.204.39.211",
-            "port": 8388,
-            "method": "chacha20-ietf-poly1305",
-            "password": "WmNmbwg6TD78kxlq"
-          }
-        ]
-      }
-    },
-    {
-      "tag": "reserve-9",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "200.102.178.158",
-            "port": 443,
-            "users": [
-              {
-                "id": "1325bf79-bf2f-4e1a-86bf-0533daa6569d",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "heron-vault.cdn.cachefleet.com",
-          "publicKey": "98AVTYtptt4oodWPgSJpXy2LrW1HdPlgt0cPfeeccSI",
-          "shortId": "206ea660",
-          "fingerprint": "firefox"
-        }
       }
     },
     {
